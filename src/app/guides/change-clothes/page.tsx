@@ -54,7 +54,7 @@ export default function ChangeClothesGuide() {
         <div className="min-w-0 lg:col-span-8">
           <div className="max-w-2xl space-y-4x text-lg text-ink-2">
             <p>
-              What Jason and Lucia wear matters more in GTA 6 than in earlier games. VGC says your outfit is tied to how hard the police come after you, so a quick change can help you shake a wanted level. This guide covers where you can change, how to load spare outfits into your personal vehicle, and the small accessory swaps for when you have no time to get home.
+              What Jason and Lucia wear matters more in GTA 6 than in earlier games. VGC says your outfit is tied to how hard the police come after you, so a quick change can help you shake a wanted level. This guide covers where you can change, how to load spare outfits into your personal vehicle, and the small accessory swaps for when you have no time to get home. For the trunk steps on their own, see <A href="/guides/store-clothes-in-trunk">how to store clothes in your trunk</A>. For swapping after a job, see <A href="/guides/change-clothes-after-robbery">how to change clothes after a robbery</A>.
             </p>
             <p>
               <strong className="text-turq">Confirmed</strong> means at least two main outlets say so. <strong className="text-orange">Reported</strong> means one outlet does, or the outlets differ, and we name them. ScreenRant isn&apos;t one of our main outlets, so we only use it to back up a main outlet.
@@ -175,7 +175,7 @@ export default function ChangeClothesGuide() {
             <H2 id="tips">Tips</H2>
             <Bullets>
               <B>
-                <strong className="text-ink">Keep a plain spare outfit in the trunk</strong> before any job that could draw a wanted level. VGC calls an outfit change the quickest way to lower your wanted level<R />.
+                <strong className="text-ink">Keep a plain spare outfit in the trunk</strong> before any job that could draw a wanted level. VGC calls an outfit change the quickest way to lower your wanted level<R />. See <A href="/guides/store-clothes-in-trunk">how to store clothes in your trunk</A> and <A href="/guides/change-clothes-after-robbery">how to change clothes after a robbery</A>.
               </B>
               <B>
                 <strong className="text-ink">Change clothes and vehicle together after a getaway.</strong> Our <A href="/guides/wanted">wanted system guide</A> explains what the police track.
@@ -210,6 +210,8 @@ export default function ChangeClothesGuide() {
           <div className="vc-card p-6x">
             <h2 className="vc-kicker">More guides</h2>
             <ul className="mt-4x flex flex-col gap-2x text-sm">
+              <li><A href="/guides/store-clothes-in-trunk">Store clothes in your trunk</A></li>
+              <li><A href="/guides/change-clothes-after-robbery">Change clothes after a robbery</A></li>
               <li><A href="/guides/wanted">Wanted system</A></li>
               <li><A href="/guides/garages">Garages</A></li>
               <li><A href="/guides/fast-travel">Fast travel</A></li>

@@ -55,7 +55,7 @@ export default function RelationshipGuide() {
         <div className="min-w-0 lg:col-span-8">
           <div className="max-w-2xl space-y-4x text-lg text-ink-2">
             <p>
-              Jason and Lucia share a relationship meter, and how you play moves it up or down. You can&apos;t break them up for good, but you can let the romance fade until they are just business partners. This guide covers the four levels, how to check where you stand, the everyday actions that add hearts and the things that cost you.
+              Jason and Lucia share a relationship meter, and how you play moves it up or down. You can&apos;t break them up for good, but you can let the romance fade until they are just business partners. This guide covers the four levels, how to check where you stand, the everyday actions that add hearts and the things that cost you. If the meter has already dropped, start with <A href="/guides/fix-jason-lucia-relationship">how to fix Jason and Lucia&apos;s relationship</A>.
             </p>
             <p>
               <strong className="text-turq">Confirmed</strong> means at least two main outlets say so. <strong className="text-orange">Reported</strong> means one outlet does, or the outlets differ, and we name them. One short section about story effects is blurred.
@@ -217,7 +217,7 @@ export default function RelationshipGuide() {
                 <strong className="text-ink">Do the Chapter 1 errands and repairs before Lucia comes home.</strong> They are the easiest early boost and you can&apos;t come back for them.
               </B>
               <B>
-                <strong className="text-ink">If you hit the bottom, small gestures help.</strong> VGC says acts of affection rebuild the meter quickly at the lowest level<R />.
+                <strong className="text-ink">If you hit the bottom, small gestures help.</strong> VGC says acts of affection rebuild the meter quickly at the lowest level<R />. Our <A href="/guides/fix-jason-lucia-relationship">repair guide</A> walks through getting it back on track.
               </B>
               <B>
                 <strong className="text-ink">A few slips won&apos;t undo you.</strong> Polygon says once you reach Hot Together, a few mistakes won&apos;t ruin things<R />.
@@ -266,6 +266,7 @@ export default function RelationshipGuide() {
           <div className="vc-card p-6x">
             <h2 className="vc-kicker">More guides</h2>
             <ul className="mt-4x flex flex-col gap-2x text-sm">
+              <li><A href="/guides/fix-jason-lucia-relationship">Fix the relationship</A></li>
               <li><A href="/guides/missions/coming-home">Coming Home walkthrough</A></li>
               <li><A href="/guides/missions/day-release">Day Release walkthrough</A></li>
               <li><A href="/guides/switch-characters">Switching characters</A></li>
