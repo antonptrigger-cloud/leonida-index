@@ -10,6 +10,9 @@ import { BASICS_UPDATED } from "@/lib/guides/basics";
 import { MAPSIZE_PUBLISHED, MAPSIZE_VERIFIED } from "@/lib/guides/map-size";
 import { FASTTRAVEL_PUBLISHED, FASTTRAVEL_VERIFIED } from "@/lib/guides/fast-travel";
 import { CLOTHES_PUBLISHED, CLOTHES_VERIFIED } from "@/lib/guides/change-clothes";
+import { TRUNK_PUBLISHED, TRUNK_STEPS, TRUNK_VERIFIED } from "@/lib/guides/store-clothes-in-trunk";
+import { ROBBERY_CLOTHES_PUBLISHED, ROBBERY_CLOTHES_STEPS, ROBBERY_CLOTHES_VERIFIED } from "@/lib/guides/change-clothes-after-robbery";
+import { FIX_REL_PUBLISHED, FIX_REL_STEPS, FIX_REL_VERIFIED } from "@/lib/guides/fix-jason-lucia-relationship";
 import { FIRSTPERSON_PUBLISHED, FIRSTPERSON_VERIFIED } from "@/lib/guides/first-person";
 import { BIGFOOT_PUBLISHED, BIGFOOT_VERIFIED } from "@/lib/guides/bigfoot";
 import { SECRETVEH_PUBLISHED, SECRETVEH_VERIFIED } from "@/lib/guides/secret-vehicles";
@@ -325,6 +328,28 @@ export const ROUTES: Record<string, RouteSeo> = {
     updated: CLOTHES_VERIFIED,
     published: CLOTHES_PUBLISHED,
   },
+  "/guides/store-clothes-in-trunk": {
+    title: "GTA 6 How to Store Clothes in Your Trunk",
+    description: "How to store clothes in your GTA 6 car trunk: add outfits at a wardrobe before you go out, then change into them from your personal vehicle.",
+    crumb: "Store clothes in trunk",
+    kind: "howto",
+    steps: TRUNK_STEPS,
+    changeFrequency: "weekly",
+    priority: 0.8,
+    updated: TRUNK_VERIFIED,
+    published: TRUNK_PUBLISHED,
+  },
+  "/guides/change-clothes-after-robbery": {
+    title: "GTA 6 How to Change Clothes After a Robbery",
+    description: "How to change clothes during and after a GTA 6 robbery to lose police heat: masks and hats, trunk outfits, stores, and when a haircut is not enough.",
+    crumb: "Change clothes after a robbery",
+    kind: "howto",
+    steps: ROBBERY_CLOTHES_STEPS,
+    changeFrequency: "weekly",
+    priority: 0.8,
+    updated: ROBBERY_CLOTHES_VERIFIED,
+    published: ROBBERY_CLOTHES_PUBLISHED,
+  },
   "/guides/first-person": {
     title: "GTA 6 First-Person Mode: How to Use First-Person View",
     description: "GTA 6 has no full first-person mode, but you can inspect up close and aim through scopes. See the inputs, where outlets disagree and the driving limits.",
@@ -384,6 +409,17 @@ export const ROUTES: Record<string, RouteSeo> = {
     priority: 0.8,
     updated: RELATIONSHIP_VERIFIED,
     published: RELATIONSHIP_PUBLISHED,
+  },
+  "/guides/fix-jason-lucia-relationship": {
+    title: "GTA 6 How to Fix Jason and Lucia's Relationship",
+    description: "How to get Jason and Lucia's relationship back on track in GTA 6: what lowers the meter, how to raise it again, and what a low level changes.",
+    crumb: "Fix relationship",
+    kind: "howto",
+    steps: FIX_REL_STEPS,
+    changeFrequency: "weekly",
+    priority: 0.8,
+    updated: FIX_REL_VERIFIED,
+    published: FIX_REL_PUBLISHED,
   },
   "/guides/bank-robbery": {
     title: "GTA 6 Bank Robbery Guide: All 22 Banks & Vaults",

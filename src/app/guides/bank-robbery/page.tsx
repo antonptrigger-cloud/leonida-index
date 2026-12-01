@@ -203,7 +203,8 @@ export default function BankRobberyGuide() {
               </li>
               <li>
                 <strong className="text-ink">Leave by the back and change your look.</strong> GameSpot says the cops get alerted once you leave no
-                matter what. Change clothes or appearance, then put distance between you and the bank<R />.
+                matter what. Change clothes or appearance, then put distance between you and the bank<R />. See{" "}
+                <A href="/guides/change-clothes-after-robbery">how to change clothes after a robbery</A>.
               </li>
             </ol>
           </section>
@@ -289,8 +290,9 @@ export default function BankRobberyGuide() {
               </p>
               <p>
                 <strong className="text-ink">Getting away.</strong> PowerPyx suggests a fast motorcycle, then switching vehicles so you&apos;re no longer
-                recognised. GameSpot adds a change of clothes or appearance<R />. Our <A href="/guides/wanted">wanted system guide</A> covers breaking
-                line of sight and hollow stars.
+                recognised. GameSpot adds a change of clothes or appearance<R />. Our{" "}
+                <A href="/guides/change-clothes-after-robbery">change-clothes-after-a-robbery guide</A> and{" "}
+                <A href="/guides/wanted">wanted system guide</A> cover the getaway in more detail.
               </p>
             </div>
           </section>
@@ -404,6 +406,12 @@ export default function BankRobberyGuide() {
             <ul className="mt-4x flex flex-col gap-2x text-sm">
               <li>
                 <A href="/guides/money">Money guide</A>
+              </li>
+              <li>
+                <A href="/guides/change-clothes-after-robbery">Change clothes after a robbery</A>
+              </li>
+              <li>
+                <A href="/guides/store-clothes-in-trunk">Store clothes in your trunk</A>
               </li>
               <li>
                 <A href="/guides/wanted">Wanted system</A>

@@ -35,6 +35,7 @@ const HUB_META: Record<string, HubMeta> = {
   "/guides/switch-characters": { title: "Switching characters", blurb: "When Jason and Lucia can swap, the button combo, and partner commands.", tag: "Basics", accent: "blue", section: "start" },
   "/guides/first-person": { title: "First-person view", blurb: "No full first-person mode, but an inspect view and scoped aiming. Where the outlets differ.", tag: "Basics", accent: "blue", section: "start" },
   "/guides/relationship": { title: "Relationship levels", blurb: "The four levels, the actions that add hearts and what costs them, with the outlets' sources.", tag: "Basics", accent: "blue", section: "start" },
+  "/guides/fix-jason-lucia-relationship": { title: "Fix the relationship", blurb: "What knocks Jason and Lucia's meter down, how to raise it back, and what a low level changes.", tag: "Basics", accent: "blue", section: "start" },
   "/guides/difficulty": { title: "Difficulty settings", blurb: "No difficulty levels, but aim settings and two accessibility toggles. Which claims are one outlet's.", tag: "Basics", accent: "blue", section: "start" },
   "/guides/money": { title: "Money guide", blurb: "The fastest ways to earn cash at every stage of the story.", tag: "Money", accent: "orange", section: "money" },
   "/guides/cheats": { title: "Cheats & codes", blurb: "Cheats unlock after the story. How to enter them and the codes so far.", tag: "Cheats", accent: "orange", section: "money" },
@@ -44,6 +45,7 @@ const HUB_META: Record<string, HubMeta> = {
   "/guides/stealing-cars": { title: "Stealing cars", blurb: "Hot-wire the old ones, clone keys for the new ones.", tag: "Systems", accent: "turq", section: "systems" },
   "/guides/fast-travel": { title: "Fast travel", blurb: "RydeMe, taxis and public transport, what skipping a ride costs, and where outlets differ.", tag: "Systems", accent: "turq", section: "systems" },
   "/guides/change-clothes": { title: "Change clothes", blurb: "Wardrobe, trunk outfits and quick changes, and how outfits tie into the police.", tag: "Systems", accent: "turq", section: "systems" },
+  "/guides/store-clothes-in-trunk": { title: "Store clothes in your trunk", blurb: "How to add outfits to your personal vehicle and change into them away from home.", tag: "Systems", accent: "turq", section: "systems" },
   "/guides/garages": { title: "Garages", blurb: "Every garage, its price and area, and how slots work. Both outlets' figures shown.", tag: "Systems", accent: "turq", section: "systems" },
   "/guides/activities": { title: "Activities", blurb: "Diving, jet skis, fishing, hoops, mini golf and the rest.", tag: "Activities", accent: "turq", section: "systems" },
   "/guides/map-size": { title: "Map size", blurb: "Rockstar's size comparisons, one outlet's 175 km² measurement and timed crossings.", tag: "Map", accent: "turq", section: "systems" },
@@ -52,6 +54,7 @@ const HUB_META: Record<string, HubMeta> = {
   "/guides/chapter-3-side-job-locations": { title: "Chapter 3 side job locations", blurb: "Where the sites are, how to clear them and what each pays. Outlets disagree on whether it's a story mission.", tag: "Side missions", accent: "turq", section: "systems" },
   "/guides/strangers-and-freaks": { title: "Strangers & Freaks", blurb: "Which side-mission questlines count, and when they open.", tag: "Side missions", accent: "turq", section: "systems" },
   "/guides/bank-robbery": { title: "Bank robbery", blurb: "All 22 banks and 8 vaults on the map, payouts, security, safe codes and getaways.", tag: "Robberies", accent: "orange", section: "money" },
+  "/guides/change-clothes-after-robbery": { title: "Change clothes after a robbery", blurb: "Disguises, trunk swaps and store changes that help you lose police heat after a job.", tag: "Robberies", accent: "orange", section: "money" },
   "/guides/strip-clubs": { title: "Strip clubs", blurb: "Every club, the private-dance prices, and where the outlets disagree.", tag: "Nightlife", accent: "pink", section: "systems" },
   "/guides/weapons": { title: "Weapons", blurb: "How to buy, save and recover guns, plus GameSpot's default loadout.", tag: "Weapons", accent: "orange", section: "systems" },
 };
@@ -91,4 +94,4 @@ export const HUB_SECTIONS: { id: HubSectionId; num: string; label: string; kicke
 
 /** Featured card in "Start here", and the numbered list beside it (only entries that exist are shown). */
 export const START_FEATURE = "/guides/missions";
-export const START_SIDE = ["/guides/beginner", "/guides/saving", "/guides/switch-characters", "/guides/first-person", "/guides/relationship", "/guides/difficulty", "/guides/money", "/guides/cheats", "/guides/trophies"];
+export const START_SIDE = ["/guides/beginner", "/guides/saving", "/guides/switch-characters", "/guides/first-person", "/guides/relationship", "/guides/fix-jason-lucia-relationship", "/guides/difficulty", "/guides/money", "/guides/cheats", "/guides/trophies"];
