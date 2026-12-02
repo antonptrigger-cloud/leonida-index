@@ -44,6 +44,7 @@ news | /news | News hub | live; categories: Launch, Servers & patches, Reviews, 
 news | /news/release-date | Release date, platforms & price | live; reference page (also in the archive)
 news | /news/gta-6-live-new-zealand-launch-report | Live in New Zealand | live
 news | /news/gta-6-reviews-metacritic-99 | GTA 6 reviews | live tracker
+news | /news/gta-6-patch-notes-november-30 | November 30 patch notes | draft (awaiting owner approval); official Title Update 930.087.001 / 1.003.000
 news | /news/gta-6-ps5-update-patches-servers | Server status & known issues | live tracker
 news | /news/gta-6-release-countdown | Release time by region | live (not a tracker strip item unless `live: true`)
 news | /news/gta-6-confirmed-so-far | What is confirmed | live
