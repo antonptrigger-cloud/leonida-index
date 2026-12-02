@@ -17,18 +17,19 @@ export default function Page() {
       </ul>
       <h2 className="mb-2 mt-10 text-sm uppercase tracking-widest text-turq">Map data credits</h2>
       <p className="max-w-xl text-ink-2">
-        Pins marked <strong className="text-turq">official</strong> are places Rockstar names itself. Pins marked GTADB use landmark data from{" "}
-        <a href="https://map.gtadb.org" className="underline" target="_blank" rel="noopener">GTADB.org</a> and its contributors,
-        licensed <a href="https://creativecommons.org/licenses/by/4.0/" className="underline" target="_blank" rel="noopener">CC BY 4.0</a>.
-        We changed it: filtered, re-typed and repositioned onto the base map, so those positions are approximate. We do not use
-        their map tiles or photos. Community pins are marked by players and reviewed by moderators.
+        The default base map is the label-free GTA VI map from{" "}
+        <a href="https://map.gtadb.org" className="underline" target="_blank" rel="noopener">GTADB.org</a> and its contributors (<em>GTA VI Map Tiles</em>),
+        licensed <a href="https://creativecommons.org/licenses/by/4.0/" className="underline" target="_blank" rel="noopener">CC BY 4.0</a>. We serve our own copy
+        and changed it: every 2×2 block of tiles is merged into one 512 px tile and re-encoded as WebP; no pixel is redrawn.{" "}
+        <strong className="text-turq">The game map is © Rockstar Games.</strong> Pins marked GTADB use GTADB’s landmark data (also CC BY 4.0): we filtered it,
+        re-typed it into our pin types and placed each pin at the landmark’s own coordinates. Pins marked <strong className="text-turq">official</strong> are places
+        Rockstar names itself. Community pins are marked by players and reviewed by moderators. We do not copy any other site’s pins, text or code.
       </p>
       <p className="mt-3 max-w-xl text-ink-2">
-        The default base map is Rockstar’s official Leonida map:{" "}
-        <a href="https://www.rockstargames.com/VI/downloads" className="underline" target="_blank" rel="noopener">Leonida Map &amp; Cover Art Poster</a>.{" "}
-        <strong className="text-turq">Map © Rockstar Games.</strong> We converted its colours to sRGB, cropped it to its frame and cut it into tiles; we did not
-        retouch or upscale it. County, city and district names we draw are the ones printed on that poster, and pins of places it prints sit at the printed
-        label. This site is a fan site, not affiliated with or endorsed by Rockstar Games or Take-Two.
+        The place, district and county names we draw over the map are ours and come from Rockstar’s official Leonida poster:{" "}
+        <a href="https://www.rockstargames.com/VI/downloads" className="underline" target="_blank" rel="noopener">Leonida Map &amp; Cover Art Poster</a>.
+        That poster is still available as an alternative base (choose “Official map (Rockstar)” in the map’s base selector); we converted its colours to sRGB, cropped
+        it to its frame and cut it into tiles. This site is a fan site, not affiliated with or endorsed by Rockstar Games, Take-Two or GTADB.
       </p>
       <p className="mt-3 max-w-xl text-ink-2">
         The alternative base map (choose “Custom art” in the map’s base selector) is our own AI-generated illustration, cleaned and upscaled with open tools (Real-ESRGAN, BSD-3-Clause; LaMa, Apache-2.0).

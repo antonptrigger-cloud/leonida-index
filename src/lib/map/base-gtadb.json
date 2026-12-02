@@ -1,0 +1,31 @@
+{
+  "source": "gtadb.org day tiles (CC BY 4.0), z0..z6, 2x2 merged to 512 px WebP",
+  "width": 16384,
+  "height": 16384,
+  "tileSize": 512,
+  "minNativeZoom": 1,
+  "maxNativeZoom": 7,
+  "refZoom": 5,
+  "maxZoom": 7.5,
+  "urlTemplate": "/map/gtadb/{z}/{x}/{y}.webp?v=1",
+  "preview": {
+    "url": "/map/gtadb-preview.webp",
+    "width": 800,
+    "height": 1036
+  },
+  "background": "#2f90b0",
+  "coverage": {
+    "x0": 2176,
+    "y0": 2176,
+    "x1": 10752,
+    "y1": 13312
+  },
+  "labelWidth": 7158,
+  "calibration": {
+    "a": 1,
+    "b": 0,
+    "c": 1,
+    "d": 0
+  },
+  "generatedAt": "2026-12-02T00:00:00.000Z"
+}

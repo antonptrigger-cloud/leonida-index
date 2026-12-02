@@ -1,0 +1,26 @@
+# GTADB base map (default)
+
+`/map` now shows the label-free GTA VI map tiles from **gtadb.org** (CC BY 4.0, "GTA VI Map Tiles", <https://map.gtadb.org>) instead of Rockstar's
+printed poster. Reason: the poster has place names and route shields printed into the picture, so they grew with the map and covered streets, and
+its resolution ends at about 2.7 m per pixel. GTADB's tiles carry no lettering and go to 2 px per in-game metre.
+
+| Item | Detail |
+| --- | --- |
+| Source | `maps/tiles/6/day/{z},{row},{col}.jpg`, z0..z6, 256 px, from the `rolux/gtadb.org` repo (sparse checkout, never fetched live from the site) |
+| Our copy | `node scripts/map-tiles-gtadb.mjs <checkout>`: 2x2 blocks merged into 512 px WebP q78. Leaflet level Z = GTADB level Z-1. 7,844 files, ~26 MB, `public/map/gtadb/{z}/{x}/{y}.webp` |
+| Source px | GTADB z6 px / 4 (1 px = 2 m). `refZoom` 5 = 1 source px per CSS px (what pin and label maths use); `maxNativeZoom` 7 = 1 tile px per CSS px; `maxZoom` 7.5 (8 on hi-DPI screens) |
+| Coverage | tile layer and bounds limited to GTADB's tile rectangle (`coverage` in `base-gtadb.json`) |
+| License / credit | CC BY 4.0, attribution in the map attribution, `/sources`, `docs/DATA_CREDITS.md`, homepage map card. Changes are stated (merged, re-encoded). Game map (c) Rockstar Games |
+
+## Pins and labels
+
+* Stored pins never move (pin space 1168x784). On this base `pinToSource` = official-poster chain + `official-to-gtadb.json`.
+* That affine is fitted by `scripts/official/register_gtadb_1_masks.py` + `register_gtadb_2_fit.py`: land masks of the poster and the GTADB tiles aligned
+  with OpenCV ECC (land IoU 0.88, scale 2.66 m per poster px, no visible rotation). Check: 24 place names printed on the poster that GTADB also lists land
+  within 30 to 230 m of GTADB's point (median ~100 m; a printed label is not centred on the building).
+* GTADB-sourced pins use their landmark's exact coordinates (`gtadb-pin-positions.json`). `scripts/official/import_gtadb_exact.py` imports 160 of
+  GTADB's landmarks (hotels, restaurants, retail, leisure, events, landmarks; no unconfirmed, closed, demolished or generic ones; Rockstar-named seeds win).
+* Labels are the same 95 names read off the poster (`official-labels.json`), drawn by the map at a constant screen size, zoom-tiered and collision-checked
+  (`layoutLabels`). The tiles print nothing, so none is suppressed; a pin's own text label is hidden when a place label with the same name shows.
+
+The poster base (`?base=official`), custom art and legacy bases still work.

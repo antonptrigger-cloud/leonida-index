@@ -120,14 +120,31 @@ export default function Home() {
         </div>
 
         <div className="relative px-2x pb-6x md:col-span-5 md:-ml-10x md:px-0">
-          <Link href="/map/leonida-keys" className="hm-frame group block">
-            <span className="hm-frame__img">
-              <ShotImage id="leonida-keys" sizes="(min-width: 768px) 440px, 100vw" />
+          <Link href="/map" className="hm-mapcard group" data-testid="hero-map-card">
+            <span className="hm-mapcard__img">
+              {/* Screenshot of our own map build (scripts/home/, GTADB tiles). Pre-sized WebP set, high priority: it is the LCP image on desktop. */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/home/map-teaser-800.webp"
+                srcSet="/home/map-teaser-480.webp 480w, /home/map-teaser-800.webp 800w, /home/map-teaser-1200.webp 1200w"
+                sizes="(min-width: 768px) 440px, 100vw"
+                width={800}
+                height={600}
+                alt="Screenshot of the new Leonida interactive map: Vice City in sharp detail, with floating place names and location pins"
+                fetchPriority="high"
+                decoding="async"
+              />
+              <span className="hm-mapcard__badge">New</span>
+              <span className="hm-mapcard__credit hm-mapcard__credit--d">Tiles gtadb.org CC BY 4.0 · © Rockstar Games</span>
             </span>
-            <span className="hm-frame__cap">
-              <strong>Leonida Keys</strong>
-              <span>Images {SHOT_CREDIT}</span>
+            <span className="hm-mapcard__text">
+              <strong className="hm-mapcard__title">The Map Just Got an Upgrade.</strong>
+              <span className="hm-mapcard__sub">Sharper detail. More locations. Built for the streets of Vice City.</span>
+              <span className="hm-mapcard__go">
+                Explore the map <span aria-hidden>→</span>
+              </span>
             </span>
+            <span className="hm-mapcard__credit hm-mapcard__credit--m">Map tiles gtadb.org (CC BY 4.0) · Game map © Rockstar Games</span>
           </Link>
         </div>
       </section>
@@ -177,7 +194,7 @@ export default function Home() {
                 src={TILES.preview.url}
                 width={TILES.preview.width}
                 height={TILES.preview.height}
-                alt="Illustrated fan map of Leonida"
+                alt="Map of the state of Leonida"
                 className="aspect-[16/10] w-full object-cover opacity-80 transition-transform duration-700 group-hover:scale-105"
                 sizes="(min-width: 1152px) 640px, (min-width: 768px) 56vw, 100vw"
               />

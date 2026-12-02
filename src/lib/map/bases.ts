@@ -3,6 +3,9 @@ import artManifest from "./base-art.json";
 import artPositions from "./art-pin-positions.json";
 import officialManifest from "./base-official.json";
 import officialPositions from "./official-pin-positions.json";
+import gtadbManifest from "./base-gtadb.json";
+import gtadbPositions from "./gtadb-pin-positions.json";
+import gtadbTransform from "./official-to-gtadb.json";
 import { officialToPin, pinToOfficial } from "./official-transform";
 import { artToPin, pinToArt } from "./pin-transform";
 import type { TileManifest } from "./config";
@@ -15,10 +18,10 @@ import type { TileManifest } from "./config";
  * config.ts). A base only describes how to draw them. The official Rockstar map is the default base (scripts/official/,
  * docs/OFFICIAL_MAP.md); a future replacement is added the same way. Nothing in Supabase moves.
  */
-export type BaseId = "official" | "art" | "legacy";
-export const BASE_IDS: BaseId[] = ["official", "art", "legacy"];
-/** The base shown by default: Rockstar's official map. `?base=art` shows the custom art, `?base=legacy` the old placeholder. */
-export const DEFAULT_BASE: BaseId = "official";
+export type BaseId = "gtadb" | "official" | "art" | "legacy";
+export const BASE_IDS: BaseId[] = ["gtadb", "official", "art", "legacy"];
+/** The base shown by default: the GTADB.org map tiles (CC BY 4.0). `?base=official` shows Rockstar's printed poster, `?base=art` the custom art, `?base=legacy` the old placeholder. */
+export const DEFAULT_BASE: BaseId = "gtadb";
 
 export interface BaseMap {
   id: BaseId;
@@ -35,7 +38,7 @@ export interface BaseMap {
   sourceToPin(sx: number, sy: number): { x: number; y: number };
 }
 
-const GTADB_CREDIT =
+export const GTADB_CREDIT =
   'Some landmark data: <a href="https://map.gtadb.org" target="_blank" rel="noopener">GTADB.org</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>)';
 
 const legacy: BaseMap = {
@@ -119,5 +122,40 @@ const official: BaseMap = {
   },
 };
 
-export const BASES: Record<BaseId, BaseMap> = { official, art, legacy };
-export const isBaseId = (v: unknown): v is BaseId => v === "official" || v === "art" || v === "legacy";
+/**
+ * GTADB base: the community-made, label-free map tiles from gtadb.org (CC BY 4.0, "GTA VI Map Tiles"), served from our own copy
+ * (scripts/map-tiles-gtadb.mjs). Source pixels = GTADB z6 pixels / 4 (2 px per in-game metre / 4: 1 px = 2 m). Pins keep their stored
+ * pin-space position and reach the tiles through the official-poster chain plus a fitted affine (official-to-gtadb.json, checked against
+ * 24 places named on both). Pins imported from GTADB landmark data use that landmark's exact in-game coordinates instead.
+ */
+const gtadbFixed = gtadbPositions as unknown as Record<string, [number, number]>;
+const [[ga, gb], [gc, gd], [ge, gf]] = gtadbTransform.matrix as [[number, number], [number, number], [number, number]];
+const gdet = ga * gd - gb * gc;
+const gtadb: BaseMap = {
+  id: "gtadb",
+  label: "GTADB map (default)",
+  tiles: { ...(gtadbManifest as TileManifest), maxZoom: (gtadbManifest as TileManifest).maxZoom },
+  attribution: `Map tiles: <a href="https://map.gtadb.org" target="_blank" rel="noopener">GTA VI Map Tiles, gtadb.org</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, merged to 512 px WebP) · Game map © Rockstar Games · ${GTADB_CREDIT}`,
+  note: {
+    chip: "GTADB map",
+    title: "GTADB map tiles",
+    body: "The base map is the label-free GTA VI map from gtadb.org (CC BY 4.0), over Rockstar’s game map. Place names and pins are our own layer and stay a constant size as you zoom. Pins for places the poster prints sit at the printed label; GTADB landmark pins use GTADB’s own coordinates.",
+  },
+  bakedLabels: false,
+  // Land and islands (without the sea around them), GTADB source pixels. Same area the poster box covers.
+  startBox: { x0: 3312, y0: 3358, x1: 9620, y1: 12219 },
+  pinToSource({ id, x, y }) {
+    const own = id ? gtadbFixed[id] : undefined;
+    if (own) return { sx: own[0], sy: own[1] };
+    const o = official.pinToSource({ id, x, y });
+    return { sx: o.sx * ga + o.sy * gc + ge, sy: o.sx * gb + o.sy * gd + gf };
+  },
+  sourceToPin(sx, sy) {
+    const px = sx - ge;
+    const py = sy - gf;
+    return official.sourceToPin((px * gd - py * gc) / gdet, (-px * gb + py * ga) / gdet);
+  },
+};
+
+export const BASES: Record<BaseId, BaseMap> = { gtadb, official, art, legacy };
+export const isBaseId = (v: unknown): v is BaseId => v === "gtadb" || v === "official" || v === "art" || v === "legacy";
