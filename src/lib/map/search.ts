@@ -42,7 +42,7 @@ export type SearchHit = {
  */
 export function searchableLabels(baseId: BaseId): MapLabel[] {
   const primary = labelsFor(baseId);
-  const other = baseId === "official" ? LABELS : OFFICIAL_LABELS;
+  const other = baseId === "official" || baseId === "gtadb" ? LABELS : OFFICIAL_LABELS;
   const seen = new Set(primary.map((l) => l.name.toLowerCase()));
   return [...primary, ...other.filter((l) => !seen.has(l.name.toLowerCase()))];
 }

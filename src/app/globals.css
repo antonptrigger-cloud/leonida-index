@@ -483,6 +483,141 @@ a.vc-card:hover {
   font-weight: 700;
 }
 
+
+/* Hero map teaser card: crisp screenshot of our own map, links to /map. Text sits on the picture from md up, under it on phones. */
+.hm-mapcard {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 1px solid rgba(255, 45, 120, 0.4);
+  border-radius: 6px;
+  background: #0f2a35;
+  color: var(--color-ink);
+  box-shadow: 0 30px 60px -30px rgba(255, 45, 120, 0.5), 0 0 0 1px rgba(0, 229, 204, 0.08) inset;
+  transition: border-color 0.2s ease, box-shadow 0.25s ease, transform 0.25s var(--ease-out);
+}
+.hm-mapcard:hover,
+.hm-mapcard:focus-visible {
+  border-color: var(--color-pink);
+  box-shadow: 0 34px 70px -28px rgba(255, 45, 120, 0.75), 0 0 28px -6px rgba(255, 45, 120, 0.55);
+  transform: translateY(-2px);
+}
+.hm-mapcard__img {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+.hm-mapcard__img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s var(--ease-out);
+}
+.hm-mapcard:hover .hm-mapcard__img img {
+  transform: scale(1.04);
+}
+.hm-mapcard__badge {
+  position: absolute;
+  left: 0.8rem;
+  top: 0.8rem;
+  z-index: 2;
+  background: var(--color-pink);
+  padding: 0.28rem 0.6rem;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--color-bg);
+  box-shadow: 0 0 18px rgba(255, 45, 120, 0.7);
+}
+.hm-mapcard__text {
+  display: block;
+  padding: 0.9rem 1rem 0.8rem;
+  background: linear-gradient(180deg, #14121a, #0f0d13);
+}
+.hm-mapcard__title {
+  display: block;
+  font-family: var(--font-display-face), "Arial Narrow", Impact, sans-serif;
+  font-size: clamp(1.7rem, 7.4vw, 2.2rem);
+  line-height: 0.92;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.hm-mapcard__sub {
+  display: block;
+  margin-top: 0.45rem;
+  max-width: 46ch;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--color-ink-2);
+}
+.hm-mapcard__go {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.7rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-orange);
+  transition: gap 0.3s ease, color 0.2s ease;
+}
+.hm-mapcard:hover .hm-mapcard__go {
+  gap: 0.9rem;
+  color: var(--color-pink-2);
+}
+.hm-mapcard__credit--d {
+  display: none;
+}
+.hm-mapcard__credit--m {
+  display: block;
+}
+.hm-mapcard__credit {
+  padding: 0 1rem 0.7rem;
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-faint);
+  background: #0f0d13;
+}
+@media (min-width: 768px) {
+  .hm-mapcard__img {
+    aspect-ratio: 5 / 4;
+  }
+  .hm-mapcard__text {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 3.2rem 1.1rem 0.9rem;
+    background: linear-gradient(180deg, transparent, rgba(8, 7, 12, 0.88) 55%, rgba(8, 7, 12, 0.96));
+  }
+  .hm-mapcard__title {
+    font-size: clamp(1.9rem, 2.8vw, 2.5rem);
+    text-shadow: 0 2px 18px rgba(0, 0, 0, 0.7);
+  }
+  .hm-mapcard__credit--m {
+    display: none;
+  }
+  .hm-mapcard__credit--d {
+    display: block;
+    position: absolute;
+    right: 0.8rem;
+    top: 0.85rem;
+    padding: 0.2rem 0.45rem;
+    background: rgba(8, 7, 12, 0.6);
+    border-radius: 3px;
+    font-size: 0.55rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hm-mapcard,
+  .hm-mapcard__img img { transition: none; }
+  .hm-mapcard:hover { transform: none; }
+  .hm-mapcard:hover .hm-mapcard__img img { transform: none; }
+}
+
 /* Region cards (bento), official screenshots. */
 .hm-region {
   position: relative;
@@ -1054,7 +1189,7 @@ body:has(.lvg-fullmap) {
 
 /* ---- Map labels (district / region / water names) and pin names (z6+) -------------------------------------------------
    Plain text with a dark halo so it reads on the light art, in the same narrow display face as the region chips. Not
-   interactive: pins and chips keep the clicks. Sizes are px (not scaled with zoom) and never go below 12px for phones. */
+   interactive: pins and chips keep the clicks. Sizes are px (not scaled with zoom) and stay small and unobtrusive (11 to 15px), like the in-game map. */
 .lvg-label,
 .lvg-pinname {
   pointer-events: none;
@@ -1068,54 +1203,54 @@ body:has(.lvg-fullmap) {
   color: #f5f3f7;
   /* Outline first, fill on top: a crisp dark edge that keeps the letters bright on both light land and blue water. */
   paint-order: stroke fill;
-  -webkit-text-stroke: 3.5px rgba(10, 10, 11, 0.88);
-  text-shadow: 0 1px 5px rgba(10, 10, 11, 0.85);
+  -webkit-text-stroke: 2.5px rgba(10, 10, 11, 0.8);
+  text-shadow: 0 1px 3px rgba(10, 10, 11, 0.7);
 }
 .lvg-label--below {
   translate: -50% 3px;
 }
 .lvg-label--region {
-  font-size: 18px;
+  font-size: 15px;
   letter-spacing: 0.16em;
   color: #ff8fb3;
 }
 .lvg-label--district {
-  font-size: 15px;
+  font-size: 12px;
   letter-spacing: 0.1em;
 }
 .lvg-label--place {
-  font-size: 13.5px;
+  font-size: 11.5px;
   letter-spacing: 0.08em;
   color: #ffe1ec;
 }
 .lvg-label--county {
-  font-size: 17px;
+  font-size: 15px;
   letter-spacing: 0.14em;
   color: #fff;
 }
 .lvg-label--city {
-  font-size: 15.5px;
+  font-size: 14px;
   letter-spacing: 0.1em;
 }
 .lvg-label--island {
-  font-size: 14px;
+  font-size: 12px;
   letter-spacing: 0.08em;
   color: #ffe9c4;
 }
 .lvg-label--water {
-  font-size: 14px;
+  font-size: 12px;
   letter-spacing: 0.1em;
   font-style: italic;
   color: #9eeeff;
 }
 @media (max-width: 639px) {
-  .lvg-label--region { font-size: 15px; }
-  .lvg-label--district { font-size: 13.5px; }
-  .lvg-label--place { font-size: 13px; }
-  .lvg-label--water { font-size: 13px; }
-  .lvg-label--county { font-size: 14px; }
-  .lvg-label--city { font-size: 13.5px; }
-  .lvg-label--island { font-size: 13px; }
+  .lvg-label--region { font-size: 13.5px; }
+  .lvg-label--district { font-size: 11px; }
+  .lvg-label--place { font-size: 11px; }
+  .lvg-label--water { font-size: 11px; }
+  .lvg-label--county { font-size: 13.5px; }
+  .lvg-label--city { font-size: 12.5px; }
+  .lvg-label--island { font-size: 11px; }
 }
 .lvg-pinname {
   translate: 16px -31px;

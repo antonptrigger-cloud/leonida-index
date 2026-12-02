@@ -1,5 +1,14 @@
 # Data credits and licences
 
+## GTADB.org map tiles (CC BY 4.0), the default base of `/map`
+
+The default base map is **GTA VI Map Tiles (CC BY 4.0)**, <https://map.gtadb.org> (gtadb.org and all contributors), the label-free "day" set
+from <https://github.com/rolux/gtadb.org> (`maps/tiles/6/day`, z0 to z6). Its readme says the tiles may be used with attribution and asks
+not to fetch from gtadb.org live, so we built our own copy (`scripts/map-tiles-gtadb.mjs`, 7,844 WebP tiles in `public/map/gtadb/`, about 26 MB)
+and never hotlink. **Changes made:** every 2x2 block of tiles merged into one 512 px tile and re-encoded as WebP (quality 78); no pixel redrawn.
+Credit: the map attribution on every view, `/sources`, the homepage map card and here. The game map underneath is (c) Rockstar Games.
+Details: `docs/GTADB_MAP.md`.
+
 ## GTADB.org landmark data (CC BY 4.0)
 
 Some pins on `/map` come from the community landmark research published by **GTADB.org** and its contributors
@@ -9,15 +18,15 @@ Some pins on `/map` come from the community landmark research published by **GTA
 - Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([LICENSE-DATA](https://github.com/rolux/gtadb.org/blob/8b1dc4f0619d8760fd87881c396225c147f4d738/LICENSE-DATA)).
   Credit is given in the map attribution, on every imported pin (`source: "gtadb"`, shown as "Community research (GTADB.org)"),
   on `/sources`, and here.
-- **What we used:** landmark names, a coarse category and relative position inside a district. Nothing else.
-- **What we did not use:** GTADB's / Yanis' map tiles, photos or any other image assets. Our base map is our own image (the custom art, see `docs/CUSTOM_MAP_ART.md`).
+- **What we use:** landmark names, a coarse category and the landmark's coordinates. Since the base map is GTADB's own tiles, each pin sits at the exact coordinates (`gtadb-pin-positions.json`). Not used: photos.
+- **Not used from anyone else:** GTABase's pins, text or code (their terms forbid it); we only borrowed layout and zoom ideas.
 - **Changes made (as CC BY 4.0 requires us to say):** filtered to a small named subset (no unconfirmed, closed or generic entries),
   mapped onto our own pin types, repositioned onto our base image, and each entry given a short generated description.
-- **Positions are approximate.** GTADB coordinates live in the pixel space of their own map. A fit between six shared reference
+- **(Superseded, kept for the other bases.)** On the poster and art bases positions stay approximate: GTADB coordinates live in the pixel space of their own map. A fit between six shared reference
   points (region centres) and our base image was off by ~85 px RMS (about 7% of the map width), so we cannot map GTADB coordinates
   onto our image soundly. Each district is instead placed by itself (see the header of `scripts/import-gtadb.mjs`). All imported
   pins are `approximate: true`, and the official map swap will realign them.
-- Re-run: `node scripts/import-gtadb.mjs` (fetches the pinned revision) then `node scripts/gen-seed-sql.mjs` and paste the output
+- Re-run (exact positions): `python3 scripts/official/import_gtadb_exact.py <landmarks.json>`; the old district-box importer is `node scripts/import-gtadb.mjs`. Then `node scripts/gen-seed-sql.mjs` and paste the output
   between the markers in `supabase/migrations/20261118000400_pin_types_and_source.sql`.
 
 GTADB.net and gtadb.org are separate projects; this site is not affiliated with or endorsed by GTADB, Rockstar Games or Take-Two.

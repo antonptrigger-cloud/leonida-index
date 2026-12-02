@@ -37,7 +37,9 @@ export const LABELS: MapLabel[] = data.labels as MapLabel[];
 export const OFFICIAL_LABELS: MapLabel[] = officialData.labels as MapLabel[];
 
 /** The label set for a base: the official poster has its own names, the other bases use the PR A set. */
-export const labelsFor = (base: BaseId): MapLabel[] => (base === "official" ? OFFICIAL_LABELS : LABELS);
+/** The GTADB tiles carry no lettering, so every name is ours and none is "already printed": same names and positions, minus the print heights. */
+const UNPRINTED_LABELS: MapLabel[] = OFFICIAL_LABELS.map((l) => ({ ...l, printedPx: undefined }));
+export const labelsFor = (base: BaseId): MapLabel[] => (base === "gtadb" ? UNPRINTED_LABELS : base === "official" ? OFFICIAL_LABELS : LABELS);
 
 /** Drawing priority when labels collide: lower wins. */
 export const LABEL_PRIORITY: Record<LabelKind, number> = { region: 0, county: 0.5, water: 1, city: 1.5, district: 2, island: 2.5, place: 3 };

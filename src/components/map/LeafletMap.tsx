@@ -33,14 +33,19 @@ interface Geo {
   fromLatLng: (ll: L.LatLng) => { x: number; y: number };
 }
 
+/** Zoom at which one source pixel is one screen pixel (the poster bases: their native zoom). */
+const refZoomOf = (t: TileManifest) => t.refZoom ?? t.maxNativeZoom;
+
 const geoCache = new Map<BaseId, Geo>();
 function geoFor(id: BaseId): Geo {
   let g = geoCache.get(id);
   if (!g) {
     const base = BASES[id];
-    const tiles = base.tiles;
-    const f = 1 / 2 ** tiles.maxNativeZoom;
-    const bounds = L.latLngBounds([0, 0], [tiles.height, tiles.width]);
+    // The GTADB tiles end at 1 tile px = 1 CSS px (zoom 7); a hi-DPI screen can use one more half level before pixels are enlarged.
+    const tiles = base.tiles.refZoom && L.Browser.retina ? { ...base.tiles, maxZoom: base.tiles.maxZoom + 0.5 } : base.tiles;
+    const f = 1 / 2 ** refZoomOf(tiles);
+    const cov = tiles.coverage;
+    const bounds = cov ? L.latLngBounds([cov.y0, cov.x0], [cov.y1, cov.x1]) : L.latLngBounds([0, 0], [tiles.height, tiles.width]);
     g = {
       base,
       tiles,
@@ -366,7 +371,7 @@ function FlyTo({ target }: { target: { id?: string; x: number; y: number; key: n
     if (!target) return;
     // Aim at the middle of the part of the map the floating controls leave free, not at the map centre, so the pin is never
     // parked under the desktop filter card (or the phone's top and bottom bars).
-    const zoom = Math.max(map.getZoom(), geo.tiles.maxNativeZoom - 0.5);
+    const zoom = Math.max(map.getZoom(), refZoomOf(geo.tiles) - 0.5);
     const { top, bottom, left, right } = coveredEdges(map);
     const shift = L.point((left - right) / 2, (top - bottom) / 2);
     const centre = map.unproject(map.project(geo.toLatLng(target), zoom).subtract(shift), zoom);
@@ -385,7 +390,7 @@ function useZoomState() {
   useMapEvents({
     zoom() {
       // 1 at native resolution (1 source px = 1 screen px), 2 when overzoomed once, and so on.
-      map.getContainer().style.setProperty("--lvg-s", String(2 ** (map.getZoom() - geo.tiles.maxNativeZoom)));
+      map.getContainer().style.setProperty("--lvg-s", String(2 ** (map.getZoom() - refZoomOf(geo.tiles))));
     },
     zoomend() {
       setState(read());
@@ -395,7 +400,7 @@ function useZoomState() {
     },
   });
   useEffect(() => {
-    map.getContainer().style.setProperty("--lvg-s", String(2 ** (map.getZoom() - geo.tiles.maxNativeZoom)));
+    map.getContainer().style.setProperty("--lvg-s", String(2 ** (map.getZoom() - refZoomOf(geo.tiles))));
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setState(read());
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -466,14 +471,16 @@ const PIN_NAME_MAX_CHARS = 28;
 
 /** Label text metrics per kind (font px, letter spacing in em, box height px). Phones get the same sizes: 12px+ stays legible. */
 const LABEL_FONT: Record<LabelKind, { px: number; narrowPx: number; spacing: number; h: number }> = {
-  region: { px: 18, narrowPx: 15, spacing: 0.16, h: 26 },
-  water: { px: 14, narrowPx: 13, spacing: 0.1, h: 20 },
-  district: { px: 15, narrowPx: 13.5, spacing: 0.1, h: 20 },
-  place: { px: 13.5, narrowPx: 13, spacing: 0.08, h: 18 },
-  county: { px: 17, narrowPx: 14, spacing: 0.14, h: 24 },
-  city: { px: 15.5, narrowPx: 13.5, spacing: 0.1, h: 21 },
-  island: { px: 14, narrowPx: 13, spacing: 0.08, h: 19 },
+  region: { px: 15, narrowPx: 13.5, spacing: 0.16, h: 22 },
+  water: { px: 12, narrowPx: 11, spacing: 0.1, h: 16 },
+  district: { px: 12, narrowPx: 11, spacing: 0.1, h: 16 },
+  place: { px: 11.5, narrowPx: 11, spacing: 0.08, h: 15 },
+  county: { px: 15, narrowPx: 13.5, spacing: 0.14, h: 20 },
+  city: { px: 14, narrowPx: 12.5, spacing: 0.1, h: 18 },
+  island: { px: 12, narrowPx: 11, spacing: 0.08, h: 16 },
 };
+/** Big tiers fade out as you zoom in (levels past refZoom) so they never dominate a close-up: counties first, then regions and cities. */
+const LABEL_FADE_ABOVE: Partial<Record<LabelKind, number>> = { county: 0.75, region: 1.25, city: 1.75 };
 /** On the official base our label is drawn only while the poster's own print of the same name is smaller than this (screen px). */
 const PRINT_LEGIBLE_PX = 11;
 
@@ -494,7 +501,7 @@ const clip = (t: string, n: number) => (t.length > n ? `${t.slice(0, n - 1).trim
 /**
  * Decides which labels fit at this zoom. Everything is measured in projected screen pixels, so the result only changes
  * when the zoom does. Order of claims on screen space: pin markers and clusters, region chips, then labels by priority
- * (region > water > district > place), then pin names (selected first, then official ones). A label that would overlap
+ * (region > water > district > place; a name with no free spot is retried underneath the pins), then pin names (selected first, then official ones). A label that would overlap
  * something already placed is dropped; zooming in spreads things out and brings it back.
  */
 function layoutLabels(args: {
@@ -510,7 +517,7 @@ function layoutLabels(args: {
 }): { labels: PlacedLabel[]; names: PlacedName[] } {
   const { map, geo, zoom, narrow, regionsVisible, regions, singles, clusterPoints, selectedId } = args;
   // Same on-screen size per pin-space unit as the art base would have at this "label zoom", whichever base is showing.
-  const labelZoom = zoom - geo.tiles.maxNativeZoom + LABEL_REF.nativeZoom + Math.log2(geo.tiles.width / LABEL_REF.width);
+  const labelZoom = zoom - refZoomOf(geo.tiles) + LABEL_REF.nativeZoom + Math.log2((geo.tiles.labelWidth ?? geo.tiles.width) / LABEL_REF.width);
   const occ = new Occupancy();
   const at = (p: { id?: string; x: number; y: number }) => {
     const ll = geo.toLatLng(p);
@@ -518,18 +525,27 @@ function layoutLabels(args: {
   };
   const labels: PlacedLabel[] = [];
   const anchored = new Set<string>();
-  const place = (l: MapLabel, force = false) => {
+  // Names that find no free spot among the pins get a second chance underneath them (pin markers draw over names), so a crowded
+  // district keeps its name. Clear spots are always preferred.
+  const occNames = new Occupancy();
+  const place = (l: MapLabel, force = false, under = false, nudge = false) => {
     const f = LABEL_FONT[l.kind];
     const w = textWidth(l.name, narrow ? f.narrowPx : f.px, { spacingEm: f.spacing, display: true }) + 8;
     const { ll, pt } = at({ id: l.anchor, x: l.x, y: l.y });
     const below = !!l.anchor && l.kind !== "region";
     // A region heading may slide up or down a little to stay clear of pins; the others just give way.
-    const shifts = force ? [0, -30, 30, -60, 60, -90, 90, -120, 120] : [0];
+    const shifts = force ? [0, -30, 30, -60, 60, -90, 90, -120, 120] : nudge ? [20, -20, 36, -36] : [0];
     for (const dy of shifts) {
       const r: Rect = below
         ? { x0: pt.x - w / 2, y0: pt.y + 3, x1: pt.x + w / 2, y1: pt.y + 3 + f.h }
         : { x0: pt.x - w / 2, y0: pt.y + dy - f.h / 2, x1: pt.x + w / 2, y1: pt.y + dy + f.h / 2 };
-      if (!occ.tryPlace(r, 3)) continue;
+      if (under) {
+        if (!occNames.tryPlace(r, 3)) continue;
+        occ.reserve(r);
+      } else {
+        if (!occ.tryPlace(r, 3)) continue;
+        occNames.reserve(r);
+      }
       labels.push({ label: l, ll: dy ? latLngTuple(map.unproject(L.point(pt.x, pt.y + dy), zoom)) : ll, below });
       if (l.anchor) anchored.add(l.anchor);
       return;
@@ -540,8 +556,9 @@ function layoutLabels(args: {
       if (l.anchor) anchored.add(l.anchor);
     }
   };
-  const printTooSmall = (l: MapLabel) => !l.printedPx || l.printedPx * 2 ** (zoom - geo.tiles.maxNativeZoom) < PRINT_LEGIBLE_PX;
-  const wanted = labelsFor(geo.base.id).filter((l) => (l.kind === "region" ? !regionsVisible : labelZoom >= l.minZoom) && printTooSmall(l)).sort(
+  const fadedOut = (l: MapLabel) => !!geo.tiles.refZoom && zoom - refZoomOf(geo.tiles) > (LABEL_FADE_ABOVE[l.kind] ?? Infinity);
+  const printTooSmall = (l: MapLabel) => !l.printedPx || l.printedPx * 2 ** (zoom - refZoomOf(geo.tiles)) < PRINT_LEGIBLE_PX;
+  const wanted = labelsFor(geo.base.id).filter((l) => (l.kind === "region" ? !regionsVisible : labelZoom >= l.minZoom) && printTooSmall(l) && !fadedOut(l)).sort(
     (a, b) => LABEL_PRIORITY[a.kind] - LABEL_PRIORITY[b.kind] || a.minZoom - b.minZoom,
   );
   for (const p of singles) {
@@ -558,10 +575,19 @@ function layoutLabels(args: {
   }
   // Region names are the map's headings: they always show, sliding clear of pins when they can.
   for (const l of wanted.filter((l) => l.kind === "region")) place(l, true);
-  for (const l of wanted.filter((l) => l.kind !== "region")) place(l);
+  const named = new Set<string>();
+  for (const l of wanted.filter((l) => l.kind !== "region")) {
+    place(l);
+    if (labels.some((x) => x.label.id === l.id)) named.add(l.id);
+  }
+  for (const l of wanted.filter((l) => l.kind !== "region" && !named.has(l.id))) {
+    place(l, false, false, true);
+    if (labels.some((x) => x.label.id === l.id)) named.add(l.id);
+  }
+  for (const l of wanted.filter((l) => l.kind !== "region" && !named.has(l.id))) place(l, false, true);
 
   const names: PlacedName[] = [];
-  if (zoom >= geo.tiles.maxNativeZoom - 0.01) {
+  if (zoom >= refZoomOf(geo.tiles) - 0.01) {
     const shown = new Set(labels.map((l) => l.label.name.toLowerCase()));
     const order = [...singles].sort(
       (a, b) =>

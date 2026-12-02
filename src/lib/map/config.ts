@@ -31,6 +31,12 @@ export interface TileManifest {
   minNativeZoom: number;
   maxNativeZoom: number;
   maxZoom: number;
+  /** Zoom at which one source pixel is one CSS pixel (pin, label and overlay maths use it). Defaults to maxNativeZoom (the poster bases). */
+  refZoom?: number;
+  /** Source-pixel box that has tiles (the tile layer and the map bounds). Defaults to the whole image. */
+  coverage?: { x0: number; y0: number; x1: number; y1: number };
+  /** Width a poster-scale picture of the same map would have in source pixels; keeps label sizes equal across bases. Defaults to `width`. */
+  labelWidth?: number;
   urlTemplate: string;
   preview: { url: string; width: number; height: number };
   background: string;

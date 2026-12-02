@@ -1,0 +1,19 @@
+{
+ "note": "Official poster px (5379x7503 crop) -> GTADB base source px (= GTADB z6 px / 4 = metres*0.5 + 8192). Fitted by ECC alignment of the land masks of the poster and the GTADB day tiles, checked against 24 named places (scripts/official/register_gtadb.py).",
+ "matrix": [
+  [
+   1.3307250351037785,
+   -0.0005565906004579874
+  ],
+  [
+   -3.126712596620041e-05,
+   1.3309437123870003
+  ],
+  [
+   2806.6313655444724,
+   2799.126312462465
+  ]
+ ],
+ "landIoU": 0.879,
+ "ecc": 0.9786
+}
