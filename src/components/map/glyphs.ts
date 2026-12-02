@@ -31,6 +31,12 @@ const CATEGORY_GLYPHS: Record<PinCategory, string> = {
   "bar-club": "M4 4.5h16L12 13zM12 13v7M8 20h8",
   transport: "M5.5 4h13A1.5 1.5 0 0120 5.5V17H4V5.5A1.5 1.5 0 015.5 4zM4 11h16M7 17v2.5M17 17v2.5M7.5 14h.01M16.5 14h.01",
   safehouse: "M8 16a4 4 0 110-8 4 4 0 010 8zM11.5 12H21M17.5 12v3M21 12v2.5",
+  fence: "M5 20V9l2-2.5L9 9v11M11 20V9l2-2.5L15 9v11M17 20V9l2-2.5V20M3 14h18",
+  modshop: "M14.5 5.5a4 4 0 00-5 5L4 16l4 4 5.5-5.5a4 4 0 005-5l-2.5 2.5-2.5-.5-.5-2.5z",
+  paynspray: "M9 10h6v10a1 1 0 01-1 1h-4a1 1 0 01-1-1zM10 10V7h4v3M11 4h2v3M17 5h.01M19 3.5h.01M19 6.5h.01",
+  jewelry: "M6 4h12l3.5 5L12 21 2.5 9zM2.5 9h19M9 4l-1.5 5L12 21M15 4l1.5 5L12 21",
+  electronics: "M4 5h16v11H4zM9 20h6M12 16v4",
+  food: "M7 3v7a2 2 0 004 0V3M9 3v18M17 3c-2 2-2.5 5-2.5 8h2.5v10",
 };
 
 export function categoryGlyphSvg(category: PinCategory, color = "currentColor", size = 14): string {

@@ -18,9 +18,9 @@ Some pins on `/map` come from the community landmark research published by **GTA
 - Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([LICENSE-DATA](https://github.com/rolux/gtadb.org/blob/8b1dc4f0619d8760fd87881c396225c147f4d738/LICENSE-DATA)).
   Credit is given in the map attribution, on every imported pin (`source: "gtadb"`, shown as "Community research (GTADB.org)"),
   on `/sources`, and here.
-- **What we use:** landmark names, a coarse category and the landmark's coordinates. Since the base map is GTADB's own tiles, each pin sits at the exact coordinates (`gtadb-pin-positions.json`). Not used: photos.
+- **What we use:** landmark names, tags (mapped to our vendor categories) and the landmark's coordinates. Since the base map is GTADB's own tiles, each pin sits at the exact coordinates (`gtadb-pin-positions.json`). Not used: photos.
 - **Not used from anyone else:** GTABase's pins, text or code (their terms forbid it); we only borrowed layout and zoom ideas.
-- **Changes made (as CC BY 4.0 requires us to say):** filtered to a small named subset (no unconfirmed, closed or generic entries),
+- **Changes made (as CC BY 4.0 requires us to say):** filtered by tag (categories above; no leak-derived `events` entries, no `@character` tags, no non-existent or duplicated assets, no generic names),
   mapped onto our own pin types, repositioned onto our base image, and each entry given a short generated description.
 - **(Superseded, kept for the other bases.)** On the poster and art bases positions stay approximate: GTADB coordinates live in the pixel space of their own map. A fit between six shared reference
   points (region centres) and our base image was off by ~85 px RMS (about 7% of the map width), so we cannot map GTADB coordinates
