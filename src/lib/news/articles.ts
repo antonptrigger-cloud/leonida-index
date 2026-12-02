@@ -138,8 +138,8 @@ export const ONLINE_MP_UPDATED = "2026-11-28T00:57:00+10:00";
 /** Post-launch refresh of the GTA 6 PC status page. Adjust at merge if it goes live later. */
 export const PC_STATUS_UPDATED = "2026-11-28T01:22:00+10:00";
 
-/** 30 Nov title update news piece. Set to the draft time; adjust at merge if it goes live later. */
-export const PATCH_NOV30_PUBLISHED = "2026-12-02T23:22:00+10:00";
+/** 30 Nov title update news piece. Set to owner approval / merge time. */
+export const PATCH_NOV30_PUBLISHED = "2026-12-02T23:28:04+10:00";
 
 export const newsPath = (slug: string) => `/news/${slug}`;
 
