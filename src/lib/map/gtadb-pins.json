@@ -8,7 +8,7 @@
     "y": 279.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Washington Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Washington Beach. Placed at the in-game coordinates in GTADB's landmark data (record L1, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3",
@@ -19,7 +19,7 @@
     "y": 289.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Washington Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L3 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Washington Beach. Placed at the in-game coordinates in GTADB's landmark data (record L3, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L6",
@@ -30,7 +30,7 @@
     "y": 304.4,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Washington Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L6 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Washington Beach. Placed at the in-game coordinates in GTADB's landmark data (record L6, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L13",
@@ -41,18 +41,19 @@
     "y": 319.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Washington Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L13 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Washington Beach. Placed at the in-game coordinates in GTADB's landmark data (record L13, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L16",
-    "type": "landmark",
+    "type": "property",
     "name": "Y Vice City",
     "region": "Vice City",
     "x": 974.0,
     "y": 328.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Washington Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L16 (CC BY 4.0), map.gtadb.org."
+    "category": "safehouse",
+    "description": "Safehouse or residence in Washington Beach. A building GTADB's research tags as a safehouse. Placed at the in-game coordinates in GTADB's landmark data (record L16, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L17",
@@ -63,7 +64,7 @@
     "y": 339.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Washington Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L17 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Washington Beach. Placed at the in-game coordinates in GTADB's landmark data (record L17, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L18",
@@ -74,7 +75,7 @@
     "y": 342.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Washington Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L18 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Washington Beach. Placed at the in-game coordinates in GTADB's landmark data (record L18, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L20",
@@ -85,7 +86,7 @@
     "y": 350.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L20 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L20, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L21",
@@ -96,7 +97,7 @@
     "y": 353.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L21 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L21, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L22",
@@ -107,7 +108,7 @@
     "y": 358.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L22 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L22, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L24",
@@ -118,7 +119,7 @@
     "y": 362.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L24 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L24, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L25",
@@ -129,7 +130,7 @@
     "y": 365.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L25 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L25, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L26",
@@ -140,7 +141,7 @@
     "y": 366.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L26 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L26, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L27",
@@ -151,7 +152,7 @@
     "y": 368.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L27 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L27, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L28",
@@ -162,18 +163,19 @@
     "y": 369.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L28 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L28, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L29",
-    "type": "landmark",
+    "type": "activity",
     "name": "Cirque de Cuisine",
     "region": "Vice City",
     "x": 983.1,
     "y": 370.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L29 (CC BY 4.0), map.gtadb.org."
+    "category": "bar-club",
+    "description": "Leisure or event venue in Shore Dr, Ocean Beach. Bar, nightclub or club, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L29, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L32",
@@ -184,7 +186,7 @@
     "y": 374.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L32 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L32, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L33",
@@ -195,7 +197,7 @@
     "y": 376.0,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L33 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L33, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L34",
@@ -206,7 +208,7 @@
     "y": 377.0,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L34 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L34, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L35",
@@ -217,7 +219,7 @@
     "y": 378.0,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L35 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L35, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L39",
@@ -228,7 +230,7 @@
     "y": 382.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L39 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L39, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L41",
@@ -239,7 +241,7 @@
     "y": 386.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L41 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L41, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L42",
@@ -250,7 +252,31 @@
     "y": 386.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L42 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L42, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L43",
+    "type": "activity",
+    "name": "The Banana Hole",
+    "region": "Vice City",
+    "x": 981.9,
+    "y": 388.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "bar-club",
+    "description": "Leisure or event venue in Shore Dr, Ocean Beach. Bar, nightclub or club, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L43, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L44",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Vice City",
+    "x": 981.8,
+    "y": 388.0,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Shore Dr, Ocean Beach. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L44, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L45",
@@ -261,7 +287,7 @@
     "y": 391.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L45 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L45, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L47",
@@ -272,7 +298,7 @@
     "y": 392.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L47 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L47, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L48",
@@ -283,7 +309,7 @@
     "y": 393.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L48 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L48, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L49",
@@ -294,7 +320,7 @@
     "y": 394.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L49 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L49, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L51",
@@ -305,7 +331,18 @@
     "y": 397.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L51 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L51, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L52",
+    "type": "landmark",
+    "name": "Diamond Sands Hotel",
+    "region": "Vice City",
+    "x": 978.4,
+    "y": 402.7,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L52, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L53",
@@ -316,7 +353,18 @@
     "y": 407.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Shore Dr, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L53 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L53, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L58",
+    "type": "landmark",
+    "name": "The Fitz-Gerald",
+    "region": "Vice City",
+    "x": 981.9,
+    "y": 421.6,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L58, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L86",
@@ -327,7 +375,43 @@
     "y": 329.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L86 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark. Placed at the in-game coordinates in GTADB's landmark data (record L86, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L91",
+    "type": "shop",
+    "name": "Eager Beaver Express",
+    "region": "Port Gellhorn",
+    "x": 331.8,
+    "y": 402.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "convenience",
+    "description": "Shop or vendor. Convenience, liquor or pharmacy store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L91, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L96",
+    "type": "landmark",
+    "name": "St. Vitus Medical Center",
+    "region": "Vice City",
+    "x": 928.0,
+    "y": 306.7,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "services",
+    "description": "Landmark. Emergency or public service building, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L96, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L104",
+    "type": "shop",
+    "name": "Effluvia",
+    "region": "Vice City",
+    "x": 946.2,
+    "y": 337.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L104, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L113",
@@ -338,7 +422,19 @@
     "y": 355.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Salton Memorial Island, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L113 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Salton Memorial Island. Placed at the in-game coordinates in GTADB's landmark data (record L113, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L120",
+    "type": "landmark",
+    "name": "Vice Beach Marina",
+    "region": "Vice City",
+    "x": 938.0,
+    "y": 418.8,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "transport",
+    "description": "Landmark in Ocean Beach. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L120, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L127",
@@ -349,7 +445,7 @@
     "y": 514.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L127 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue. Placed at the in-game coordinates in GTADB's landmark data (record L127, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L161",
@@ -360,7 +456,20 @@
     "y": 221.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L161 (CC BY 4.0), map.gtadb.org."
+    "category": "gas",
+    "description": "Shop or vendor. Gas station, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L161, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L172",
+    "type": "activity",
+    "name": "Jack of Hearts",
+    "region": "Vice City",
+    "x": 793.4,
+    "y": 371.8,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "bar-club",
+    "description": "Leisure or event venue in Miramar Dr, Crosstown. Bar, nightclub or club, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L172, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L175",
@@ -371,7 +480,7 @@
     "y": 315.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Stockyard, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L175 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Stockyard. Placed at the in-game coordinates in GTADB's landmark data (record L175, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L179",
@@ -382,7 +491,7 @@
     "y": 363.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Residential building in Bayside, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L179 (CC BY 4.0), map.gtadb.org."
+    "description": "Safehouse or residence in Bayside. Placed at the in-game coordinates in GTADB's landmark data (record L179, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L182",
@@ -393,7 +502,7 @@
     "y": 365.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Delphino Cir, Bayside, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L182 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Delphino Cir, Bayside. Placed at the in-game coordinates in GTADB's landmark data (record L182, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L185",
@@ -404,7 +513,7 @@
     "y": 370.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Delphino Cir, Bayside, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L185 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Delphino Cir, Bayside. Placed at the in-game coordinates in GTADB's landmark data (record L185, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L186",
@@ -415,7 +524,7 @@
     "y": 385.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue in Catalan Blvd, Bayside, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L186 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue in Catalan Blvd, Bayside. Placed at the in-game coordinates in GTADB's landmark data (record L186, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L187",
@@ -426,7 +535,7 @@
     "y": 392.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue in Catalan Blvd, Shoreline, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L187 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue in Catalan Blvd, Shoreline. Placed at the in-game coordinates in GTADB's landmark data (record L187, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L188",
@@ -437,7 +546,7 @@
     "y": 393.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Catalan Blvd, Downtown, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L188 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Catalan Blvd, Downtown. The name is uncertain in GTADB. Placed at the in-game coordinates in GTADB's landmark data (record L188, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L190",
@@ -448,7 +557,8 @@
     "y": 404.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue in Downtown, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L190 (CC BY 4.0), map.gtadb.org."
+    "category": "bar-club",
+    "description": "Leisure or event venue in Downtown. Bar, nightclub or club, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L190, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L192",
@@ -459,7 +569,7 @@
     "y": 406.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Residential building in Rockridge, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L192 (CC BY 4.0), map.gtadb.org."
+    "description": "Safehouse or residence in Rockridge. Placed at the in-game coordinates in GTADB's landmark data (record L192, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L193",
@@ -470,7 +580,7 @@
     "y": 407.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Residential building in Rockridge, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L193 (CC BY 4.0), map.gtadb.org."
+    "description": "Safehouse or residence in Rockridge. Placed at the in-game coordinates in GTADB's landmark data (record L193, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L195",
@@ -481,7 +591,8 @@
     "y": 401.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Rockridge, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L195 (CC BY 4.0), map.gtadb.org."
+    "category": "food",
+    "description": "Shop or vendor in Rockridge. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L195, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L196",
@@ -492,7 +603,7 @@
     "y": 399.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue in Rockridge, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L196 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue in Rockridge. Placed at the in-game coordinates in GTADB's landmark data (record L196, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L197",
@@ -503,7 +614,8 @@
     "y": 396.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Rockridge, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L197 (CC BY 4.0), map.gtadb.org."
+    "category": "transport",
+    "description": "Landmark in Rockridge. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L197, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L205",
@@ -514,7 +626,7 @@
     "y": 421.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Residential building in Downtown, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L205 (CC BY 4.0), map.gtadb.org."
+    "description": "Safehouse or residence in Downtown. Placed at the in-game coordinates in GTADB's landmark data (record L205, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L208",
@@ -525,7 +637,7 @@
     "y": 439.0,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Catalan Blvd, Downtown, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L208 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Catalan Blvd, Downtown. Placed at the in-game coordinates in GTADB's landmark data (record L208, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L218",
@@ -536,7 +648,8 @@
     "y": 427.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Salton, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L218 (CC BY 4.0), map.gtadb.org."
+    "category": "transport",
+    "description": "Landmark in Salton. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L218, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L233",
@@ -547,7 +660,7 @@
     "y": 470.0,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Tequesta, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L233 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Tequesta. Placed at the in-game coordinates in GTADB's landmark data (record L233, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L236",
@@ -558,7 +671,7 @@
     "y": 470.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Catalan Blvd, Tequesta, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L236 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Catalan Blvd, Tequesta. Placed at the in-game coordinates in GTADB's landmark data (record L236, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L257",
@@ -569,7 +682,7 @@
     "y": 538.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L257 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue. Placed at the in-game coordinates in GTADB's landmark data (record L257, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L258",
@@ -580,7 +693,7 @@
     "y": 532.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L258 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L258, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L259",
@@ -591,7 +704,8 @@
     "y": 545.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L259 (CC BY 4.0), map.gtadb.org."
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L259, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L260",
@@ -602,7 +716,20 @@
     "y": 552.0,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L260 (CC BY 4.0), map.gtadb.org."
+    "category": "gas",
+    "description": "Shop or vendor. Gas station, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L260, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L266",
+    "type": "property",
+    "name": "Jason's House",
+    "region": "Leonida Keys",
+    "x": 696.1,
+    "y": 684.5,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "safehouse",
+    "description": "Safehouse or residence. A building GTADB's research tags as a safehouse. Placed at the in-game coordinates in GTADB's landmark data (record L266, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L281",
@@ -613,7 +740,90 @@
     "y": 414.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L281 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue. Placed at the in-game coordinates in GTADB's landmark data (record L281, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L282",
+    "type": "shop",
+    "name": "Mod shop",
+    "region": "Port Gellhorn",
+    "x": 328.5,
+    "y": 406.4,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "modshop",
+    "description": "Shop or vendor. Garage or customising shop, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L282, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L283",
+    "type": "shop",
+    "name": "Eager Beaver Gas",
+    "region": "Port Gellhorn",
+    "x": 332.3,
+    "y": 401.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "gas",
+    "description": "Shop or vendor. Gas station, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L283, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L284",
+    "type": "shop",
+    "name": "Bingo Hall",
+    "region": "Port Gellhorn",
+    "x": 328.6,
+    "y": 399.3,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L284, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L286",
+    "type": "shop",
+    "name": "Pawn shop",
+    "region": "Port Gellhorn",
+    "x": 320.7,
+    "y": 393.7,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "fence",
+    "description": "Shop or vendor. Pawn-style shop. GTADB's research tags it as a likely fence (a place to sell stolen goods); that use is not confirmed in game. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L286, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L290",
+    "type": "landmark",
+    "name": "Police station",
+    "region": "Port Gellhorn",
+    "x": 335.5,
+    "y": 393.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "services",
+    "description": "Landmark. Emergency or public service building, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L290, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L292",
+    "type": "shop",
+    "name": "Store",
+    "region": "Port Gellhorn",
+    "x": 311.5,
+    "y": 393.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "convenience",
+    "description": "Shop or vendor. Convenience, liquor or pharmacy store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L292, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L294",
+    "type": "shop",
+    "name": "Mason's Seafood Restaurant",
+    "region": "Port Gellhorn",
+    "x": 309.8,
+    "y": 391.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L294, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L295",
@@ -624,7 +834,20 @@
     "y": 391.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L295 (CC BY 4.0), map.gtadb.org."
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L295, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L296",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Port Gellhorn",
+    "x": 315.5,
+    "y": 388.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L296, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L298",
@@ -635,7 +858,32 @@
     "y": 384.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L298 (CC BY 4.0), map.gtadb.org."
+    "category": "weapons",
+    "description": "Shop or vendor. Gun shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L298, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L300",
+    "type": "shop",
+    "name": "Lucky Plucker",
+    "region": "Port Gellhorn",
+    "x": 318.2,
+    "y": 383.0,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L300, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L304",
+    "type": "property",
+    "name": "Starlet Motel",
+    "region": "Port Gellhorn",
+    "x": 385.1,
+    "y": 379.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "safehouse",
+    "description": "Safehouse or residence in Historic Route 628. A building GTADB's research tags as a safehouse. Placed at the in-game coordinates in GTADB's landmark data (record L304, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L306",
@@ -646,7 +894,20 @@
     "y": 377.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Historic Route 628, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L306 (CC BY 4.0), map.gtadb.org."
+    "category": "food",
+    "description": "Shop or vendor in Historic Route 628. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L306, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L308",
+    "type": "shop",
+    "name": "Alpha Gas Station",
+    "region": "Port Gellhorn",
+    "x": 388.8,
+    "y": 376.0,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "gas",
+    "description": "Shop or vendor in Historic Route 628. Gas station, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L308, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L309",
@@ -657,7 +918,7 @@
     "y": 357.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Moonstone Hwy, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L309 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Moonstone Hwy. Placed at the in-game coordinates in GTADB's landmark data (record L309, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L310",
@@ -668,7 +929,19 @@
     "y": 346.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L310 (CC BY 4.0), map.gtadb.org."
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L310, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L313",
+    "type": "shop",
+    "name": "Uncle Jack's Liquor",
+    "region": "Port Gellhorn",
+    "x": 310.9,
+    "y": 371.1,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L313, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L324",
@@ -679,7 +952,19 @@
     "y": 327.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L324 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark. Placed at the in-game coordinates in GTADB's landmark data (record L324, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L326",
+    "type": "landmark",
+    "name": "Brian's Boat Works & Marina",
+    "region": "Leonida Keys",
+    "x": 680.2,
+    "y": 698.0,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "transport",
+    "description": "Landmark. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L326, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L328",
@@ -690,7 +975,7 @@
     "y": 694.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L328 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue. Placed at the in-game coordinates in GTADB's landmark data (record L328, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L332",
@@ -701,7 +986,31 @@
     "y": 721.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L332 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L332, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L334",
+    "type": "shop",
+    "name": "Barber or salon",
+    "region": "Leonida Keys",
+    "x": 628.5,
+    "y": 732.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "barber-tattoo",
+    "description": "Shop or vendor in Route 1. Barber, salon or tattoo shop, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L334, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L335",
+    "type": "shop",
+    "name": "Clothing store",
+    "region": "Leonida Keys",
+    "x": 630.4,
+    "y": 730.8,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor in Route 1. Clothing or shoe store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L335, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L341",
@@ -712,7 +1021,43 @@
     "y": 677.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L341 (CC BY 4.0), map.gtadb.org."
+    "category": "convenience",
+    "description": "Shop or vendor. Convenience, liquor or pharmacy store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L341, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L345",
+    "type": "landmark",
+    "name": "VCIA Control Tower",
+    "region": "Vice City",
+    "x": 672.6,
+    "y": 439.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "transport",
+    "description": "Landmark. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L345, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L347",
+    "type": "shop",
+    "name": "Burnout Scooters",
+    "region": "Port Gellhorn",
+    "x": 313.9,
+    "y": 386.3,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L347, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L348",
+    "type": "shop",
+    "name": "Watkins Auto Parts",
+    "region": "Port Gellhorn",
+    "x": 315.5,
+    "y": 387.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "paynspray",
+    "description": "Shop or vendor. Respray garage (Pay 'n' Spray), as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L348, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L357",
@@ -723,7 +1068,8 @@
     "y": 541.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L357 (CC BY 4.0), map.gtadb.org."
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L357, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L360",
@@ -734,7 +1080,8 @@
     "y": 538.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L360 (CC BY 4.0), map.gtadb.org."
+    "category": "barber-tattoo",
+    "description": "Shop or vendor. Barber, salon or tattoo shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L360, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L363",
@@ -745,7 +1092,7 @@
     "y": 535.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L363 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L363, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L364",
@@ -756,7 +1103,7 @@
     "y": 534.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L364 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L364, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L370",
@@ -767,7 +1114,30 @@
     "y": 547.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Route 61, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L370 (CC BY 4.0), map.gtadb.org."
+    "category": "barber-tattoo",
+    "description": "Shop or vendor in Route 61. Barber, salon or tattoo shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L370, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L371",
+    "type": "shop",
+    "name": "Treasured Trash",
+    "region": "Grassrivers",
+    "x": 660.7,
+    "y": 548.5,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L371, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L387",
+    "type": "landmark",
+    "name": "Akio Hotel",
+    "region": "Vice City",
+    "x": 823.2,
+    "y": 473.5,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Landmark in Tequesta Retreat. Placed at the in-game coordinates in GTADB's landmark data (record L387, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L393",
@@ -778,7 +1148,44 @@
     "y": 556.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L393 (CC BY 4.0), map.gtadb.org."
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L393, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L394",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Grassrivers",
+    "x": 514.9,
+    "y": 555.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L394, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L395",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Grassrivers",
+    "x": 513.4,
+    "y": 557.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L395, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L396",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Grassrivers",
+    "x": 516.9,
+    "y": 556.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L396, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L406",
@@ -789,7 +1196,8 @@
     "y": 235.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L406 (CC BY 4.0), map.gtadb.org."
+    "category": "gas",
+    "description": "Shop or vendor. Gas station, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L406, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L408",
@@ -800,7 +1208,8 @@
     "y": 367.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in La Perle, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L408 (CC BY 4.0), map.gtadb.org."
+    "category": "convenience",
+    "description": "Shop or vendor in La Perle. Convenience, liquor or pharmacy store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L408, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L409",
@@ -811,7 +1220,7 @@
     "y": 367.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in La Perle, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L409 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in La Perle. Placed at the in-game coordinates in GTADB's landmark data (record L409, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L417",
@@ -822,7 +1231,7 @@
     "y": 396.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in La Perle, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L417 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in La Perle. Placed at the in-game coordinates in GTADB's landmark data (record L417, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L419",
@@ -833,7 +1242,7 @@
     "y": 390.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in La Perle, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L419 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in La Perle. Placed at the in-game coordinates in GTADB's landmark data (record L419, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L436",
@@ -844,7 +1253,7 @@
     "y": 379.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue in Catalan Blvd, Bayside, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L436 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue in Catalan Blvd, Bayside. Placed at the in-game coordinates in GTADB's landmark data (record L436, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L437",
@@ -855,7 +1264,7 @@
     "y": 384.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Catalan Blvd, Bayside, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L437 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Catalan Blvd, Bayside. Placed at the in-game coordinates in GTADB's landmark data (record L437, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L440",
@@ -866,18 +1275,19 @@
     "y": 411.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue in Shoreline, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L440 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue in Shoreline. Placed at the in-game coordinates in GTADB's landmark data (record L440, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L447",
-    "type": "activity",
-    "name": "Underwater Research Station",
-    "region": "Leonida Keys",
-    "x": 724.3,
-    "y": 732.4,
+    "id": "gtadb-L441",
+    "type": "landmark",
+    "name": "Vice City Arts Center Metro Station",
+    "region": "Vice City",
+    "x": 812.5,
+    "y": 385.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L447 (CC BY 4.0), map.gtadb.org."
+    "category": "transport",
+    "description": "Landmark in Downtown. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L441, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L457",
@@ -888,7 +1298,7 @@
     "y": 449.0,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Downtown, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L457 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Downtown. Placed at the in-game coordinates in GTADB's landmark data (record L457, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L460",
@@ -899,7 +1309,19 @@
     "y": 422.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Salton, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L460 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Salton. Placed at the in-game coordinates in GTADB's landmark data (record L460, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L475",
+    "type": "property",
+    "name": "Bayside Apartments",
+    "region": "Vice City",
+    "x": 811.6,
+    "y": 360.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "safehouse",
+    "description": "Safehouse or residence in Bayside. A building GTADB's research tags as a safehouse. Placed at the in-game coordinates in GTADB's landmark data (record L475, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L486",
@@ -910,7 +1332,18 @@
     "y": 375.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue in Bayside, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L486 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue in Bayside. Placed at the in-game coordinates in GTADB's landmark data (record L486, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L511",
+    "type": "activity",
+    "name": "Hoodwinks Bar",
+    "region": "Vice City",
+    "x": 797.4,
+    "y": 370.9,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Leisure or event venue in Salton. Placed at the in-game coordinates in GTADB's landmark data (record L511, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L533",
@@ -921,7 +1354,31 @@
     "y": 290.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L533 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue. Placed at the in-game coordinates in GTADB's landmark data (record L533, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L538",
+    "type": "landmark",
+    "name": "Port Gellhorn Train Station",
+    "region": "Port Gellhorn",
+    "x": 298.9,
+    "y": 379.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "transport",
+    "description": "Landmark. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L538, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L539",
+    "type": "shop",
+    "name": "Vice City Pawn",
+    "region": "Vice City",
+    "x": 796.3,
+    "y": 372.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "fence",
+    "description": "Shop or vendor in Crosstown. Pawn-style shop. GTADB's research tags it as a likely fence (a place to sell stolen goods); that use is not confirmed in game. Placed at the in-game coordinates in GTADB's landmark data (record L539, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L565",
@@ -932,7 +1389,19 @@
     "y": 432.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L565 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark. Placed at the in-game coordinates in GTADB's landmark data (record L565, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L567",
+    "type": "landmark",
+    "name": "Vice City Marina",
+    "region": "Vice City",
+    "x": 845.9,
+    "y": 402.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "transport",
+    "description": "Landmark in Shoreline. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L567, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L569",
@@ -943,18 +1412,54 @@
     "y": 447.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Downtown, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L569 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Downtown. Placed at the in-game coordinates in GTADB's landmark data (record L569, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L611",
+    "id": "gtadb-L591",
     "type": "landmark",
-    "name": "Kington Hotel",
-    "region": "Vice City",
-    "x": 977.0,
-    "y": 378.5,
+    "name": "Ambrosia Station",
+    "region": "Ambrosia",
+    "x": 697.7,
+    "y": 232.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L611 (CC BY 4.0), map.gtadb.org."
+    "category": "transport",
+    "description": "Landmark. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L591, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L615",
+    "type": "shop",
+    "name": "Crossroad Park Minimall",
+    "region": "Port Gellhorn",
+    "x": 311.1,
+    "y": 369.3,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L615, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L619",
+    "type": "landmark",
+    "name": "Marina",
+    "region": "Grassrivers",
+    "x": 518.2,
+    "y": 552.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "transport",
+    "description": "Landmark. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L619, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L629",
+    "type": "activity",
+    "name": "Delights",
+    "region": "Port Gellhorn",
+    "x": 314.9,
+    "y": 379.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "bar-club",
+    "description": "Leisure or event venue in Interstate 404. Bar, nightclub or club, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L629, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L644",
@@ -965,18 +1470,8 @@
     "y": 358.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L644 (CC BY 4.0), map.gtadb.org."
-  },
-  {
-    "id": "gtadb-L677",
-    "type": "shop",
-    "name": "Cipher Mall",
-    "region": "Vice City",
-    "x": 739.9,
-    "y": 404.7,
-    "approximate": false,
-    "source": "gtadb",
-    "description": "Shop or restaurant in Rockridge, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L677 (CC BY 4.0), map.gtadb.org."
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L644, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L683",
@@ -987,7 +1482,7 @@
     "y": 397.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Rockridge, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L683 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Rockridge. Placed at the in-game coordinates in GTADB's landmark data (record L683, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L687",
@@ -998,7 +1493,7 @@
     "y": 431.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Catalan Blvd, Downtown, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L687 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Catalan Blvd, Downtown. Placed at the in-game coordinates in GTADB's landmark data (record L687, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L703",
@@ -1009,7 +1504,7 @@
     "y": 376.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in La Perle, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L703 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in La Perle. Placed at the in-game coordinates in GTADB's landmark data (record L703, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L706",
@@ -1020,29 +1515,111 @@
     "y": 424.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Residential building in Downtown, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L706 (CC BY 4.0), map.gtadb.org."
+    "description": "Safehouse or residence in Downtown. Placed at the in-game coordinates in GTADB's landmark data (record L706, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L734",
-    "type": "activity",
-    "name": "Submerged Tank",
-    "region": "Vice City",
-    "x": 1035.4,
-    "y": 318.4,
-    "approximate": false,
-    "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L734 (CC BY 4.0), map.gtadb.org."
-  },
-  {
-    "id": "gtadb-L806",
+    "id": "gtadb-L720",
     "type": "landmark",
-    "name": "La Cascara Motel",
-    "region": "Port Gellhorn",
-    "x": 274.7,
-    "y": 369.6,
+    "name": "Metro Station",
+    "region": "Vice City",
+    "x": 815.5,
+    "y": 427.4,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L806 (CC BY 4.0), map.gtadb.org."
+    "category": "transport",
+    "description": "Landmark in Downtown. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L720, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L726",
+    "type": "shop",
+    "name": "Barber or salon",
+    "region": "Grassrivers",
+    "x": 527.8,
+    "y": 543.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "barber-tattoo",
+    "description": "Shop or vendor. Barber, salon or tattoo shop, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L726, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L754",
+    "type": "landmark",
+    "name": "Fairbanks Pharmacy",
+    "region": "Vice City",
+    "x": 970.5,
+    "y": 359.8,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Landmark in Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L754, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L755",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Vice City",
+    "x": 952.9,
+    "y": 360.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L755, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L762",
+    "type": "shop",
+    "name": "Store",
+    "region": "Leonida Keys",
+    "x": 657.6,
+    "y": 716.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "convenience",
+    "description": "Shop or vendor. Convenience, liquor or pharmacy store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L762, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L805",
+    "type": "activity",
+    "name": "Soccer Field",
+    "region": "Port Gellhorn",
+    "x": 281.1,
+    "y": 378.4,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Leisure or event venue. Placed at the in-game coordinates in GTADB's landmark data (record L805, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L832",
+    "type": "landmark",
+    "name": "Ambrosia Police Department",
+    "region": "Ambrosia",
+    "x": 627.2,
+    "y": 258.5,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "services",
+    "description": "Landmark. Emergency or public service building, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L832, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L883",
+    "type": "landmark",
+    "name": "Sculpture",
+    "region": "Vice City",
+    "x": 827.9,
+    "y": 439.4,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Landmark in Shoreline. Placed at the in-game coordinates in GTADB's landmark data (record L883, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L902",
+    "type": "activity",
+    "name": "Outdoor Movie Screen",
+    "region": "Grassrivers",
+    "x": 539.1,
+    "y": 537.2,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Leisure or event venue. The name is uncertain in GTADB. Placed at the in-game coordinates in GTADB's landmark data (record L902, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L903",
@@ -1053,7 +1630,30 @@
     "y": 659.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L903 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L903, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L910",
+    "type": "shop",
+    "name": "Pawn shop",
+    "region": "Vice City",
+    "x": 816.0,
+    "y": 324.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "fence",
+    "description": "Shop or vendor in La Perle. Pawn-style shop. GTADB's research tags it as a likely fence (a place to sell stolen goods); that use is not confirmed in game. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L910, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L926",
+    "type": "activity",
+    "name": "Ambrosia Rodeo",
+    "region": "Ambrosia",
+    "x": 556.8,
+    "y": 303.2,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Leisure or event venue. Placed at the in-game coordinates in GTADB's landmark data (record L926, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L932",
@@ -1064,18 +1664,55 @@
     "y": 163.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L932 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue. Placed at the in-game coordinates in GTADB's landmark data (record L932, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L982",
+    "id": "gtadb-L943",
     "type": "shop",
-    "name": "Cafe Carraway",
-    "region": "Vice City",
-    "x": 785.4,
-    "y": 462.0,
+    "name": "Mason's Shrimp Shack",
+    "region": "Port Gellhorn",
+    "x": 288.6,
+    "y": 358.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in SW 4th Ave, Tequesta, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L982 (CC BY 4.0), map.gtadb.org."
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L943, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L952",
+    "type": "shop",
+    "name": "Barber or salon",
+    "region": "Port Gellhorn",
+    "x": 322.8,
+    "y": 386.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "barber-tattoo",
+    "description": "Shop or vendor. Barber, salon or tattoo shop, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L952, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L960",
+    "type": "shop",
+    "name": "Gellhorn Taxi",
+    "region": "Port Gellhorn",
+    "x": 308.5,
+    "y": 361.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "modshop",
+    "description": "Shop or vendor. Garage or customising shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L960, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L964",
+    "type": "shop",
+    "name": "Freedom Tattoo",
+    "region": "Port Gellhorn",
+    "x": 312.7,
+    "y": 377.7,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "barber-tattoo",
+    "description": "Shop or vendor. Barber, salon or tattoo shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L964, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1015",
@@ -1086,7 +1723,7 @@
     "y": 397.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue in Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1015 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue in Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L1015, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1062",
@@ -1097,7 +1734,7 @@
     "y": 370.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Residential building, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1062 (CC BY 4.0), map.gtadb.org."
+    "description": "Safehouse or residence. Placed at the in-game coordinates in GTADB's landmark data (record L1062, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1064",
@@ -1108,7 +1745,7 @@
     "y": 483.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1064 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue. Placed at the in-game coordinates in GTADB's landmark data (record L1064, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1074",
@@ -1119,7 +1756,8 @@
     "y": 503.4,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1074 (CC BY 4.0), map.gtadb.org."
+    "category": "weapons",
+    "description": "Shop or vendor. Gun shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1074, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1091",
@@ -1130,7 +1768,8 @@
     "y": 407.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Rockridge, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1091 (CC BY 4.0), map.gtadb.org."
+    "category": "weapons",
+    "description": "Shop or vendor in Rockridge. Gun shop, as classed in GTADB's research. The name is uncertain in GTADB. Placed at the in-game coordinates in GTADB's landmark data (record L1091, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1096",
@@ -1141,7 +1780,7 @@
     "y": 397.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Rockridge, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1096 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Rockridge. Placed at the in-game coordinates in GTADB's landmark data (record L1096, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1098",
@@ -1152,7 +1791,8 @@
     "y": 404.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Rockridge, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1098 (CC BY 4.0), map.gtadb.org."
+    "category": "food",
+    "description": "Shop or vendor in Rockridge. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1098, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1099",
@@ -1163,7 +1803,7 @@
     "y": 404.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Rockridge, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1099 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Rockridge. Placed at the in-game coordinates in GTADB's landmark data (record L1099, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1100",
@@ -1174,7 +1814,7 @@
     "y": 404.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Rockridge, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1100 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Rockridge. Placed at the in-game coordinates in GTADB's landmark data (record L1100, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1101",
@@ -1185,7 +1825,7 @@
     "y": 404.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Rockridge, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1101 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Rockridge. Placed at the in-game coordinates in GTADB's landmark data (record L1101, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1102",
@@ -1196,7 +1836,41 @@
     "y": 404.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Rockridge, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1102 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Rockridge. Placed at the in-game coordinates in GTADB's landmark data (record L1102, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1105",
+    "type": "shop",
+    "name": "Happy Nails",
+    "region": "Port Gellhorn",
+    "x": 311.0,
+    "y": 371.3,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L1105, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1106",
+    "type": "shop",
+    "name": "Wet & Wild Pet Store",
+    "region": "Port Gellhorn",
+    "x": 310.7,
+    "y": 370.9,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L1106, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1107",
+    "type": "shop",
+    "name": "Game Horde",
+    "region": "Port Gellhorn",
+    "x": 310.5,
+    "y": 370.7,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "electronics",
+    "description": "Shop or vendor. Electronics store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1107, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1108",
@@ -1207,29 +1881,127 @@
     "y": 316.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Stockyard, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1108 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Stockyard. Placed at the in-game coordinates in GTADB's landmark data (record L1108, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L1111",
-    "type": "activity",
-    "name": "Kudzu House",
-    "region": "Ambrosia",
-    "x": 498.6,
-    "y": 415.7,
+    "id": "gtadb-L1117",
+    "type": "shop",
+    "name": "Pawn shop",
+    "region": "Grassrivers",
+    "x": 666.5,
+    "y": 553.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1111 (CC BY 4.0), map.gtadb.org."
+    "category": "fence",
+    "description": "Shop or vendor. Pawn-style shop. GTADB's research tags it as a likely fence (a place to sell stolen goods); that use is not confirmed in game. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L1117, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1129",
+    "type": "landmark",
+    "name": "Main Gate",
+    "region": "Grassrivers",
+    "x": 654.3,
+    "y": 513.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "services",
+    "description": "Landmark in Prison. Emergency or public service building, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1129, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1133",
-    "type": "landmark",
+    "type": "activity",
     "name": "Acai Dreams",
     "region": "Vice City",
     "x": 982.6,
     "y": 446.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1133 (CC BY 4.0), map.gtadb.org."
+    "category": "bar-club",
+    "description": "Leisure or event venue in Ocean Beach. Bar, nightclub or club, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1133, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1141",
+    "type": "shop",
+    "name": "Cafe Orqu\u00eddea Cuban Restaurant",
+    "region": "Vice City",
+    "x": 957.0,
+    "y": 348.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1141, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1186",
+    "type": "shop",
+    "name": "Billie's Key Lento Gift Shop",
+    "region": "Leonida Keys",
+    "x": 693.5,
+    "y": 698.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor in US-1. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1186, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1224",
+    "type": "shop",
+    "name": "Milk King",
+    "region": "Vice City",
+    "x": 964.5,
+    "y": 338.0,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1224, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1226",
+    "type": "shop",
+    "name": "Beta Audio and Electronics",
+    "region": "Vice City",
+    "x": 962.2,
+    "y": 339.8,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "electronics",
+    "description": "Shop or vendor in Ocean Beach. Electronics store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1226, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1227",
+    "type": "shop",
+    "name": "Alpha Sports",
+    "region": "Vice City",
+    "x": 963.5,
+    "y": 339.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor in Ocean Beach. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1227, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1229",
+    "type": "shop",
+    "name": "Larry's Lagoon",
+    "region": "Vice City",
+    "x": 965.0,
+    "y": 340.0,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor in Ocean Beach. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1229, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1320",
+    "type": "shop",
+    "name": "Liquor Store",
+    "region": "Vice City",
+    "x": 795.6,
+    "y": 369.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "convenience",
+    "description": "Shop or vendor in Miramar Dr, Crosstown. Convenience, liquor or pharmacy store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1320, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1338",
@@ -1240,7 +2012,19 @@
     "y": 319.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1338 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue. The name is uncertain in GTADB. Placed at the in-game coordinates in GTADB's landmark data (record L1338, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1355",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Port Gellhorn",
+    "x": 323.1,
+    "y": 395.4,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L1355, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1362",
@@ -1251,18 +2035,7 @@
     "y": 568.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1362 (CC BY 4.0), map.gtadb.org."
-  },
-  {
-    "id": "gtadb-L1376",
-    "type": "activity",
-    "name": "Abandoned Hovercraft",
-    "region": "Port Gellhorn",
-    "x": 92.7,
-    "y": 398.9,
-    "approximate": false,
-    "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1376 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark. Placed at the in-game coordinates in GTADB's landmark data (record L1362, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1382",
@@ -1273,7 +2046,8 @@
     "y": 502.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Southside, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1382 (CC BY 4.0), map.gtadb.org."
+    "category": "food",
+    "description": "Shop or vendor in Southside. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1382, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1383",
@@ -1284,18 +2058,19 @@
     "y": 370.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1383 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark. Placed at the in-game coordinates in GTADB's landmark data (record L1383, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L1457",
-    "type": "activity",
-    "name": "Fracking Site",
-    "region": "Grassrivers",
-    "x": 558.5,
-    "y": 529.1,
+    "id": "gtadb-L1391",
+    "type": "landmark",
+    "name": "Airfield",
+    "region": "Ambrosia",
+    "x": 469.1,
+    "y": 342.0,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue in Grassrivers, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1457 (CC BY 4.0), map.gtadb.org."
+    "category": "transport",
+    "description": "Landmark. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1391, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1482",
@@ -1306,7 +2081,8 @@
     "y": 314.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Stockyard, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1482 (CC BY 4.0), map.gtadb.org."
+    "category": "barber-tattoo",
+    "description": "Shop or vendor in Stockyard. Barber, salon or tattoo shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1482, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1488",
@@ -1317,7 +2093,44 @@
     "y": 317.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Stockyard, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1488 (CC BY 4.0), map.gtadb.org."
+    "category": "clothing",
+    "description": "Shop or vendor in Stockyard. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1488, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1504",
+    "type": "shop",
+    "name": "Clothing store",
+    "region": "Vice City",
+    "x": 834.4,
+    "y": 301.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor in Vice Decor District. Clothing or shoe store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L1504, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1543",
+    "type": "shop",
+    "name": "Store",
+    "region": "Port Gellhorn",
+    "x": 316.9,
+    "y": 380.7,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "convenience",
+    "description": "Shop or vendor. Convenience, liquor or pharmacy store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L1543, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1554",
+    "type": "landmark",
+    "name": "Wild Hog Airfield",
+    "region": "Port Gellhorn",
+    "x": 246.3,
+    "y": 393.5,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "transport",
+    "description": "Landmark. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1554, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1555",
@@ -1328,7 +2141,43 @@
     "y": 321.0,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in SW 4th St, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1555 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in SW 4th St. Placed at the in-game coordinates in GTADB's landmark data (record L1555, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1561",
+    "type": "landmark",
+    "name": "Henry J Edwards Airport",
+    "region": "Grassrivers",
+    "x": 457.0,
+    "y": 544.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "transport",
+    "description": "Landmark. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1561, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1562",
+    "type": "landmark",
+    "name": "Southpoint Airfield",
+    "region": "Leonida Keys",
+    "x": 654.6,
+    "y": 600.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "transport",
+    "description": "Landmark. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1562, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1566",
+    "type": "landmark",
+    "name": "Sundown Private Airfield",
+    "region": "Ambrosia",
+    "x": 777.9,
+    "y": 214.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "transport",
+    "description": "Landmark in Sundown. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1566, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1570",
@@ -1339,7 +2188,31 @@
     "y": 522.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1570 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue. Placed at the in-game coordinates in GTADB's landmark data (record L1570, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1574",
+    "type": "shop",
+    "name": "Store",
+    "region": "Grassrivers",
+    "x": 647.8,
+    "y": 527.4,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "convenience",
+    "description": "Shop or vendor. Convenience, liquor or pharmacy store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L1574, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1587",
+    "type": "landmark",
+    "name": "Brooks Health Care",
+    "region": "Grassrivers",
+    "x": 724.4,
+    "y": 498.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "services",
+    "description": "Landmark in Southside. Emergency or public service building, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1587, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1598",
@@ -1350,7 +2223,90 @@
     "y": 502.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Southside, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1598 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Southside. Placed at the in-game coordinates in GTADB's landmark data (record L1598, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1600",
+    "type": "shop",
+    "name": "Store",
+    "region": "Vice City",
+    "x": 726.3,
+    "y": 480.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "convenience",
+    "description": "Shop or vendor in Southside. Convenience, liquor or pharmacy store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L1600, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1608",
+    "type": "shop",
+    "name": "Motorcycle Customs Shop",
+    "region": "Grassrivers",
+    "x": 700.2,
+    "y": 489.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "modshop",
+    "description": "Shop or vendor in Southside. Garage or customising shop, as classed in GTADB's research. The name is uncertain in GTADB. Placed at the in-game coordinates in GTADB's landmark data (record L1608, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1614",
+    "type": "shop",
+    "name": "Clothing store",
+    "region": "Grassrivers",
+    "x": 401.0,
+    "y": 497.0,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor. Clothing or shoe store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L1614, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1676",
+    "type": "shop",
+    "name": "Redshaw's Gas & General Store",
+    "region": "Mount Kalaga",
+    "x": 605.9,
+    "y": 80.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "weapons",
+    "description": "Shop or vendor. Gun shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1676, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1711",
+    "type": "shop",
+    "name": "Pawn shop",
+    "region": "Vice City",
+    "x": 757.5,
+    "y": 406.4,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "fence",
+    "description": "Shop or vendor in Rockridge. Pawn-style shop. GTADB's research tags it as a likely fence (a place to sell stolen goods); that use is not confirmed in game. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L1711, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1716",
+    "type": "shop",
+    "name": "We Have Shoes",
+    "region": "Port Gellhorn",
+    "x": 310.4,
+    "y": 370.5,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1716, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1717",
+    "type": "shop",
+    "name": "Tobacco",
+    "region": "Port Gellhorn",
+    "x": 310.3,
+    "y": 370.3,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L1717, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1745",
@@ -1361,7 +2317,20 @@
     "y": 507.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in El Joven Blvd, Southside, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1745 (CC BY 4.0), map.gtadb.org."
+    "category": "food",
+    "description": "Shop or vendor in El Joven Blvd, Southside. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1745, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1773",
+    "type": "shop",
+    "name": "Rosita's Cuban Cafe",
+    "region": "Vice City",
+    "x": 753.2,
+    "y": 412.8,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Little Cuba. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1773, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1781",
@@ -1372,18 +2341,18 @@
     "y": 319.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Stockyard, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1781 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Stockyard. Placed at the in-game coordinates in GTADB's landmark data (record L1781, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1786",
-    "type": "activity",
+    "type": "shop",
     "name": "Fleeca",
     "region": "Vice City",
     "x": 951.2,
     "y": 319.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue in SW 4th St, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1786 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in SW 4th St. Placed at the in-game coordinates in GTADB's landmark data (record L1786, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1789",
@@ -1394,7 +2363,7 @@
     "y": 321.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in SW 4th St, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1789 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in SW 4th St. Placed at the in-game coordinates in GTADB's landmark data (record L1789, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1790",
@@ -1405,7 +2374,7 @@
     "y": 321.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in SW 4th St, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1790 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in SW 4th St. Placed at the in-game coordinates in GTADB's landmark data (record L1790, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1829",
@@ -1416,7 +2385,18 @@
     "y": 450.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue in Omega Pkwy, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1829 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue in Omega Pkwy. Placed at the in-game coordinates in GTADB's landmark data (record L1829, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1869",
+    "type": "activity",
+    "name": "Ajax Gym",
+    "region": "Vice City",
+    "x": 946.0,
+    "y": 320.9,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Leisure or event venue in SW 4th St. Placed at the in-game coordinates in GTADB's landmark data (record L1869, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1870",
@@ -1427,7 +2407,43 @@
     "y": 321.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Vickery Dr, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1870 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Vickery Dr. Placed at the in-game coordinates in GTADB's landmark data (record L1870, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1878",
+    "type": "landmark",
+    "name": "Train Station",
+    "region": "Port Gellhorn",
+    "x": 360.7,
+    "y": 464.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "transport",
+    "description": "Landmark. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1878, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1887",
+    "type": "activity",
+    "name": "Mojito Mae's",
+    "region": "Vice City",
+    "x": 877.2,
+    "y": 529.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "bar-club",
+    "description": "Leisure or event venue. Bar, nightclub or club, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1887, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1909",
+    "type": "shop",
+    "name": "Donovan Banks & Co.",
+    "region": "Vice City",
+    "x": 762.2,
+    "y": 482.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "jewelry",
+    "description": "Shop or vendor in Peacock Bay. Jewellery store, as classed in GTADB's research. A likely target for heists. Placed at the in-game coordinates in GTADB's landmark data (record L1909, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1932",
@@ -1438,7 +2454,7 @@
     "y": 323.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Catalan Blvd, Crosstown, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1932 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Catalan Blvd, Crosstown. Placed at the in-game coordinates in GTADB's landmark data (record L1932, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1933",
@@ -1449,7 +2465,41 @@
     "y": 323.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Crosstown, Catalan Blvd, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L1933 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Crosstown, Catalan Blvd. Placed at the in-game coordinates in GTADB's landmark data (record L1933, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1934",
+    "type": "shop",
+    "name": "Bruiser? Skate Shop",
+    "region": "Vice City",
+    "x": 831.5,
+    "y": 323.3,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Shop or vendor in Catalan Blvd, Crosstown. Placed at the in-game coordinates in GTADB's landmark data (record L1934, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L1954",
+    "type": "landmark",
+    "name": "Vice City Police Department",
+    "region": "Vice City",
+    "x": 759.6,
+    "y": 471.5,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "services",
+    "description": "Landmark in Tequesta. Emergency or public service building, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1954, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2019",
+    "type": "shop",
+    "name": "Whiz",
+    "region": "Port Gellhorn",
+    "x": 310.1,
+    "y": 370.0,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L2019, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2030",
@@ -1460,7 +2510,31 @@
     "y": 265.4,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2030 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue. Placed at the in-game coordinates in GTADB's landmark data (record L2030, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2102",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Grassrivers",
+    "x": 679.7,
+    "y": 536.4,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L2102, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2104",
+    "type": "landmark",
+    "name": "Grayson Train Station",
+    "region": "Mount Kalaga",
+    "x": 439.2,
+    "y": 141.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "transport",
+    "description": "Landmark in Grayson. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2104, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2151",
@@ -1471,7 +2545,7 @@
     "y": 381.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Shorefront Ave, Ocean Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2151 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Shorefront Ave, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L2151, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2265",
@@ -1482,7 +2556,7 @@
     "y": 299.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Vice Decor District, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2265 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Vice Decor District. Placed at the in-game coordinates in GTADB's landmark data (record L2265, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2302",
@@ -1493,7 +2567,7 @@
     "y": 419.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue in Little Cuba, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2302 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue in Little Cuba. Placed at the in-game coordinates in GTADB's landmark data (record L2302, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2360",
@@ -1504,7 +2578,8 @@
     "y": 491.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in El Joven Blvd, Southside, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2360 (CC BY 4.0), map.gtadb.org."
+    "category": "convenience",
+    "description": "Shop or vendor in El Joven Blvd, Southside. Convenience, liquor or pharmacy store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2360, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2361",
@@ -1515,7 +2590,44 @@
     "y": 491.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in El Joven Blvd, Southside, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2361 (CC BY 4.0), map.gtadb.org."
+    "category": "clothing",
+    "description": "Shop or vendor in El Joven Blvd, Southside. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2361, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2366",
+    "type": "shop",
+    "name": "Store",
+    "region": "Vice City",
+    "x": 777.1,
+    "y": 416.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "convenience",
+    "description": "Shop or vendor in Little Cuba. Convenience, liquor or pharmacy store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L2366, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2367",
+    "type": "shop",
+    "name": "Barber or salon",
+    "region": "Vice City",
+    "x": 778.2,
+    "y": 417.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "barber-tattoo",
+    "description": "Shop or vendor in Little Cuba. Barber, salon or tattoo shop, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L2367, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2368",
+    "type": "shop",
+    "name": "Ajeja's Cafe",
+    "region": "Vice City",
+    "x": 760.7,
+    "y": 416.5,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Little Cuba. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2368, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2375",
@@ -1526,7 +2638,19 @@
     "y": 390.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Crosstown, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2375 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Crosstown. Placed at the in-game coordinates in GTADB's landmark data (record L2375, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2380",
+    "type": "shop",
+    "name": "Barber or salon",
+    "region": "Port Gellhorn",
+    "x": 338.2,
+    "y": 474.8,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "barber-tattoo",
+    "description": "Shop or vendor. Barber, salon or tattoo shop, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L2380, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2381",
@@ -1537,7 +2661,32 @@
     "y": 471.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2381 (CC BY 4.0), map.gtadb.org."
+    "category": "clothing",
+    "description": "Shop or vendor. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2381, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2382",
+    "type": "shop",
+    "name": "Clothing store",
+    "region": "Port Gellhorn",
+    "x": 335.2,
+    "y": 470.4,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor. Clothing or shoe store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L2382, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2383",
+    "type": "shop",
+    "name": "Clothing store",
+    "region": "Port Gellhorn",
+    "x": 334.3,
+    "y": 468.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor. Clothing or shoe store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L2383, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2396",
@@ -1548,7 +2697,8 @@
     "y": 416.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Balsero, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2396 (CC BY 4.0), map.gtadb.org."
+    "category": "modshop",
+    "description": "Shop or vendor in Balsero. Garage or customising shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2396, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2397",
@@ -1559,7 +2709,7 @@
     "y": 386.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in La Perle, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2397 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in La Perle. Placed at the in-game coordinates in GTADB's landmark data (record L2397, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2398",
@@ -1570,7 +2720,7 @@
     "y": 379.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in La Perle, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2398 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in La Perle. Placed at the in-game coordinates in GTADB's landmark data (record L2398, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2400",
@@ -1581,7 +2731,8 @@
     "y": 372.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in La Perle, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2400 (CC BY 4.0), map.gtadb.org."
+    "category": "convenience",
+    "description": "Shop or vendor in La Perle. Convenience, liquor or pharmacy store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2400, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2402",
@@ -1592,7 +2743,7 @@
     "y": 311.4,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Stockyard, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2402 (CC BY 4.0), map.gtadb.org."
+    "description": "Shop or vendor in Stockyard. Placed at the in-game coordinates in GTADB's landmark data (record L2402, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2403",
@@ -1603,7 +2754,8 @@
     "y": 258.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2403 (CC BY 4.0), map.gtadb.org."
+    "category": "barber-tattoo",
+    "description": "Shop or vendor. Barber, salon or tattoo shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2403, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2404",
@@ -1614,7 +2766,20 @@
     "y": 257.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2404 (CC BY 4.0), map.gtadb.org."
+    "category": "electronics",
+    "description": "Shop or vendor. Electronics store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2404, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2406",
+    "type": "shop",
+    "name": "Gun shop",
+    "region": "Grassrivers",
+    "x": 533.6,
+    "y": 539.8,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "weapons",
+    "description": "Shop or vendor. Gun shop, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L2406, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2413",
@@ -1625,7 +2790,20 @@
     "y": 367.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2413 (CC BY 4.0), map.gtadb.org."
+    "category": "weapons",
+    "description": "Shop or vendor. Gun shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2413, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2440",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Grassrivers",
+    "x": 707.2,
+    "y": 486.4,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in SW 3rd Ave, Southside. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L2440, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2444",
@@ -1636,7 +2814,8 @@
     "y": 432.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2444 (CC BY 4.0), map.gtadb.org."
+    "category": "bar-club",
+    "description": "Leisure or event venue. Bar, nightclub or club, as classed in GTADB's research. The name is uncertain in GTADB. Placed at the in-game coordinates in GTADB's landmark data (record L2444, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2471",
@@ -1647,7 +2826,52 @@
     "y": 421.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Salton, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2471 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Salton. Placed at the in-game coordinates in GTADB's landmark data (record L2471, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2475",
+    "type": "shop",
+    "name": "Money Shift",
+    "region": "Port Gellhorn",
+    "x": 307.6,
+    "y": 369.9,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L2475, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2576",
+    "type": "shop",
+    "name": "Gas station",
+    "region": "Vice City",
+    "x": 777.1,
+    "y": 416.5,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "gas",
+    "description": "Shop or vendor in Little Cuba. Gas station, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L2576, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2598",
+    "type": "landmark",
+    "name": "Overkeel Boatyard & Marina",
+    "region": "Mount Kalaga",
+    "x": 734.7,
+    "y": 84.5,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Landmark. Placed at the in-game coordinates in GTADB's landmark data (record L2598, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2615",
+    "type": "shop",
+    "name": "Paperclips",
+    "region": "Grassrivers",
+    "x": 689.8,
+    "y": 541.5,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L2615, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2754",
@@ -1658,7 +2882,150 @@
     "y": 414.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue in Balsero, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L2754 (CC BY 4.0), map.gtadb.org."
+    "description": "Leisure or event venue in Balsero. Placed at the in-game coordinates in GTADB's landmark data (record L2754, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2757",
+    "type": "shop",
+    "name": "Zeke's Gadgets",
+    "region": "Vice City",
+    "x": 754.7,
+    "y": 399.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "electronics",
+    "description": "Shop or vendor in Rockridge. Electronics store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2757, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2760",
+    "type": "landmark",
+    "name": "Vice City Hospital",
+    "region": "Vice City",
+    "x": 765.5,
+    "y": 401.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "services",
+    "description": "Landmark in Rockridge. Emergency or public service building, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2760, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2859",
+    "type": "activity",
+    "name": "Vice Seven Condominiums Gym",
+    "region": "Vice City",
+    "x": 777.5,
+    "y": 459.1,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Leisure or event venue in Tequesta. Placed at the in-game coordinates in GTADB's landmark data (record L2859, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2861",
+    "type": "shop",
+    "name": "Tech Point",
+    "region": "Vice City",
+    "x": 801.6,
+    "y": 456.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "electronics",
+    "description": "Shop or vendor in Tequesta. Electronics store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2861, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2867",
+    "type": "shop",
+    "name": "Barber or salon",
+    "region": "Vice City",
+    "x": 840.8,
+    "y": 301.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "barber-tattoo",
+    "description": "Shop or vendor in Vice Decor District. Barber, salon or tattoo shop, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L2867, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2869",
+    "type": "shop",
+    "name": "This / That",
+    "region": "Vice City",
+    "x": 962.4,
+    "y": 380.4,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor in Ocean Beach. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2869, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2871",
+    "type": "shop",
+    "name": "Tattoo shop",
+    "region": "Vice City",
+    "x": 962.3,
+    "y": 357.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "barber-tattoo",
+    "description": "Shop or vendor in Ocean Beach. Barber, salon or tattoo shop, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L2871, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2874",
+    "type": "shop",
+    "name": "Woodhatch Gunsmith",
+    "region": "Grassrivers",
+    "x": 355.7,
+    "y": 481.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "weapons",
+    "description": "Shop or vendor. Gun shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2874, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2875",
+    "type": "shop",
+    "name": "Gas station",
+    "region": "Port Gellhorn",
+    "x": 311.6,
+    "y": 392.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "gas",
+    "description": "Shop or vendor. Gas station, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L2875, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L2894",
+    "type": "shop",
+    "name": "Tamarro",
+    "region": "Vice City",
+    "x": 1000.7,
+    "y": 430.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2894, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3068",
+    "type": "shop",
+    "name": "Food Mart",
+    "region": "Vice City",
+    "x": 954.8,
+    "y": 406.0,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "convenience",
+    "description": "Shop or vendor in Ocean Beach. Convenience, liquor or pharmacy store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3068, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3079",
+    "type": "shop",
+    "name": "Little Cuba Souvenir Shop",
+    "region": "Vice City",
+    "x": 765.4,
+    "y": 420.7,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "convenience",
+    "description": "Shop or vendor in Little Cuba. Convenience, liquor or pharmacy store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3079, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3094",
@@ -1669,7 +3036,8 @@
     "y": 223.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L3094 (CC BY 4.0), map.gtadb.org."
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3094, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3115",
@@ -1680,7 +3048,247 @@
     "y": 308.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Landmark in Catalan Blvd, Vice Decor District, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L3115 (CC BY 4.0), map.gtadb.org."
+    "description": "Landmark in Catalan Blvd, Vice Decor District. Placed at the in-game coordinates in GTADB's landmark data (record L3115, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3118",
+    "type": "landmark",
+    "name": "Waning Sands Police Department",
+    "region": "Ambrosia",
+    "x": 859.0,
+    "y": 225.8,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "services",
+    "description": "Landmark. Emergency or public service building, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3118, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3146",
+    "type": "landmark",
+    "name": "VCIA Train Station",
+    "region": "Vice City",
+    "x": 743.2,
+    "y": 426.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "transport",
+    "description": "Landmark in Salton. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3146, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3147",
+    "type": "landmark",
+    "name": "VCIA Metro Station",
+    "region": "Vice City",
+    "x": 741.3,
+    "y": 426.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "transport",
+    "description": "Landmark in Salton. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3147, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3148",
+    "type": "landmark",
+    "name": "Metro Mover Station",
+    "region": "Vice City",
+    "x": 672.8,
+    "y": 419.5,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "transport",
+    "description": "Landmark in Salton. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3148, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3177",
+    "type": "shop",
+    "name": "Flip Flop House",
+    "region": "Leonida Keys",
+    "x": 690.5,
+    "y": 699.8,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3177, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3228",
+    "type": "shop",
+    "name": "Mammacita's",
+    "region": "Vice City",
+    "x": 814.4,
+    "y": 444.7,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Downtown. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3228, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3290",
+    "type": "shop",
+    "name": "Tattoo shop",
+    "region": "Leonida Keys",
+    "x": 717.0,
+    "y": 682.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "barber-tattoo",
+    "description": "Shop or vendor. Barber, salon or tattoo shop, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3290, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3291",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Leonida Keys",
+    "x": 724.5,
+    "y": 676.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3291, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3294",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Grassrivers",
+    "x": 719.9,
+    "y": 503.4,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Southside. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3294, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3295",
+    "type": "shop",
+    "name": "Gas station",
+    "region": "Vice City",
+    "x": 727.2,
+    "y": 480.4,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "gas",
+    "description": "Shop or vendor in Southside. Gas station, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3295, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3302",
+    "type": "shop",
+    "name": "Clothing store",
+    "region": "Vice City",
+    "x": 836.8,
+    "y": 300.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor in Vice Decor District. Clothing or shoe store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3302, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3303",
+    "type": "shop",
+    "name": "Clothing store",
+    "region": "Vice City",
+    "x": 834.7,
+    "y": 296.8,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor in Vice Decor District. Clothing or shoe store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3303, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3309",
+    "type": "shop",
+    "name": "Clothing store",
+    "region": "Vice City",
+    "x": 942.6,
+    "y": 340.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor in Ocean Beach. Clothing or shoe store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3309, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3324",
+    "type": "shop",
+    "name": "Slinger",
+    "region": "Vice City",
+    "x": 786.6,
+    "y": 461.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor in Tequesta. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3324, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3325",
+    "type": "shop",
+    "name": "Podium Sports",
+    "region": "Vice City",
+    "x": 784.8,
+    "y": 460.5,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor in Tequesta. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3325, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3338",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Vice City",
+    "x": 1000.5,
+    "y": 428.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3338, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3339",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Vice City",
+    "x": 1001.5,
+    "y": 407.7,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3339, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3340",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Vice City",
+    "x": 1001.2,
+    "y": 404.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3340, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3341",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Vice City",
+    "x": 1002.8,
+    "y": 358.4,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3341, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3343",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Vice City",
+    "x": 960.5,
+    "y": 277.4,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Washington Beach. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3343, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3396",
@@ -1691,7 +3299,8 @@
     "y": 130.4,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L3396 (CC BY 4.0), map.gtadb.org."
+    "category": "barber-tattoo",
+    "description": "Shop or vendor. Barber, salon or tattoo shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3396, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3397",
@@ -1702,7 +3311,8 @@
     "y": 130.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L3397 (CC BY 4.0), map.gtadb.org."
+    "category": "convenience",
+    "description": "Shop or vendor. Convenience, liquor or pharmacy store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3397, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3398",
@@ -1713,7 +3323,8 @@
     "y": 130.0,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L3398 (CC BY 4.0), map.gtadb.org."
+    "category": "bar-club",
+    "description": "Leisure or event venue. Bar, nightclub or club, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3398, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3399",
@@ -1724,7 +3335,8 @@
     "y": 129.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L3399 (CC BY 4.0), map.gtadb.org."
+    "category": "convenience",
+    "description": "Shop or vendor. Convenience, liquor or pharmacy store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3399, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3417",
@@ -1735,28 +3347,481 @@
     "y": 515.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or restaurant in Peacock Bay, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L3417 (CC BY 4.0), map.gtadb.org."
+    "category": "food",
+    "description": "Shop or vendor in Peacock Bay. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3417, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L3658",
-    "type": "activity",
-    "name": "Gellhorn Drive-In Theatre",
+    "id": "gtadb-L3492",
+    "type": "shop",
+    "name": "Mod shop",
+    "region": "Leonida Keys",
+    "x": 633.6,
+    "y": 729.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "modshop",
+    "description": "Shop or vendor. Garage or customising shop, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3492, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3652",
+    "type": "shop",
+    "name": "Pay 'n' Spray",
     "region": "Port Gellhorn",
-    "x": 294.8,
-    "y": 368.6,
+    "x": 295.1,
+    "y": 370.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L3658 (CC BY 4.0), map.gtadb.org."
+    "category": "paynspray",
+    "description": "Shop or vendor. Respray garage (Pay 'n' Spray), as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3652, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L4862",
-    "type": "activity",
-    "name": "Neptune Rises",
+    "id": "gtadb-L3745",
+    "type": "shop",
+    "name": "Food spot",
     "region": "Vice City",
-    "x": 947.7,
-    "y": 281.6,
+    "x": 828.0,
+    "y": 297.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure or event venue in Washington Beach, from community research. Placed at the landmark's coordinates in GTADB's map data. Source: GTADB.org landmark data, record L4862 (CC BY 4.0), map.gtadb.org."
+    "category": "food",
+    "description": "Shop or vendor in Decor District. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3745, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3746",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Vice City",
+    "x": 831.4,
+    "y": 297.5,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Decor District. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3746, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3747",
+    "type": "shop",
+    "name": "Clothing store",
+    "region": "Vice City",
+    "x": 834.7,
+    "y": 302.8,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor in Decor District. Clothing or shoe store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3747, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3754",
+    "type": "landmark",
+    "name": "The Monument of Leonidan Supremacy",
+    "region": "Port Gellhorn",
+    "x": 384.0,
+    "y": 254.3,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Landmark. Placed at the in-game coordinates in GTADB's landmark data (record L3754, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3757",
+    "type": "landmark",
+    "name": "Fatal Incursion Plaque",
+    "region": "Leonida Keys",
+    "x": 620.5,
+    "y": 736.8,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Landmark. Placed at the in-game coordinates in GTADB's landmark data (record L3757, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3786",
+    "type": "shop",
+    "name": "Au Courant Unisex Hair Salon",
+    "region": "Vice City",
+    "x": 762.9,
+    "y": 483.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "barber-tattoo",
+    "description": "Shop or vendor in Peacock Bay. Barber, salon or tattoo shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3786, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3789",
+    "type": "landmark",
+    "name": "Wild Hog Point Radar Base",
+    "region": "Port Gellhorn",
+    "x": 224.1,
+    "y": 397.4,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Landmark. Placed at the in-game coordinates in GTADB's landmark data (record L3789, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3808",
+    "type": "landmark",
+    "name": "Abandoned Church",
+    "region": "Mount Kalaga",
+    "x": 438.5,
+    "y": 133.5,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Landmark. Placed at the in-game coordinates in GTADB's landmark data (record L3808, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4451",
+    "type": "shop",
+    "name": "Las Palomas Restaurant",
+    "region": "Vice City",
+    "x": 781.7,
+    "y": 417.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Little Cuba. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4451, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4452",
+    "type": "landmark",
+    "name": "Wreck of the Meerwunder",
+    "region": "Mount Kalaga",
+    "x": 427.5,
+    "y": 70.5,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Landmark. Placed at the in-game coordinates in GTADB's landmark data (record L4452, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4616",
+    "type": "shop",
+    "name": "Pawn shop",
+    "region": "Vice City",
+    "x": 765.0,
+    "y": 416.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "fence",
+    "description": "Shop or vendor in Little Cuba. Pawn-style shop. GTADB's research tags it as a likely fence (a place to sell stolen goods); that use is not confirmed in game. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L4616, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4620",
+    "type": "shop",
+    "name": "Brilliant Cuts",
+    "region": "Ambrosia",
+    "x": 766.4,
+    "y": 259.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "jewelry",
+    "description": "Shop or vendor. Jewellery store, as classed in GTADB's research. A likely target for heists. Placed at the in-game coordinates in GTADB's landmark data (record L4620, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4719",
+    "type": "activity",
+    "name": "Skeeter's",
+    "region": "Grassrivers",
+    "x": 665.0,
+    "y": 569.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "bar-club",
+    "description": "Leisure or event venue. Bar, nightclub or club, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4719, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4795",
+    "type": "activity",
+    "name": "Romeo Cole",
+    "region": "Vice City",
+    "x": 984.5,
+    "y": 429.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "bar-club",
+    "description": "Leisure or event venue in Ocean Beach. Bar, nightclub or club, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4795, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4799",
+    "type": "shop",
+    "name": "Gas station",
+    "region": "Ambrosia",
+    "x": 658.7,
+    "y": 190.0,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "gas",
+    "description": "Shop or vendor. Gas station, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L4799, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4820",
+    "type": "shop",
+    "name": "Food spot",
+    "region": "Vice City",
+    "x": 778.3,
+    "y": 417.8,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Little Cuba. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L4820, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4836",
+    "type": "shop",
+    "name": "Fate's Brew Coffee House",
+    "region": "Vice City",
+    "x": 965.9,
+    "y": 431.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4836, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4837",
+    "type": "shop",
+    "name": "Grubbies",
+    "region": "Vice City",
+    "x": 967.8,
+    "y": 432.5,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4837, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4866",
+    "type": "shop",
+    "name": "Plush",
+    "region": "Vice City",
+    "x": 784.3,
+    "y": 461.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "jewelry",
+    "description": "Shop or vendor in Tequesta. Jewellery store, as classed in GTADB's research. A likely target for heists. Placed at the in-game coordinates in GTADB's landmark data (record L4866, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4867",
+    "type": "shop",
+    "name": "Tasty Temaki",
+    "region": "Vice City",
+    "x": 784.2,
+    "y": 462.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Tequesta. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4867, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4868",
+    "type": "shop",
+    "name": "Mezzasega Espresso",
+    "region": "Vice City",
+    "x": 785.3,
+    "y": 463.0,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Tequesta. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4868, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4870",
+    "type": "shop",
+    "name": "Gino's Nitrogen Ice Cream",
+    "region": "Vice City",
+    "x": 779.2,
+    "y": 460.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4870, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4878",
+    "type": "activity",
+    "name": "Full Plate Brasserie",
+    "region": "Vice City",
+    "x": 772.4,
+    "y": 471.0,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "bar-club",
+    "description": "Leisure or event venue in Tequesta. Bar, nightclub or club, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4878, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4890",
+    "type": "shop",
+    "name": "Torreri Bread",
+    "region": "Vice City",
+    "x": 941.5,
+    "y": 340.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4890, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4891",
+    "type": "shop",
+    "name": "Homeslice",
+    "region": "Vice City",
+    "x": 941.5,
+    "y": 340.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4891, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4892",
+    "type": "shop",
+    "name": "Electronics store",
+    "region": "Vice City",
+    "x": 943.3,
+    "y": 338.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "electronics",
+    "description": "Shop or vendor. Electronics store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L4892, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4893",
+    "type": "shop",
+    "name": "Beach Please",
+    "region": "Vice City",
+    "x": 950.3,
+    "y": 339.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor in Ocean Beach. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4893, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4894",
+    "type": "shop",
+    "name": "Ferruccio Tucci",
+    "region": "Vice City",
+    "x": 951.0,
+    "y": 339.5,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4894, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4897",
+    "type": "shop",
+    "name": "Marzoli Italian Cafe",
+    "region": "Vice City",
+    "x": 956.1,
+    "y": 339.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4897, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4898",
+    "type": "shop",
+    "name": "Mamma Cita's Cafe",
+    "region": "Vice City",
+    "x": 956.4,
+    "y": 338.0,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4898, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4900",
+    "type": "shop",
+    "name": "Ayoka Jewelers",
+    "region": "Vice City",
+    "x": 955.3,
+    "y": 338.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "jewelry",
+    "description": "Shop or vendor in Ocean Beach. Jewellery store, as classed in GTADB's research. A likely target for heists. Placed at the in-game coordinates in GTADB's landmark data (record L4900, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4901",
+    "type": "shop",
+    "name": "Chido!",
+    "region": "Vice City",
+    "x": 954.7,
+    "y": 338.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4901, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4902",
+    "type": "shop",
+    "name": "Mid",
+    "region": "Vice City",
+    "x": 962.4,
+    "y": 337.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor in Ocean Beach. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4902, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4906",
+    "type": "shop",
+    "name": "Calypso's Crab House",
+    "region": "Vice City",
+    "x": 753.8,
+    "y": 369.7,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in La Perle. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4906, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4929",
+    "type": "shop",
+    "name": "Endzone",
+    "region": "Vice City",
+    "x": 963.0,
+    "y": 389.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "clothing",
+    "description": "Shop or vendor in Thompson Ave, Ocean Beach. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4929, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4938",
+    "type": "shop",
+    "name": "Promenade Bistro",
+    "region": "Vice City",
+    "x": 962.4,
+    "y": 382.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "food",
+    "description": "Shop or vendor in Thompson Ave, Ocean Beach. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4938, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L5129",
+    "type": "shop",
+    "name": "One Stop Liquor",
+    "region": "Vice City",
+    "x": 962.5,
+    "y": 336.4,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "convenience",
+    "description": "Shop or vendor in Barlow St, Ocean Beach. Convenience, liquor or pharmacy store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L5129, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L5134",
+    "type": "landmark",
+    "name": "Pixel Fountain",
+    "region": "Vice City",
+    "x": 796.3,
+    "y": 456.8,
+    "approximate": false,
+    "source": "gtadb",
+    "description": "Landmark. Placed at the in-game coordinates in GTADB's landmark data (record L5134, CC BY 4.0, map.gtadb.org)."
   }
 ]

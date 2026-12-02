@@ -18,6 +18,12 @@ export const CATEGORY_IDS = [
   "bar-club",
   "transport",
   "safehouse",
+  "fence",
+  "modshop",
+  "paynspray",
+  "jewelry",
+  "electronics",
+  "food",
 ] as const;
 export type PinCategory = (typeof CATEGORY_IDS)[number];
 
@@ -52,6 +58,12 @@ export const CATEGORIES: Record<PinCategory, CategoryInfo> = {
   services: { label: "Services (police, hospital)", short: "Services", group: "money", keywords: ["police", "hospital", "fire", "emergency", "government"] },
   "bar-club": { label: "Bars & nightclubs", short: "Bars / clubs", group: "going-out", keywords: ["bar", "club", "nightclub", "pub", "drink", "lounge"] },
   transport: { label: "Transport", short: "Transport", group: "getting-around", keywords: ["airport", "marina", "dock", "port", "station", "bus", "train", "ferry"] },
+  fence: { label: "Fences & pawn shops", short: "Fences", group: "shops", keywords: ["fence", "pawn", "pawnshop", "sell stolen", "hock", "illegal"] },
+  modshop: { label: "Mod shops & customs", short: "Mod shops", group: "shops", keywords: ["mod shop", "customs", "tuning", "upgrade", "garage", "motorcycle"] },
+  paynspray: { label: "Pay 'n' Spray", short: "Pay 'n' Spray", group: "shops", keywords: ["respray", "paint", "spray", "lose the cops", "pay n spray", "paynspray"] },
+  jewelry: { label: "Jewellers", short: "Jewellers", group: "shops", keywords: ["jewelry", "jewellery", "jeweler", "diamonds", "heist", "gems"] },
+  electronics: { label: "Electronics stores", short: "Electronics", group: "shops", keywords: ["tech", "phones", "computers", "tv", "gadgets"] },
+  food: { label: "Food & drink", short: "Food", group: "shops", keywords: ["restaurant", "cafe", "diner", "fast food", "burger", "vendor", "takeaway", "ice cream"] },
   safehouse: { label: "Safehouses & properties", short: "Safehouses", group: "stay", keywords: ["safehouse", "property", "apartment", "garage", "hideout", "house"] },
 };
 

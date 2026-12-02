@@ -18,8 +18,14 @@ its resolution ends at about 2.7 m per pixel. GTADB's tiles carry no lettering a
 * That affine is fitted by `scripts/official/register_gtadb_1_masks.py` + `register_gtadb_2_fit.py`: land masks of the poster and the GTADB tiles aligned
   with OpenCV ECC (land IoU 0.88, scale 2.66 m per poster px, no visible rotation). Check: 24 place names printed on the poster that GTADB also lists land
   within 30 to 230 m of GTADB's point (median ~100 m; a printed label is not centred on the building).
-* GTADB-sourced pins use their landmark's exact coordinates (`gtadb-pin-positions.json`). `scripts/official/import_gtadb_exact.py` imports 160 of
-  GTADB's landmarks (hotels, restaurants, retail, leisure, events, landmarks; no unconfirmed, closed, demolished or generic ones; Rockstar-named seeds win).
+* GTADB-sourced pins use their landmark's exact coordinates (`gtadb-pin-positions.json`). `scripts/official/import_gtadb_exact.py` imports 330 of
+  GTADB's landmarks: tag-driven vendor categories (fences/pawn shops, mod shops, Pay 'n' Spray, guns, clothing, barber/tattoo, jewellers,
+  electronics, food, gas, services, bars/clubs, safehouses, transport) plus hotels, retail, leisure and landmarks. Rockstar-named seeds win on duplicates.
+  Excluded on purpose: tag `events` (GTADB: known only from the 2022 events list, i.e. leak-derived), `gtav`, `fictional`, `mirrored`/`reused`,
+  anything tagged as non-existent, and GTADB's `@character` tags (provenance not verifiable, so no character pins). `closed`/`demolished`/`unconfirmed`
+  describe the real-life counterpart only, so those stay. GTADB has no data for safes, stashes, car spawns, dealerships or illegal-op mechanics: none are guessed.
+  Licence check (2026-12-02): GTADB's `LICENSE-DATA` covers `map/data/*/landmarks.json` under CC BY 4.0, same as the tiles. Changes made: filtered by tag,
+  re-projected to this map's pin space, renamed generics, wrote our own descriptions.
 * Labels are the same 95 names read off the poster (`official-labels.json`), drawn by the map at a constant screen size, zoom-tiered and collision-checked
   (`layoutLabels`). The tiles print nothing, so none is suppressed; a pin's own text label is hidden when a place label with the same name shows.
 
