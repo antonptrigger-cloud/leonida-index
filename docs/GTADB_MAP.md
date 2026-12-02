@@ -30,3 +30,10 @@ its resolution ends at about 2.7 m per pixel. GTADB's tiles carry no lettering a
   (`layoutLabels`). The tiles print nothing, so none is suppressed; a pin's own text label is hidden when a place label with the same name shows.
 
 The poster base (`?base=official`), custom art and legacy bases still work.
+
+## Map panel and pin-type filters
+
+* `/map` has one base (GTADB); the base-map dropdown is gone and `?base=` is ignored. The attribution stays.
+* The controls panel collapses to a single "Search & filters" button (bare map). The choice is saved in localStorage (`lvg:map:panel`); on mobile it is a bottom sheet that starts collapsed.
+* Filters work on pin *kinds* (`src/lib/map/kinds.ts`): a pin's vendor category, else a name-keyword rule (gym, casino, hotel, stadium ...), else a fallback by pin type. Nothing is stored and no positions change.
+  URL: `?kinds=bank,gym` (`none` = nothing); legacy `?cats=` and `?types=` links still work. Choices (kinds, official, spoilers, region) are saved in localStorage (`lvg:map:filters`) unless the link carries its own filters.

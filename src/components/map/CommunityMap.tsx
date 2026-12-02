@@ -3,13 +3,15 @@
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { BASES, BASE_IDS, DEFAULT_BASE, isBaseId, type BaseId } from "@/lib/map/bases";
-import { PIN_TYPES, REGIONS, SOURCE_LABELS, typeSingular, type PinType } from "@/lib/map/config";
+import { BASES, DEFAULT_BASE } from "@/lib/map/bases";
+import { PIN_TYPES, REGIONS, SOURCE_LABELS, typeSingular } from "@/lib/map/config";
 import { NO_FILTERS, regionSlug as slug, type InitialFilters } from "@/lib/map/filters";
 import type { LeaderboardEntry, PublicPin } from "@/lib/map/types";
-import { CATEGORIES, CATEGORY_GROUPS, CATEGORY_IDS, categorySearchText, type PinCategory } from "@/lib/map/categories";
+import { CATEGORIES } from "@/lib/map/categories";
+import { KIND_IDS, kindOf, kindSearchText, type KindId } from "@/lib/map/kinds";
 import { LABEL_KIND_LABEL, findLabelByPlace, markerFromLabel, searchLocations, type SearchHit, type SearchMarker } from "@/lib/map/search";
 import { categoryGlyphSvg, glyphSvg } from "./glyphs";
+import { MapFilters } from "./MapFilters";
 import { MapSearch } from "./MapSearch";
 import { PinDetails } from "./PinDetails";
 import { SubmitForm } from "./SubmitForm";
@@ -20,7 +22,18 @@ const LeafletMap = dynamic(() => import("./LeafletMap"), {
   loading: () => <div className="flex h-full items-center justify-center text-sm text-muted">Loading map…</div>,
 });
 
-const TYPE_KEYS = Object.keys(PIN_TYPES) as PinType[];
+const ALL_KINDS = new Set<KindId>(KIND_IDS);
+const PANEL_KEY = "lvg:map:panel";
+const FILTER_KEY = "lvg:map:filters";
+const baseId = DEFAULT_BASE;
+
+/** Kinds to start with: ?kinds=, else the legacy ?cats= / ?types= links (e.g. /map?cats=bank), else everything. */
+function initialKinds(f: InitialFilters, pins: PublicPin[]): Set<KindId> {
+  if (f.kinds) return new Set(f.kinds);
+  if (f.cats.length) return new Set<KindId>(f.cats);
+  if (f.types) return new Set(pins.filter((p) => f.types!.includes(p.type)).map(kindOf));
+  return new Set(ALL_KINDS);
+}
 
 const REGION_PAGES = [
   { slug: "vice-city", name: "Vice City" },
@@ -64,15 +77,13 @@ export function CommunityMap({
 }) {
   useHeaderOffset();
   const [pins, setPins] = useState<PublicPin[]>(initialPins);
-  const [enabled, setEnabled] = useState<Set<PinType>>(new Set(initialFilters.types ?? TYPE_KEYS));
+  const [kinds, setKinds] = useState<Set<KindId>>(() => initialKinds(initialFilters, initialPins));
   const [query, setQuery] = useState(initialFilters.q);
   const [showSpoilers, setShowSpoilers] = useState(initialFilters.spoilers);
   const [officialOnly, setOfficialOnly] = useState(initialFilters.official);
   const [region, setRegion] = useState<string | null>(initialFilters.region);
-  const [cats, setCats] = useState<Set<PinCategory>>(new Set(initialFilters.cats));
-  const [baseId, setBaseId] = useState<BaseId>(initialFilters.base ?? DEFAULT_BASE);
   const deepPin = initialPins.find((p) => p.id === initialFilters.pin) ?? null;
-  const deepLabel = !deepPin && initialFilters.place ? findLabelByPlace(initialFilters.place, initialFilters.base ?? DEFAULT_BASE) : undefined;
+  const deepLabel = !deepPin && initialFilters.place ? findLabelByPlace(initialFilters.place, DEFAULT_BASE) : undefined;
   const [selectedId, setSelectedId] = useState<string | null>(deepPin?.id ?? null);
   const [submitting, setSubmitting] = useState(false);
   const [draft, setDraft] = useState<{ x: number; y: number } | null>(null);
@@ -81,7 +92,9 @@ export function CommunityMap({
   );
   const [searchMarker, setSearchMarker] = useState<SearchMarker | null>(deepLabel ? markerFromLabel(deepLabel) : null);
   const [leaders, setLeaders] = useState<LeaderboardEntry[] | null>(null);
-  const [filtersOpen, setFiltersOpen] = useState(false);
+  /** null until the stored choice is read: desktop shows the panel, mobile keeps the sheet down. */
+  const [panelOpen, setPanelOpen] = useState<boolean | null>(null);
+  const [hydrated, setHydrated] = useState(false);
   const [listOpen, setListOpen] = useState(false);
   const [showCoords, setShowCoords] = useState(false);
 
@@ -101,7 +114,7 @@ export function CommunityMap({
 
   const q = query.trim().toLowerCase();
   const matchesQuery = useCallback(
-    (p: PublicPin) => !q || [p.name, p.description, p.region ?? "", p.occupant ?? "", p.gamerTag, categorySearchText(p.category)].some((v) => v.toLowerCase().includes(q)),
+    (p: PublicPin) => !q || [p.name, p.description, p.region ?? "", p.occupant ?? "", p.gamerTag, kindSearchText(kindOf(p))].some((v) => v.toLowerCase().includes(q)),
     [q],
   );
   /** Everything except the type and category chips, so each chip's count reflects what it would add. */
@@ -112,21 +125,22 @@ export function CommunityMap({
       ),
     [pins, showSpoilers, officialOnly, region, matchesQuery],
   );
-  const counts = useMemo(() => {
-    const c: Partial<Record<PinType, number>> = {};
-    for (const p of base) c[p.type] = (c[p.type] ?? 0) + 1;
+  const kindById = useMemo(() => new Map(pins.map((p) => [p.id, kindOf(p)] as const)), [pins]);
+  const present = useMemo(() => new Set(kindById.values()), [kindById]);
+  const kindCounts = useMemo(() => {
+    const c: Partial<Record<KindId, number>> = {};
+    for (const p of base) {
+      const k = kindById.get(p.id)!;
+      c[k] = (c[k] ?? 0) + 1;
+    }
     return c;
-  }, [base]);
-  const catCounts = useMemo(() => {
-    const c: Partial<Record<PinCategory, number>> = {};
-    for (const p of base) if (p.category && enabled.has(p.type)) c[p.category] = (c[p.category] ?? 0) + 1;
-    return c;
-  }, [base, enabled]);
-  const visible = useMemo(() => base.filter((p) => enabled.has(p.type) && (cats.size === 0 || (!!p.category && cats.has(p.category)))), [base, enabled, cats]);
+  }, [base, kindById]);
+  const visible = useMemo(() => base.filter((p) => kinds.has(kindById.get(p.id)!)), [base, kinds, kindById]);
   const searchablePins = useMemo(() => pins.filter((p) => showSpoilers || !p.spoiler), [pins, showSpoilers]);
-  const { hits: searchHits, total: searchTotal } = useMemo(() => searchLocations(query, searchablePins, baseId), [query, searchablePins, baseId]);
-  const filtering = !!q || officialOnly || !!region || enabled.size < TYPE_KEYS.length || cats.size > 0;
-  const activeFilterCount = cats.size + (officialOnly ? 1 : 0) + (region ? 1 : 0) + (enabled.size < TYPE_KEYS.length ? 1 : 0) + (showSpoilers ? 1 : 0);
+  const { hits: searchHits, total: searchTotal } = useMemo(() => searchLocations(query, searchablePins, baseId), [query, searchablePins]);
+  const kindsFiltered = [...present].some((k) => !kinds.has(k));
+  const filtering = !!q || officialOnly || !!region || kindsFiltered;
+  const activeFilterCount = (kindsFiltered ? 1 : 0) + (officialOnly ? 1 : 0) + (region ? 1 : 0) + (showSpoilers ? 1 : 0);
 
   const selected = pins.find((p) => p.id === selectedId) ?? null;
 
@@ -135,18 +149,55 @@ export function CommunityMap({
     const params = new URLSearchParams(window.location.search);
     const set = (k: string, v: string | null) => (v ? params.set(k, v) : params.delete(k));
     set("q", query.trim() || null);
-    set("types", enabled.size < TYPE_KEYS.length ? TYPE_KEYS.filter((t) => enabled.has(t)).join(",") : null);
-    set("cats", cats.size ? CATEGORY_IDS.filter((c) => cats.has(c)).join(",") : null);
+    params.delete("types");
+    params.delete("cats");
+    params.delete("base");
+    const shown = KIND_IDS.filter((k) => kinds.has(k));
+    set("kinds", kindsFiltered ? (shown.length ? shown.join(",") : "none") : null);
     set("official", officialOnly ? "1" : null);
     set("region", region ? slug(region) : null);
     set("spoilers", showSpoilers ? "1" : null);
     set("pin", selectedId);
     set("place", selectedId ? null : (searchMarker?.id ?? null));
-    set("base", baseId === DEFAULT_BASE ? null : baseId);
     const qs = params.toString();
     const url = `${window.location.pathname}${qs ? `?${qs}` : ""}${window.location.hash}`;
     if (url !== `${window.location.pathname}${window.location.search}${window.location.hash}`) window.history.replaceState(null, "", url);
-  }, [query, enabled, cats, officialOnly, region, showSpoilers, selectedId, searchMarker, baseId]);
+  }, [query, kinds, kindsFiltered, officialOnly, region, showSpoilers, selectedId, searchMarker]);
+
+  // Remember the panel (open or bare map) and the filter choices; a shared link's own filters win over the saved ones.
+  useEffect(() => {
+    /* eslint-disable react-hooks/set-state-in-effect */
+    const sp = new URLSearchParams(window.location.search);
+    const linked = ["kinds", "cats", "types", "official", "region", "spoilers", "q", "pin", "place"].some((k) => sp.has(k));
+    try {
+      const mobile = window.matchMedia("(max-width: 639px)").matches;
+      const saved = window.localStorage.getItem(PANEL_KEY);
+      setPanelOpen(saved === "open" ? true : saved === "closed" ? false : !mobile);
+      const f = linked ? null : JSON.parse(window.localStorage.getItem(FILTER_KEY) ?? "null");
+      if (f && typeof f === "object") {
+        if (Array.isArray(f.kinds)) setKinds(new Set(f.kinds.filter((k: unknown) => typeof k === "string" && (KIND_IDS as string[]).includes(k)) as KindId[]));
+        if (typeof f.official === "boolean") setOfficialOnly(f.official);
+        if (typeof f.spoilers === "boolean") setShowSpoilers(f.spoilers);
+        if (typeof f.region === "string" && (REGIONS as readonly string[]).includes(f.region)) setRegion(f.region);
+      }
+    } catch {
+      setPanelOpen(!window.matchMedia("(max-width: 639px)").matches);
+    }
+    setHydrated(true);
+    /* eslint-enable react-hooks/set-state-in-effect */
+  }, []);
+  useEffect(() => {
+    if (!hydrated) return;
+    try {
+      window.localStorage.setItem(FILTER_KEY, JSON.stringify({ kinds: kindsFiltered ? [...kinds] : null, official: officialOnly, spoilers: showSpoilers, region }));
+    } catch {}
+  }, [hydrated, kinds, kindsFiltered, officialOnly, showSpoilers, region]);
+  const setPanel = useCallback((open: boolean) => {
+    setPanelOpen(open);
+    try {
+      window.localStorage.setItem(PANEL_KEY, open ? "open" : "closed");
+    } catch {}
+  }, []);
 
   const select = useCallback(
     (id: string) => {
@@ -174,24 +225,6 @@ export function CommunityMap({
     const id = hit.id.startsWith("label:") ? hit.id.slice("label:".length) : hit.id;
     setSearchMarker({ id, name: hit.name, kindLabel: LABEL_KIND_LABEL[hit.labelKind], x: hit.x, y: hit.y });
     setFlyTarget((prev) => ({ x: hit.x, y: hit.y, key: (prev?.key ?? 0) + 1 }));
-  }
-
-  function toggleType(t: PinType) {
-    setEnabled((prev) => {
-      const next = new Set(prev);
-      if (next.has(t)) next.delete(t);
-      else next.add(t);
-      return next;
-    });
-  }
-
-  function toggleCat(c: PinCategory) {
-    setCats((prev) => {
-      const next = new Set(prev);
-      if (next.has(c)) next.delete(c);
-      else next.add(c);
-      return next;
-    });
   }
 
   function startSubmit() {
@@ -235,9 +268,44 @@ export function CommunityMap({
         />
       </div>
 
-      {/* Controls: submit (desktop), search, spoilers, filters */}
-      <div data-map-ui className={`${card} vc-glass--cut absolute left-2x right-2x top-2x z-[1000] flex flex-col gap-3x p-3x sm:left-3x sm:right-auto sm:top-3x sm:w-[440px] sm:p-4x`}>
-        {breadcrumb ? <div className="lvg-crumb -mb-1x">{breadcrumb}</div> : null}
+      {/* Controls: one panel (search, toggles, pin-type filters) that collapses to a single button for a bare map. */}
+      <button
+        type="button"
+        data-map-ui
+        data-open={panelOpen === null ? "auto" : String(panelOpen)}
+        data-busy={panelMode ? "true" : "false"}
+        onClick={() => setPanel(true)}
+        aria-expanded={panelOpen === true}
+        aria-controls="map-controls"
+        className="mf-toggle mf-fab"
+        title="Show map controls"
+      >
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>
+        Search &amp; filters
+        {activeFilterCount ? <span className="mf-badge" aria-label={`${activeFilterCount} active`}>{activeFilterCount}</span> : null}
+      </button>
+      <div
+        id="map-controls"
+        data-map-ui
+        data-open={panelOpen === null ? "auto" : String(panelOpen)}
+        data-busy={panelMode && panelMode !== "list" ? "true" : "false"}
+        className={`${card} vc-glass--cut mf-card p-3x sm:p-4x`}
+        aria-hidden={panelOpen === false ? true : undefined}
+      >
+        <span className="mf-grab" aria-hidden />
+        <div className="mf-top sm:hidden">
+          <p className="text-[0.6rem] font-bold uppercase tracking-[0.32em] text-turq">Map controls</p>
+          <button type="button" className="mf-toggle" onClick={() => setPanel(false)} aria-expanded={panelOpen !== false} aria-controls="map-controls" title="Hide for a bare map" aria-label="Hide map controls">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>
+            Hide
+          </button>
+        </div>
+        <div className="-mb-1x flex items-baseline justify-between gap-3x">
+          {breadcrumb ? <div className="lvg-crumb">{breadcrumb}</div> : <span />}
+          <Link href="/map/leaderboard" className="vc-display shrink-0 text-[0.95rem] tracking-[0.08em] text-muted transition-colors hover:text-pink-2">
+            Leaderboard →
+          </Link>
+        </div>
         {whatsNew[0] ? (
           <p className="flex flex-wrap items-baseline gap-x-2x text-[0.7rem] leading-snug" data-testid="map-whats-new">
             <span className="font-bold uppercase tracking-[0.2em] text-muted">New this week</span>
@@ -250,7 +318,7 @@ export function CommunityMap({
           </p>
         ) : null}
         <h2 className="sr-only">Map controls</h2>
-        <div className="hidden items-center justify-between gap-4x sm:flex">
+        <div className="hidden items-center justify-between gap-3x sm:flex">
           <div className="leading-none">
             <p className="text-[0.6rem] font-bold uppercase tracking-[0.32em] text-turq">Community map</p>
             <p className="vc-display mt-1x text-[1.9rem] leading-[0.85] text-ink">Leonida</p>
@@ -259,10 +327,14 @@ export function CommunityMap({
             onClick={submitting ? endSubmit : startSubmit}
             disabled={!online}
             title={online ? undefined : "Submissions are offline"}
-            className="vc-cta mr-1x shrink-0 text-[1.2rem]"
+            className="vc-cta ml-auto shrink-0 text-[1.1rem]"
           >
             <span aria-hidden className="text-[1.35rem] leading-none">{submitting ? "×" : "+"}</span>
             {submitting ? "Cancel submission" : "Submit a location"}
+          </button>
+          <button type="button" className="mf-toggle shrink-0" onClick={() => setPanel(false)} aria-expanded={panelOpen !== false} aria-controls="map-controls" title="Hide for a bare map" aria-label="Hide map controls">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>
+            Hide
           </button>
         </div>
         <MapSearch
@@ -277,14 +349,6 @@ export function CommunityMap({
           inputRef={searchRef}
           trailing={
             <>
-              <button
-                onClick={() => setFiltersOpen((v) => !v)}
-                aria-expanded={filtersOpen}
-                aria-controls="map-filters"
-                className="vc-chip shrink-0 sm:hidden"
-              >
-                Filters{activeFilterCount ? ` (${activeFilterCount})` : ""}
-              </button>
               <button
                 onClick={() => {
                   setSelectedId(null);
@@ -311,115 +375,51 @@ export function CommunityMap({
             ))}
           </ul>
         ) : null}
-        <div id="map-filters" className={`${filtersOpen ? "flex" : "hidden"} flex-col gap-3x sm:flex`}>
-          <div className="flex flex-wrap items-center gap-x-3x gap-y-2x pl-1x">
-            <label className="vc-chip cursor-pointer" style={{ ["--chip" as string]: "#00e5cc" }} title="Only places Rockstar has named itself">
-              <input type="checkbox" checked={officialOnly} onChange={(e) => setOfficialOnly(e.target.checked)} className="accent-pink" />
-              Official only
-            </label>
-            <label className="vc-chip cursor-pointer" style={{ ["--chip" as string]: "#ff8c42" }}>
-              <input type="checkbox" checked={showSpoilers} onChange={(e) => setShowSpoilers(e.target.checked)} className="accent-pink" />
-              Show spoilers
-            </label>
-            <label className="vc-chip" title="Switch the base map. Pin data is the same either way.">
-              <span className="sr-only">Base map</span>
-              <select
-                value={baseId}
-                onChange={(e) => isBaseId(e.target.value) && setBaseId(e.target.value)}
-                aria-label="Base map"
-                className="max-w-[9.5rem] cursor-pointer bg-transparent text-inherit outline-none"
-                data-testid="base-select"
-              >
-                {BASE_IDS.map((id) => (
-                  <option key={id} value={id} className="bg-card">
-                    {BASES[id].label}
-                  </option>
-                ))}
-              </select>
-            </label>
-            <label className="vc-chip">
-              <span className="sr-only">Region</span>
-              <select
-                value={region ?? ""}
-                onChange={(e) => setRegion(e.target.value || null)}
-                aria-label="Filter by region"
-                className="max-w-[9.5rem] cursor-pointer bg-transparent text-inherit outline-none"
-              >
-                <option value="" className="bg-card">All regions</option>
-                {REGIONS.map((r) => (
-                  <option key={r} value={r} className="bg-card">
-                    {r}
-                  </option>
-                ))}
-              </select>
-            </label>
-            {filtering || showSpoilers ? (
-              <button
-                onClick={() => {
-                  setEnabled(new Set(TYPE_KEYS));
-                  setCats(new Set());
+        <div className="flex flex-wrap items-center gap-x-3x gap-y-2x pl-1x">
+          <label className="vc-chip cursor-pointer" style={{ ["--chip" as string]: "#00e5cc" }} title="Only places Rockstar has named itself">
+            <input type="checkbox" checked={officialOnly} onChange={(e) => setOfficialOnly(e.target.checked)} className="accent-pink" />
+            Official only
+          </label>
+          <label className="vc-chip cursor-pointer" style={{ ["--chip" as string]: "#ff8c42" }}>
+            <input type="checkbox" checked={showSpoilers} onChange={(e) => setShowSpoilers(e.target.checked)} className="accent-pink" />
+            Show spoilers
+          </label>
+          <label className="vc-chip">
+            <span className="sr-only">Region</span>
+            <select
+              value={region ?? ""}
+              onChange={(e) => setRegion(e.target.value || null)}
+              aria-label="Filter by region"
+              className="max-w-[9.5rem] cursor-pointer bg-transparent text-inherit outline-none"
+            >
+              <option value="" className="bg-card">All regions</option>
+              {REGIONS.map((r) => (
+                <option key={r} value={r} className="bg-card">
+                  {r}
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
+        <MapFilters
+          selected={kinds}
+          onChange={setKinds}
+          counts={kindCounts}
+          present={present}
+          onReset={
+            filtering || showSpoilers
+              ? () => {
+                  setKinds(new Set(ALL_KINDS));
                   setOfficialOnly(false);
                   setRegion(null);
                   setShowSpoilers(false);
                   setQuery("");
                   setSearchMarker(null);
-                }}
-                className="text-xs text-muted underline-offset-2 hover:text-pink-2 hover:underline"
-              >
-                Reset
-              </button>
-            ) : null}
-            <Link href="/map/leaderboard" className="vc-display ml-auto text-[0.95rem] tracking-[0.08em] text-muted transition-colors hover:text-pink-2">
-              Leaderboard →
-            </Link>
-          </div>
-          <div className="flex flex-wrap gap-x-3x gap-y-2x pl-1x" role="group" aria-label="Filter by type">
-            {TYPE_KEYS.filter((t) => (counts[t] ?? 0) > 0 || !enabled.has(t)).map((t) => {
-              const n = counts[t] ?? 0;
-              return (
-                <button
-                  key={t}
-                  onClick={() => toggleType(t)}
-                  aria-pressed={enabled.has(t)}
-                  className={`vc-chip ${enabled.has(t) ? "" : "line-through"}`}
-                  style={{ ["--chip" as string]: PIN_TYPES[t].color }}
-                >
-                  <span
-                    className="inline-flex h-3.5 w-3.5 items-center justify-center"
-                    style={{ opacity: enabled.has(t) ? 1 : 0.4 }}
-                    dangerouslySetInnerHTML={{ __html: glyphSvg(t, PIN_TYPES[t].color, 14) }}
-                  />
-                  {PIN_TYPES[t].label}
-                  <span className="text-muted">{n}</span>
-                </button>
-              );
-            })}
-          </div>
-          <details className="pl-1x" open={cats.size > 0 || undefined} data-testid="category-filters">
-            <summary className="cursor-pointer select-none text-xs uppercase tracking-[0.18em] text-muted hover:text-pink-2">
-              Vendors &amp; services{cats.size ? ` (${cats.size})` : ""}
-            </summary>
-            <div className="mt-2x flex max-h-[11rem] flex-col gap-2x overflow-y-auto pr-1x" role="group" aria-label="Filter by vendor category">
-              {CATEGORY_GROUPS.map((g) => {
-                const ids = CATEGORY_IDS.filter((c) => CATEGORIES[c].group === g.id && ((catCounts[c] ?? 0) > 0 || cats.has(c)));
-                if (!ids.length) return null;
-                return (
-                  <div key={g.id} className="flex flex-wrap items-center gap-x-2x gap-y-1x">
-                    <span className="w-full text-[0.62rem] uppercase tracking-[0.2em] text-faint">{g.label}</span>
-                    {ids.map((c) => (
-                      <button key={c} onClick={() => toggleCat(c)} aria-pressed={cats.has(c)} data-cat={c} className={`vc-chip ${cats.has(c) ? "vc-chip--on" : ""}`} style={{ ["--chip" as string]: "#00e5cc" }}>
-                        <span className="inline-flex h-3.5 w-3.5 items-center justify-center" dangerouslySetInnerHTML={{ __html: categoryGlyphSvg(c, "#00e5cc", 14) }} />
-                        {CATEGORIES[c].short}
-                        <span className="text-muted">{catCounts[c] ?? 0}</span>
-                      </button>
-                    ))}
-                  </div>
-                );
-              })}
-              {Object.keys(catCounts).length === 0 && cats.size === 0 ? <p className="text-xs text-muted">No categorised places match the current filters.</p> : null}
-            </div>
-          </details>
-        </div>
+                }
+              : undefined
+          }
+        />
+        <p className="sr-only" role="status" aria-live="polite">{visible.length} pins shown</p>
         {!online ? (
           <p className="border-l-2 border-orange bg-orange/10 px-3x py-1x text-xs text-orange" data-testid="offline-notice">
             Community submissions are offline right now. You can still browse the official pins.
@@ -429,7 +429,7 @@ export function CommunityMap({
 
       {/* Mobile: the main action sits at thumb height. */}
       {!panelMode || panelMode === "list" ? (
-        <div data-map-ui className="absolute bottom-[5.25rem] left-4x z-[1000] sm:hidden">
+        <div data-map-ui className={`absolute bottom-[5.25rem] left-4x z-[1000] sm:hidden ${panelOpen === true ? "max-sm:hidden" : ""}`}>
           <button
             onClick={submitting ? endSubmit : startSubmit}
             disabled={!online}
