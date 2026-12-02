@@ -138,9 +138,68 @@ export const ONLINE_MP_UPDATED = "2026-11-28T00:57:00+10:00";
 /** Post-launch refresh of the GTA 6 PC status page. Adjust at merge if it goes live later. */
 export const PC_STATUS_UPDATED = "2026-11-28T01:22:00+10:00";
 
+/** 30 Nov title update news piece. Set to the draft time; adjust at merge if it goes live later. */
+export const PATCH_NOV30_PUBLISHED = "2026-12-02T23:22:00+10:00";
+
 export const newsPath = (slug: string) => `/news/${slug}`;
 
 export const NEWS: NewsItem[] = [
+  {
+    slug: "gta-6-patch-notes-november-30",
+    title: "GTA 6 Patch Notes: November 30 Update",
+    description:
+      "Rockstar's 30 November title update 930.087.001 is live on PS5 and Xbox. It unsticks story progress, weather and crashes. Here's what the official notes fix.",
+    crumb: "November 30 patch notes",
+    teaser:
+      "Title Update 930.087.001 is live on PS5 and Xbox. Story blockers, frozen weather, crashes and a long official list of other fixes.",
+    tag: "Patches",
+    category: "servers",
+    keywords: [
+      "GTA 6 patch notes",
+      "GTA 6 latest update",
+      "GTA 6 title update",
+      "GTA 6 930.087.001",
+      "GTA 6 1.003.000",
+      "GTA 6 November 30 patch",
+    ],
+    published: PATCH_NOV30_PUBLISHED,
+    updated: PATCH_NOV30_PUBLISHED,
+    citations: [
+      "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+      "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
+      "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/",
+      "https://kotaku.com/gta6-grand-theft-auto-vi-patch-notes-game-crashes-mission-bugs-2001001865",
+      "https://gameinformer.com/2026/11/30/grand-theft-auto-vi-new-update-fixes-visual-bugs-framerate-issues-dynamic-weather",
+      "https://me.ign.com/en/grand-theft-auto-vi/250153/gta-6-update-01003000-rolling-out-now-rockstar-releases-official-patch-notes",
+    ],
+    faq: [
+      {
+        question: "What is the latest GTA 6 patch?",
+        answer:
+          "As of 2 December 2026, the latest official update is Title Update 930.087.001, published by Rockstar Support on 30 November 2026 for PlayStation 5 and Xbox Series X|S.",
+      },
+      {
+        question: "What version is the 30 November GTA 6 update?",
+        answer:
+          "Rockstar calls it Title Update 930.087.001. Push Square, Kotaku and IGN also list the console version as 1.003.000 (IGN styles that as 01.003.000).",
+      },
+      {
+        question: "How big is the GTA 6 November 30 patch?",
+        answer:
+          "Push Square reports 1.178 GB on PS5 and 2.34 GB on Xbox Series X|S. Kotaku cites the same figures.",
+      },
+      {
+        question: "Does the November 30 GTA 6 patch add new content?",
+        answer:
+          "No. Rockstar's official notes are a list of bug fixes. They do not add new missions, vehicles or modes.",
+      },
+      {
+        question: "Is the GTA 6 November 30 patch on PC?",
+        answer:
+          "No. Grand Theft Auto VI has not been released on PC, so this title update is for PS5 and Xbox Series X|S only.",
+      },
+    ],
+  },
   {
     slug: "gta-6-bank-vaults-how-to-open",
     title: "GTA 6 Bank Vaults: How to Open Them",
