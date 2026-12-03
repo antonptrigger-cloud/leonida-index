@@ -1,0 +1,429 @@
+/* Homepage-only "premium" styling. Everything is scoped to .hp (the homepage wrapper) or body:has(.hp),
+   so no other page changes. One accent (pink), gradient only on the logo and the hero word. */
+
+/* Quieter atmosphere on the homepage: no film grain / scanlines, softer corner glows. */
+body:has(.hp)::after {
+  display: none;
+}
+body:has(.hp)::before {
+  background:
+    radial-gradient(60vw 40vh at -10% -10%, rgba(255, 45, 120, 0.07), transparent 60%),
+    radial-gradient(55vw 40vh at 110% 0%, rgba(0, 212, 255, 0.04), transparent 60%),
+    var(--bg);
+}
+/* Footer: drop the giant outlined word and palms on the homepage. */
+body:has(.hp) footer .vc-outline,
+body:has(.hp) footer svg.pointer-events-none {
+  display: none;
+}
+body:has(.hp) footer > div:nth-child(2) {
+  background: linear-gradient(180deg, rgba(10, 10, 11, 0.2), #0d0a10) !important;
+}
+
+/* ---------- Type ---------- */
+.hp-eyebrow {
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.78);
+}
+.hp-hero__pre {
+  font-family: var(--font-display-face), "Arial Narrow", Impact, sans-serif;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  line-height: 1;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #fff;
+}
+.hp-lede {
+  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.86);
+}
+.hp-h2 {
+  font-family: var(--font-display-face), "Arial Narrow", Impact, sans-serif;
+  font-weight: 400;
+  font-size: clamp(2.25rem, 4.4vw, 3.25rem);
+  line-height: 0.95;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: #fff;
+}
+.hp-h3 {
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #fff;
+}
+.hp-body {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--color-muted);
+}
+.hp-link {
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 45, 120, 0.7);
+  text-underline-offset: 4px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+.hp-link:hover {
+  color: var(--color-pink-2);
+  text-decoration-color: currentColor;
+}
+.hp-link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #fff;
+  transition: gap 0.2s var(--ease-out), color 0.15s ease;
+}
+.hp-link-arrow:hover,
+.group:hover .hp-link-arrow {
+  gap: 0.8rem;
+  color: var(--color-pink-2);
+}
+.hp-follow {
+  font-size: 0.9375rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+.hp-credit {
+  margin-top: 1rem;
+  font-size: 0.75rem;
+  color: var(--color-faint);
+}
+
+/* ---------- Buttons: simple, gently rounded ---------- */
+.hp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 3rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s var(--ease-out);
+}
+.hp-btn--primary {
+  background: var(--color-pink);
+  color: #0a0a0b;
+}
+.hp-btn--primary:hover {
+  background: #ff4d8d;
+}
+.hp-btn--ghost {
+  border-color: rgba(255, 255, 255, 0.4);
+  color: #fff;
+  background: rgba(10, 10, 11, 0.25);
+}
+.hp-btn--ghost:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+}
+.hp-btn:active {
+  transform: translateY(1px);
+}
+
+/* ---------- Hero ---------- */
+@media (min-width: 768px) {
+  .hp-hero {
+    min-height: min(46rem, 88vh);
+  }
+}
+
+/* Map card: quiet frame, no glow, no badge. */
+.hp-mapcard {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 6px;
+  background: #0f0d13;
+  color: #fff;
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.8);
+  transition: border-color 0.2s ease, transform 0.25s var(--ease-out);
+}
+.hp-mapcard:hover,
+.hp-mapcard:focus-visible {
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-2px);
+}
+.hp-mapcard__img {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+.hp-mapcard__img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s var(--ease-out);
+}
+.hp-mapcard:hover .hp-mapcard__img img {
+  transform: scale(1.03);
+}
+.hp-mapcard__text {
+  display: block;
+  padding: 1.1rem 1.25rem 1rem;
+  background: #100e15;
+}
+.hp-mapcard__title {
+  display: block;
+  font-family: var(--font-display-face), "Arial Narrow", Impact, sans-serif;
+  font-weight: 400;
+  font-size: clamp(1.7rem, 7vw, 2rem);
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.015em;
+}
+.hp-mapcard__sub {
+  display: block;
+  margin-top: 0.5rem;
+  max-width: 46ch;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--color-ink-2);
+}
+.hp-mapcard__credit {
+  color: var(--color-faint);
+  font-size: 0.7rem;
+}
+.hp-mapcard__credit--m {
+  display: block;
+  padding: 0 1.25rem 0.9rem;
+  background: #100e15;
+}
+.hp-mapcard__credit--d {
+  display: none;
+}
+@media (min-width: 768px) {
+  .hp-mapcard__credit--m {
+    display: none;
+  }
+  .hp-mapcard__credit--d {
+    display: block;
+    position: absolute;
+    right: 0.7rem;
+    bottom: 0.7rem;
+    padding: 0.2rem 0.45rem;
+    border-radius: 3px;
+    background: rgba(8, 7, 12, 0.65);
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.65rem;
+  }
+}
+
+/* ---------- Search panel ---------- */
+.hp-panel {
+  padding-top: 0.5rem;
+}
+.hp-popular {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.9375rem;
+}
+.hp-popular > span {
+  color: var(--color-faint);
+}
+
+/* ---------- What's new ---------- */
+.hp-news {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+.hp-news > li {
+  display: flex;
+}
+@media (min-width: 640px) {
+  .hp-news {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hp-news > li[data-feature] {
+    grid-column: 1 / -1;
+  }
+}
+@media (min-width: 1024px) {
+  .hp-news {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.75rem;
+  }
+  .hp-news > li[data-feature] {
+    grid-column: 1 / -1;
+  }
+  .hp-news > li[data-feature] .hp-news__card {
+    flex-direction: row;
+    align-items: stretch;
+  }
+  .hp-news > li[data-feature] .hp-news__media {
+    flex: 0 0 58%;
+    aspect-ratio: auto;
+    min-height: 21rem;
+  }
+  .hp-news > li[data-feature] .hp-news__body {
+    justify-content: center;
+    padding: 2.5rem;
+  }
+  .hp-news > li[data-feature] .hp-news__title {
+    font-size: 2.75rem;
+  }
+  .hp-news > li[data-feature] .hp-news__blurb {
+    font-size: 1.0625rem;
+    -webkit-line-clamp: 5;
+  }
+}
+.hp-news__card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #121117;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 0.2s ease;
+}
+.hp-news__card:hover,
+.hp-news__card:focus-visible {
+  border-color: rgba(255, 255, 255, 0.35);
+}
+.hp-news__media {
+  display: block;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #1a1222;
+}
+.hp-news__media img {
+  transition: transform 0.7s var(--ease-out);
+}
+.hp-news__card:hover .hp-news__media img {
+  transform: scale(1.03);
+}
+.hp-news__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.25rem 1.25rem 1.5rem;
+}
+.hp-news__meta {
+  font-size: 0.875rem;
+  color: var(--color-faint);
+}
+.hp-news__title {
+  font-family: var(--font-display-face), "Arial Narrow", Impact, sans-serif;
+  font-weight: 400;
+  font-size: 1.625rem;
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: #fff;
+}
+.hp-news__blurb {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--color-muted);
+}
+
+/* ---------- Regions ---------- */
+.hp-region {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  padding: 1.25rem 1.4rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #fff;
+  background: #1a1222;
+  transition: border-color 0.2s ease;
+}
+.hp-region::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, rgba(10, 10, 11, 0) 45%, rgba(10, 10, 11, 0.5) 70%, rgba(10, 10, 11, 0.85) 100%);
+}
+.hp-region__img {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+.hp-region__img img {
+  transition: transform 0.7s var(--ease-out);
+}
+.hp-region:hover,
+.hp-region:focus-visible {
+  border-color: rgba(255, 255, 255, 0.45);
+}
+.hp-region:hover .hp-region__img img {
+  transform: scale(1.04);
+}
+.hp-region__name {
+  font-family: var(--font-display-face), Impact, sans-serif;
+  font-size: clamp(1.6rem, 2.6vw, 2rem);
+  line-height: 0.95;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+.hp-region__name--lg {
+  font-size: clamp(2.75rem, 6vw, 4rem);
+}
+.hp-region__tag {
+  margin-top: 0.4rem;
+  max-width: 36ch;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.9);
+}
+@media (max-width: 767px) {
+  .hp-region__tag {
+    display: none;
+  }
+  .col-span-2 > .hp-region .hp-region__tag {
+    display: block;
+  }
+}
+
+/* ---------- Community CTA ---------- */
+.hp-cta {
+  padding: 3rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hp-mapcard,
+  .hp-mapcard__img img,
+  .hp-news__media img,
+  .hp-region__img img,
+  .hp-btn {
+    transition: none;
+  }
+  .hp-mapcard:hover {
+    transform: none;
+  }
+}
