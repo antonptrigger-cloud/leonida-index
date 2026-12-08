@@ -85,7 +85,7 @@ export default function Page() {
       </Bullets>
       <Callout title="A legal notice is not an announcement" tone="note">
         <p>
-          The notices tell you Take-Two expects to sell GTA 6 on PC one day. They do not give a date, a window, a price, a store, or system requirements, and Rockstar has not followed them with an announcement. There is no GTA 6 PC release date. We covered the notices in detail in{" "}
+          The notices point to a PC commercial release from Take-Two. They do not give a date, a window, a price, a store, or system requirements, and Rockstar has not followed them with an announcement. There is no GTA 6 PC release date. We covered the notices in detail in{" "}
           <Link href={newsPath("gta-6-pc-take-two-commercial-release")} className={L}>
             Take-Two&rsquo;s takedown notices point to GTA 6 on PC
           </Link>

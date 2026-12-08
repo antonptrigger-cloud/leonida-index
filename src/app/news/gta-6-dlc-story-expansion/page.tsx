@@ -32,7 +32,7 @@ const VERGE = "https://www.theverge.com/games/997116/twitch-ceo-gta-vi-multiplay
 
 export default function Page() {
   return (
-    <NewsLayout slug={SLUG} kicker="News · Online" title="GTA 6 DLC: what Rockstar has actually said" source="Rockstar, Take-Two, Kotaku, GamesRadar+, Polygon, IGN">
+    <NewsLayout slug={SLUG} kicker="News · Online" title="GTA 6 DLC: what Rockstar has actually said" source="Rockstar, Take-Two, Kotaku, GamesRadar+, Polygon, IGN, The Verge">
       <Lede>
         Three weeks after launch, Grand Theft Auto VI has no announced DLC. As of 9 December 2026, Rockstar and Take-Two have not announced a story expansion, a paid add-on, or a GTA 6 Online mode, and every patch so far has been bug fixes. What Rockstar <em>has</em> done is admit the map was built with spare room. Here&rsquo;s the line between what was said on the record and what people are hoping for.
       </Lede>

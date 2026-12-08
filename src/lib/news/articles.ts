@@ -138,7 +138,7 @@ export const NOV26_1340_UPDATED = "2026-11-26T14:08:10+10:00";
 export const ONLINE_MP_UPDATED = "2026-11-28T00:57:00+10:00";
 
 /** GTA 6 PC status page: 9 Dec 2026 refresh (Take-Two DMCA wording). Adjust at merge if it goes live later. */
-export const PC_STATUS_UPDATED = "2026-12-09T08:01:42+10:00";
+export const PC_STATUS_UPDATED = "2026-12-09T08:11:00+10:00";
 
 /** 30 Nov title update news piece. Set to owner approval / merge time. */
 export const PATCH_NOV30_PUBLISHED = "2026-12-02T23:28:04+10:00";
@@ -155,7 +155,7 @@ export const DEC08_PUBLISHED = "2026-12-08T17:59:00+10:00";
  * 9 Dec SEO content-gap batch (patch-notes tracker, DLC explainer). Set to the draft time; Web Bot sets it to the
  * owner approval time at merge. The tracker's `updated` comes from PATCHES_CHECKED in patches.ts.
  */
-export const SEO_GAPS_DEC9_PUBLISHED = "2026-12-09T08:01:42+10:00";
+export const SEO_GAPS_DEC9_PUBLISHED = "2026-12-09T08:11:00+10:00";
 
 export const newsPath = (slug: string) => `/news/${slug}`;
 

@@ -75,7 +75,7 @@ export default function Page() {
             </Spoiler>
           ) : null}
           {p.reported?.length ? (
-            <Callout title="Reported, not in Rockstar's notes" tone="unconfirmed">
+            <Callout title="Confirmed by outlet testing, not listed in Rockstar's notes" tone="unconfirmed">
               {p.reported.map((r) => (
                 <p key={r}>{r}</p>
               ))}
@@ -122,7 +122,7 @@ export default function Page() {
         <Link href={newsPath("gta-6-stash-bag-money-glitch")} className={L}>
           stash bag money glitch page
         </Link>{" "}
-        cover what the 30 November update did to them, and the 8 December entry above notes the stash bag report. If a save went sideways, the{" "}
+        cover what the 30 November update did to them, and the 8 December entry above notes that IGN and GamesRadar+ testing found the stash bag glitch patched. If a save went sideways, the{" "}
         <Link href="/guides/saving" className={L}>
           saving guide
         </Link>{" "}
@@ -143,8 +143,10 @@ export default function Page() {
       </p>
 
       <Sources>
-        {PATCHES.flatMap((p) => p.sources.map((s) => ({ ...s, key: `${p.id}-${s.href}` }))).map((s) => (
-          <Source key={s.key} href={s.href} label={s.label} kind={s.kind} />
+        {PATCHES.flatMap((p) => p.sources)
+          .filter((s, i, all) => all.findIndex((o) => o.href === s.href) === i)
+          .map((s) => (
+          <Source key={s.href} href={s.href} label={s.label} kind={s.kind} />
         ))}
       </Sources>
     </NewsLayout>

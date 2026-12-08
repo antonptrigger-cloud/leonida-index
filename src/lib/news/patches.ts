@@ -42,9 +42,10 @@ export interface PatchEntry {
 }
 
 /** When the tracker's sources were last re-read. Drives `updated` / dateModified. */
-export const PATCHES_CHECKED = "2026-12-09T08:01:42+10:00";
+export const PATCHES_CHECKED = "2026-12-09T08:11:00+10:00";
 
 export const RS_TU_NOTES = "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s";
+export const IGN_STASH = "https://sea.ign.com/grand-theft-auto-vi-rumored-title/252929/gta-6-infinite-money-glitch-seemingly-removed-in-latest-update";
 export const RS_LAUNCH_NOTES = "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s";
 
 export const PATCHES: PatchEntry[] = [
@@ -66,7 +67,7 @@ export const PATCHES: PatchEntry[] = [
     ],
     spoilerNotes: ["Fully Catered", "Power Play", "The Cartel Heist"],
     reported: [
-      "GamesRadar+ says the stash bag money exploit stopped working after this update. Its writer tested it on PS5. Rockstar’s notes do not mention it, so treat it as reported, not official.",
+      "Confirmed patched by IGN and GamesRadar+ testing, not listed in Rockstar’s notes. IGN’s Simon Cardy and a GamesRadar+ writer each tested the stash bag money exploit on 8 December and say it no longer works. Rockstar’s 8 December section has no line about it.",
     ],
     sources: [
       { href: RS_TU_NOTES, label: "Rockstar Support: GTAVI Title Update 930.087.001 Notes, December 8, 2026 section", kind: "Official" },
@@ -74,6 +75,7 @@ export const PATCHES: PatchEntry[] = [
       { href: "https://www.digitalfoundry.net/news/2026/12/third-gta-6-patch-fixes-heat-haze-bug-pop-in-autosaves-and-more", label: "Digital Foundry, 8 Dec 2026 (third post-launch update, 1.0.3.1 on Xbox)", kind: "News outlet" },
       { href: "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs/", label: "VGC, 8 Dec 2026", kind: "News outlet" },
       { href: "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/", label: "GamesRadar+, 8 Dec 2026 (stash bag exploit tested on PS5)", kind: "News outlet" },
+      { href: IGN_STASH, label: "IGN (Simon Cardy), 8 Dec 2026 (stash bag exploit tested; not in Rockstar’s notes)", kind: "News outlet" },
     ],
   },
   {
