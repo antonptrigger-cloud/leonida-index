@@ -44,7 +44,7 @@ news | /news | News hub | live; categories: Launch, Servers & patches, Reviews, 
 news | /news/release-date | Release date, platforms & price | live; reference page (also in the archive)
 news | /news/gta-6-live-new-zealand-launch-report | Live in New Zealand | live
 news | /news/gta-6-reviews-metacritic-99 | GTA 6 reviews | live tracker
-news | /news/gta-6-patch-notes-november-30 | November 30 patch notes | draft (awaiting owner approval); official Title Update 930.087.001 / 1.003.000
+news | /news/gta-6-patch-notes-november-30 | November 30 patch notes | live (published 2 Dec 2026, owner approved); official Title Update 930.087.001 / 1.003.000
 news | /news/gta-6-ps5-update-patches-servers | Server status & known issues | live tracker
 news | /news/gta-6-release-countdown | Release time by region | live (not a tracker strip item unless `live: true`)
 news | /news/gta-6-confirmed-so-far | What is confirmed | live
@@ -59,7 +59,9 @@ news | /news/gta-6-game-awards-nominations | Game Awards nominations | live
 news | /news/gta-6-no-prostitutes-rockstar | Rockstar statement on sex workers | live
 news | /news/gta-6-army-reenlistment-four-day-pass | Army reenlistment pass | live (in NEWS)
 news | /news/gta-6-the-album-tracklist | GTA 6: The Album | live; News category: Music
-news | /news/gta-6-first-person-glitch | First-person glitch | live; News category: Glitches
+news | /news/gta-6-first-person-glitch | First-person glitch | live; News category: Glitches; rewritten 8 Dec 2026 (draft, awaiting owner approval): original phone trick patched 30 Nov, garage method added
+news | /news/gta-6-stash-bag-money-glitch | Stash bag money glitch | draft (awaiting owner approval); News category: Glitches; PC Gamer + GamesRadar+, patch status checked 8 Dec 2026
+news | /news/gta-6-glitches-after-patch-1-003 | Glitches after the 30 Nov patch | draft (awaiting owner approval); live tracker, News category: Glitches; checked 8 Dec 2026
 news | /news/gta-6-bank-vaults-how-to-open | GTA 6 bank vaults | published 26 Nov 2026 (owner approved)
 news | /news/gta-6-vice-city-portal-easter-egg | Vice City portal easter egg | published 26 Nov 2026 (owner approved)
 news | /news/gta-6-mario-luigi-hats-easter-egg | Mario and Luigi hats | published 26 Nov 2026 (owner approved)
