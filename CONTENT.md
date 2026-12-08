@@ -46,6 +46,7 @@ news | /news/gta-6-live-new-zealand-launch-report | Live in New Zealand | live
 news | /news/gta-6-reviews-metacritic-99 | GTA 6 reviews | live tracker
 news | /news/gta-6-patch-notes-december-8 | December 8 patch 1.003.001 | live (published 9 Dec 2026 8:11 AM AEST, owner approved); News category: Servers & patches; Rockstar Support (8 Dec section) + Push Square, Digital Foundry, VGC, GameSpot, GamesRadar+, IGN (stash glitch: confirmed patched by IGN and GamesRadar+ testing, not listed in Rockstar's notes); links /news/gta-6-patch-notes (PR #124)
 news | /news/gta-6-patch-notes-november-30 | November 30 patch notes | live (published 2 Dec 2026, owner approved); official Title Update 930.087.001 / 1.003.000
+news | /news/gta-6-patch-notes | Patch notes tracker (every update) | live (published 9 Dec 2026 8:11 AM AEST, owner approved); live tracker, News category: Servers & patches; data in src/lib/news/patches.ts (newest first, bump PATCHES_CHECKED on every edit); 23 Nov, 30 Nov, 8 Dec from Rockstar Support + main outlets
 news | /news/gta-6-ps5-update-patches-servers | Server status & known issues | live tracker
 news | /news/gta-6-release-countdown | Release time by region | live (not a tracker strip item unless `live: true`)
 news | /news/gta-6-confirmed-so-far | What is confirmed | live
@@ -73,8 +74,9 @@ news | /news/gta-6-streaming-viewership-peak | Stream viewership peak | live
 news | /news/gta-6-launch-streams-schedule | Launch streams schedule | live
 news | /news/streamers-new-zealand-trick-warnings | Streamers and the NZ trick | live
 news | /news/gta-6-performance-ps5-pro-xbox | Performance: PS5, PS5 Pro & Xbox | live
-news | /news/gta-6-pc-release-status | Is GTA 6 Coming to PC? Latest Status | live | official + reported | refreshed 28 Nov 2026; still no official PC version or date
+news | /news/gta-6-pc-release-status | Is GTA 6 Coming to PC? Latest Status | live | official + reported | refreshed 9 Dec 2026 (owner approved 8:11 AM AEST): Take-Two DMCA "commercial release" wording added (GitHub DMCA archive + GamesRadar+ + PC Gamer); still no official PC version or date
 news | /news/gta-6-online-release-date | GTA 6 Online and multiplayer: what's confirmed | live | official + reported | refreshed 28 Nov 2026; no official date or modes; 2027 talk is reported only
+news | /news/gta-6-dlc-story-expansion | GTA 6 DLC: what Rockstar has said | live (published 9 Dec 2026 8:11 AM AEST, owner approved); evergreen explainer; no DLC announced; Kotaku Donkin quote on reserved map areas; Schreier "sideways expansion" labelled reported
 news | /news/gta-6-game-pass-ps-plus-cloud | Game Pass, PS Plus, cloud | live
 news | /news/gta-6-file-size-time-to-beat | File size and time to beat | live
 db | /database/* | Characters, locations, vehicles, weapons, radio, gangs | live; character work is a separate track
