@@ -25,6 +25,7 @@ import {
   STARTER,
   STORY_UNLOCKS,
   SV_COUNTS,
+  THRAX,
   WYMAN_CARS,
   type MapLink,
   type VehicleRow,
@@ -122,10 +123,10 @@ export default function SecretVehiclesGuide() {
             <Bullets>
               <B>
                 <strong className="text-ink">Where&apos;s the jet?</strong>{" "}
-                <A href="/map?pin=seed-mile-zero-air-station">Mile Zero Air Station</A>, in the far south-west corner of the map, west of Key Lento<C />.
+                <A href="/map?pin=seed-mile-zero-air-station">Mile Zero Air Station</A>, in the far south-west corner of the map, not far from Key Lento<C />.
               </B>
               <B>
-                <strong className="text-ink">What&apos;s the fastest car?</strong> Andrew Node&apos;s Truffade Thrax, in a locked garage on Starfish Island. GameSpot, PC Gamer and GamesRadar+ all say so<C />.
+                <strong className="text-ink">What&apos;s the fastest car?</strong> The Truffade Thrax. GameSpot, PC Gamer and GamesRadar+ all say so<C />. Where it sits is in the blurred section below, because it ties into the story.
               </B>
               <B>
                 <strong className="text-ink">Where are the free planes?</strong>{" "}
@@ -178,6 +179,11 @@ export default function SecretVehiclesGuide() {
               Standout vehicles are one-off versions of ordinary models. PowerPyx says they sit at fixed spots or come as rewards, and that none are needed for the 100% checklist<R />. These ten are the ones GameSpot, PC Gamer and GamesRadar+ single out.
             </p>
             <VehicleTable caption="The fastest and best standout vehicles" rows={BEST} />
+            <div className="mt-4x max-w-2xl">
+              <Spoiler label="the fastest car: where it is">
+                <VehicleTable caption="The fastest car in the game" rows={THRAX} />
+              </Spoiler>
+            </div>
           </section>
 
           <section aria-labelledby="girlypop" className="mt-16x">

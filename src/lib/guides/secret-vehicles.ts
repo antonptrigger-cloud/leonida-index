@@ -3,7 +3,7 @@
  * Rules for this page:
  * - Confirmed = two main outlets (or Rockstar). Reported = one main outlet, always named. Main outlets used: PC Gamer, GameSpot, PowerPyx,
  *   Push Square, GamesRadar+. Several pages by one outlet still count as one outlet.
- * - GTABase and tracker.gg were used only as leads for what to look for. No claim on this page rests on them. Never use DayOne, gta.wiki or Gematsu.
+ * - Never use GTABase, tracker.gg, DayOne, gta.wiki or Gematsu.
  * - Only vehicles that a main outlet places or explains are listed. Where two outlets give different spots, both are named and the row is Reported
  *   unless they agree on the place. Where they disagree on a detail (a car park level, a spelling), the note says so.
  * - Totals come from PowerPyx's Progress Database page: 557 vehicles, 277 base models and 280 standouts. GameSpot says "over 250" in the text of its
@@ -20,7 +20,7 @@
 
 export const SECRETVEH_PUBLISHED = "2026-11-20T14:50:00+10:00";
 /** Last edit, ISO 8601 with offset (Brisbane). Drives sitemap lastmod and dateModified. */
-export const SECRETVEH_VERIFIED = "2026-12-09T08:30:00+10:00";
+export const SECRETVEH_VERIFIED = "2026-12-09T08:11:00+10:00";
 export const SECRETVEH_VERIFIED_LABEL = "9 Dec 2026";
 
 export type Label = "confirmed" | "reported";
@@ -52,7 +52,7 @@ export const POWERPYX_COUNTS = { vehicles: 557, base: 277, standout: 280, girlyp
 export const AIRCRAFT: VehicleRow[] = [
   {
     vehicle: "Hauners P-996 Lazer (combat jet)",
-    where: "Mile Zero Air Station, Goose Key, in the far south-west corner of the map, west of Key Lento",
+    where: "Mile Zero Air Station, Goose Key, in the far south-west corner of the map, not far from Key Lento",
     label: "confirmed",
     by: "PC Gamer, GameSpot",
     note: "A guarded military base, so expect a gunfight and a wanted level if you're spotted. PC Gamer's easiest way in is the Mile Zero Air Station Southeast stunt jump: hit the dirt mound by the south-east fence at speed. GameSpot goes in by boat to the western side. GameSpot says jets are sometimes about to take off, and others sit in hangars you have to search.",
@@ -124,13 +124,6 @@ export const STARTER: VehicleRow[] = [
 /** Fastest and best standout vehicles with a fixed spot. "Locked" rows need a later-story tool, named only inside the blur. */
 export const BEST: VehicleRow[] = [
   {
-    vehicle: "Andrew Node's Truffade Thrax",
-    where: "Garage of a house on the south side of Starfish Island",
-    label: "confirmed",
-    by: "GameSpot, PC Gamer, GamesRadar+",
-    note: "All three call it the fastest car in the game. It costs $70,000 to register. The garage is locked and the intended key is a collectible hunt (see the blurred section below). Outlets also describe a garage-door glitch, which we don't cover because it may be patched.",
-  },
-  {
     vehicle: "Honeycomb Emerus",
     where: "Car rental lot under a yellow tent, Crosstown, Vice City",
     label: "confirmed",
@@ -170,7 +163,7 @@ export const BEST: VehicleRow[] = [
   },
   {
     vehicle: "Principe Burnished Alvino (motorcycle)",
-    where: "A house garage in central Starfish Island, just right of the Thrax house",
+    where: "A house garage in central Starfish Island",
     label: "reported",
     by: "GameSpot",
     note: "GameSpot calls it the fastest bike and says there's no security on the bike itself. Two guards patrol the grounds.",
@@ -197,6 +190,17 @@ export const BEST: VehicleRow[] = [
     note: "GamesRadar+ says it has some of the best off-road handling stats and costs $6,700 to register. Armed gang members guard the front gate.",
     map: GR,
   },
+];
+
+/** The Thrax row: its garage and unlock are tied to the story, so the whole row sits inside a blur. */
+export const THRAX: VehicleRow[] = [
+  {
+    vehicle: "Andrew Node's Truffade Thrax",
+    where: "Garage of a house on the south side of Starfish Island",
+    label: "confirmed",
+    by: "GameSpot, PC Gamer, GamesRadar+",
+    note: "All three call it the fastest car in the game. It costs $70,000 to register. The garage is locked. The way in is explained in the unlock notes below. Outlets also describe a garage-door glitch, which we don't cover because it may be patched.",
+  }
 ];
 
 /** Girlypop standout set. PowerPyx (Progress Database and cheats) and GameSpot both count 16. Vanessa's Growler is the 16th and sits in a blur. */
@@ -299,7 +303,7 @@ export const DELIVERY_MISSION: VehicleRow[] = [
 
 /** Cars counted by outlet, for the counts below. Wyman's wrecks and the Deviant are not counted: no locations. */
 const visibleAll = [...AIRCRAFT, ...STARTER, ...BEST, ...GIRLYPOP, ...KEY_LENTO, ...MORE_STANDOUTS, ...PARKED];
-const blurredRows = [...STORY_UNLOCKS, ...DELIVERY_MISSION];
+const blurredRows = [...THRAX, ...STORY_UNLOCKS, ...DELIVERY_MISSION];
 const jobsAsRows = JOBS.map((j) => ({ label: "confirmed" as Label, car: j.car }));
 export const SV_COUNTS = {
   visible: visibleAll.length,
@@ -314,11 +318,11 @@ export const SV_COUNTS = {
 export const SECRETVEH_FAQ: { question: string; answer: string }[] = [
   {
     question: "Where do you find the P-996 Lazer in GTA 6?",
-    answer: "At Mile Zero Air Station, a guarded military base in the far south-west of the map, west of Key Lento. PC Gamer and GameSpot both place the jets there (Confirmed). Expect a wanted level and a fight if you're seen.",
+    answer: "At Mile Zero Air Station, a guarded military base in the far south-west of the map, not far from Key Lento. PC Gamer and GameSpot both place the jets there (Confirmed). Expect a wanted level and a fight if you're seen.",
   },
   {
     question: "What is the fastest car in GTA 6?",
-    answer: "GameSpot, PC Gamer and GamesRadar+ all name Andrew Node's Truffade Thrax, which sits in a locked garage on the south side of Starfish Island (Confirmed). It costs $70,000 to register. The Progen Emerus variants come next, according to GamesRadar+.",
+    answer: "GameSpot, PC Gamer and GamesRadar+ all name the Truffade Thrax (Confirmed). Its location sits in a blurred section on this page because it is tied to the story. The Progen Emerus variants come next, according to GamesRadar+.",
   },
   {
     question: "How many standout vehicles are there in GTA 6?",
