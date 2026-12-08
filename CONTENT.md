@@ -63,6 +63,8 @@ news | /news/gta-6-first-person-glitch | First-person glitch | live; News catego
 news | /news/gta-6-bank-vaults-how-to-open | GTA 6 bank vaults | published 26 Nov 2026 (owner approved)
 news | /news/gta-6-vice-city-portal-easter-egg | Vice City portal easter egg | published 26 Nov 2026 (owner approved)
 news | /news/gta-6-mario-luigi-hats-easter-egg | Mario and Luigi hats | published 26 Nov 2026 (owner approved)
+news | /news/gta-6-pc-take-two-commercial-release | Take-Two PC wording | published 8 Dec 2026 (owner approved); GitHub DMCA archive + GamesRadar+ + PC Gamer
+news | /news/gta-6-national-library-of-france | BnF archive | published 8 Dec 2026 (owner approved); BnF + AFP
 news | /news/n3on-new-zealand-gta-6-stream | N3ON NZ stream | live
 news | /news/gta-6-streaming-viewership-peak | Stream viewership peak | live
 news | /news/gta-6-launch-streams-schedule | Launch streams schedule | live
