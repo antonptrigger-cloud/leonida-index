@@ -7,14 +7,14 @@
  *   sight and you can't surrender; Irredeemable is permanent (GamesRadar+ and PowerPyx). Push Square backs "the profile changes how
  *   NPCs and the world react".
  * - Outlets disagree on Focus at Irredeemable: GamesRadar+ says headshots raise it, PowerPyx says there is no passive way. Both shown.
- * - Left out of visible text: PowerPyx ties some later story outcomes to profile. That sits behind the spoiler blur, worded neutrally.
+ * - Left out: PowerPyx ties some later story outcomes to profile; owner cut that note on approval (8 Dec 2026).
  *   The Snap Gun / Chapter 3 detail in PowerPyx's Professional tip is also left out.
  * Must not import from src/lib/seo (site.ts imports it).
  */
 
-export const PROFILE_PUBLISHED = "2026-12-08";
+export const PROFILE_PUBLISHED = "2026-12-08T17:59:00+10:00";
 /** Last edit, ISO 8601 with offset (Brisbane). Drives sitemap lastmod and dateModified. */
-export const PROFILE_VERIFIED = "2026-12-08T16:40:00+10:00";
+export const PROFILE_VERIFIED = "2026-12-08T17:59:00+10:00";
 export const PROFILE_VERIFIED_LABEL = "8 Dec 2026";
 
 export const PROFILE_STEPS: { name: string; text: string }[] = [

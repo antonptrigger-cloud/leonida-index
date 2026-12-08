@@ -5,7 +5,6 @@ import { PageHeader } from "@/components/PageHeader";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Faq } from "@/components/Faq";
 import { Related } from "@/components/Related";
-import { Spoiler } from "@/components/guides/Spoiler";
 import { SourcesList } from "@/components/guides/MissionBits";
 import { PROFILE_FAQ, PROFILE_SOURCES, PROFILE_VERIFIED, PROFILE_VERIFIED_LABEL } from "@/lib/guides/criminal-profile";
 
@@ -62,7 +61,7 @@ export default function CriminalProfileGuide() {
               GTA 6 quietly tracks how violent Jason and Lucia are. GamesRadar+ calls the Criminal Profile this series&apos; take on the honor system in Red Dead Redemption 2<R />. This page explains the five levels, how to check yours, what each one changes and how to steer it.
             </p>
             <p>
-              <strong className="text-turq">Confirmed</strong> means at least two main outlets say so. <strong className="text-orange">Reported</strong> means one outlet does, and we name it. Story details are kept out of the visible text.
+              <strong className="text-turq">Confirmed</strong> means at least two main outlets say so. <strong className="text-orange">Reported</strong> means one outlet does, and we name it.
             </p>
           </div>
 
@@ -143,13 +142,6 @@ export default function CriminalProfileGuide() {
                 <strong className="text-ink">Your partner.</strong> GamesRadar+ says an Irredeemable profile drives a wedge between Jason and Lucia<R />. See <A href="/guides/fix-jason-lucia-relationship">how to fix their relationship</A>.
               </B>
             </Bullets>
-            <div className="mt-4x max-w-2xl">
-              <Spoiler label="whether your profile reaches the story">
-                <p className="text-ink-2">
-                  PowerPyx says your profile also matters for some later story outcomes, and suggests aiming for Professional first, then going on a rampage to test the different outcomes<R />.
-                </p>
-              </Spoiler>
-            </div>
           </section>
 
           <section aria-labelledby="tips" className="mt-16x">

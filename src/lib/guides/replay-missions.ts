@@ -10,9 +10,9 @@
  * Must not import from src/lib/seo (site.ts imports it).
  */
 
-export const REPLAY_PUBLISHED = "2026-12-08";
+export const REPLAY_PUBLISHED = "2026-12-08T17:59:00+10:00";
 /** Last edit, ISO 8601 with offset (Brisbane). Drives sitemap lastmod and dateModified. */
-export const REPLAY_VERIFIED = "2026-12-08T16:40:00+10:00";
+export const REPLAY_VERIFIED = "2026-12-08T17:59:00+10:00";
 export const REPLAY_VERIFIED_LABEL = "8 Dec 2026";
 
 export const REPLAY_STEPS: { name: string; text: string }[] = [
