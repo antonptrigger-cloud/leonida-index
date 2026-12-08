@@ -141,7 +141,8 @@ function buildItems(): Item[] {
   }
 
   // Static guides and tools: from their registry copy.
->>>>>>> origin/main
+  const GUIDE_PATHS = ["/guides/beginner", "/guides/wanted", "/guides/stealing-cars", "/guides/activities", "/guides/money", "/guides/cheats", "/guides/trophies", "/guides/collectibles", "/guides/strangers-and-freaks", "/guides/bigfoot-skunk-ape", "/guides/secret-vehicles", "/guides/best-weapons", "/guides/best-early-cars", "/guides/chapter-3-side-job-locations", "/guides/map-size", "/guides/fast-travel", "/guides/garages", "/guides/saving", "/guides/switch-characters", "/guides/change-clothes", "/guides/store-clothes-in-trunk", "/guides/change-clothes-after-robbery", "/guides/first-person", "/guides/relationship", "/guides/fix-jason-lucia-relationship", "/guides/difficulty", "/guides/find-next-mission", "/guides/retry-and-replay-missions", "/guides/criminal-profile", "/guides/100-percent-completion", "/guides/after-the-story", "/guides/stunts-hunting-waink", "/guides/endings", "/guides/story-choices", "/guides/strip-clubs", "/guides/weapons", "/guides/bank-robbery", "/tools/edition-compare"];
+  for (const href of GUIDE_PATHS) {
     const r = ROUTES[href];
     if (!r) continue;
     items.push({
