@@ -1,3 +1,5 @@
+import { PATCHES_CHECKED, PATCH_CITATIONS } from "./patches";
+
 /**
  * News articles. Single source of truth for the /news index, page metadata
  * (via src/lib/seo/site.ts) and NewsArticle JSON-LD.
@@ -135,8 +137,8 @@ export const NOV26_1340_UPDATED = "2026-11-26T14:08:10+10:00";
 /** Post-launch refresh of the GTA 6 Online / multiplayer confirmed-vs-reported page. Adjust at merge if it goes live later. */
 export const ONLINE_MP_UPDATED = "2026-11-28T00:57:00+10:00";
 
-/** Post-launch refresh of the GTA 6 PC status page. Adjust at merge if it goes live later. */
-export const PC_STATUS_UPDATED = "2026-11-28T01:22:00+10:00";
+/** GTA 6 PC status page: 9 Dec 2026 refresh (Take-Two DMCA wording). Adjust at merge if it goes live later. */
+export const PC_STATUS_UPDATED = "2026-12-09T08:01:42+10:00";
 
 /** 30 Nov title update news piece. Set to owner approval / merge time. */
 export const PATCH_NOV30_PUBLISHED = "2026-12-02T23:28:04+10:00";
@@ -149,9 +151,118 @@ export const GLITCHES_DEC8_PUBLISHED = "2026-12-08T17:59:00+10:00";
 /** 8 Dec batch (Take-Two PC wording, BnF archive). Set to the owner approval time (8 Dec 2026 5:59 PM AEST). */
 export const DEC08_PUBLISHED = "2026-12-08T17:59:00+10:00";
 
+/**
+ * 9 Dec SEO content-gap batch (patch-notes tracker, DLC explainer). Set to the draft time; Web Bot sets it to the
+ * owner approval time at merge. The tracker's `updated` comes from PATCHES_CHECKED in patches.ts.
+ */
+export const SEO_GAPS_DEC9_PUBLISHED = "2026-12-09T08:01:42+10:00";
+
 export const newsPath = (slug: string) => `/news/${slug}`;
 
 export const NEWS: NewsItem[] = [
+  {
+    slug: "gta-6-patch-notes",
+    title: "GTA 6 Patch Notes: Every Update So Far",
+    description:
+      "Every GTA 6 title update, newest first: dates, versions, sizes and what each one fixed, from Rockstar's own notes. Updated every time a patch drops.",
+    crumb: "Patch notes tracker",
+    teaser: "Every GTA 6 title update in one place, newest first: 8 Dec (1.003.001), 30 Nov (1.003.000) and 23 Nov (01.002.002), from Rockstar's notes.",
+    tag: "Patches",
+    category: "servers",
+    live: true,
+    pinned: true,
+    keywords: [
+      "GTA 6 patch notes",
+      "GTA 6 update",
+      "GTA 6 title update",
+      "GTA 6 latest update",
+      "GTA 6 1.003.001",
+      "GTA 6 1.003.000",
+      "GTA 6 930.087.001",
+      "GTA 6 update history",
+    ],
+    published: SEO_GAPS_DEC9_PUBLISHED,
+    updated: PATCHES_CHECKED,
+    citations: PATCH_CITATIONS,
+    faq: [
+      {
+        question: "What is the latest GTA 6 update?",
+        answer:
+          "The 8 December 2026 update. Push Square and Digital Foundry list it as version 1.003.001 (1.0.3.1 on Xbox, per Digital Foundry). Rockstar added it as a December 8 section of its Title Update 930.087.001 notes.",
+      },
+      {
+        question: "How many updates has GTA 6 had since launch?",
+        answer:
+          "Three by 9 December 2026: 23 November (01.002.002), 30 November (1.003.000) and 8 December (1.003.001). Digital Foundry also calls the 8 December patch the third post-launch update.",
+      },
+      {
+        question: "Why do the 30 November and 8 December patches share the number 930.087.001?",
+        answer:
+          "Rockstar keeps both sets of notes on one Support page titled Title Update 930.087.001, with a dated section for each. The console version numbers differ: 1.003.000 for 30 November and 1.003.001 for 8 December.",
+      },
+      {
+        question: "Do GTA 6 patches add new content?",
+        answer: "Not so far. All three post-launch notes are bug-fix lists. None adds missions, vehicles or modes.",
+      },
+      {
+        question: "Is there a GTA 6 patch for PC?",
+        answer: "No. GTA 6 is only on PS5 and Xbox Series X|S, so every update so far is console-only.",
+      },
+    ],
+  },
+  {
+    slug: "gta-6-dlc-story-expansion",
+    title: "GTA 6 DLC: What Rockstar Has Said",
+    description:
+      "Rockstar hasn't announced GTA 6 DLC, a story expansion or GTA 6 Online. What it has said about the map's unused areas, and which claims are only reports.",
+    crumb: "GTA 6 DLC",
+    teaser: "No DLC, no expansion, no Online date. What Rockstar has said about the map's locked casinos and spare areas, and which claims are only reports.",
+    tag: "Online",
+    category: "launch",
+    keywords: [
+      "GTA 6 DLC",
+      "GTA 6 story DLC",
+      "GTA 6 expansion",
+      "GTA 6 story expansion",
+      "GTA 6 casino",
+      "GTA 6 Online",
+      "GTA 6 future updates",
+    ],
+    published: SEO_GAPS_DEC9_PUBLISHED,
+    updated: SEO_GAPS_DEC9_PUBLISHED,
+    citations: [
+      "https://www.businesswire.com/news/home/20261119830927/en/Rockstar-Games-Announces-Grand-Theft-Auto-VI-Now-Available",
+      "https://www.rockstargames.com/VI",
+      "https://kotaku.com/gta-6s-map-contains-areas-that-could-be-used-in-the-future-says-rockstar-2000756338",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-map-is-built-for-the-long-term-with-areas-that-give-us-options-in-the-future-rockstar-teases/",
+      "https://www.polygon.com/gta-6-dlc-sideways-expansion-rockstar-games/",
+      "https://www.ign.com/articles/take-two-boss-strauss-zelnick-on-gta-6-expectations-gta-online-and-the-decade-to-come",
+      "https://www.theverge.com/games/997116/twitch-ceo-gta-vi-multiplayer-is-coming-in-2027",
+      "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+    ],
+    faq: [
+      {
+        question: "Is GTA 6 getting DLC?",
+        answer:
+          "Nothing is announced. As of 9 December 2026, Rockstar and Take-Two have not announced any GTA 6 DLC, story expansion, or paid add-on beyond the Ultimate Edition content that shipped at launch.",
+      },
+      {
+        question: "Will GTA 6 have a story expansion?",
+        answer:
+          "Unknown. Bloomberg's Jason Schreier said on a podcast, as reported by Polygon, that Rockstar staff told him they plan 'sideways expansion' of the game. That is a reporter's account, not a Rockstar announcement, and it names no product or date.",
+      },
+      {
+        question: "Can you go in the casinos in GTA 6?",
+        answer:
+          "No. Kotaku reports at least two large casinos that cannot be entered. Rockstar's Stephen Donkin told Kotaku that Jason and Lucia's story 'didn't feel like the right place' to introduce gambling.",
+      },
+      {
+        question: "Are there locked areas in GTA 6 for future updates?",
+        answer:
+          "Rockstar says some areas give it options. Stephen Donkin told Kotaku the map was 'built for the long term' and has 'a few areas' that give Rockstar 'options in the future should we have a gameplay or narrative need for them'. He did not say which areas or what would use them.",
+      },
+    ],
+  },
   {
     slug: "gta-6-glitches-after-patch-1-003",
     title: "GTA 6 Glitches After the 30 Nov Patch: What Still Works",
@@ -1194,13 +1305,13 @@ export const NEWS: NewsItem[] = [
     slug: "gta-6-pc-release-status",
     title: "Is GTA 6 Coming to PC? Latest Status",
     description:
-      "As of 28 November 2026, GTA 6 is still PS5 and Xbox only. What Rockstar and Take-Two have confirmed, and which PC dates are only rumours.",
+      "As of 9 December 2026, GTA 6 is still PS5 and Xbox only. Take-Two's takedown notices mention a PC 'commercial release', but there's no date.",
     crumb: "GTA 6 on PC",
-    teaser: "Still no PC version, nine days after launch. What Rockstar and Take-Two have confirmed, and which dates are only rumours.",
+    teaser: "Still no PC version or date, three weeks after launch. Take-Two's takedown notices mention its own PC 'commercial release'; a legal notice is not an announcement.",
     tag: "Platforms",
     category: "platforms",
     pinned: true,
-    keywords: ["GTA 6 PC", "GTA 6 PC release date", "is GTA 6 on PC", "GTA 6 Steam", "GTA 6 system requirements"],
+    keywords: ["GTA 6 PC", "GTA 6 PC release date", "is GTA 6 on PC", "GTA 6 Steam", "GTA 6 system requirements", "GTA 6 PC commercial release", "GTA 6 PC Take-Two"],
     published: GAPS_PUBLISHED,
     updated: PC_STATUS_UPDATED,
     citations: [
@@ -1212,15 +1323,24 @@ export const NEWS: NewsItem[] = [
       "https://www.polygon.com/gta-6-pc-release-date-cloud-streaming-rockstar-news-xbox-mods/",
       "https://www.gamespot.com/articles/gta-6-ps5-pro-features-frame-rates-and-xbox-cloud-gaming-details-confirmed-by-rockstar/",
       "https://tech.yahoo.com/gaming/articles/gta-6-pc-release-date-150338948.html",
+      "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-2.md",
+      "https://github.com/github/dmca/tree/master/2026/12",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
+      "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
     ],
     faq: [
       {
         question: "Is GTA 6 on PC?",
-        answer: "No. As of 28 November 2026 it is not on sale for PC, and Rockstar has not announced a PC version.",
+        answer: "No. As of 9 December 2026 it is not on sale for PC, and Rockstar has not announced a PC version.",
+      },
+      {
+        question: "Did Take-Two confirm GTA 6 for PC?",
+        answer:
+          "Not formally. Take-Two's December takedown notices on GitHub say unofficial ports aim to ship a PC build 'prior to Take-Two's commercial release'. PC Gamer and GamesRadar+ read that as the first official nod to a PC version, but a legal notice is not an announcement and it gives no date.",
       },
       {
         question: "Is there a GTA 6 PC release date?",
-        answer: "No. The only timelines in circulation are unnamed-source reports, which we treat as rumour.",
+        answer: "No. The takedown notices give no date, and the only timelines in circulation are unnamed-source reports, which we treat as rumour.",
       },
       {
         question: "Can I stream GTA 6 to a PC?",
