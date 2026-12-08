@@ -38,6 +38,11 @@ guide | /guides/chapter-3-side-job-locations | Chapter 3 side job locations | li
 guide | /guides/strangers-and-freaks | Strangers & Freaks | live
 guide | /guides/strip-clubs | Strip clubs | live; locations and prices (overlaps `/secrets/strip-clubs`)
 guide | /guides/weapons | Weapons | live; shops and saving
+guide | /guides/100-percent-completion | 100% completion checklist | live (owner approved 9 Dec 2026); 35 lines, IGN weights Reported
+guide | /guides/after-the-story | After the story | live (owner approved 9 Dec 2026); no ending content on the page, no spoiler blur
+guide | /guides/stunts-hunting-waink | Stunts, hunting and WAiNK | live (owner approved 9 Dec 2026); anchors #stunts, #hunting, #waink
+guide | /guides/endings | Endings explained | live (owner approved 9 Dec 2026); every ending detail inside spoiler blurs
+guide | /guides/story-choices | Story choices | live (owner approved 9 Dec 2026); Chapter 3 finale section held back with the heists work
 tool | /tools/edition-compare | Editions | live
 meta | /sources | Sources | live
 news | /news | News hub | live; categories: Launch, Servers & patches, Reviews, Sales, Events, Streamers, Platforms & PC, Music, Glitches, Traffic records
@@ -60,8 +65,8 @@ news | /news/gta-6-no-prostitutes-rockstar | Rockstar statement on sex workers |
 news | /news/gta-6-army-reenlistment-four-day-pass | Army reenlistment pass | live (in NEWS)
 news | /news/gta-6-the-album-tracklist | GTA 6: The Album | live; News category: Music
 news | /news/gta-6-first-person-glitch | First-person glitch | live; News category: Glitches; rewritten 8 Dec 2026 (draft, awaiting owner approval): original phone trick patched 30 Nov, garage method added
-news | /news/gta-6-stash-bag-money-glitch | Stash bag money glitch | draft (awaiting owner approval); News category: Glitches; PC Gamer + GamesRadar+, patch status checked 8 Dec 2026
-news | /news/gta-6-glitches-after-patch-1-003 | Glitches after the 30 Nov patch | draft (awaiting owner approval); live tracker, News category: Glitches; checked 8 Dec 2026
+news | /news/gta-6-stash-bag-money-glitch | Stash bag money glitch | live (owner approved 9 Dec 2026); News category: Glitches; PC Gamer + GamesRadar+, patch status checked 8 Dec 2026
+news | /news/gta-6-glitches-after-patch-1-003 | Glitches after the 30 Nov patch | live (owner approved 9 Dec 2026); live tracker, News category: Glitches; checked 8 Dec 2026
 news | /news/gta-6-bank-vaults-how-to-open | GTA 6 bank vaults | published 26 Nov 2026 (owner approved)
 news | /news/gta-6-vice-city-portal-easter-egg | Vice City portal easter egg | published 26 Nov 2026 (owner approved)
 news | /news/gta-6-mario-luigi-hats-easter-egg | Mario and Luigi hats | published 26 Nov 2026 (owner approved)
