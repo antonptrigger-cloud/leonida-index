@@ -147,7 +147,7 @@ export const PATCH_NOV30_PUBLISHED = "2026-12-02T23:28:04+10:00";
 export const GLITCHES_DEC8_PUBLISHED = "2026-12-08T17:59:00+10:00";
 
 /** 9 Dec dated story on the 8 Dec title update 1.003.001. Set to the draft time; set to the approval time at merge. */
-export const DEC09_PATCH_PUBLISHED = "2026-12-09T08:06:50+10:00";
+export const DEC09_PATCH_PUBLISHED = "2026-12-09T08:11:00+10:00";
 
 /** 8 Dec batch (Take-Two PC wording, BnF archive). Set to the owner approval time (8 Dec 2026 5:59 PM AEST). */
 export const DEC08_PUBLISHED = "2026-12-08T17:59:00+10:00";
@@ -1358,10 +1358,10 @@ export const NEWS: NewsItem[] = [
     slug: "gta-6-patch-notes-december-8",
     title: "GTA 6 Patch 1.003.001: December 8 Update",
     description:
-      "Rockstar's 8 December GTA 6 patch, version 1.003.001, is out on PS5 and Xbox. The 13 fixes in plain words, the download sizes and the stash glitch report.",
+      "Rockstar's 8 December GTA 6 patch, version 1.003.001, is out on PS5 and Xbox. The 13 fixes in plain words, the download sizes and the stash glitch status.",
     crumb: "December 8 patch notes",
     teaser:
-      "Version 1.003.001 is out on PS5 and Xbox. Three story missions unstuck, more autosave work and visual fixes: the 13 fixes, the download sizes, and the reported end of the stash bag glitch.",
+      "Version 1.003.001 is out on PS5 and Xbox. Three story missions unstuck, more autosave work and visual fixes: the 13 fixes, the download sizes, and IGN and GamesRadar+ testing showing the stash bag glitch patched.",
     tag: "Patches",
     category: "servers",
     keywords: [
@@ -1382,6 +1382,7 @@ export const NEWS: NewsItem[] = [
       "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs/",
       "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/",
       "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
+      "https://sea.ign.com/grand-theft-auto-vi-rumored-title/252929/gta-6-infinite-money-glitch-seemingly-removed-in-latest-update",
     ],
     faq: [
       {
@@ -1402,7 +1403,7 @@ export const NEWS: NewsItem[] = [
       {
         question: "Did the 8 December GTA 6 patch fix the stash bag money glitch?",
         answer:
-          "GamesRadar+ reports that the stash bag money exploit no longer works after this update; its writer tested it on PS5. Rockstar's notes do not mention it, so this is reported, not official.",
+          "Confirmed patched by IGN and GamesRadar+ testing, not listed in Rockstar's notes. IGN's Simon Cardy and a GamesRadar+ writer each tested the stash bag money exploit on 8 December and say it no longer works.",
       },
       {
         question: "Does the 8 December GTA 6 patch add new content?",

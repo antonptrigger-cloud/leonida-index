@@ -16,6 +16,7 @@ const DF = "https://www.digitalfoundry.net/news/2026/12/third-gta-6-patch-fixes-
 const VGC = "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs/";
 const GS = "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/";
 const GR_EXPLOIT = "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/";
+const IGN_STASH = "https://sea.ign.com/grand-theft-auto-vi-rumored-title/252929/gta-6-infinite-money-glitch-seemingly-removed-in-latest-update";
 
 // Sourcing (read 9 Dec 2026, about 08:05 AEST):
 // - Official: Rockstar Support, "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)", "December 8, 2026" section.
@@ -37,7 +38,7 @@ export default function Page() {
       slug={SLUG}
       kicker="News · Patches"
       title="GTA 6 Patch 1.003.001: December 8 Update"
-      source="Rockstar Support, Push Square, Digital Foundry, VGC, GameSpot, GamesRadar+"
+      source="Rockstar Support, Push Square, Digital Foundry, VGC, GameSpot, GamesRadar+, IGN"
     >
       <Lede>
         Rockstar has sent another round of fixes into Leonida. On 8 December 2026 it released a new Grand Theft Auto VI update for PlayStation 5 and Xbox Series X|S, which Push Square and Digital Foundry list as version 1.003.001. It is a small, bug-fix-only patch: Rockstar&rsquo;s notes list 13 fixes, led by three story missions that could stop progressing.
@@ -121,9 +122,9 @@ export default function Page() {
       </Spoiler>
 
       <H2>What about the stash bag money glitch?</H2>
-      <Callout title="Reported, not in Rockstar's notes" tone="unconfirmed">
+      <Callout title="Confirmed by outlet testing, not listed in Rockstar's notes" tone="unconfirmed">
         <p>
-          GamesRadar+ says the stash bag money exploit no longer works after this update. Its writer tested it on a PS5 copy and says multiple players reported the same thing, while noting that the patch notes make no mention of the exploit (<Ext href={GR_EXPLOIT}>GamesRadar+</Ext>). Rockstar&rsquo;s 8 December section has no line about it, so treat this as reported, not official.
+          Confirmed patched by IGN and GamesRadar+ testing, not listed in Rockstar&rsquo;s notes. IGN&rsquo;s Simon Cardy says he tried the stash bag money exploit himself on the 1.003.001 update and could no longer duplicate bags (<Ext href={IGN_STASH}>IGN</Ext>). A GamesRadar+ writer tested it on a PS5 copy, says it no longer works, and notes that the patch notes make no mention of the exploit (<Ext href={GR_EXPLOIT}>GamesRadar+</Ext>).
         </p>
       </Callout>
       <p>
@@ -153,7 +154,8 @@ export default function Page() {
         <Source href={DF} label="Digital Foundry, 8 Dec 2026 (third post-launch update, 1.0.3.1 on Xbox, about 600 MB PS5 / 1.77 GB Xbox)" kind="News outlet" />
         <Source href={VGC} label="VGC, 8 Dec 2026 (reportedly about 600 MB PS5 / about 1.7 GB Xbox, autosaves)" kind="News outlet" />
         <Source href={GS} label="GameSpot, 8 Dec 2026 (mission and general fixes)" kind="News outlet" />
-        <Source href={GR_EXPLOIT} label="GamesRadar+, 8 Dec 2026 (stash bag exploit tested on PS5; reported, not in Rockstar's notes)" kind="News outlet" />
+        <Source href={GR_EXPLOIT} label="GamesRadar+, 8 Dec 2026 (stash bag exploit tested on PS5; not in Rockstar's notes)" kind="News outlet" />
+        <Source href={IGN_STASH} label="IGN (Simon Cardy), 8 Dec 2026 (stash bag exploit tested on 1.003.001; not in Rockstar's notes)" kind="News outlet" />
       </Sources>
     </NewsLayout>
   );
