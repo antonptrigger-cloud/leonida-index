@@ -26,6 +26,7 @@ Some pins on `/map` come from the community landmark research published by **GTA
   points (region centres) and our base image was off by ~85 px RMS (about 7% of the map width), so we cannot map GTADB coordinates
   onto our image soundly. Each district is instead placed by itself (see the header of `scripts/import-gtadb.mjs`). All imported
   pins are `approximate: true`, and the official map swap will realign them.
+- **December 2026 addition:** 223 more pins and 7 category fixes from revision `7c64dae0` (2026-12-05) with stricter gates (no `unconfirmed`, `events`, `reused`, `mirrored` or `?` records; in-game name and location confirmed). Licence re-checked on gtadb.org (`/LICENSE-DATA`, `/readme.md`) on 2026-12-08. Every pin quotes its record id; full id lists and exclusions: `docs/MORE_PINS_DEC8.md`. Script: `python3 scripts/official/import_gtadb_more.py <landmarks.json>`.
 - Re-run (exact positions): `python3 scripts/official/import_gtadb_exact.py <landmarks.json>`; the old district-box importer is `node scripts/import-gtadb.mjs`. Then `node scripts/gen-seed-sql.mjs` and paste the output
   between the markers in `supabase/migrations/20261118000400_pin_types_and_source.sql`.
 
