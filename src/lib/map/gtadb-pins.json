@@ -941,8 +941,7 @@
     "y": 371.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L313, CC BY 4.0, map.gtadb.org).",
-    "category": "convenience"
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L313, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L324",
@@ -1272,7 +1271,7 @@
   {
     "id": "gtadb-L440",
     "type": "activity",
-    "name": "V-Rock Caf\u00e9",
+    "name": "V-Rock Café",
     "region": "Vice City",
     "x": 847.0,
     "y": 411.6,
@@ -1851,8 +1850,7 @@
     "y": 371.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L1105, CC BY 4.0, map.gtadb.org).",
-    "category": "barber-tattoo"
+    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L1105, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1106",
@@ -1927,7 +1925,7 @@
   {
     "id": "gtadb-L1141",
     "type": "shop",
-    "name": "Cafe Orqu\u00eddea Cuban Restaurant",
+    "name": "Cafe Orquídea Cuban Restaurant",
     "region": "Vice City",
     "x": 957.0,
     "y": 348.3,
@@ -3963,18 +3961,6 @@
     "description": "Shop or vendor in Thompson Ave, Ocean Beach. Convenience, liquor, pharmacy or grocery store (classed from its in-game name). Placed at the in-game coordinates in GTADB's landmark data (record L676, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L679",
-    "type": "shop",
-    "name": "Gas Station",
-    "region": "Vice City",
-    "x": 849.3,
-    "y": 312.5,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "convenience",
-    "description": "Shop or vendor in Stockyard. Convenience, liquor, pharmacy or grocery store (GTADB tags it supermarket). Placed at the in-game coordinates in GTADB's landmark data (record L679, CC BY 4.0, map.gtadb.org)."
-  },
-  {
     "id": "gtadb-L702",
     "type": "shop",
     "name": "Status Auto Imports",
@@ -4153,18 +4139,6 @@
     "description": "Landmark. Airport, marina or rail or metro stop (GTADB tags it airport). Placed at the in-game coordinates in GTADB's landmark data (record L1568, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L1572",
-    "type": "shop",
-    "name": "Car Wash",
-    "region": "Grassrivers",
-    "x": 631.0,
-    "y": 520.3,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "vehicles",
-    "description": "Shop or vendor. Garage, dealership, car rental or car wash (classed from its in-game name). Placed at the in-game coordinates in GTADB's landmark data (record L1572, CC BY 4.0, map.gtadb.org)."
-  },
-  {
     "id": "gtadb-L1589",
     "type": "shop",
     "name": "Gas Station",
@@ -4175,30 +4149,6 @@
     "source": "gtadb",
     "category": "gas",
     "description": "Shop or vendor in Southside. Gas station (GTADB tags it gas). Placed at the in-game coordinates in GTADB's landmark data (record L1589, CC BY 4.0, map.gtadb.org)."
-  },
-  {
-    "id": "gtadb-L1593",
-    "type": "shop",
-    "name": "Sunrise Premium Autos",
-    "region": "Vice City",
-    "x": 732.6,
-    "y": 482.4,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "vehicles",
-    "description": "Shop or vendor in El Joven Blvd, Southside. Garage, dealership, car rental or car wash (classed from its in-game name). Placed at the in-game coordinates in GTADB's landmark data (record L1593, CC BY 4.0, map.gtadb.org)."
-  },
-  {
-    "id": "gtadb-L1594",
-    "type": "shop",
-    "name": "Baller Dealership",
-    "region": "Grassrivers",
-    "x": 734.1,
-    "y": 501.9,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "vehicles",
-    "description": "Shop or vendor in El Joven Blvd, Southside. Garage, dealership, car rental or car wash (classed from its in-game name). Placed at the in-game coordinates in GTADB's landmark data (record L1594, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1599",
@@ -4259,18 +4209,6 @@
     "source": "gtadb",
     "category": "gas",
     "description": "Shop or vendor. Gas station (GTADB tags it gas). Placed at the in-game coordinates in GTADB's landmark data (record L1619, CC BY 4.0, map.gtadb.org)."
-  },
-  {
-    "id": "gtadb-L1648",
-    "type": "shop",
-    "name": "The Little Downtown Bakery",
-    "region": "Vice City",
-    "x": 797.3,
-    "y": 423.3,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "food",
-    "description": "Shop or vendor in Downtown. Food or drink spot (classed from its in-game name). Placed at the in-game coordinates in GTADB's landmark data (record L1648, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1659",
@@ -4436,17 +4374,6 @@
     "source": "gtadb",
     "category": "convenience",
     "description": "Shop or vendor in Ocean Beach. Convenience, liquor, pharmacy or grocery store (classed from its in-game name). Placed at the in-game coordinates in GTADB's landmark data (record L2161, CC BY 4.0, map.gtadb.org)."
-  },
-  {
-    "id": "gtadb-L2178",
-    "type": "shop",
-    "name": "Hobbs Milford",
-    "region": "Vice City",
-    "x": 954.2,
-    "y": 366.2,
-    "approximate": false,
-    "source": "gtadb",
-    "description": "Shop or vendor in Shorefront Ave & Fig St, Ocean Beach. (GTADB tags it retail.) Placed at the in-game coordinates in GTADB's landmark data (record L2178, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2183",
@@ -4842,17 +4769,6 @@
     "description": "Shop or vendor in Downtown. Food or drink spot (classed from its in-game name). Placed at the in-game coordinates in GTADB's landmark data (record L3215, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L3227",
-    "type": "shop",
-    "name": "Enema",
-    "region": "Vice City",
-    "x": 825.9,
-    "y": 300.5,
-    "approximate": false,
-    "source": "gtadb",
-    "description": "Shop or vendor in Decor District. (GTADB tags it retail.) Placed at the in-game coordinates in GTADB's landmark data (record L3227, CC BY 4.0, map.gtadb.org)."
-  },
-  {
     "id": "gtadb-L3237",
     "type": "shop",
     "name": "Creative Market",
@@ -5124,18 +5040,6 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Shop or vendor. (Classed from its in-game name.) Placed at the in-game coordinates in GTADB's landmark data (record L3805, CC BY 4.0, map.gtadb.org)."
-  },
-  {
-    "id": "gtadb-L3810",
-    "type": "activity",
-    "name": "Stick's Bar",
-    "region": "Mount Kalaga",
-    "x": 420.9,
-    "y": 140.7,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "bar-club",
-    "description": "Leisure or event venue. Bar, nightclub or club (classed from its in-game name). Placed at the in-game coordinates in GTADB's landmark data (record L3810, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3812",
@@ -5532,7 +5436,7 @@
   {
     "id": "gtadb-L4877",
     "type": "shop",
-    "name": "Caf\u00e9 Figaroa",
+    "name": "Café Figaroa",
     "region": "Vice City",
     "x": 802.3,
     "y": 454.5,
@@ -5544,7 +5448,7 @@
   {
     "id": "gtadb-L4885",
     "type": "shop",
-    "name": "Caf\u00e9 Figaroa",
+    "name": "Café Figaroa",
     "region": "Vice City",
     "x": 791.4,
     "y": 443.7,
@@ -5580,7 +5484,7 @@
   {
     "id": "gtadb-L4907",
     "type": "shop",
-    "name": "Honfleur Restaurant Fran\u00e7ais",
+    "name": "Honfleur Restaurant Français",
     "region": "Vice City",
     "x": 959.2,
     "y": 419.8,
@@ -6170,17 +6074,6 @@
     "description": "Shop or vendor in Cicada Ave. Convenience, liquor, pharmacy or grocery store (classed from its in-game name). Placed at the in-game coordinates in GTADB's landmark data (record L5104, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L5111",
-    "type": "landmark",
-    "name": "Crossroads Inn",
-    "region": "Vice City",
-    "x": 548.1,
-    "y": 429.8,
-    "approximate": false,
-    "source": "gtadb",
-    "description": "Landmark. (GTADB tags it hotel.) Placed at the in-game coordinates in GTADB's landmark data (record L5111, CC BY 4.0, map.gtadb.org)."
-  },
-  {
     "id": "gtadb-L5113",
     "type": "shop",
     "name": "Xero Gas Station",
@@ -6267,7 +6160,7 @@
   {
     "id": "gtadb-L5128",
     "type": "shop",
-    "name": "El Cubano Caf\u00e9",
+    "name": "El Cubano Café",
     "region": "Vice City",
     "x": 961.2,
     "y": 336.5,
