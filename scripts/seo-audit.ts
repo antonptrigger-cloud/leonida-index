@@ -14,7 +14,7 @@
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import { MAX_BRANDED_TITLE, ROUTES, SITE, lastModifiedOf, metaFor, ogImagePath } from "../src/lib/seo/site";
-import { MIN_LINKS, NEWS_GUIDES, relatedFor } from "../src/lib/seo/related";
+import { MIN_LINKS, NEWS_GUIDES, PAGE_GUIDES, relatedFor } from "../src/lib/seo/related";
 
 const errors: string[] = [];
 const warns: string[] = [];
@@ -74,6 +74,10 @@ for (const [path, r] of Object.entries(ROUTES)) {
 for (const [news, guides] of Object.entries(NEWS_GUIDES)) {
   if (!ROUTES[news]) errors.push(`NEWS_GUIDES: ${news} is not a registered route`);
   for (const g of guides) if (!ROUTES[g] || ROUTES[g].noindex) errors.push(`NEWS_GUIDES: ${news} -> ${g} is not an indexable route`);
+}
+for (const [page, guides] of Object.entries(PAGE_GUIDES)) {
+  if (!ROUTES[page]) errors.push(`PAGE_GUIDES: ${page} is not a registered route`);
+  for (const g of guides) if (!ROUTES[g] || ROUTES[g].noindex) errors.push(`PAGE_GUIDES: ${page} -> ${g} is not an indexable route`);
 }
 
 // Every news story should be curated in NEWS_GUIDES (falls back to the guides hub otherwise).
