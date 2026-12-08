@@ -10,15 +10,24 @@ import { SourcesList } from "@/components/guides/MissionBits";
 import { namesStory } from "@/lib/spoiler-sources";
 import {
   AIRCRAFT,
+  BEST,
+  DELIVERY_MISSION,
+  GIRLYPOP,
   JOBS,
+  KEY_LENTO,
+  MORE_STANDOUTS,
   PARKED,
+  POWERPYX_COUNTS,
   SECRETVEH_FAQ,
   SECRETVEH_SOURCES,
   SECRETVEH_VERIFIED,
   SECRETVEH_VERIFIED_LABEL,
   STARTER,
+  STORY_UNLOCKS,
   SV_COUNTS,
+  THRAX,
   WYMAN_CARS,
+  type MapLink,
   type VehicleRow,
 } from "@/lib/guides/secret-vehicles";
 
@@ -48,6 +57,15 @@ const Bullets = ({ children }: { children: React.ReactNode }) => <ul className="
 const B = ({ children }: { children: React.ReactNode }) => <li className="vc-bar text-ink-2">{children}</li>;
 const TH = "py-2x pr-4x text-xs font-bold uppercase tracking-[0.18em] text-muted";
 
+function MapRef({ map }: { map?: MapLink }) {
+  if (!map) return null;
+  return (
+    <span className="block text-xs">
+      <A href={map.href}>{map.label}</A>
+    </span>
+  );
+}
+
 function VehicleTable({ caption, rows }: { caption: string; rows: VehicleRow[] }) {
   return (
     <div className="mt-4x overflow-x-auto">
@@ -65,12 +83,15 @@ function VehicleTable({ caption, rows }: { caption: string; rows: VehicleRow[] }
           {rows.map((r) => (
             <tr key={r.vehicle} className="border-b border-pink/10 align-top">
               <td className="py-2x pr-4x font-semibold text-ink">{r.vehicle}</td>
-              <td className="py-2x pr-4x">{r.where}</td>
+              <td className="py-2x pr-4x">
+                {r.where}
+                <MapRef map={r.map} />
+              </td>
               <td className="py-2x pr-4x">
                 {r.label === "confirmed" ? <C /> : <R />}
                 <span className="block text-xs text-muted">{r.by}</span>
               </td>
-              <td className="py-2x pr-4x">{r.note}</td>
+              <td className="py-2x pr-4x">{r.note || "—"}</td>
             </tr>
           ))}
         </tbody>
@@ -89,10 +110,10 @@ export default function SecretVehiclesGuide() {
       <Breadcrumbs path="/guides/secret-vehicles" />
       <PageHeader
         backdrop="boat"
-        kicker="Guide · Jets, planes, sports cars and Ultimate Edition rides"
-        title="GTA 6 Secret Vehicles: Where to Find Rare Cars and Jets"
+        kicker="Guide · Jets, supercars, Girlypop cars and Key Lento standouts"
+        title="GTA 6 Rare Cars and Secret Vehicles: Where to Find Them"
         verified={SECRETVEH_VERIFIED_LABEL}
-        source="PC Gamer, GameSpot, PowerPyx, Push Square"
+        source="PC Gamer, GameSpot, PowerPyx, Push Square, GamesRadar+"
       />
 
       <div className="grid gap-10x lg:grid-cols-12">
@@ -102,35 +123,42 @@ export default function SecretVehiclesGuide() {
             <Bullets>
               <B>
                 <strong className="text-ink">Where&apos;s the jet?</strong>{" "}
-                <A href="/map?pin=seed-mile-zero-air-station">Mile Zero Air Station</A>, in the far south-west corner of the map, west of Key Lento<C />.
+                <A href="/map?pin=seed-mile-zero-air-station">Mile Zero Air Station</A>, in the far south-west corner of the map, not far from Key Lento<C />.
+              </B>
+              <B>
+                <strong className="text-ink">What&apos;s the fastest car?</strong> The Truffade Thrax. GameSpot, PC Gamer and GamesRadar+ all say so<C />. Where it sits is in the blurred section below, because it ties into the story.
               </B>
               <B>
                 <strong className="text-ink">Where are the free planes?</strong>{" "}
                 GameSpot points to <A href="/map?pin=seed-wild-hog-point">Wild Hog Point</A>, west of Port Gellhorn, and PowerPyx to open airstrips<R />.
               </B>
               <B>
-                <strong className="text-ink">Is anything kept in a hidden garage?</strong> Not according to our sources. The jets are on a guarded base and the free planes sit at open airfields.
+                <strong className="text-ink">Where are the pink Girlypop cars?</strong> GameSpot gives a spot for all 16, and two of them are backed by GamesRadar+ too. See the <a href="#girlypop" className="text-orange hover:text-pink">Girlypop table</a>.
               </B>
               <B>
-                <strong className="text-ink">Are the sports cars guaranteed to be there?</strong> No. Push Square found them at set times of day, and says its own list is a work in progress<R />.
+                <strong className="text-ink">Is anything kept in a hidden garage?</strong> Not the jets or free planes. They sit on a guarded base and at open airfields. Many of the best cars do sit in private garages.
               </B>
               <B>
-                <strong className="text-ink">Is this every secret vehicle?</strong> No outlet has a full list. PowerPyx counts 557 vehicles in the game<R />.
+                <strong className="text-ink">Is this every rare vehicle?</strong> No. PowerPyx counts {POWERPYX_COUNTS.standout} standout vehicles in a game total of {POWERPYX_COUNTS.vehicles}. We list {SV_COUNTS.total} so far, and coverage is growing<R />.
               </B>
             </Bullets>
           </section>
 
           <div className="mt-10x max-w-2xl space-y-4x text-lg text-ink-2">
             <p>
-              GTA 6 keeps some of its best vehicles in plain sight: a combat jet behind a guarded fence, free planes on airstrips, and sports cars parked where a patient thief can find them. This guide lists only vehicles that at least one of our main outlets places on the map: {SV_COUNTS.total} so far, with a location or a way to get each one.
+              GTA 6 hides its best vehicles in plain sight: a combat jet behind a guarded fence, supercars in mansion garages and pink show cars in car parks. This guide lists only vehicles that at least one of our main outlets places on the map: {SV_COUNTS.total} so far, with a location or a way to get each one.
             </p>
             <p>
-              <strong className="text-turq">Confirmed</strong> means at least two main outlets say so. <strong className="text-orange">Reported</strong> means one main outlet does, and we name it. Vehicles we couldn&apos;t verify aren&apos;t listed. Several cars here are tied to the story, so those sit inside blurred sections until you ask for them.
+              <strong className="text-turq">Confirmed</strong> means at least two main outlets say so, or Rockstar does. <strong className="text-orange">Reported</strong> means one main outlet does, and we name it. Where two outlets give different spots for one vehicle, we show both and say who gave each. Vehicles we couldn&apos;t verify aren&apos;t listed. Several cars here are tied to the story, so those sit inside blurred sections until you ask for them.
+            </p>
+            <p>
+              Rows marked &quot;locked&quot; need a tool you unlock later in the story. The tool&apos;s name sits in the blurred section further down. The{" "}
+              <A href="/map/vice-city">Vice City</A>, <A href="/map/port-gellhorn">Port Gellhorn</A> and <A href="/map/grassrivers">Grassrivers</A> map links appear only where the cited outlet names that area. Our <A href="/database/locations/key-lento">Key Lento</A>, <A href="/database/locations/vice-city">Vice City</A> and <A href="/database/locations/port-gellhorn">Port Gellhorn</A> pages cover the places themselves.
             </p>
           </div>
 
           <section aria-labelledby="aircraft" className="mt-16x">
-            <H2 id="aircraft">Jets, tanks and planes</H2>
+            <H2 id="aircraft">Jets, tanks, planes and helicopters</H2>
             <VehicleTable caption="Aircraft and military vehicles" rows={AIRCRAFT} />
             <p className="mt-4x max-w-2xl text-ink-2">
               The Lazer and Rhino can also be spawned by cheat after the story. PowerPyx says the Lazer needs every challenge done and the Rhino every survival challenge<R />. Using a cheat switches off trophies and saving. See our <A href="/guides/cheats">cheats guide</A>.
@@ -145,35 +173,73 @@ export default function SecretVehiclesGuide() {
             </p>
           </section>
 
-          <section aria-labelledby="parked" className="mt-16x">
-            <H2 id="parked">Sports cars parked around Leonida</H2>
+          <section aria-labelledby="best" className="mt-16x">
+            <H2 id="best">The fastest and best standout vehicles</H2>
             <p className="mt-4x max-w-2xl text-ink-2">
-              These are single-outlet finds from Push Square, which says its list is still a work in progress. Times are Push Square&apos;s in-game times, so a car may not be there at other hours. Check the streets on our <A href="/map">interactive map</A>.
+              Standout vehicles are one-off versions of ordinary models. PowerPyx says they sit at fixed spots or come as rewards, and that none are needed for the 100% checklist<R />. These ten are the ones GameSpot, PC Gamer and GamesRadar+ single out.
             </p>
-            <VehicleTable caption="Sports cars Push Square found parked around Leonida" rows={PARKED} />
+            <VehicleTable caption="The fastest and best standout vehicles" rows={BEST} />
             <div className="mt-4x max-w-2xl">
-              <Spoiler label="the story behind these sports cars">
+              <Spoiler label="the fastest car: where it is">
+                <VehicleTable caption="The fastest car in the game" rows={THRAX} />
+              </Spoiler>
+            </div>
+          </section>
+
+          <section aria-labelledby="girlypop" className="mt-16x">
+            <H2 id="girlypop">Girlypop standouts</H2>
+            <p className="mt-4x max-w-2xl text-ink-2">
+              GameSpot and PowerPyx both count {POWERPYX_COUNTS.girlypop} Girlypop vehicles<C />. PowerPyx says finding them all unlocks the Neon Jungle screen filter<R />. GameSpot says some are locked behind later chapters, and that you may need to reload your save before a car appears. Names are spelled as GameSpot prints them. The 16th car is in the blurred section below.
+            </p>
+            <VehicleTable caption="Girlypop standout vehicles" rows={GIRLYPOP} />
+          </section>
+
+          <section aria-labelledby="key-lento" className="mt-16x">
+            <H2 id="key-lento">Standouts in Key Lento</H2>
+            <p className="mt-4x max-w-2xl text-ink-2">
+              Push Square calls Key Lento an island area in Mariana County and the first place you visit<R />. These five sit in the opening area. You can scan them with the WAiNK phone app. See our <A href="/database/locations/key-lento">Key Lento page</A> for the area.
+            </p>
+            <VehicleTable caption="Standout vehicles in Key Lento" rows={KEY_LENTO} />
+          </section>
+
+          <section aria-labelledby="more" className="mt-16x">
+            <H2 id="more">More standouts: Blinged Up, throwback and others</H2>
+            <p className="mt-4x max-w-2xl text-ink-2">
+              PowerPyx counts {POWERPYX_COUNTS.blingedUp} Blinged Up vehicles<R />. PowerPyx and PC Gamer both count {POWERPYX_COUNTS.throwback} throwback cars<C />. Each row below comes from one outlet, so each is Reported.
+            </p>
+            <VehicleTable caption="More standout vehicles" rows={MORE_STANDOUTS} />
+          </section>
+
+          <section aria-labelledby="parked" className="mt-16x">
+            <H2 id="parked">Premium cars parked around Leonida</H2>
+            <p className="mt-4x max-w-2xl text-ink-2">
+              These are base-model sports cars and SUVs, not standouts. Outlets disagree on where to find several, so each row shows who gave which spot. Spawns are random for many of them, and Push Square says to come back later or save and reload if one is missing. Check the streets on our <A href="/map">interactive map</A>.
+            </p>
+            <VehicleTable caption="Premium cars parked around Leonida" rows={PARKED} />
+            <div className="mt-4x max-w-2xl">
+              <Spoiler label="the story behind these cars">
                 <div className="space-y-3x text-ink-2">
                   <p>
-                    These ten are on a delivery list run by <strong className="text-ink">Randy</strong>, a vehicle fence in Balsero who opens up in Chapter 3. You take them with the <strong className="text-ink">Key Cloner</strong>, which you get during the Chapter 3 mission <strong className="text-ink">Clonin&apos; Keys, Makin&apos; GS (Steal the Zorrusso for Randy)</strong>. PowerPyx says the list can be finished after the story, and that a car delivered in good condition pays more<R />.
+                    Sixteen of these cars are on a delivery list run by <strong className="text-ink">Randy</strong>, a vehicle fence in Balsero who opens up in Chapter 3. PowerPyx says his list opens after the mission <strong className="text-ink">Clonin&apos; Keys, Makin&apos; Gs (Steal the Zorrusso for Randy)</strong>. GamesRadar+ and Push Square say that mission gives you the <strong className="text-ink">Key Cloner</strong> for locked cars<C />.
                   </p>
                   <ul className="flex flex-col gap-2x">
                     <li>
-                      <strong className="text-ink">List size depends on who you ask.</strong> Push Square counts 22 cars, and says it has found 10 so far. PowerPyx&apos;s trophy guide counts 16 and its money guide 18. Don&apos;t treat any of them as complete<R />.
+                      <strong className="text-ink">List size depends on who you ask.</strong> PowerPyx counts 16 cars, and its trophy guide and list page agree. GamesRadar+ says 16 but names 15. Push Square counts 20, including the Coquette D10, the Mamba GT, the Pfister Neon and a final Thrax, which PowerPyx&apos;s 16 don&apos;t include<R />.
                     </li>
                     <li>
-                      <strong className="text-ink">Trackers.</strong> Push Square says the Infernus, Mamba GT and Paragon carry trackers, so keep your speed up on the way to Randy<R />. PowerPyx says the mission car has an advanced tracker, shown by a red icon that fills if you drive too slowly and greys out near Randy&apos;s showroom<R />.
+                      <strong className="text-ink">Mission spots.</strong> Push Square lists ten cars with mission spots, and says each car appears there only as part of its own job. PowerPyx instead lists open-world spots where you can always find the cars, and the parked-cars table above uses those. Push Square&apos;s mission spots: the Tempesta at a chalet by the tennis courts at Tallaloko Resort, East Lummox County. The Paragon in a garage at a house in Chateau Cellerica, north of Belville. The Furia at the Palladia Ln mansion. The Hellfire at the Hamlet junkyard<R />.
                     </li>
                     <li>
-                      <strong className="text-ink">Mamba GT.</strong> Push Square says it wasn&apos;t on the original list and gets added by a later mission (¡Dale Mamba!) once you&apos;ve delivered some cars. You also need the key from a bowl behind the sofa, which you can reach with the Snap Gun<R />. PowerPyx separately lists a &rsquo;64 Mamba GT among Wyman&apos;s cars (below), so don&apos;t assume they&apos;re the same car.
+                      <strong className="text-ink">Trackers.</strong> PowerPyx says the requested cars typically carry advanced trackers, so deliver them fast. Push Square says the Infernus and the Mamba GT have trackers too<R />.
                     </li>
                     <li>
-                      <strong className="text-ink">Toros.</strong> The residential building is the Pegassi Residences (Push Square). The same building holds the Ultimate Edition Cheetah late in the story<R />.
+                      <strong className="text-ink">Payouts.</strong> PowerPyx lists a fixed payout per car, from $3,150 for the Banshee to $20,200 for the Furia and Baller ST-D, reduced by damage<R />.
                     </li>
                     <li>
-                      <strong className="text-ink">Granforma Zorrusso.</strong> It&apos;s the first car on the list and comes from the mission itself. PowerPyx puts it on the ground level, east side, of the walled parking garage at the Hathaway Apartments in Ocean Beach, and says you can climb the wall<R />. PC Gamer also names the Zorrusso mission, so the car is confirmed to exist, but the location is one outlet&apos;s.
+                      <strong className="text-ink">Reward.</strong> Push Square says finishing the list and the follow-up job earns Raul&apos;s Tempesta in a Balsero garage, and that the garage is yours. PowerPyx lists the same job names<R />.
                     </li>
                   </ul>
+                  <VehicleTable caption="Delivery-list cars with a mission-only spot" rows={DELIVERY_MISSION} />
                 </div>
               </Spoiler>
             </div>
@@ -182,7 +248,7 @@ export default function SecretVehiclesGuide() {
           <section aria-labelledby="jobs" className="mt-16x">
             <H2 id="jobs">Cars tied to the early story</H2>
             <p className="mt-4x max-w-2xl text-ink-2">
-              A run of stolen-car jobs sends you to named cars around Kelly County and nearby. Because they&apos;re tied to the story, everything about them stays blurred until you reveal it.
+              Some cars are handed to you by story characters. Everything about them stays blurred until you reveal it.
             </p>
             <div className="mt-4x max-w-2xl">
               <Spoiler label="the early-story car jobs">
@@ -204,7 +270,10 @@ export default function SecretVehiclesGuide() {
                         {JOBS.map((j) => (
                           <tr key={j.car} className="border-b border-pink/10 align-top">
                             <td className="py-2x pr-4x font-semibold text-ink">{j.car}</td>
-                            <td className="py-2x pr-4x">{j.where}</td>
+                            <td className="py-2x pr-4x">
+                              {j.where}
+                              <MapRef map={j.map} />
+                            </td>
                             <td className="py-2x pr-4x">{j.note}</td>
                           </tr>
                         ))}
@@ -220,24 +289,48 @@ export default function SecretVehiclesGuide() {
           </section>
 
           <section aria-labelledby="ue-story" className="mt-16x">
-            <H2 id="ue-story">Ultimate Edition vehicles unlocked through the story</H2>
+            <H2 id="ue-story">Vehicles unlocked through the story</H2>
             <div className="mt-4x max-w-2xl">
-              <Spoiler label="the story-unlocked Ultimate Edition vehicles">
+              <Spoiler label="the story-unlocked vehicles">
+                <div className="space-y-4x text-ink-2">
+                  <VehicleTable caption="Story-unlocked vehicles" rows={STORY_UNLOCKS} />
+                  <p>
+                    <strong className="text-ink">Wyman&apos;s classic cars.</strong> After the buggy, <strong className="text-ink">Wyman</strong> asks you to scan wrecks so he can rebuild five Ultimate Edition classics. Push Square and GamesRadar+ agree on every wreck count below<C />. We give no wreck locations. Both outlets have full guides, linked in the sources.
+                  </p>
+                  <ul className="flex flex-col gap-2x">
+                    {WYMAN_CARS.map((w) => (
+                      <li key={w.car}>
+                        <strong className="text-ink">{w.car}.</strong> {w.wrecks ? `${w.wrecks} wrecks to scan.` : ""} {w.note}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </Spoiler>
+            </div>
+          </section>
+
+          <section aria-labelledby="locked" className="mt-16x">
+            <H2 id="locked">Locked cars, containers and the Thrax garage</H2>
+            <p className="mt-4x max-w-2xl text-ink-2">
+              Several rows above say &quot;locked&quot;. The tools and the Thrax unlock are story-linked, so they stay blurred.
+            </p>
+            <div className="mt-4x max-w-2xl">
+              <Spoiler label="the tools and the Thrax unlock">
                 <ul className="flex flex-col gap-3x text-ink-2">
                   <li>
-                    <strong className="text-ink">&rsquo;67 Vapid Dominator Buggy.</strong> Claimed in Chapter 2 through <strong className="text-ink">Wyman</strong>. GameSpot says you visit the Mud Club track with him. PowerPyx says it&apos;s inside a garage in Grassrivers, Mariana County, marked with a purple icon shortly after a Chapter 2 mission. It then goes into your garages<C />.
+                    <strong className="text-ink">Key Cloner.</strong> Opens keyless high-end cars. Push Square and PowerPyx say you get it in Chapter 3 through the Zorrusso mission<C />. Push Square says most cars that need it also have trackers. Registering a car is the only way to remove one.
                   </li>
                   <li>
-                    <strong className="text-ink">&rsquo;55 Vapid Stanier.</strong> PowerPyx says it&apos;s parked on a roadside in Ocean Beach, with a purple icon after a Chapter 3 mission. GameSpot&apos;s Ultimate Edition guide doesn&apos;t mention it<R />.
+                    <strong className="text-ink">Cut-Off Tool.</strong> Opens the yellow SCOOP containers. PC Gamer says you get it in the Chapter 3 mission <strong className="text-ink">Meet the Heders</strong>, and GamesRadar+ says it&apos;s a Chapter 3 tool too<C />.
                   </li>
                   <li>
-                    <strong className="text-ink">&rsquo;95 Grotti Cheetah.</strong> Chapter 5. PowerPyx says it&apos;s in the Pegassi Residences underground parking, left of the lobby entrance. GameSpot agrees it unlocks through that building<C />.
+                    <strong className="text-ink">Snap Gun.</strong> GamesRadar+ says you get it in Chapter 3 and that it opens some garage doors without an alarm<R />.
                   </li>
                   <li>
-                    <strong className="text-ink">Shitzu Squalo.</strong> A custom boat with a weapons crate, docked at Washington Beach and only available in Chapter 4 (GameSpot, PowerPyx)<C />.
+                    <strong className="text-ink">Thrax unlock.</strong> PC Gamer and GamesRadar+ both say to scan ten No Flusher tags with WAiNK<C />. PC Gamer says Cal&apos;s chat unlocks after the first tag, and that after all ten a message gives a hideout location. It says a note there carries the garage code, and the evidence points to Andrew Node&apos;s house<R />. PC Gamer says to approach by boat, because Starfish Island is a gated community. PC Gamer says you can register it with Randy for $70,000 or sell it to him for $20,000<R />.
                   </li>
                   <li>
-                    <strong className="text-ink">Wyman&apos;s rebuild cars.</strong> After the buggy, PowerPyx says a Wyman questline unlocks {WYMAN_CARS.join(", ")}. GameSpot confirms Wyman asks you to bring abandoned classic cars to restore<R />. Neither says where the wrecks are, so we give no locations.
+                    <strong className="text-ink">Dalton Island Club Thrax.</strong> Push Square says Randy&apos;s last wish-list car is a Thrax at Dalton Island Club, reached by ferry, and that two guards stand near it<R />.
                   </li>
                 </ul>
               </Spoiler>
@@ -257,10 +350,10 @@ export default function SecretVehiclesGuide() {
                 <strong className="text-ink">Stay low and out of restricted airspace</strong> in the Wild Hog Point planes. GameSpot says restricted airspace is a quick route to a six-star wanted level<R />. See our <A href="/guides/wanted">wanted system guide</A> for how to shake the police.
               </B>
               <B>
-                <strong className="text-ink">Don&apos;t count on a parked car being there at every hour.</strong> Push Square&apos;s times are in-game times, so come back at a different time of day if one is missing<R />.
+                <strong className="text-ink">Check the cost before you keep a standout.</strong> GameSpot, PC Gamer and GamesRadar+ quote registration fees from $6,700 to $70,000. GamesRadar+ says the Black Widow Emerus is $29,900<R />. Our <A href="/guides/garages">garages guide</A> covers slots and prices.
               </B>
               <B>
-                <strong className="text-ink">Need somewhere to keep a car you take?</strong> Our <A href="/guides/garages">garages guide</A> covers prices and slots, and our <A href="/guides/stealing-cars">stealing cars guide</A> covers the theft side.
+                <strong className="text-ink">Reload if a car is missing.</strong> GameSpot and Push Square both say some spawns need a save reload or a later visit<C />. Our <A href="/guides/stealing-cars">stealing cars guide</A> covers the theft side.
               </B>
             </Bullets>
           </section>
@@ -290,13 +383,13 @@ export default function SecretVehiclesGuide() {
           <div className="vc-card p-6x">
             <h2 className="vc-kicker">The short version</h2>
             <p className="mt-4x text-sm text-ink-2">
-              The Lazer jet is at Mile Zero Air Station, free planes sit at open airstrips, and ten sports cars have been found parked around Vice City and nearby. {SV_COUNTS.confirmed} vehicles here are Confirmed and {SV_COUNTS.reported} are Reported.
+              The Lazer jet is at Mile Zero Air Station, the Thrax is the fastest car, and Girlypop cars, Key Lento standouts and mansion-garage supercars have spots too. {SV_COUNTS.confirmed} vehicles here are Confirmed and {SV_COUNTS.reported} are Reported, out of {POWERPYX_COUNTS.standout} standouts PowerPyx counts.
             </p>
           </div>
           <div className="vc-card p-6x [border-left-color:#00d4ff]">
             <h2 className="vc-kicker">How we check</h2>
             <p className="mt-4x text-sm text-ink-2">
-              Confirmed needs two main outlets. A claim from a single outlet is attributed to it and marked Reported. A vehicle no main outlet locates isn&apos;t listed.
+              Confirmed needs two main outlets. A claim from a single outlet is attributed to it and marked Reported. When outlets disagree, we show both. A vehicle no main outlet locates isn&apos;t listed.
             </p>
           </div>
           <div className="vc-card p-6x">
@@ -306,8 +399,13 @@ export default function SecretVehiclesGuide() {
               <li><A href="/guides/stealing-cars">Stealing cars</A></li>
               <li><A href="/guides/garages">Garages</A></li>
               <li><A href="/guides/cheats">Cheats and codes</A></li>
+              <li><A href="/guides/collectibles">Collectibles</A></li>
               <li><A href="/guides/wanted">Wanted system</A></li>
               <li><A href="/map">Interactive map</A></li>
+              <li><A href="/map/vice-city">Vice City map region</A></li>
+              <li><A href="/map/port-gellhorn">Port Gellhorn map region</A></li>
+              <li><A href="/map/grassrivers">Grassrivers map region</A></li>
+              <li><A href="/database/locations/key-lento">Key Lento</A></li>
               <li><A href="/news">GTA 6 news</A></li>
             </ul>
           </div>

@@ -78,7 +78,7 @@ export const SECRET_OTHER: Trophy[] = [
   { name: "Challenging Tank", grade: "Bronze", how: "Cryptic: \u201CKinda hot in these Rhinos.\u201D" },
   { name: "In The Beginning\u2026", grade: "Bronze", how: "Enjoy a cocktail with a view on Ocean Beach." },
   { name: "Capital Offense", grade: "Bronze", how: "Smash your way out of a vehicle showroom in classic style." },
-  { name: "Let\u2019s Go Bowling", grade: "Bronze", how: "Follow through at the Kolt & Associates bowling alley." },
+  { name: "Let\u2019s Go Bowling", grade: "Bronze", how: "Follow through at the Kolts & Associates bowling alley." },
   { name: "Personal Best", grade: "Bronze", how: "Cryptic: \u201CA partnership with mass appeal.\u201D" },
   { name: "Actions Speak Louder", grade: "Bronze", how: "Make choices, for better or worse (GamesRadar+ counts 500)." },
   { name: "Bad Luck, I Guess", grade: "Bronze", how: "Cryptic: \u201CSecond time\u2019s the charm.\u201D" },

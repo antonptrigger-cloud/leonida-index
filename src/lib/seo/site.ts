@@ -16,6 +16,8 @@ import { FIX_REL_PUBLISHED, FIX_REL_STEPS, FIX_REL_VERIFIED } from "@/lib/guides
 import { FIRSTPERSON_PUBLISHED, FIRSTPERSON_VERIFIED } from "@/lib/guides/first-person";
 import { BIGFOOT_PUBLISHED, BIGFOOT_VERIFIED } from "@/lib/guides/bigfoot";
 import { SECRETVEH_PUBLISHED, SECRETVEH_VERIFIED } from "@/lib/guides/secret-vehicles";
+import { BESTWEAPONS_PUBLISHED, BESTWEAPONS_VERIFIED } from "@/lib/guides/best-weapons";
+import { BESTEARLY_PUBLISHED, BESTEARLY_VERIFIED } from "@/lib/guides/best-early-cars";
 import { SIDEJOBS_PUBLISHED, SIDEJOBS_VERIFIED } from "@/lib/guides/sidejobs";
 import { DIFFICULTY_PUBLISHED, DIFFICULTY_VERIFIED } from "@/lib/guides/difficulty";
 import { RELATIONSHIP_PUBLISHED, RELATIONSHIP_VERIFIED } from "@/lib/guides/relationship";
@@ -375,14 +377,34 @@ export const ROUTES: Record<string, RouteSeo> = {
     published: BIGFOOT_PUBLISHED,
   },
   "/guides/secret-vehicles": {
-    title: "GTA 6 Secret Vehicles: Where to Find Rare Cars and Jets",
-    description: "Where to find GTA 6's rare and special vehicles: the Lazer jet, free planes, Ultimate Edition rides and sports cars, each labelled Confirmed or Reported.",
+    title: "GTA 6 Rare Cars & Secret Vehicles: Where to Find Them",
+    description: "Where to find GTA 6's rare cars and secret vehicles: the Lazer jet, fastest cars, Girlypop standouts and Key Lento finds, each labelled Confirmed or Reported.",
     crumb: "Secret Vehicles",
     kind: "article",
     changeFrequency: "weekly",
     priority: 0.8,
     updated: SECRETVEH_VERIFIED,
     published: SECRETVEH_PUBLISHED,
+  },
+  "/guides/best-weapons": {
+    title: "GTA 6 Best Weapons Tier List: Ranked by Outlet Picks",
+    description: "Our GTA 6 best weapons tier list, built on what GameSpot, GamesRadar+, PowerPyx and PC Gamer recommend: Duke 556, Girardi ES9, free unique guns and prices.",
+    crumb: "Best weapons",
+    kind: "article",
+    changeFrequency: "weekly",
+    priority: 0.8,
+    updated: BESTWEAPONS_VERIFIED,
+    published: BESTWEAPONS_PUBLISHED,
+  },
+  "/guides/best-early-cars": {
+    title: "GTA 6 Best Early Cars and Where to Find Them",
+    description: "Best early cars in GTA 6: Jason's '70 Ganado, the '97 Penumbra FF, Firebug Dominator and two Kamachos, with where to find each one and what it costs.",
+    crumb: "Best early cars",
+    kind: "article",
+    changeFrequency: "weekly",
+    priority: 0.8,
+    updated: BESTEARLY_VERIFIED,
+    published: BESTEARLY_PUBLISHED,
   },
   "/guides/chapter-3-side-job-locations": {
     title: "GTA 6 Chapter 3 Side Job Locations and Pay",
