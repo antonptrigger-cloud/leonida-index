@@ -2,7 +2,6 @@ import Link from "next/link";
 import { metaFor } from "@/lib/seo/site";
 import { newsPath } from "@/lib/news/articles";
 import { Bullets, Callout, Ext, H2, Lead, Lede, NewsLayout, Source, Sources } from "@/components/news/NewsBits";
-import { Spoiler } from "@/components/guides/Spoiler";
 import { CreditImage } from "@/components/guides/CreditImage";
 
 const SLUG = "gta-6-hidden-radio-message";
@@ -18,7 +17,7 @@ const IGN = "https://www.ign.com/articles/gta-6-hidden-message-easter-egg-radio-
 // - IGN quotes an X post by @ViceAndCinema (7 Dec). We do not embed or link it; the claim is IGN's report of a fan's isolation.
 // - Other coverage found (Middle East Gamer, assorted fan sites) is not on the main-outlet list and is not cited.
 //   Their exact transcriptions and timestamps (e.g. "about 1:48") are not repeated here.
-// - IGN's mention of a side quest that leads to a locked bunker in the marshes sits behind a spoiler toggle.
+// - IGN's mention of a side quest that leads to a locked bunker in the marshes is left out entirely (QC 8 Dec): the page is labelled spoiler-free.
 // - Nothing here says the message leads anywhere: IGN found nothing in Grassrivers, and Rockstar has not commented.
 
 export default function Page() {
@@ -44,7 +43,7 @@ export default function Page() {
       </p>
       <Bullets>
         <li>
-          <Lead>The route:</Lead> drive beyond the marshes at the edge of the map, past broken signs, to where the radio fades to black.
+          <Lead>The route:</Lead> &ldquo;drive beyond the marshes&rdquo; at the edge of the map, past broken signs where the radio fades to black.
         </li>
         <li>
           <Lead>What you see:</Lead> a road to a town that shouldn&rsquo;t exist, and a glimpse of a burning lighthouse out at sea.
@@ -72,17 +71,11 @@ export default function Page() {
       <p>
         If you want to hunt, the <Link href="/map/grassrivers" className={L}>Grassrivers map</Link> is the obvious starting point. Note where the signal drops, the time of day and the weather. A route that only works once is a rumour; one that works for several people is a find.
       </p>
-      <Spoiler label="a side-quest link IGN floats (minor side-content spoiler)">
-        <p>
-          IGN mentions that one of the game&rsquo;s side quests leads players toward a locked bunker in the marshlands, and wonders whether the two are connected. IGN says unlocking the bunker appears to give its own resolution, and that it has no idea whether there is a link. There is no evidence for one yet.
-        </p>
-      </Spoiler>
 
       <H2>How to hear it</H2>
       <Bullets>
         <li>Get in any vehicle and tune to CircoLoco Records Radio. Stations shuffle, so you may have to wait for the song to come round.</li>
-        <li>Listen toward the end of <em>Rhythm of the Night</em>. The voice is under the music and hard to make out in the car.</li>
-        <li>For a clearer listen, record the track with your console&rsquo;s capture and run it through a vocal remover, which is how the fan isolated it.</li>
+        <li>Listen toward the end of <em>Rhythm of the Night</em>. The distorted voice sits under the music and is hard to make out in the car; IGN&rsquo;s account of what it says comes from a fan who isolated the vocals.</li>
       </Bullets>
       <p>
         Want the rest of the station list? See the <Link href="/database/radio-stations" className={L}>GTA 6 radio stations</Link> page.

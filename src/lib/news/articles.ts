@@ -177,7 +177,7 @@ export const NEWS: NewsItem[] = [
       {
         question: "What does the GTA 6 hidden radio message say?",
         answer:
-          "According to IGN, a fan who isolated the vocals heard instructions to drive beyond the marshes at the edge of the map, past broken signs, to where the radio fades to black, with mentions of a town that should not exist and a burning lighthouse out at sea.",
+          "According to IGN, a fan who isolated the vocals heard instructions to “drive beyond the marshes” at the edge of the map, past broken signs where the radio fades to black, with mentions of a town that should not exist and a burning lighthouse out at sea.",
       },
       {
         question: "Has anyone solved the GTA 6 radio message?",
@@ -267,7 +267,7 @@ export const NEWS: NewsItem[] = [
       {
         question: "When was the GTA 6 BnF archive announced?",
         answer:
-          "The handover was announced at the BnF's Francois-Mitterrand site in Paris on Thursday 3 December 2026, according to AFP. The BnF posted its own news item on 7 December.",
+          "The handover was announced at the BnF's François-Mitterrand site in Paris on Thursday 3 December 2026, according to AFP. The BnF posted its own news item on 7 December.",
       },
     ],
   },

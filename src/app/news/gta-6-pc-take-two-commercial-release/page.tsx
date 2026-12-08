@@ -31,7 +31,7 @@ export default function Page() {
       </Lede>
       <CreditImage
         src="/images/topics/cars.webp"
-        alt="Official GTA 6 screenshot of a man sitting on a pink custom car on a Vice City street. © Rockstar Games"
+        alt="Official GTA 6 screenshot of a woman sitting on a pink custom car on a Vice City street. © Rockstar Games"
         width={1280}
         height={720}
         credit="© Rockstar Games"

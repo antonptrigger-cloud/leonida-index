@@ -60,10 +60,10 @@ export default function Page() {
 
       <H2>Who can see it, and when</H2>
       <p>
-        The BnF says the GTA 6 archive will be reserved exclusively for researchers, who must ask the library for permission in advance. Its press kit adds that consultation will run under a specific framework with access subject to authorisation (<Ext href={BNF}>BnF</Ext>, <Ext href={BNF_PRESS}>BnF press kit</Ext>). AFP reports the material will be open to researchers from early 2027. The archive itself is not going on public display, and there is nothing to download.
+        The BnF says the GTA 6 archive will be reserved exclusively for researchers, who must ask the library for permission in advance. Its press kit adds that consultation will run under a specific framework with access subject to authorisation (<Ext href={BNF}>BnF</Ext>, <Ext href={BNF_PRESS}>BnF press kit</Ext>). AFP reports the material will be open to researchers from early 2027. The archive itself is not open to the public.
       </p>
       <p>
-        There is something for fans in Paris, though. To mark the deal, the BnF says it dressed the four towers of its Fran&ccedil;ois-Mitterrand site in a giant Grand Theft Auto VI display, and its press kit mentions an exhibition on the world of Vice City at the mk2 Biblioth&egrave;que cinema next door, open to the public. The press kit does not give dates, so check locally before you go.
+        There is something for fans in Paris, though. To mark the deal, the BnF says it dressed the four towers of its Fran&ccedil;ois-Mitterrand site in a giant Grand Theft Auto VI display, and its press kit mentions an exhibition on the world of Vice City at the mk2 Biblioth&egrave;que cinema next door, open to the public. According to the press kit, that free installation, &ldquo;GTAVI &ndash; Cr&eacute;ation d&rsquo;un monde&rdquo;, runs in the cinema&rsquo;s hall from 3 to 30 December 2026.
       </p>
 
       <H2>Why it matters</H2>
