@@ -141,51 +141,12 @@ export const PC_STATUS_UPDATED = "2026-11-28T01:22:00+10:00";
 /** 30 Nov title update news piece. Set to owner approval / merge time. */
 export const PATCH_NOV30_PUBLISHED = "2026-12-02T23:28:04+10:00";
 
-/** 8 Dec batch (hidden radio message, Take-Two PC wording, BnF archive). Set to the draft time; Web Bot adjusts to the approval time if it goes live later. */
-export const DEC08_PUBLISHED = "2026-12-08T16:27:01+10:00";
+/** 8 Dec batch (Take-Two PC wording, BnF archive). Set to the owner approval time (8 Dec 2026 5:59 PM AEST). */
+export const DEC08_PUBLISHED = "2026-12-08T17:59:00+10:00";
 
 export const newsPath = (slug: string) => `/news/${slug}`;
 
 export const NEWS: NewsItem[] = [
-  {
-    slug: "gta-6-hidden-radio-message",
-    title: "GTA 6 Hidden Radio Message: What We Know",
-    description:
-      "Fans found a distorted voice in Rhythm of the Night on CircoLoco Records Radio. What IGN reports it says, where players are looking, and what is unsolved.",
-    crumb: "Hidden radio message",
-    teaser:
-      "A buried voice in a CircoLoco Records Radio track seems to give directions past the marshes. IGN looked in Grassrivers and found nothing yet. Unsolved.",
-    tag: "Secrets",
-    category: "music",
-    keywords: [
-      "GTA 6 hidden radio message",
-      "GTA 6 Rhythm of the Night",
-      "GTA 6 CircoLoco Records Radio",
-      "GTA 6 drive beyond the marshes",
-      "GTA 6 burning lighthouse",
-      "GTA 6 secrets",
-    ],
-    published: DEC08_PUBLISHED,
-    updated: DEC08_PUBLISHED,
-    citations: ["https://www.ign.com/articles/gta-6-hidden-message-easter-egg-radio-circoloco-records-rhythm-of-the-night"],
-    faq: [
-      {
-        question: "Which GTA 6 song has the hidden message?",
-        answer:
-          "IGN says it is Rhythm of the Night by Michael Bibi, which plays on the CircoLoco Records Radio station. A distorted voice can be heard toward the end of the track.",
-      },
-      {
-        question: "What does the GTA 6 hidden radio message say?",
-        answer:
-          "According to IGN, a fan who isolated the vocals heard instructions to “drive beyond the marshes” at the edge of the map, past broken signs where the radio fades to black, with mentions of a town that should not exist and a burning lighthouse out at sea.",
-      },
-      {
-        question: "Has anyone solved the GTA 6 radio message?",
-        answer:
-          "Not as of 8 December 2026. IGN's writer searched Grassrivers and found nothing linked to it, and Rockstar has not commented. Treat any claimed solution as unconfirmed until it can be repeated in-game.",
-      },
-    ],
-  },
   {
     slug: "gta-6-pc-take-two-commercial-release",
     title: "Take-Two Notices Point to GTA 6 on PC",

@@ -331,7 +331,6 @@ export const NEWS_GUIDES: Record<string, string[]> = {
   "/news/gta-6-bank-vaults-how-to-open": ["/guides/bank-robbery", "/guides/money", "/guides/wanted"],
   "/news/gta-6-vice-city-portal-easter-egg": ["/guides/beginner", "/guides/cheats", "/guides/secret-vehicles"],
   "/news/gta-6-mario-luigi-hats-easter-egg": ["/guides/change-clothes", "/guides/beginner", "/guides/secret-vehicles"],
-  "/news/gta-6-hidden-radio-message": ["/database/radio-stations", "/guides/bigfoot-skunk-ape", "/guides/activities"],
   "/news/gta-6-pc-take-two-commercial-release": ["/guides/beginner", "/tools/edition-compare"],
   "/news/gta-6-national-library-of-france": ["/guides/beginner", "/database/radio-stations", "/guides/missions"],
 };
