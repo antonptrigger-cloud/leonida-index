@@ -29,6 +29,7 @@ const POPULAR = [
   { href: "/guides/collectibles", label: "Collectibles" },
   { href: "/secrets", label: "Secrets" },
   { href: "/guides/wanted", label: "Wanted system" },
+  { href: "/guides/criminal-profile", label: "Criminal Profile" },
   { href: "/guides/beginner", label: "Beginner guide" },
   { href: "/database", label: "Database" },
   { href: "/tools/edition-compare", label: "Editions compared" },
