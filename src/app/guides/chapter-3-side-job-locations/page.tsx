@@ -67,7 +67,7 @@ export default function SideJobLocations() {
           <section aria-labelledby="order" className="mt-16x">
             <H2 id="order">Is it a story mission?</H2>
             <p className="mt-4x max-w-2xl text-ink-2">
-              Outlets disagree<R />. Push Square lists it as Chapter 3 #9 of its story missions. PC Gamer&apos;s list has no such entry and puts a different mission at #9. PowerPyx files it as a side questline, not a main mission. It lists it among its Strangers &amp; Freaks questlines but marks it as not counting toward the Strangers &amp; Freaks trophy. We treat it as a side job, so it isn&apos;t part of the numbered mission chain on our <A href="/guides/missions">missions hub</A>. You can read the mission that opens it in our <A href="/guides/missions/chapter-3-mission-8">Chapter 3 Mission 8 guide</A>.
+              Outlets disagree<R />. Push Square lists it as Chapter 3 #9 of its story missions. PC Gamer&apos;s list has no such entry and puts a different mission at #9. PowerPyx files it as a side questline, not a main mission. It lists it among its Strangers &amp; Freaks questlines but marks it as not counting toward the Strangers &amp; Freaks trophy. We treat it as a side job, so it isn&apos;t part of the numbered mission chain on our <A href="/guides/missions">missions hub</A>. You can read the mission that opens it in our <A href="/guides/missions/chapter-3-mission-8">Here, Kitty Kitty guide</A>.
             </p>
           </section>
 
@@ -222,7 +222,7 @@ export default function SideJobLocations() {
             <h2 className="vc-kicker">More guides</h2>
             <ul className="mt-4x flex flex-col gap-2x text-sm">
               <li><A href="/guides/missions">Missions in order</A></li>
-              <li><A href="/guides/missions/chapter-3-mission-8">Chapter 3 Mission 8</A></li>
+              <li><A href="/guides/missions/chapter-3-mission-8">Here, Kitty Kitty</A></li>
               <li><A href="/guides/strangers-and-freaks">Strangers &amp; Freaks</A></li>
               <li><A href="/guides/money">Making money</A></li>
               <li><A href="/guides/collectibles">Collectibles</A></li>
