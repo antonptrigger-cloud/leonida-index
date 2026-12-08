@@ -1788,11 +1788,11 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 2 Mission 2?",
+        question: "Which mission number is Ambulance Chaser?",
         answer: "It is the second mission of Chapter 2 and the 24th overall in VGC's count and Push Square's list (Confirmed). PowerPyx numbers it 35th because it counts differently (Reported).",
       },
       {
-        question: "Do I need to finish Chapter 2 Mission 1 first?",
+        question: "Do I need to finish What's in the Bag? first?",
         answer: "Yes. PowerPyx lists the first mission of Chapter 2 as its requirement, and VGC and Push Square list this one second (Confirmed).",
       },
       {
@@ -1862,7 +1862,7 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 2 Mission 3?",
+        question: "Which mission number is Just Moved In?",
         answer: "It is the third mission of Chapter 2 and the 25th overall in VGC's count and Push Square's list (Confirmed). PowerPyx numbers it 29th because it counts differently (Reported).",
       },
       {
@@ -1940,7 +1940,7 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 2 Mission 4?",
+        question: "Which mission number is Girls' Trip?",
         answer: "It is the fourth mission of Chapter 2 and the 26th overall in VGC's count and Push Square's list (Confirmed). PowerPyx numbers it 30th because it counts differently (Reported).",
       },
       {
@@ -2021,7 +2021,7 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 2 Mission 5?",
+        question: "Which mission number is Moses?",
         answer: "It is the fifth mission of Chapter 2 and the 27th overall in Push Square's list, and PC Gamer calls it the fifth in Chapter 2 (Confirmed). PowerPyx numbers it 31st because it counts differently (Reported).",
       },
       {
@@ -2116,19 +2116,19 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 2 Mission 6?",
+        question: "Which mission number is Daily Driver?",
         answer: "It is the sixth mission of Chapter 2 and the 28th overall (Confirmed, PC Gamer and Push Square). PowerPyx numbers it 38th because it counts differently (Reported).",
       },
       {
-        question: "How do you start Chapter 2 Mission 6?",
-        answer: "Finish Chapter 2 Mission 5 and wait. PowerPyx says a phone message with a picture of the target car arrives shortly afterwards and marks the mission on your map (Reported).",
+        question: "How do you start Daily Driver?",
+        answer: "Finish Moses and wait. PowerPyx says a phone message with a picture of the target car arrives shortly afterwards and marks the mission on your map (Reported).",
       },
       {
         question: "Do you have to fight the enemies?",
         answer: "No. PowerPyx says you can take them out however you like or just run to the car and drive away (Reported).",
       },
       {
-        question: "How much does Chapter 2 Mission 6 pay?",
+        question: "How much does Daily Driver pay?",
         answer: "PowerPyx says $1,250, plus $500 if the car is delivered in good condition (Reported).",
       },
       {
@@ -2214,11 +2214,11 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 2 Mission 7?",
+        question: "Which mission number is Slam Dunk?",
         answer: "It is the seventh mission of Chapter 2 and the 29th overall (Confirmed, PC Gamer and Push Square). PowerPyx numbers it 37th because it counts differently (Reported).",
       },
       {
-        question: "How do you start Chapter 2 Mission 7?",
+        question: "How do you start Slam Dunk?",
         answer: "PowerPyx says to finish the earlier Chapter 2 main missions and wait for two phone calls. The mission is then marked on your map (Reported).",
       },
       {
@@ -2226,7 +2226,7 @@ export const MISSIONS: Mission[] = [
         answer: "PowerPyx says some enemies are inside the buildings, so clear those too. Stay in cover, take it slowly and heal when you need to (Reported).",
       },
       {
-        question: "How much does Chapter 2 Mission 7 pay?",
+        question: "How much does Slam Dunk pay?",
         answer: "PowerPyx says $1,700 through the BuckMe app the next day, plus two robbery locations marked on your map (Reported).",
       },
       {
@@ -2293,12 +2293,12 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 2 Mission 8?",
+        question: "Which mission number is Breakfast Run?",
         answer: "It is the eighth mission of Chapter 2 and the 30th overall (Confirmed, PC Gamer and Push Square). PowerPyx numbers it 39th because it counts differently (Reported).",
       },
       {
-        question: "How do you start Chapter 2 Mission 8?",
-        answer: "Finish Chapter 2 Mission 7 and wait for a phone call. PowerPyx says it takes about half a day, and clearing other open main missions helps (Reported).",
+        question: "How do you start Breakfast Run?",
+        answer: "Finish Slam Dunk and wait for a phone call. PowerPyx says it takes about half a day, and clearing other open main missions helps (Reported).",
       },
       {
         question: "How long do the timed sections last?",
@@ -2367,12 +2367,12 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 2 Mission 9?",
+        question: "Which mission number is Coffee Break?",
         answer: "It is the ninth mission of Chapter 2 and the 31st overall (Confirmed, PC Gamer and Push Square). PowerPyx numbers it 40th because it counts differently (Reported).",
       },
       {
-        question: "How do you start Chapter 2 Mission 9?",
-        answer: "You don't need to do anything. PowerPyx says it starts straight after Chapter 2 Mission 8 ends (Reported).",
+        question: "How do you start Coffee Break?",
+        answer: "You don't need to do anything. PowerPyx says it starts straight after Breakfast Run ends (Reported).",
       },
       {
         question: "When can you switch characters freely in GTA 6?",
@@ -2445,23 +2445,23 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 2 Mission 10?",
+        question: "Which mission number is Afternoon Delight?",
         answer: "It is the tenth mission of Chapter 2 and the 32nd overall (Confirmed, PC Gamer and Push Square). PowerPyx numbers it 42nd because it counts differently (Reported).",
       },
       {
-        question: "How do you start Chapter 2 Mission 10?",
-        answer: "PowerPyx says to finish Chapter 2 Mission 9, clean up any other pending main missions and wait for a group phone call (Reported).",
+        question: "How do you start Afternoon Delight?",
+        answer: "PowerPyx says to finish Coffee Break, clean up any other pending main missions and wait for a group phone call (Reported).",
       },
       {
-        question: "How much does Chapter 2 Mission 10 pay?",
+        question: "How much does Afternoon Delight pay?",
         answer: "PowerPyx says $10,000, sent through the BuckMe app the next day (Reported).",
       },
       {
-        question: "Which character do you need for Chapter 2 Mission 10?",
+        question: "Which character do you need for Afternoon Delight?",
         answer: "Either can start it. PowerPyx says your partner is called in automatically if you arrive alone (Reported).",
       },
       {
-        question: "Is there a code to remember in Chapter 2 Mission 10?",
+        question: "Is there a code to remember in Afternoon Delight?",
         answer: "PowerPyx gives one. It is in the blurred objectives on this page, so it stays hidden until you reveal it (Reported).",
       },
     ],
@@ -2523,23 +2523,23 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 2 Mission 11?",
+        question: "Which mission number is Thrillbillies?",
         answer: "It is the eleventh mission of Chapter 2 and the 33rd overall in Push Square's list (Reported). PC Gamer's list leaves it out and PowerPyx calls it an optional side mission.",
       },
       {
-        question: "How do you start Chapter 2 Mission 11?",
-        answer: "PowerPyx says it is marked on your map automatically during Chapter 2 Mission 9, together with several other optional jobs (Reported).",
+        question: "How do you start Thrillbillies?",
+        answer: "PowerPyx says it is marked on your map automatically during Coffee Break, together with several other optional jobs (Reported).",
       },
       {
-        question: "Do you have to win in Chapter 2 Mission 11?",
+        question: "Do you have to win in Thrillbillies?",
         answer: "No. PowerPyx says you don't have to win to complete it, but that to impress your contact you can't come in last (Reported).",
       },
       {
-        question: "How much does Chapter 2 Mission 11 pay?",
+        question: "How much does Thrillbillies pay?",
         answer: "It depends on how you finish. PowerPyx gives up to $2,500 for first place and $625 for third, with lower places paying less (Reported).",
       },
       {
-        question: "Which character do you need for Chapter 2 Mission 11?",
+        question: "Which character do you need for Thrillbillies?",
         answer: "Either lead can start it (PowerPyx, Reported).",
       },
     ],
@@ -2601,23 +2601,23 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 2 Mission 12?",
+        question: "Which mission number is Twist Wrist, Smash, Grab?",
         answer: "It is the twelfth mission of Chapter 2 and the 34th overall in Push Square's list (Reported). PC Gamer's list leaves it out and PowerPyx calls it an optional side mission.",
       },
       {
-        question: "How do you unlock Chapter 2 Mission 12?",
-        answer: "Finish Chapter 2 Mission 11 and wait a few in-game hours for a phone message, which marks the start on your map (PowerPyx, Reported).",
+        question: "How do you unlock Twist Wrist, Smash, Grab?",
+        answer: "Finish Thrillbillies and wait a few in-game hours for a phone message, which marks the start on your map (PowerPyx, Reported).",
       },
       {
-        question: "How much does Chapter 2 Mission 12 pay?",
+        question: "How much does Twist Wrist, Smash, Grab pay?",
         answer: "$2,000 (PowerPyx, Reported).",
       },
       {
-        question: "Can you keep the vehicle from Chapter 2 Mission 12?",
+        question: "Can you keep the vehicle from Twist Wrist, Smash, Grab?",
         answer: "PowerPyx says yes: store it in a garage and register it as your own (Reported).",
       },
       {
-        question: "Which character do you need for Chapter 2 Mission 12?",
+        question: "Which character do you need for Twist Wrist, Smash, Grab?",
         answer: "Either lead can start it (PowerPyx, Reported).",
       },
     ],
@@ -2680,23 +2680,23 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 2 Mission 13?",
+        question: "Which mission number is Checking Out?",
         answer: "It is the last mission of Chapter 2 in Push Square's and PC Gamer's lists (Confirmed). Push Square numbers it 13th in the chapter and 35th overall, PC Gamer 11th in its shorter list, and PowerPyx 43rd overall (Reported).",
       },
       {
-        question: "How do you unlock Chapter 2 Mission 13?",
+        question: "How do you unlock Checking Out?",
         answer: "PowerPyx says to finish every other available Chapter 2 main mission and meet a money target. The amount and the start point are in the blurred section of this page (Reported).",
       },
       {
-        question: "Is Chapter 2 Mission 13 a point of no return?",
+        question: "Is Checking Out a point of no return?",
         answer: "Yes, according to PowerPyx: starting it ends Chapter 2. Make a separate manual save first (Reported).",
       },
       {
-        question: "How much does Chapter 2 Mission 13 pay?",
+        question: "How much does Checking Out pay?",
         answer: "Nothing. PowerPyx lists no reward (Reported).",
       },
       {
-        question: "What if the bug appears in Chapter 2 Mission 13?",
+        question: "What if the bug appears in Checking Out?",
         answer: "PowerPyx says that if you die in the chase section, your partner can vanish as an objective and a police search area can stay on you. Restart the mission and try not to die there (Reported).",
       },
     ],
@@ -2760,19 +2760,19 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 1?",
+        question: "Which mission number is Welcome to Vice City?",
         answer: "It is the first mission of Chapter 3 in Push Square's and PC Gamer's lists (Confirmed). Push Square makes it the 36th mission overall and PowerPyx the 44th using its own count (Reported).",
       },
       {
-        question: "How do you start Chapter 3 Mission 1?",
-        answer: "You don't need to. PowerPyx says it starts automatically straight after Chapter 2 Mission 13 (Reported).",
+        question: "How do you start Welcome to Vice City?",
+        answer: "You don't need to. PowerPyx says it starts automatically straight after Checking Out (Reported).",
       },
       {
-        question: "Is there any combat in Chapter 3 Mission 1?",
+        question: "Is there any combat in Welcome to Vice City?",
         answer: "PowerPyx's walkthrough describes none (Reported).",
       },
       {
-        question: "Can you skip the optional part of Chapter 3 Mission 1?",
+        question: "Can you skip the optional part of Welcome to Vice City?",
         answer: "Yes. PowerPyx says you can accept or decline it (Reported).",
       },
     ],
@@ -2836,23 +2836,23 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 2?",
+        question: "Which mission number is Dealer's Choice?",
         answer: "It is the second mission of Chapter 3 in Push Square's and PC Gamer's lists (Confirmed). Push Square makes it the 37th overall and PowerPyx the 45th using its own count (Reported).",
       },
       {
-        question: "How do you start Chapter 3 Mission 2?",
-        answer: "Finish Chapter 3 Mission 1, then go to the set place PowerPyx gives. That place is in the blurred section of this page (Reported).",
+        question: "How do you start Dealer's Choice?",
+        answer: "Finish Welcome to Vice City, then go to the set place PowerPyx gives. That place is in the blurred section of this page (Reported).",
       },
       {
-        question: "Does the choice in Chapter 3 Mission 2 matter?",
+        question: "Does the choice in Dealer's Choice matter?",
         answer: "PowerPyx says it doesn't affect anything later (Reported).",
       },
       {
-        question: "How do you get the bonus in Chapter 3 Mission 2?",
+        question: "How do you get the bonus in Dealer's Choice?",
         answer: "PowerPyx says resolving the key moment without violence earns it (Reported).",
       },
       {
-        question: "Is there a cash reward in Chapter 3 Mission 2?",
+        question: "Is there a cash reward in Dealer's Choice?",
         answer: "PowerPyx's own page disagrees with itself, so we can't say. Both versions are in the blurred section (Reported).",
       },
     ],
@@ -2921,23 +2921,23 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 3?",
+        question: "Which mission number is Meet the Heders?",
         answer: "It is the third mission of Chapter 3 in Push Square's and PC Gamer's lists (Confirmed). Push Square makes it the 38th overall and PowerPyx the 52nd using its own count (Reported).",
       },
       {
-        question: "Why can't I start Chapter 3 Mission 3?",
-        answer: "PowerPyx says some in-game time has to pass after Chapter 3 Mission 2 before it appears. The exact trigger is in the blurred section (Reported).",
+        question: "Why can't I start Meet the Heders?",
+        answer: "PowerPyx says some in-game time has to pass after Dealer's Choice before it appears. The exact trigger is in the blurred section (Reported).",
       },
       {
-        question: "Which character do you need for Chapter 3 Mission 3?",
+        question: "Which character do you need for Meet the Heders?",
         answer: "PowerPyx says either lead can start it (Reported).",
       },
       {
-        question: "What do you unlock in Chapter 3 Mission 3?",
+        question: "What do you unlock in Meet the Heders?",
         answer: "PowerPyx says a new tool that both leads keep, which opens a type of locked container around the map (Reported).",
       },
       {
-        question: "Is there anything optional to find in Chapter 3 Mission 3?",
+        question: "Is there anything optional to find in Meet the Heders?",
         answer: "PowerPyx says some cash and an item can be found along the way, and that one early choice gives a relationship bonus (Reported).",
       },
     ],
@@ -3010,23 +3010,23 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Is Chapter 3 Mission 4 one mission or several parts?",
+        question: "Is Dubious Provenance one mission or several parts?",
         answer: "One mission in three parts, played at different times. PowerPyx says only Part 1 is needed to progress the story (Reported).",
       },
       {
-        question: "Can you miss part of Chapter 3 Mission 4?",
+        question: "Can you miss part of Dubious Provenance?",
         answer: "Yes. PowerPyx says the later parts depend on what you do earlier and one optional call-back can expire when Chapter 3 ends. It says that is not needed for the story or overall completion, but you lose extra rewards (Reported).",
       },
       {
-        question: "What are the rewards for Chapter 3 Mission 4?",
+        question: "What are the rewards for Dubious Provenance?",
         answer: "PowerPyx lists an accessory from Part 1 depending on a choice, nothing from Part 2, and around $2,500 in valuables plus a car from Part 3. The details are in the blurred section (Reported).",
       },
       {
-        question: "Why can't I start the next part of Chapter 3 Mission 4?",
+        question: "Why can't I start the next part of Dubious Provenance?",
         answer: "PowerPyx says later parts appear after some time has passed or after you are contacted. Its full walkthrough index also suggests doing other quests or trying sleeping if a quest doesn't appear (Reported).",
       },
       {
-        question: "Which mission number is Chapter 3 Mission 4?",
+        question: "Which mission number is Dubious Provenance?",
         answer: "It is the fourth mission of Chapter 3 in Push Square's and PC Gamer's lists (Confirmed). Push Square makes it the 39th overall and PowerPyx the 46th using its own count (Reported).",
       },
     ],
@@ -3093,19 +3093,19 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 5?",
+        question: "Which mission number is Mami Knows Best?",
         answer: "It is the fifth mission of Chapter 3 in Push Square's and PC Gamer's lists (Confirmed). Push Square makes it the 40th overall and PowerPyx the 47th using its own count (Reported).",
       },
       {
-        question: "Why can't I start Chapter 3 Mission 5?",
-        answer: "PowerPyx says it needs Chapter 3 Mission 2 done and that you go to a set place, which is in the blurred section. Its full walkthrough index also suggests doing other quests or trying sleeping if a quest doesn't appear (Reported).",
+        question: "Why can't I start Mami Knows Best?",
+        answer: "PowerPyx says it needs Dealer's Choice done and that you go to a set place, which is in the blurred section. Its full walkthrough index also suggests doing other quests or trying sleeping if a quest doesn't appear (Reported).",
       },
       {
-        question: "Is there a reward for Chapter 3 Mission 5?",
+        question: "Is there a reward for Mami Knows Best?",
         answer: "No. PowerPyx lists the reward as \"None\" (Reported).",
       },
       {
-        question: "Are there any choices in Chapter 3 Mission 5?",
+        question: "Are there any choices in Mami Knows Best?",
         answer: "PowerPyx's walkthrough lists no decisions or optional objectives (Reported).",
       },
       {
@@ -3177,23 +3177,23 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 6?",
+        question: "Which mission number is South Leonida Real Estate?",
         answer: "It is the sixth mission of Chapter 3 in Push Square's and PC Gamer's lists (Confirmed). Push Square makes it the 41st overall and PowerPyx the 73rd using its own count (Reported).",
       },
       {
-        question: "Why can't I start Chapter 3 Mission 6?",
-        answer: "PowerPyx says it needs Chapter 3 Mission 5 done, then a call that can take many in-game days. Where to go after the call is in the blurred section (Reported).",
+        question: "Why can't I start South Leonida Real Estate?",
+        answer: "PowerPyx says it needs Mami Knows Best done, then a call that can take many in-game days. Where to go after the call is in the blurred section (Reported).",
       },
       {
-        question: "I finished Chapter 3 Mission 6 but got no money. Is that a bug?",
+        question: "I finished South Leonida Real Estate but got no money. Is that a bug?",
         answer: "PowerPyx says the payout arrives many in-game days later, so keep playing and it should come through (Reported).",
       },
       {
-        question: "Can I use my own weapons in Chapter 3 Mission 6?",
+        question: "Can I use my own weapons in South Leonida Real Estate?",
         answer: "PowerPyx says you don't have your normal weapons at one point and start with only a pistol, so you pick up weapons from enemies (Reported).",
       },
       {
-        question: "Are there any choices in Chapter 3 Mission 6?",
+        question: "Are there any choices in South Leonida Real Estate?",
         answer: "PowerPyx's walkthrough lists no decisions or optional objectives (Reported).",
       },
     ],
@@ -3259,27 +3259,27 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 8?",
+        question: "Which mission number is Here, Kitty Kitty?",
         answer: "It is the eighth mission of Chapter 3 in Push Square's and PC Gamer's lists (Confirmed). Push Square makes it the 43rd overall and PowerPyx the 48th using its own count (Reported).",
       },
       {
-        question: "How do I start Chapter 3 Mission 8?",
-        answer: "PowerPyx says you go back and speak to a contact at a set place in the city, and that it needs the first part of Chapter 3 Mission 4 done. Who and where are in the blurred section (Reported).",
+        question: "How do I start Here, Kitty Kitty?",
+        answer: "PowerPyx says you go back and speak to a contact at a set place in the city, and that it needs the first part of Dubious Provenance done. Who and where are in the blurred section (Reported).",
       },
       {
-        question: "Do I have to pay to find the lead in Chapter 3 Mission 8?",
+        question: "Do I have to pay to find the lead in Here, Kitty Kitty?",
         answer: "No. PowerPyx says you can pay $20 for the information or search an empty apartment for a clue instead. Both lead to the same place (Reported).",
       },
       {
-        question: "Should I shoot the people who attack me in Chapter 3 Mission 8?",
+        question: "Should I shoot the people who attack me in Here, Kitty Kitty?",
         answer: "You don't have to. PowerPyx says melee is enough to knock them out (Reported).",
       },
       {
-        question: "Does Chapter 3 Mission 8 give a cash reward?",
+        question: "Does Here, Kitty Kitty give a cash reward?",
         answer: "PowerPyx lists no cash reward. It lists the quest giver unlocking as a place to sell goods instead (Reported).",
       },
       {
-        question: "The action is over but Chapter 3 Mission 8 hasn't ended. What now?",
+        question: "The action is over but Here, Kitty Kitty hasn't ended. What now?",
         answer: "PowerPyx says there's one more step on the ground afterwards, which completes the mission. It's in the blurred section (Reported).",
       },
     ],
@@ -3344,15 +3344,15 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 10?",
+        question: "Which mission number is Car Service?",
         answer: "Push Square lists it 10th in Chapter 3 and 45th overall, while PC Gamer numbers it 9th in the chapter because its list has one fewer entry before it (Reported). PowerPyx calls it the 54th main mission using its own count.",
       },
       {
-        question: "How do I start Chapter 3 Mission 10?",
-        answer: "PowerPyx says a text message from a blocked number arrives around a day after Chapter 3 Mission 3, and you then go to a marked place. Where is in the blurred section (Reported).",
+        question: "How do I start Car Service?",
+        answer: "PowerPyx says a text message from a blocked number arrives around a day after Meet the Heders, and you then go to a marked place. Where is in the blurred section (Reported).",
       },
       {
-        question: "Do I have to fight in Chapter 3 Mission 10?",
+        question: "Do I have to fight in Car Service?",
         answer: "PowerPyx says the gang opens fire once they notice you or see you shoot one of them, and that optional gear left near the start helps you stay in stealth longer (Reported).",
       },
       {
@@ -3360,11 +3360,11 @@ export const MISSIONS: Mission[] = [
         answer: "PowerPyx says that if the police spot you, you need to lose them before you can progress (Reported).",
       },
       {
-        question: "How much does Chapter 3 Mission 10 pay?",
+        question: "How much does Car Service pay?",
         answer: "PowerPyx lists $3,000 (Reported).",
       },
       {
-        question: "Does Chapter 3 Mission 10 open a vehicle buyer?",
+        question: "Does Car Service open a vehicle buyer?",
         answer: "Outlets disagree. PowerPyx says it does, PC Gamer's fence table ties the buyer to a later Chapter 3 mission, and GameSpot only says you meet the buyer further in the story. The detail is in the blurred section (Reported).",
       },
     ],
@@ -3445,15 +3445,15 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 11?",
+        question: "Which mission number is Top Billing?",
         answer: "Push Square lists it 11th in Chapter 3 and 46th overall, while PC Gamer numbers it 10th in the chapter because its list has one fewer entry before it (Reported). PowerPyx calls it the 56th main mission using its own count.",
       },
       {
-        question: "How do I start Chapter 3 Mission 11?",
-        answer: "PowerPyx says you are invited to meet a contact after finishing Chapter 3 Mission 10. Where is in the blurred section (Reported).",
+        question: "How do I start Top Billing?",
+        answer: "PowerPyx says you are invited to meet a contact after finishing Car Service. Where is in the blurred section (Reported).",
       },
       {
-        question: "Does Chapter 3 Mission 11 have any combat?",
+        question: "Does Top Billing have any combat?",
         answer: "PowerPyx's walkthrough has one melee knockout and mentions no gunfights (Reported).",
       },
       {
@@ -3461,7 +3461,7 @@ export const MISSIONS: Mission[] = [
         answer: "PowerPyx says you need to distract them with something in another room. The exact step is in the blurred section (Reported).",
       },
       {
-        question: "Does Chapter 3 Mission 11 pay anything?",
+        question: "Does Top Billing pay anything?",
         answer: "PowerPyx lists no reward for it (Reported).",
       },
     ],
@@ -3527,23 +3527,23 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 12?",
+        question: "Which mission number is Boobie Time?",
         answer: "Push Square lists it 12th in Chapter 3 and 47th overall, while PC Gamer and GameSpot number it 11th in the chapter because their lists have one fewer entry earlier (Reported). PowerPyx calls it the 51st main mission using its own count.",
       },
       {
-        question: "How do I start Chapter 3 Mission 12?",
-        answer: "PowerPyx says it needs the first part of Chapter 3 Mission 4 done, so the marker can show up earlier than you'd expect. Where to go is in the blurred section (Reported).",
+        question: "How do I start Boobie Time?",
+        answer: "PowerPyx says it needs the first part of Dubious Provenance done, so the marker can show up earlier than you'd expect. Where to go is in the blurred section (Reported).",
       },
       {
-        question: "Can I play Chapter 3 Mission 12 as either character?",
+        question: "Can I play Boobie Time as either character?",
         answer: "No. PowerPyx says only one of the two leads can start it. Which one is in the blurred section (Reported).",
       },
       {
-        question: "Does Chapter 3 Mission 12 pay any money?",
+        question: "Does Boobie Time pay any money?",
         answer: "PowerPyx lists no cash reward. PowerPyx and PC Gamer both say it unlocks a new buyer for stolen goods (Confirmed).",
       },
       {
-        question: "What's the trick to the chase in Chapter 3 Mission 12?",
+        question: "What's the trick to the chase in Boobie Time?",
         answer: "PowerPyx says the targets eventually circle in a dead end, which can make them easier to hit (Reported).",
       },
     ],
@@ -3622,23 +3622,23 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 13?",
+        question: "Which mission number is First Impressions?",
         answer: "Push Square lists it 13th in Chapter 3 and 48th overall, while PC Gamer and GameSpot number it 12th in the chapter because their lists have one fewer entry earlier (Reported). PowerPyx calls it the 57th main mission using its own count.",
       },
       {
-        question: "How do I start Chapter 3 Mission 13?",
-        answer: "PowerPyx says it needs Chapter 3 Mission 10 done, then a call from a contact, and both leads together at the start point. Where is in the blurred section (Reported).",
+        question: "How do I start First Impressions?",
+        answer: "PowerPyx says it needs Car Service done, then a call from a contact, and both leads together at the start point. Where is in the blurred section (Reported).",
       },
       {
-        question: "Does it matter how I shoot in Chapter 3 Mission 13?",
+        question: "Does it matter how I shoot in First Impressions?",
         answer: "PowerPyx says it does for your criminal rating: hitting tyres and engines keeps it cleaner than shooting drivers often (Reported).",
       },
       {
-        question: "Which character do I play in Chapter 3 Mission 13?",
+        question: "Which character do I play in First Impressions?",
         answer: "Both. PowerPyx says control switches between the two leads during the mission (Reported).",
       },
       {
-        question: "How much does Chapter 3 Mission 13 pay?",
+        question: "How much does First Impressions pay?",
         answer: "PowerPyx lists $3,000 (Reported).",
       },
     ],
@@ -3709,15 +3709,15 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 14?",
+        question: "Which mission number is Crosstown Traffic?",
         answer: "Push Square, PC Gamer and GameSpot all list it 14th in Chapter 3 (Confirmed). Push Square makes it the 49th overall and PowerPyx the 58th using its own count (Reported).",
       },
       {
-        question: "How do I start Chapter 3 Mission 14?",
-        answer: "PowerPyx says it needs Chapter 3 Mission 10 done and that either lead's start point starts it for both. Where they are is in the blurred section (Reported).",
+        question: "How do I start Crosstown Traffic?",
+        answer: "PowerPyx says it needs Car Service done and that either lead's start point starts it for both. Where they are is in the blurred section (Reported).",
       },
       {
-        question: "Which character do I play in Chapter 3 Mission 14?",
+        question: "Which character do I play in Crosstown Traffic?",
         answer: "Both. PowerPyx says control swaps between the two leads several times (Reported).",
       },
       {
@@ -3725,7 +3725,7 @@ export const MISSIONS: Mission[] = [
         answer: "PowerPyx says rifles and body armor are in the vehicle for that section, and ammo is unlimited there (Reported).",
       },
       {
-        question: "How much does Chapter 3 Mission 14 pay?",
+        question: "How much does Crosstown Traffic pay?",
         answer: "PowerPyx lists $3,000 (Reported).",
       },
     ],
@@ -3807,15 +3807,15 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 15?",
+        question: "Which mission number is Credit Check?",
         answer: "Push Square, PC Gamer and GameSpot all list it 15th in Chapter 3 (Confirmed). Push Square makes it the 50th overall and PowerPyx the 59th using its own count (Reported).",
       },
       {
-        question: "How do I start Chapter 3 Mission 15?",
-        answer: "PowerPyx says it needs Chapter 3 Mission 14 done and both leads together at the start point. Where is in the blurred section (Reported).",
+        question: "How do I start Credit Check?",
+        answer: "PowerPyx says it needs Crosstown Traffic done and both leads together at the start point. Where is in the blurred section (Reported).",
       },
       {
-        question: "Which character do I play in Chapter 3 Mission 15?",
+        question: "Which character do I play in Credit Check?",
         answer: "Both. PowerPyx says you play with the two leads together and can switch to the other when your stash bag is full (Reported).",
       },
       {
@@ -3827,7 +3827,7 @@ export const MISSIONS: Mission[] = [
         answer: "PowerPyx says to skip it, because the alarm is already going off and police are on the way (Reported).",
       },
       {
-        question: "How much does Chapter 3 Mission 15 pay?",
+        question: "How much does Credit Check pay?",
         answer: "PowerPyx lists $6,000, plus new robbery options that are covered in the blurred section (Reported).",
       },
     ],
@@ -3903,23 +3903,23 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 16?",
+        question: "Which mission number is Steal the Zorrusso for Randy?",
         answer: "Push Square, PC Gamer and GameSpot all list it 16th in Chapter 3 (Confirmed). Push Square makes it the 51st overall and PowerPyx the 60th using its own count (Reported).",
       },
       {
-        question: "How do I start Chapter 3 Mission 16?",
-        answer: "PowerPyx says it needs Chapter 3 Mission 14 done, after which a contact messages you, and either lead can start it. Where is in the blurred section (Reported).",
+        question: "How do I start Steal the Zorrusso for Randy?",
+        answer: "PowerPyx says it needs Crosstown Traffic done, after which a contact messages you, and either lead can start it. Where is in the blurred section (Reported).",
       },
       {
         question: "Why do the police keep finding me during the drive?",
         answer: "The car reports your position if you drive too slowly. PowerPyx, PC Gamer and GameSpot all say keeping your speed up stops that (Confirmed).",
       },
       {
-        question: "Does damage matter in Chapter 3 Mission 16?",
+        question: "Does damage matter in Steal the Zorrusso for Randy?",
         answer: "PowerPyx says a car delivered in very good condition earns a $10,000 bonus (Reported).",
       },
       {
-        question: "How much does Chapter 3 Mission 16 pay?",
+        question: "How much does Steal the Zorrusso for Randy pay?",
         answer: "PowerPyx lists $21,250 plus the $10,000 condition bonus, along with a new tool, a new buyer and an optional questline covered in the blurred section (Reported).",
       },
     ],
@@ -4004,15 +4004,15 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 17?",
+        question: "Which mission number is Sinfrontera National Bank?",
         answer: "Push Square, PC Gamer and GameSpot all list it 17th in Chapter 3 under the same name (Confirmed). Push Square makes it the 52nd overall and PowerPyx the 63rd using its own count (Reported).",
       },
       {
-        question: "How do I start Chapter 3 Mission 17?",
-        answer: "PowerPyx says it needs Chapter 3 Mission 15 done, after which a contact messages you, and either lead can start it. Where is in the blurred section (Reported).",
+        question: "How do I start Sinfrontera National Bank?",
+        answer: "PowerPyx says it needs Credit Check done, after which a contact messages you, and either lead can start it. Where is in the blurred section (Reported).",
       },
       {
-        question: "Is there any combat in Chapter 3 Mission 17?",
+        question: "Is there any combat in Sinfrontera National Bank?",
         answer: "Not in PowerPyx's walkthrough, whose four objectives cover walking in, waiting, inspecting and a meeting (Reported).",
       },
       {
@@ -4020,7 +4020,7 @@ export const MISSIONS: Mission[] = [
         answer: "PowerPyx says you hold the inspect prompt on each highlighted feature, and the next objective only follows once all of them have been inspected. The list is in the blurred section (Reported).",
       },
       {
-        question: "How much does Chapter 3 Mission 17 pay?",
+        question: "How much does Sinfrontera National Bank pay?",
         answer: "PowerPyx lists no reward for it (Reported).",
       },
     ],
@@ -4089,15 +4089,15 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 18?",
+        question: "Which mission number is Security Expert?",
         answer: "Push Square, PC Gamer and GameSpot all list it 18th in Chapter 3 under the same name (Confirmed). Push Square makes it the 53rd overall and PowerPyx the 64th using its own count (Reported).",
       },
       {
-        question: "How do I start Chapter 3 Mission 18?",
+        question: "How do I start Security Expert?",
         answer: "PowerPyx says it starts by itself as soon as the previous story mission ends, so there is no marker to find (Reported).",
       },
       {
-        question: "Is there any combat in Chapter 3 Mission 18?",
+        question: "Is there any combat in Security Expert?",
         answer: "Not in PowerPyx's walkthrough, whose seven objectives cover a slow drive, a stretch on foot where you avoid being seen, and a drive away (Reported).",
       },
       {
@@ -4105,7 +4105,7 @@ export const MISSIONS: Mission[] = [
         answer: "PowerPyx says that if you stay right behind your partner on foot, the guards won't spot you (Reported).",
       },
       {
-        question: "How much does Chapter 3 Mission 18 pay?",
+        question: "How much does Security Expert pay?",
         answer: "PowerPyx lists no reward for it (Reported).",
       },
     ],
@@ -4177,15 +4177,15 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 19?",
+        question: "Which mission number is Ride or Die?",
         answer: "Push Square, PC Gamer and GameSpot all list it 19th in Chapter 3 under the same name (Confirmed). Push Square makes it the 54th overall and PowerPyx the 61st using its own count (Reported).",
       },
       {
-        question: "When does Chapter 3 Mission 19 unlock?",
-        answer: "PowerPyx says it needs Chapter 3 Mission 15 done and then starts about a day later with a message from a contact. Its own list places it before Missions 17 and 18. The start point is in the blurred section (Reported).",
+        question: "When does Ride or Die unlock?",
+        answer: "PowerPyx says it needs Credit Check done and then starts about a day later with a message from a contact. Its own list places it before Missions 17 and 18. The start point is in the blurred section (Reported).",
       },
       {
-        question: "Do I have to spend money in Chapter 3 Mission 19?",
+        question: "Do I have to spend money in Ride or Die?",
         answer: "PowerPyx says an item you need can be bought, but that it is possible to get it for free (Reported).",
       },
       {
@@ -4193,7 +4193,7 @@ export const MISSIONS: Mission[] = [
         answer: "PowerPyx says to get out of the red area on the map, then carry on to the drop-off (Reported).",
       },
       {
-        question: "How much does Chapter 3 Mission 19 pay?",
+        question: "How much does Ride or Die pay?",
         answer: "PowerPyx lists no reward for it (Reported).",
       },
     ],
@@ -4265,12 +4265,12 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 20?",
+        question: "Which mission number is Company Property?",
         answer: "Push Square, PC Gamer and GameSpot all list it 20th in Chapter 3 under the same name (Confirmed). Push Square makes it the 55th overall and PowerPyx the 67th using its own count (Reported).",
       },
       {
-        question: "When does Chapter 3 Mission 20 unlock?",
-        answer: "PowerPyx says it needs Chapter 3 Mission 18 done. The start point is in the blurred section (Reported).",
+        question: "When does Company Property unlock?",
+        answer: "PowerPyx says it needs Security Expert done. The start point is in the blurred section (Reported).",
       },
       {
         question: "Does how I play this mission matter later?",
@@ -4281,7 +4281,7 @@ export const MISSIONS: Mission[] = [
         answer: "PowerPyx says the gun you use there has unlimited ammo, but you still need to reload (Reported).",
       },
       {
-        question: "How much does Chapter 3 Mission 20 pay?",
+        question: "How much does Company Property pay?",
         answer: "PowerPyx lists no cash for it. Its reward line is the effect on a later mission (Reported).",
       },
     ],
@@ -4357,12 +4357,12 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 21?",
+        question: "Which mission number is The Missing Link?",
         answer: "Push Square, PC Gamer and GameSpot all list it 21st in Chapter 3 under the same name (Confirmed). Push Square makes it the 56th overall and PowerPyx the 69th using its own count (Reported).",
       },
       {
-        question: "When does Chapter 3 Mission 21 unlock?",
-        answer: "PowerPyx says it needs Chapter 3 Mission 20 done. The start point is in the blurred section (Reported).",
+        question: "When does The Missing Link unlock?",
+        answer: "PowerPyx says it needs Company Property done. The start point is in the blurred section (Reported).",
       },
       {
         question: "Is there a weapon to pick up in this mission?",
@@ -4373,7 +4373,7 @@ export const MISSIONS: Mission[] = [
         answer: "PowerPyx ties it to the final section. The details are in the blurred section (Reported).",
       },
       {
-        question: "How much does Chapter 3 Mission 21 pay?",
+        question: "How much does The Missing Link pay?",
         answer: "PowerPyx lists no cash, only the pistol if you pick it up during the mission (Reported).",
       },
     ],
@@ -4454,15 +4454,15 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 22?",
+        question: "Which mission number is Safe Word?",
         answer: "Push Square, PC Gamer and GameSpot all list it 22nd in Chapter 3 under the same name (Confirmed). Push Square makes it the 57th overall and PowerPyx the 68th using its own count (Reported).",
       },
       {
-        question: "When does Chapter 3 Mission 22 unlock?",
-        answer: "PowerPyx says it needs Chapter 3 Mission 20 done. The start point is in the blurred section (Reported).",
+        question: "When does Safe Word unlock?",
+        answer: "PowerPyx says it needs Company Property done. The start point is in the blurred section (Reported).",
       },
       {
-        question: "What does Chapter 3 Mission 22 reward?",
+        question: "What does Safe Word reward?",
         answer: "According to PowerPyx, a unique pistol and $1,500, but only if you complete the optional minigame at the end (Reported).",
       },
       {
@@ -4535,19 +4535,19 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 23?",
+        question: "Which mission number is Cooties?",
         answer: "Push Square, PC Gamer and GameSpot all list it 23rd in Chapter 3 under the same name (Confirmed). Push Square makes it the 58th overall and PowerPyx the 70th using its own count (Reported).",
       },
       {
-        question: "When does Chapter 3 Mission 23 unlock?",
-        answer: "PowerPyx says it appears a couple of in-game days after you finish Chapter 3 Mission 19, once a contact gets in touch. The start point is in the blurred section (Reported).",
+        question: "When does Cooties unlock?",
+        answer: "PowerPyx says it appears a couple of in-game days after you finish Ride or Die, once a contact gets in touch. The start point is in the blurred section (Reported).",
       },
       {
-        question: "What does Chapter 3 Mission 23 reward?",
+        question: "What does Cooties reward?",
         answer: "According to PowerPyx, a unique melee weapon and no cash (Reported).",
       },
       {
-        question: "How do I escape in Chapter 3 Mission 23?",
+        question: "How do I escape in Cooties?",
         answer: "PowerPyx says to keep driving until you've lost every pursuer and left the red area on the map, then drop the car off (Reported).",
       },
     ],
@@ -4619,15 +4619,15 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 24?",
+        question: "Which mission number is Bricked Up?",
         answer: "Push Square, PC Gamer and GameSpot all list it 24th in Chapter 3 under the same name (Confirmed). Push Square makes it the 59th overall and PowerPyx the 72nd using its own count (Reported).",
       },
       {
-        question: "When does Chapter 3 Mission 24 unlock?",
+        question: "When does Bricked Up unlock?",
         answer: "PowerPyx gives a requirement that is listed in the blurred section (Reported).",
       },
       {
-        question: "What does Chapter 3 Mission 24 reward?",
+        question: "What does Bricked Up reward?",
         answer: "According to PowerPyx, $3,500 and a Professional bonus, but only if you collect an optional item early in the mission (Reported).",
       },
       {
@@ -4701,11 +4701,11 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission number is Chapter 3 Mission 25?",
+        question: "Which mission number is Hidden Charges?",
         answer: "Push Square, PC Gamer and GameSpot all list it 25th in Chapter 3 under the same name (Confirmed). Push Square makes it the 60th overall and PowerPyx the 71st using its own count (Reported).",
       },
       {
-        question: "When does Chapter 3 Mission 25 unlock?",
+        question: "When does Hidden Charges unlock?",
         answer: "PowerPyx says it first shows on the map after an earlier Chapter 3 mission, and the quest giver then calls you once you've done most other main missions. The details are in the blurred section (Reported).",
       },
       {
@@ -4713,7 +4713,7 @@ export const MISSIONS: Mission[] = [
         answer: "PowerPyx says the number depends on how well you did earlier in the chapter. The details are in the blurred section (Reported).",
       },
       {
-        question: "What does Chapter 3 Mission 25 reward?",
+        question: "What does Hidden Charges reward?",
         answer: "According to PowerPyx, no cash, but more time in a later story mission for each objective you complete (Reported).",
       },
       {
@@ -4787,23 +4787,23 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "Which mission is Chapter 4 Mission 1?",
+        question: "Which mission is Ocean Beach?",
         answer: "It is the first mission of Chapter 4 and the 62nd overall in Push Square's count. Push Square, PC Gamer, GameSpot, GamesRadar+ and VGC all list it first in the chapter under the same name (Confirmed).",
       },
       {
-        question: "When does Chapter 4 Mission 1 unlock?",
+        question: "When does Ocean Beach unlock?",
         answer: "PowerPyx says it unlocks once you finish the last Chapter 3 mission, and that you can start it straight away or later. GamesRadar+ says chapters unlock in sequence once the previous chapter is complete (Confirmed).",
       },
       {
-        question: "Who can start Chapter 4 Mission 1?",
+        question: "Who can start Ocean Beach?",
         answer: "PowerPyx says either main character can start it (Reported).",
       },
       {
-        question: "What does Chapter 4 Mission 1 reward?",
+        question: "What does Ocean Beach reward?",
         answer: "According to PowerPyx, a new base for the chapter. No cash is listed (Reported).",
       },
       {
-        question: "How many objectives does Chapter 4 Mission 1 have?",
+        question: "How many objectives does Ocean Beach have?",
         answer: "PowerPyx lists nine (Reported).",
       },
     ],
@@ -4873,19 +4873,19 @@ export const MISSIONS: Mission[] = [
     ],
     faq: [
       {
-        question: "How do I start Chapter 4 Mission 2?",
-        answer: "PowerPyx says it starts by itself as soon as Chapter 4 Mission 1 ends (Reported).",
+        question: "How do I start Another Life?",
+        answer: "PowerPyx says it starts by itself as soon as Ocean Beach ends (Reported).",
       },
       {
-        question: "What does Chapter 4 Mission 2 reward?",
+        question: "What does Another Life reward?",
         answer: "According to PowerPyx, an account upgrade and a story trophy. No cash is listed (Reported).",
       },
       {
-        question: "How many objectives does Chapter 4 Mission 2 have?",
+        question: "How many objectives does Another Life have?",
         answer: "PowerPyx lists six (Reported).",
       },
       {
-        question: "Does a trophy unlock in Chapter 4 Mission 2?",
+        question: "Does a trophy unlock in Another Life?",
         answer: "PowerPyx lists a story trophy as this mission's reward. Which one is in the blurred section (Reported).",
       },
     ],
