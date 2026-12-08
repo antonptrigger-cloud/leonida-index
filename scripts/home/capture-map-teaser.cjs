@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- CommonJS capture script (lint fix, unrelated to the pins) */
 // Captures the homepage map teaser (public/home/map-teaser-*.webp) from a running build of THIS site (npm run build && npx next start -p 4951).
 // Usage: node scripts/home/capture-map-teaser.cjs out.png 4.4 7700 8290 4 440 330   (zoom, lat = source y, lng = source x of the GTADB base, dpr, clip W, clip H)
 // Needs playwright-core + Chrome. Vice City islands + downtown, labels on, UI hidden; resize to 1200/800/480 px WebP (q82).

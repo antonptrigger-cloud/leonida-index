@@ -36,9 +36,10 @@ export default function Page() {
         It is not Rockstar’s map and not the in-game geography, and it carries an “Illustrative base map” note on the map itself. Region and district names on it are drawn by the site and come only from Rockstar’s own pages; positions are approximate.
       </p>
       <p className="mt-3 max-w-xl text-ink-2">
-        Vendor, shop and service categories (gas, clothing, tattoo, banks and so on) are our own grouping with our own icons. Only nine places carry
-        one from data, and each is named by Rockstar itself; where we placed a pin using a GTADB.org record for its direction only, that record is credited in
-        the pin and in our data credits. Players can add a category when they submit a place. Positions stay approximate.
+        Vendor, shop and service categories (gas, clothing, tattoo, banks and so on) are our own grouping with our own icons. A pin gets a category from
+        its GTADB.org record’s own tag, or from the shop name in that record, or because Rockstar names the place itself; each pin credits its record. We only add
+        records GTADB marks with a confirmed in-game name and location, and leave out anything it flags as unconfirmed, from the 2022 events list or duplicated.
+        Players can add a category when they submit a place.
       </p>
     </div>
   );
