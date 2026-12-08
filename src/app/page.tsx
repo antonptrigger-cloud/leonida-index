@@ -18,6 +18,16 @@ const HOME_PINS = SEED_PINS.filter((p) => !p.spoiler).map(toPublicPin);
 export const metadata = metaFor("/");
 
 const POPULAR = [
+  { href: "/guides/missions", label: "Walkthrough" },
+  { href: "/guides/secret-vehicles", label: "Secret vehicles" },
+  { href: "/guides/garages", label: "Garages" },
+  { href: "/guides/bank-robbery", label: "Bank robbery" },
+  { href: "/guides/money", label: "Money" },
+  { href: "/guides/relationship", label: "Relationship" },
+  { href: "/guides/cheats", label: "Cheats" },
+  { href: "/guides/trophies", label: "Trophies" },
+  { href: "/guides/collectibles", label: "Collectibles" },
+  { href: "/secrets", label: "Secrets" },
   { href: "/guides/wanted", label: "Wanted system" },
   { href: "/guides/beginner", label: "Beginner guide" },
   { href: "/database", label: "Database" },

@@ -36,7 +36,7 @@ export const SITE = {
   url: "https://www.leonidaviceguide.com",
   locale: "en_AU",
   description:
-    "Interactive GTA 6 map of Leonida and Vice City, plus guides, secrets, tips, characters and launch info for Grand Theft Auto VI. A community-built fan site.",
+    "Interactive GTA 6 map of Leonida and Vice City, plus the mission walkthrough, guides, secrets, characters and news. A community-built fan site.",
   /** Last time the evergreen content was reviewed; used as a sitemap fallback. */
   updated: "2026-11-18",
   themeColor: "#0a0a0b",
@@ -101,6 +101,7 @@ export const ROUTES: Record<string, RouteSeo> = {
     absoluteTitle: true,
     description: SITE.description,
     crumb: "Home",
+    updated: "2026-12-08",
     changeFrequency: "daily",
     priority: 1,
   },

@@ -18,8 +18,12 @@ export default function Page() {
           <p>Tropical archipelago. Dive bars like The Rusty Anchor, boats, underwater.</p>
         </section>
         <section>
-          <h2 className="mb-2 text-sm uppercase tracking-widest text-turq">Known landmarks</h2>
-          <p className="text-muted">Add named places here as they are confirmed.</p>
+          <h2 className="mb-2 text-sm uppercase tracking-widest text-turq">Read more</h2>
+          <ul className="list-disc space-y-1 pl-5">
+            <li><Link href="/database/locations/key-lento" className="text-orange hover:text-pink">Key Lento in GTA 6: where it is and what is nearby</Link></li>
+            <li><Link href="/database/locations" className="text-orange hover:text-pink">GTA 6 locations: regions, counties and named places</Link></li>
+            <li><Link href="/guides/missions" className="text-orange hover:text-pink">Mission walkthrough: every story mission in order</Link></li>
+          </ul>
         </section>
         <section>
           <h2 className="mb-2 text-sm uppercase tracking-widest text-turq">On the map</h2>
