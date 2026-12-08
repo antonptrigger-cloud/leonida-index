@@ -44,6 +44,7 @@ news | /news | News hub | live; categories: Launch, Servers & patches, Reviews, 
 news | /news/release-date | Release date, platforms & price | live; reference page (also in the archive)
 news | /news/gta-6-live-new-zealand-launch-report | Live in New Zealand | live
 news | /news/gta-6-reviews-metacritic-99 | GTA 6 reviews | live tracker
+news | /news/gta-6-patch-notes-december-8 | December 8 patch 1.003.001 | live (published 9 Dec 2026 8:11 AM AEST, owner approved); News category: Servers & patches; Rockstar Support (8 Dec section) + Push Square, Digital Foundry, VGC, GameSpot, GamesRadar+, IGN (stash glitch: confirmed patched by IGN and GamesRadar+ testing, not listed in Rockstar's notes); links /news/gta-6-patch-notes (PR #124)
 news | /news/gta-6-patch-notes-november-30 | November 30 patch notes | live (published 2 Dec 2026, owner approved); official Title Update 930.087.001 / 1.003.000
 news | /news/gta-6-patch-notes | Patch notes tracker (every update) | live (published 9 Dec 2026 8:11 AM AEST, owner approved); live tracker, News category: Servers & patches; data in src/lib/news/patches.ts (newest first, bump PATCHES_CHECKED on every edit); 23 Nov, 30 Nov, 8 Dec from Rockstar Support + main outlets
 news | /news/gta-6-ps5-update-patches-servers | Server status & known issues | live tracker

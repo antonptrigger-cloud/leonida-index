@@ -148,6 +148,8 @@ export const PATCH_NOV30_PUBLISHED = "2026-12-02T23:28:04+10:00";
  */
 export const GLITCHES_DEC8_PUBLISHED = "2026-12-08T17:59:00+10:00";
 
+/** 9 Dec dated story on the 8 Dec title update 1.003.001. Set to the draft time; set to the approval time at merge. */
+export const DEC09_PATCH_PUBLISHED = "2026-12-09T08:11:00+10:00";
 /** 9 Dec corrections (cheats refresh, stash bag patched, glitch tracker, first-person page). Set to the owner approval time (9 Dec 2026 8:11 AM AEST). */
 export const DEC09_UPDATED = "2026-12-09T08:11:00+10:00";
 
@@ -1487,6 +1489,64 @@ export const NEWS: NewsItem[] = [
       {
         question: "How long does it take to 100% GTA 6?",
         answer: "Both outlets estimate over 200 hours. Neither team has confirmed a full completion.",
+      },
+    ],
+  },
+  {
+    slug: "gta-6-patch-notes-december-8",
+    title: "GTA 6 Patch 1.003.001: December 8 Update",
+    description:
+      "Rockstar's 8 December GTA 6 patch, version 1.003.001, is out on PS5 and Xbox. The 13 fixes in plain words, the download sizes and the stash glitch status.",
+    crumb: "December 8 patch notes",
+    teaser:
+      "Version 1.003.001 is out on PS5 and Xbox. Three story missions unstuck, more autosave work and visual fixes: the 13 fixes, the download sizes, and IGN and GamesRadar+ testing showing the stash bag glitch patched.",
+    tag: "Patches",
+    category: "servers",
+    keywords: [
+      "GTA 6 patch notes",
+      "GTA 6 1.003.001",
+      "GTA 6 December 8 update",
+      "GTA 6 latest update",
+      "GTA 6 title update",
+      "GTA 6 930.087.001",
+      "GTA 6 stash bag glitch patched",
+    ],
+    published: DEC09_PATCH_PUBLISHED,
+    updated: DEC09_PATCH_PUBLISHED,
+    citations: [
+      "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+      "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
+      "https://www.digitalfoundry.net/news/2026/12/third-gta-6-patch-fixes-heat-haze-bug-pop-in-autosaves-and-more",
+      "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs/",
+      "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/",
+      "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
+      "https://sea.ign.com/grand-theft-auto-vi-rumored-title/252929/gta-6-infinite-money-glitch-seemingly-removed-in-latest-update",
+    ],
+    faq: [
+      {
+        question: "What is the latest GTA 6 patch?",
+        answer:
+          "As of 9 December 2026, the latest update is the one Rockstar listed in the December 8, 2026 section of its GTAVI Title Update 930.087.001 notes, for PS5 and Xbox Series X|S. Push Square and Digital Foundry list the console version as 1.003.001, and Digital Foundry says Xbox shows 1.0.3.1.",
+      },
+      {
+        question: "What does the GTA 6 8 December update fix?",
+        answer:
+          "Rockstar lists 13 fixes: three story missions that could stop progressing, plus ten general fixes covering autosaves, a heat haze graphics bug, LOD pops, merged or invisible player models, getting stuck in Joey's Mod Shop, clipping through the map while using the phone, Wanted levels, Store page tile links and in-game text.",
+      },
+      {
+        question: "How big is the GTA 6 1.003.001 update?",
+        answer:
+          "About 600 MB on PS5, according to Push Square, Digital Foundry and VGC. On Xbox Series X|S the figures differ: 1.77 GB per Digital Foundry and around 1.7 GB per VGC.",
+      },
+      {
+        question: "Did the 8 December GTA 6 patch fix the stash bag money glitch?",
+        answer:
+          "Confirmed patched by IGN and GamesRadar+ testing, not listed in Rockstar's notes. IGN's Simon Cardy and a GamesRadar+ writer each tested the stash bag money exploit on 8 December and say it no longer works.",
+      },
+      {
+        question: "Does the 8 December GTA 6 patch add new content?",
+        answer:
+          "No. Rockstar's 8 December section is a list of bug fixes and does not mention new missions, vehicles or modes.",
       },
     ],
   },

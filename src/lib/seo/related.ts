@@ -306,6 +306,7 @@ function score(a: Item, b: Item, idf: Map<string, number>): number {
 export const NEWS_GUIDES: Record<string, string[]> = {
   "/news/gta-6-live-new-zealand-launch-report": ["/guides/beginner", "/guides/missions"],
   "/news/gta-6-reviews-metacritic-99": ["/guides/missions", "/guides/beginner"],
+  "/news/gta-6-patch-notes-december-8": ["/guides/saving", "/guides/beginner"],
   "/news/gta-6-patch-notes-november-30": ["/guides/beginner", "/guides/wanted", "/guides/change-clothes-after-robbery"],
   "/news/gta-6-ps5-update-patches-servers": ["/guides/beginner"],
   "/news/gta-6-release-countdown": ["/guides/beginner", "/guides/missions"],
