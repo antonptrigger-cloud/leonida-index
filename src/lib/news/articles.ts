@@ -146,6 +146,9 @@ export const PATCH_NOV30_PUBLISHED = "2026-12-02T23:28:04+10:00";
  */
 export const GLITCHES_DEC8_PUBLISHED = "2026-12-08T17:59:00+10:00";
 
+/** 8 Dec batch (Take-Two PC wording, BnF archive). Set to the owner approval time (8 Dec 2026 5:59 PM AEST). */
+export const DEC08_PUBLISHED = "2026-12-08T17:59:00+10:00";
+
 export const newsPath = (slug: string) => `/news/${slug}`;
 
 export const NEWS: NewsItem[] = [
@@ -206,6 +209,49 @@ export const NEWS: NewsItem[] = [
     ],
   },
   {
+    slug: "gta-6-pc-take-two-commercial-release",
+    title: "Take-Two Notices Point to GTA 6 on PC",
+    description:
+      "Take-Two's GitHub takedown notices refer to its own commercial release of GTA 6 on PC. What the notices say, and what is still not announced.",
+    crumb: "Take-Two PC wording",
+    teaser:
+      "Takedown notices against unofficial PC ports mention Take-Two's own 'commercial release'. PC Gamer and GamesRadar+ read it as the first nod to a PC version. No date.",
+    tag: "Platforms",
+    category: "platforms",
+    keywords: [
+      "GTA 6 PC",
+      "GTA 6 PC release",
+      "GTA 6 PC commercial release",
+      "Take-Two DMCA GTA 6",
+      "GTA 6 PC port takedown",
+      "is GTA 6 coming to PC",
+    ],
+    published: DEC08_PUBLISHED,
+    updated: DEC08_PUBLISHED,
+    citations: [
+      "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-2.md",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
+      "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+    ],
+    faq: [
+      {
+        question: "Has Take-Two confirmed GTA 6 for PC?",
+        answer:
+          "Not with an announcement. Take-Two's December takedown notices on GitHub refer to unofficial PC builds appearing 'prior to Take-Two's commercial release'. PC Gamer and GamesRadar+ read that as the first acknowledgement of an official PC version, but there is no date, price or store page.",
+      },
+      {
+        question: "When is GTA 6 coming out on PC?",
+        answer:
+          "There is no official date as of 8 December 2026. The takedown notices do not give one, and Rockstar has not announced a PC version.",
+      },
+      {
+        question: "Can I play GTA 6 on PC now?",
+        answer:
+          "Not officially. Grand Theft Auto VI is out on PlayStation 5 and Xbox Series X|S only. Take-Two is filing takedowns against unofficial PC port projects.",
+      },
+    ],
+  },
+  {
     slug: "gta-6-stash-bag-money-glitch",
     title: "GTA 6 Stash Bag Money Glitch: Steps and Patch Status",
     description:
@@ -251,6 +297,48 @@ export const NEWS: NewsItem[] = [
         question: "Is there a cap on the stash bag glitch?",
         answer:
           "PC Gamer says marked bills seem to max out around $320K, and GamesRadar+ says there appears to be a cap and that a bag's value can drop if you push it too far.",
+      },
+    ],
+  },
+  {
+    slug: "gta-6-national-library-of-france",
+    title: "GTA 6 Enters France's National Library",
+    description:
+      "Rockstar has given the National Library of France (BnF) an archive of GTA 6 development material. What it holds, and who will be able to study it.",
+    crumb: "BnF archive",
+    teaser:
+      "Rockstar handed the BnF a specially assembled archive of how GTA 6 was made. The BnF says only approved researchers will get access; AFP says from early 2027.",
+    tag: "Explainer",
+    category: "launch",
+    keywords: [
+      "GTA 6 National Library of France",
+      "GTA 6 BnF",
+      "GTA 6 archive",
+      "Rockstar BnF donation",
+      "GTA 6 development archive",
+    ],
+    published: DEC08_PUBLISHED,
+    updated: DEC08_PUBLISHED,
+    citations: [
+      "https://www.bnf.fr/fr/actualites/la-bnf-accueille-gtavi-dans-ses-collections",
+      "https://www.bnf.fr/sites/default/files/2026-12/DP%20-%20BNF%20x%20ROCKSTAR_WEB.pdf",
+      "https://www.afp.com/en/hugo-camus-gta-french-national-library-expands-collection",
+    ],
+    faq: [
+      {
+        question: "What did Rockstar give the National Library of France?",
+        answer:
+          "The BnF says Rockstar donated a set of documents assembled specially for the library about the design and development of GTA 6, mixing text and images from different stages of production. AFP reports the material includes sketches, intermediate stages and working versions, handed over on a hard drive.",
+      },
+      {
+        question: "Can the public see the GTA 6 archive at the BnF?",
+        answer:
+          "No. The BnF says the GTA 6 archive is reserved for researchers who apply for permission in advance. AFP reports it will be open to researchers from early 2027.",
+      },
+      {
+        question: "When was the GTA 6 BnF archive announced?",
+        answer:
+          "The handover was announced at the BnF's François-Mitterrand site in Paris on Thursday 3 December 2026, according to AFP. The BnF posted its own news item on 7 December.",
       },
     ],
   },
