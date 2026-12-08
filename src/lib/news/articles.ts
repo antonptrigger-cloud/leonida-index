@@ -142,9 +142,9 @@ export const PC_STATUS_UPDATED = "2026-11-28T01:22:00+10:00";
 export const PATCH_NOV30_PUBLISHED = "2026-12-02T23:28:04+10:00";
 
 /**
- * 8 Dec glitch pieces (first-person rewrite, stash bag page, post-patch tracker). Draft time; set to the owner's approval / merge time when they go live.
+ * 8 Dec glitch pieces (first-person rewrite, stash bag page, post-patch tracker). Set to the owner approval time (8 Dec 2026 5:59 PM AEST).
  */
-export const GLITCHES_DEC8_PUBLISHED = "2026-12-08T17:30:00+10:00";
+export const GLITCHES_DEC8_PUBLISHED = "2026-12-08T17:59:00+10:00";
 
 export const newsPath = (slug: string) => `/news/${slug}`;
 
