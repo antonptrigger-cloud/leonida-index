@@ -33,7 +33,7 @@ export default function Page() {
   return (
     <NewsLayout slug={SLUG} kicker="News · Glitches" title="GTA 6 glitches after the 30 November patch: what still works" source="Rockstar Support, PC Gamer, GamesRadar+, IGN, GameSpot, Kotaku, Digital Foundry, VGC, Push Square">
       <Lede>
-        Rockstar&rsquo;s 30 November update killed two of the launch-week tricks and left the best-known money glitch alone. This page tracks each glitch the main outlets have covered, what the patch did to it, and when a main outlet last checked.
+        Rockstar&rsquo;s 30 November update killed two of the launch-week tricks. GamesRadar+ says the best-known money glitch, stash bag duplication, still worked afterwards. This page tracks each glitch the main outlets have covered, what the patch did to it, and when a main outlet last checked.
         It was last checked on 8 December 2026, and we found no newer update.
       </Lede>
 

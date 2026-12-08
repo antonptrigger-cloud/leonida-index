@@ -156,7 +156,7 @@ export const NEWS: NewsItem[] = [
       "What the 30 November GTA 6 patch killed and what still works: first-person, Xbox frame-rate and money glitches, with sources, risks and patch status.",
     crumb: "Glitches after the patch",
     teaser:
-      "The 30 November update killed the phone first-person trick and the Xbox frame-rate unlock. Stash bag duplication and a garage first-person trick are still going. Sources and dates.",
+      "The 30 November update killed the phone first-person trick and the Xbox frame-rate unlock. GamesRadar+ says stash bag duplication and the garage first-person trick still worked on 4 Dec. Sources and dates.",
     tag: "Glitches",
     category: "glitches",
     live: true,
@@ -178,6 +178,8 @@ export const NEWS: NewsItem[] = [
       "https://www.digitalfoundry.net/features/gta-6s-unlocked-frame-rate-glitch-tested-is-there-a-case-for-40fps",
       "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/",
       "https://in.ign.com/grand-theft-auto-vi/278127/gta-6-update-01003000-rolling-out-now-no-patch-notes-yet",
+      "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-at-60fps-is-actually-possible-thanks-to-an-xbox-series-x-glitch-but-you-might-need-to-stomach-double-speed-animations-too/",
       "https://www.pcgamer.com/games/grand-theft-auto/gta-6-infinite-money-glitch/",
     ],
     faq: [
@@ -207,10 +209,10 @@ export const NEWS: NewsItem[] = [
     slug: "gta-6-stash-bag-money-glitch",
     title: "GTA 6 Stash Bag Money Glitch: Steps and Patch Status",
     description:
-      "PC Gamer and GamesRadar+ both cover the GTA 6 stash bag money glitch. Steps, caps, risks, and why the 30 Nov patch didn't touch it, as of 8 Dec.",
+      "PC Gamer and GamesRadar+ both cover the GTA 6 stash bag money glitch. Steps, caps, risks, and whether it still works after the 30 Nov patch, as of 8 Dec.",
     crumb: "Stash bag money glitch",
     teaser:
-      "Drop a loaded stash bag, pick it back up, and its value climbs. PC Gamer and GamesRadar+ tested it; the 30 November patch didn't remove it. Steps, caps and risks.",
+      "Drop a loaded stash bag, pick it back up, and its value climbs. PC Gamer and GamesRadar+ tested it, and GamesRadar+ says it still worked after the 30 November patch. Steps, caps and risks.",
     tag: "Glitches",
     category: "glitches",
     keywords: [
@@ -419,7 +421,9 @@ export const NEWS: NewsItem[] = [
       "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
       "https://nordic.ign.com/grand-theft-auto-vi/116192/rockstar-just-killed-the-gta-6-first-person-glitch-sparking-community-debate",
       "https://in.ign.com/grand-theft-auto-vi/278246/less-than-24-hours-after-rockstar-patched-out-gta-6s-first-person-glitch-players-have-discovered-a-n",
+      "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/",
       "https://www.gamespot.com/articles/gta-6s-first-person-glitch-has-returned-and-its-easier-to-activate/",
+      "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904",
       "https://kotaku.com/grand-theft-auto-vi-gta6-first-person-exploit-mode-bug-patch-2001002056",
       "https://www.gamesradar.com/games/grand-theft-auto/gta-6-first-person-mode-explained/",
       "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-playable-in-first-person-heres-how-to-activate-it/",
