@@ -338,6 +338,8 @@ export const NEWS_GUIDES: Record<string, string[]> = {
   "/news/gta-6-vice-city-portal-easter-egg": ["/guides/beginner", "/guides/cheats", "/guides/secret-vehicles"],
   "/news/gta-6-mario-luigi-hats-easter-egg": ["/guides/change-clothes", "/guides/beginner", "/guides/secret-vehicles"],
   "/news/gta-6-pc-take-two-commercial-release": ["/guides/beginner", "/tools/edition-compare"],
+  "/news/gta-6-patch-notes": ["/guides/saving", "/guides/beginner", "/guides/missions"],
+  "/news/gta-6-dlc-story-expansion": ["/guides/money", "/guides/collectibles"],
   "/news/gta-6-national-library-of-france": ["/guides/beginner", "/database/radio-stations", "/guides/missions"],
 };
 
