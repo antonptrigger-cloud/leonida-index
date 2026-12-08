@@ -17,7 +17,7 @@
  * leftovers, and falls back to the latest in-section items. It never links to itself and
  * only returns routes registered (and indexable) in ROUTES. No map files are imported.
  */
-import { MISSIONS, missionPath } from "@/lib/guides/missions";
+import { MISSIONS, missionChapter, missionChapterOrder, missionPath } from "@/lib/guides/missions";
 import { NEWS, newsPath } from "@/lib/news/articles";
 import { CHARACTERS, characterPath } from "@/lib/characters/characters";
 import { cardAllowed, introChapter } from "@/lib/spoiler-characters";
@@ -124,10 +124,14 @@ function buildItems(): Item[] {
 
   // Missions: scan only visible-by-default copy.
   for (const m of MISSIONS) {
-    const text = [m.name, m.teaser, ...m.intro, ...m.facts.map((f) => `${f.label} ${f.value}`)].join(" ");
+    // Hidden-title mission pages (Chapter 1 #18 and all Chapter 2+ pages) carry their real name in `name`
+    // for the page title, H1 and breadcrumb, but their Related cards and tags keep the neutral
+    // "Chapter N, Mission X" label, so the Related block does not reshuffle or name later missions elsewhere.
+    const label = m.hidden ? `Chapter ${missionChapter(m)}, Mission ${missionChapterOrder(m)}` : m.name;
+    const text = [label, m.teaser, ...m.intro, ...m.facts.map((f) => `${f.label} ${f.value}`)].join(" ");
     items.push({
       href: missionPath(m.slug),
-      title: m.name,
+      title: label,
       label: `Mission guide ${String(m.order).padStart(2, "0")}`,
       section: "guide",
       blurb: "Step-by-step walkthrough. Story details stay blurred until you reveal them.",
@@ -137,8 +141,7 @@ function buildItems(): Item[] {
   }
 
   // Static guides and tools: from their registry copy.
-  const GUIDE_PATHS = ["/guides/beginner", "/guides/wanted", "/guides/stealing-cars", "/guides/activities", "/guides/money", "/guides/cheats", "/guides/trophies", "/guides/collectibles", "/guides/strangers-and-freaks", "/guides/bigfoot-skunk-ape", "/guides/secret-vehicles", "/guides/chapter-3-side-job-locations", "/guides/map-size", "/guides/fast-travel", "/guides/garages", "/guides/saving", "/guides/switch-characters", "/guides/change-clothes", "/guides/store-clothes-in-trunk", "/guides/change-clothes-after-robbery", "/guides/first-person", "/guides/relationship", "/guides/fix-jason-lucia-relationship", "/guides/difficulty", "/guides/find-next-mission", "/guides/retry-and-replay-missions", "/guides/criminal-profile", "/guides/100-percent-completion", "/guides/after-the-story", "/guides/stunts-hunting-waink", "/guides/endings", "/guides/story-choices", "/guides/strip-clubs", "/guides/weapons", "/guides/bank-robbery", "/tools/edition-compare"];
-  for (const href of GUIDE_PATHS) {
+>>>>>>> origin/main
     const r = ROUTES[href];
     if (!r) continue;
     items.push({
@@ -334,6 +337,8 @@ export const NEWS_GUIDES: Record<string, string[]> = {
   "/news/gta-6-vice-city-portal-easter-egg": ["/guides/beginner", "/guides/cheats", "/guides/secret-vehicles"],
   "/news/gta-6-mario-luigi-hats-easter-egg": ["/guides/change-clothes", "/guides/beginner", "/guides/secret-vehicles"],
   "/news/gta-6-pc-take-two-commercial-release": ["/guides/beginner", "/tools/edition-compare"],
+  "/news/gta-6-patch-notes": ["/guides/saving", "/guides/beginner", "/guides/missions"],
+  "/news/gta-6-dlc-story-expansion": ["/guides/money", "/guides/collectibles"],
   "/news/gta-6-national-library-of-france": ["/guides/beginner", "/database/radio-stations", "/guides/missions"],
 };
 
