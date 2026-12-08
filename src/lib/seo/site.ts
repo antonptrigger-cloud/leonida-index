@@ -25,6 +25,9 @@ import { WEAPONS_PUBLISHED, WEAPONS_VERIFIED } from "@/lib/guides/weapons";
 import { GARAGES_PUBLISHED, GARAGES_VERIFIED } from "@/lib/guides/garages";
 import { SAVING_PUBLISHED, SAVING_STEPS, SAVING_VERIFIED } from "@/lib/guides/saving";
 import { SWITCH_PUBLISHED, SWITCH_STEPS, SWITCH_VERIFIED } from "@/lib/guides/switching";
+import { NEXTMISSION_PUBLISHED, NEXTMISSION_STEPS, NEXTMISSION_VERIFIED } from "@/lib/guides/find-next-mission";
+import { REPLAY_PUBLISHED, REPLAY_STEPS, REPLAY_VERIFIED } from "@/lib/guides/replay-missions";
+import { PROFILE_PUBLISHED, PROFILE_STEPS, PROFILE_VERIFIED } from "@/lib/guides/criminal-profile";
 import { NEWS, newsPath } from "@/lib/news/articles";
 import { CHARACTERS, LAST_VERIFIED as CHARACTERS_VERIFIED, characterPath } from "@/lib/characters/characters";
 import { DB_UPDATED, DB_VERIFIED, REFERENCE_PAGES } from "@/lib/database/reference";
@@ -400,6 +403,39 @@ export const ROUTES: Record<string, RouteSeo> = {
     priority: 0.8,
     updated: DIFFICULTY_VERIFIED,
     published: DIFFICULTY_PUBLISHED,
+  },
+  "/guides/find-next-mission": {
+    title: "GTA 6 Next Mission Not Showing? How to Find It",
+    description: "Can't find your next GTA 6 mission? How to open the Story list, set a waypoint, read the map icons, and what to try when no new mission appears.",
+    crumb: "Find your next mission",
+    kind: "howto",
+    steps: NEXTMISSION_STEPS,
+    changeFrequency: "weekly",
+    priority: 0.8,
+    updated: NEXTMISSION_VERIFIED,
+    published: NEXTMISSION_PUBLISHED,
+  },
+  "/guides/retry-and-replay-missions": {
+    title: "GTA 6 Mission Failed: Retry, Restart and Replay Missions",
+    description: "GTA 6 has no mission replay or gold medals. How to retry or restart a failed mission, pause, revisit old missions with a manual save, and what repeats.",
+    crumb: "Retry and replay missions",
+    kind: "howto",
+    steps: REPLAY_STEPS,
+    changeFrequency: "weekly",
+    priority: 0.8,
+    updated: REPLAY_VERIFIED,
+    published: REPLAY_PUBLISHED,
+  },
+  "/guides/criminal-profile": {
+    title: "GTA 6 Criminal Profile Explained: All 5 Levels",
+    description: "GTA 6 Criminal Profile explained: the five levels, how to check yours, what each does to Focus and the police, and how to move back toward Professional.",
+    crumb: "Criminal Profile",
+    kind: "howto",
+    steps: PROFILE_STEPS,
+    changeFrequency: "weekly",
+    priority: 0.8,
+    updated: PROFILE_VERIFIED,
+    published: PROFILE_PUBLISHED,
   },
   "/guides/relationship": {
     title: "GTA 6 Relationship Guide: Raise Jason & Lucia's Level",
