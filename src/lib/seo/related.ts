@@ -137,7 +137,7 @@ function buildItems(): Item[] {
   }
 
   // Static guides and tools: from their registry copy.
-  const GUIDE_PATHS = ["/guides/beginner", "/guides/wanted", "/guides/stealing-cars", "/guides/activities", "/guides/money", "/guides/cheats", "/guides/trophies", "/guides/collectibles", "/guides/strangers-and-freaks", "/guides/bigfoot-skunk-ape", "/guides/secret-vehicles", "/guides/chapter-3-side-job-locations", "/guides/map-size", "/guides/fast-travel", "/guides/garages", "/guides/saving", "/guides/switch-characters", "/guides/change-clothes", "/guides/store-clothes-in-trunk", "/guides/change-clothes-after-robbery", "/guides/first-person", "/guides/relationship", "/guides/fix-jason-lucia-relationship", "/guides/difficulty", "/guides/strip-clubs", "/guides/weapons", "/guides/bank-robbery", "/tools/edition-compare"];
+  const GUIDE_PATHS = ["/guides/beginner", "/guides/wanted", "/guides/stealing-cars", "/guides/activities", "/guides/money", "/guides/cheats", "/guides/trophies", "/guides/collectibles", "/guides/strangers-and-freaks", "/guides/bigfoot-skunk-ape", "/guides/secret-vehicles", "/guides/chapter-3-side-job-locations", "/guides/map-size", "/guides/fast-travel", "/guides/garages", "/guides/saving", "/guides/switch-characters", "/guides/change-clothes", "/guides/store-clothes-in-trunk", "/guides/change-clothes-after-robbery", "/guides/first-person", "/guides/relationship", "/guides/fix-jason-lucia-relationship", "/guides/difficulty", "/guides/find-next-mission", "/guides/retry-and-replay-missions", "/guides/criminal-profile", "/guides/strip-clubs", "/guides/weapons", "/guides/bank-robbery", "/tools/edition-compare"];
   for (const href of GUIDE_PATHS) {
     const r = ROUTES[href];
     if (!r) continue;
@@ -328,9 +328,13 @@ export const NEWS_GUIDES: Record<string, string[]> = {
   "/news/gta-6-army-reenlistment-four-day-pass": ["/database/characters/jason-duval", "/guides/beginner", "/guides/missions"],
   "/news/gta-6-the-album-tracklist": ["/database/radio-stations", "/guides/beginner", "/guides/activities"],
   "/news/gta-6-first-person-glitch": ["/guides/first-person", "/guides/saving", "/guides/beginner"],
+  "/news/gta-6-stash-bag-money-glitch": ["/guides/money", "/guides/saving", "/guides/bank-robbery"],
+  "/news/gta-6-glitches-after-patch-1-003": ["/guides/saving", "/guides/money", "/guides/cheats"],
   "/news/gta-6-bank-vaults-how-to-open": ["/guides/bank-robbery", "/guides/money", "/guides/wanted"],
   "/news/gta-6-vice-city-portal-easter-egg": ["/guides/beginner", "/guides/cheats", "/guides/secret-vehicles"],
   "/news/gta-6-mario-luigi-hats-easter-egg": ["/guides/change-clothes", "/guides/beginner", "/guides/secret-vehicles"],
+  "/news/gta-6-pc-take-two-commercial-release": ["/guides/beginner", "/tools/edition-compare"],
+  "/news/gta-6-national-library-of-france": ["/guides/beginner", "/database/radio-stations", "/guides/missions"],
 };
 
 /** Fewest related links a content page may end up with (also enforced by `npm run seo:audit`). */
