@@ -69,6 +69,7 @@ export const PATCHES: PatchEntry[] = [
     reported: [
       "Confirmed patched by IGN and GamesRadar+ testing, not listed in Rockstar’s notes. IGN’s Simon Cardy and a GamesRadar+ writer each tested the stash bag money exploit on 8 December and say it no longer works. Rockstar’s 8 December section has no line about it.",
     ],
+    article: "gta-6-patch-notes-december-8",
     sources: [
       { href: RS_TU_NOTES, label: "Rockstar Support: GTAVI Title Update 930.087.001 Notes, December 8, 2026 section", kind: "Official" },
       { href: "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here", label: "Push Square, 8 Dec 2026 (PS5 1.003.001, about 600 MB)", kind: "News outlet" },
