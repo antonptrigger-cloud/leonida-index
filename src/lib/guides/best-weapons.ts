@@ -144,7 +144,7 @@ export const TIERS: Tier[] = [
         label: "reported",
         by: "PC Gamer",
         price: "Free find",
-        note: "PC Gamer, which calls it the Kolt 556, says this Duke carbine variant is \"quite high accuracy for a full auto assault rifle\" but has no suppressor. It's in a gun case on the kitchen table of a Kolts stash house, near the safe.",
+        note: "PC Gamer says this Duke carbine variant is \"quite high accuracy for a full auto assault rifle\" but has no suppressor. It's in a gun case on the kitchen table of a Kolts stash house, near the safe.",
       },
       {
         name: "Scrapper VF5C (unique)",

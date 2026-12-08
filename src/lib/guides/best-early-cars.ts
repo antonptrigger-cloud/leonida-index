@@ -66,7 +66,7 @@ export const PICKS: EarlyPick[] = [
   {
     car: "Canis Gunrunner Kamacho",
     role: "Winch truck for towing ATMs",
-    where: "Garage of the Leonida Carrier Warehouse robbery site, south of Balsero, western Vice-Dale County",
+    where: "Garage of the Leonida Carrier Warehouse robbery site in western Vice-Dale County, near the Vice City airport",
     fee: "$6,700",
     label: "reported",
     by: "GameSpot",

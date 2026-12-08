@@ -188,7 +188,7 @@ export default function BestEarlyCarsGuide() {
             <H2 id="kamachos">Trucks and off-road: two Kamachos</H2>
             <div className="mt-4x max-w-2xl space-y-4x text-ink-2">
               <p>
-                <strong className="text-ink">Canis Gunrunner Kamacho (GameSpot).</strong> A massive 4×4 pickup with a winch on the back. GameSpot says the winch can tow cars and boats, and can pull ATMs away so you can loot them<R />. It sits in the garage of the Leonida Carrier Warehouse robbery site, south of Balsero in western Vice-Dale County. The fee is $6,700<R />.
+                <strong className="text-ink">Canis Gunrunner Kamacho (GameSpot).</strong> A massive 4×4 pickup with a winch on the back. GameSpot says the winch can tow cars and boats, and can pull ATMs away so you can loot them<R />. It sits in the garage of the Leonida Carrier Warehouse robbery site in western Vice-Dale County, near the Vice City airport. The fee is $6,700<R />.
               </p>
               <p>
                 <strong className="text-ink">Canis Black Moth Kamacho (GamesRadar+).</strong> GamesRadar+ picks this variant for off-road driving and says it has &quot;some of the best stats in the game for off-road handling&quot;<R />. It&apos;s in a gang hideout to the north-east of Watson Bay in the Grassrivers area. The front gate is guarded, and GamesRadar+ suggests climbing the back fence. It also gives a $6,700 fee<R />. See the <A href="/map/grassrivers">Grassrivers map region</A>.
