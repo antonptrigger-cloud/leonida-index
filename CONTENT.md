@@ -38,6 +38,11 @@ guide | /guides/chapter-3-side-job-locations | Chapter 3 side job locations | li
 guide | /guides/strangers-and-freaks | Strangers & Freaks | live
 guide | /guides/strip-clubs | Strip clubs | live; locations and prices (overlaps `/secrets/strip-clubs`)
 guide | /guides/weapons | Weapons | live; shops and saving
+guide | /guides/100-percent-completion | 100% completion checklist | live (owner approved 9 Dec 2026); 35 lines, IGN weights Reported
+guide | /guides/after-the-story | After the story | live (owner approved 9 Dec 2026); no ending content on the page, no spoiler blur
+guide | /guides/stunts-hunting-waink | Stunts, hunting and WAiNK | live (owner approved 9 Dec 2026); anchors #stunts, #hunting, #waink
+guide | /guides/endings | Endings explained | live (owner approved 9 Dec 2026); every ending detail inside spoiler blurs
+guide | /guides/story-choices | Story choices | live (owner approved 9 Dec 2026); Chapter 3 finale section held back with the heists work
 tool | /tools/edition-compare | Editions | live
 meta | /sources | Sources | live
 news | /news | News hub | live; categories: Launch, Servers & patches, Reviews, Sales, Events, Streamers, Platforms & PC, Music, Glitches, Traffic records

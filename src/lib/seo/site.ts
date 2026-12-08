@@ -29,6 +29,11 @@ import { SWITCH_PUBLISHED, SWITCH_STEPS, SWITCH_VERIFIED } from "@/lib/guides/sw
 import { NEXTMISSION_PUBLISHED, NEXTMISSION_STEPS, NEXTMISSION_VERIFIED } from "@/lib/guides/find-next-mission";
 import { REPLAY_PUBLISHED, REPLAY_STEPS, REPLAY_VERIFIED } from "@/lib/guides/replay-missions";
 import { PROFILE_PUBLISHED, PROFILE_STEPS, PROFILE_VERIFIED } from "@/lib/guides/criminal-profile";
+import { COMPLETION_PUBLISHED, COMPLETION_STEPS, COMPLETION_VERIFIED } from "@/lib/guides/completion";
+import { AFTER_PUBLISHED, AFTER_STEPS, AFTER_VERIFIED } from "@/lib/guides/after-the-story";
+import { SHW_PUBLISHED, SHW_STEPS, SHW_VERIFIED } from "@/lib/guides/stunts-hunting-waink";
+import { ENDINGS_PUBLISHED, ENDINGS_VERIFIED } from "@/lib/guides/endings";
+import { CHOICES_PUBLISHED, CHOICES_VERIFIED } from "@/lib/guides/story-choices";
 import { NEWS, newsPath } from "@/lib/news/articles";
 import { CHARACTERS, LAST_VERIFIED as CHARACTERS_VERIFIED, characterPath } from "@/lib/characters/characters";
 import { DB_UPDATED, DB_VERIFIED, REFERENCE_PAGES } from "@/lib/database/reference";
@@ -458,6 +463,59 @@ export const ROUTES: Record<string, RouteSeo> = {
     priority: 0.8,
     updated: PROFILE_VERIFIED,
     published: PROFILE_PUBLISHED,
+  },
+  "/guides/100-percent-completion": {
+    title: "GTA 6 100% Completion Checklist: All 35 Requirements",
+    description: "GTA 6 100% completion checklist: all 35 requirements in one table, how many of each you need, which lines allow spares, and where to track progress.",
+    crumb: "100% completion checklist",
+    kind: "howto",
+    steps: COMPLETION_STEPS,
+    changeFrequency: "weekly",
+    priority: 0.8,
+    updated: COMPLETION_VERIFIED,
+    published: COMPLETION_PUBLISHED,
+  },
+  "/guides/after-the-story": {
+    title: "GTA 6 After the Story: Can You Keep Playing? Post-Game",
+    description: "Can you keep playing GTA 6 after the credits? What the post-game unlocks, what carries over, what to do next, and how to protect your save first.",
+    crumb: "After the story",
+    kind: "howto",
+    steps: AFTER_STEPS,
+    changeFrequency: "weekly",
+    priority: 0.8,
+    updated: AFTER_VERIFIED,
+    published: AFTER_PUBLISHED,
+  },
+  "/guides/stunts-hunting-waink": {
+    title: "GTA 6 Stunt Jumps, Hunting and WAiNK Scans: Where and How",
+    description: "GTA 6 stunt jumps by county, all 15 hunting target decks with animals and weapons, and every WAiNK scan type, with what the trophies and 100% need.",
+    crumb: "Stunts, hunting and WAiNK",
+    kind: "howto",
+    steps: SHW_STEPS,
+    changeFrequency: "weekly",
+    priority: 0.8,
+    updated: SHW_VERIFIED,
+    published: SHW_PUBLISHED,
+  },
+  "/guides/endings": {
+    title: "GTA 6 Endings Explained: How Many & How to Get Each",
+    description: "How many endings GTA 6 has, what feeds them, how to check where you stand and how to see the rest. Every ending detail stays behind a blur.",
+    crumb: "Endings explained",
+    kind: "article",
+    changeFrequency: "weekly",
+    priority: 0.8,
+    updated: ENDINGS_VERIFIED,
+    published: ENDINGS_PUBLISHED,
+  },
+  "/guides/story-choices": {
+    title: "GTA 6 Story Choices: What Each Major Decision Changes",
+    description: "GTA 6 story choices explained: which big decisions matter, what each changes for your profile and rewards, and when to save. Spoilers stay blurred.",
+    crumb: "Story choices",
+    kind: "article",
+    changeFrequency: "weekly",
+    priority: 0.8,
+    updated: CHOICES_VERIFIED,
+    published: CHOICES_PUBLISHED,
   },
   "/guides/relationship": {
     title: "GTA 6 Relationship Guide: Raise Jason & Lucia's Level",
