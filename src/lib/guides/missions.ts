@@ -1677,14 +1677,14 @@ export const MISSIONS: Mission[] = [
     chapter: 2,
     chapterOrder: 1,
     order: 23,
-    name: "Chapter 2, Mission 1",
-    seoTitle: "GTA 6 Chapter 2 Mission 1 Guide: Walkthrough & Tips",
+    name: "What's in the Bag?",
+    seoTitle: "GTA 6 What's in the Bag? Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 2 Mission 1 walkthrough: how the opening mission of the chapter plays, how long it takes, what to save first and where it sits in the story order.",
+      "GTA 6 What's in the Bag? walkthrough: how the opening mission of the chapter plays, how long it takes, what to save first and where it sits in the story order.",
     teaser: "A very short opening mission that starts Chapter 2, straight after Discharge Time.",
     intro: [
       "This is the first mission of Chapter 2 and the 23rd story mission overall. VGC calls it one of the shortest missions in GTA 6, and VGC and PowerPyx both describe it as mostly a cutscene with one short interactive part. Neither lists a choice, a collectible or a cash reward in it.",
-      "Our mission list keeps Chapter 2 names behind a blur, so this page uses a neutral title. The mission's name, the objective flow and what happens all stay behind the blur.",
+      "On our mission list, Chapter 2 names sit behind a blur. The objective flow and what happens stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 2, mission 1, and 23rd overall (VGC; Push Square lists it first in Chapter 2). PowerPyx numbers it 26th because it counts differently.", status: "confirmed" },
@@ -1741,7 +1741,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "VGC, PowerPyx, Push Square",
-    updated: "2026-11-20T00:11:00+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-2-mission-2",
@@ -1749,14 +1749,14 @@ export const MISSIONS: Mission[] = [
     chapter: 2,
     chapterOrder: 2,
     order: 24,
-    name: "Chapter 2, Mission 2",
-    seoTitle: "GTA 6 Chapter 2 Mission 2 Guide: Walkthrough & Tips",
+    name: "Ambulance Chaser",
+    seoTitle: "GTA 6 Ambulance Chaser Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 2 Mission 2 walkthrough: where it sits in the story order, whether it has a reward, if it can end in different ways and what to know first.",
+      "GTA 6 Ambulance Chaser walkthrough: where it sits in the story order, whether it has a reward, if it can end in different ways and what to know first.",
     teaser: "The second mission of Chapter 2, straight after Chapter 2, Mission 1.",
     intro: [
       "This is the second mission of Chapter 2 and the 24th story mission overall (VGC and Push Square's list). VGC says it can end in a few different ways, and PowerPyx lists two objectives and no reward. Neither lists a collectible or a unique weapon in it.",
-      "Our mission list keeps Chapter 2 names behind a blur, so this page uses a neutral title. The mission's name, the steps and what happens all stay behind the blur.",
+      "On our mission list, Chapter 2 names sit behind a blur. The steps and what happens stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 2, mission 2, and 24th overall (VGC; Push Square lists it second in Chapter 2). PowerPyx numbers it 35th because it counts differently.", status: "confirmed" },
@@ -1814,7 +1814,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "VGC, PowerPyx, Push Square",
-    updated: "2026-11-20T00:11:00+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-2-mission-3",
@@ -1822,14 +1822,14 @@ export const MISSIONS: Mission[] = [
     chapter: 2,
     chapterOrder: 3,
     order: 25,
-    name: "Chapter 2, Mission 3",
-    seoTitle: "GTA 6 Chapter 2 Mission 3 Walkthrough & Tips",
+    name: "Just Moved In",
+    seoTitle: "GTA 6 Just Moved In Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 2 Mission 3 walkthrough: step-by-step objectives, where it sits in the story order, what it rewards and what to know before you start.",
+      "GTA 6 Just Moved In walkthrough: step-by-step objectives, where it sits in the story order, what it rewards and what to know before you start.",
     teaser: "The third mission of Chapter 2, straight after Chapter 2, Mission 2.",
     intro: [
       "This is the third mission of Chapter 2 and the 25th story mission overall (VGC and Push Square's list). VGC and PowerPyx both describe it as a short errand, and neither mentions any combat. It rewards a relationship increase, and PowerPyx lists a single objective.",
-      "Our mission list keeps Chapter 2 names behind a blur, so this page uses a neutral title. The mission's name, the places, the objective flow and what happens all stay behind the blur.",
+      "On our mission list, Chapter 2 names sit behind a blur. The places, the objective flow and what happens stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 2, mission 3, and 25th overall (VGC; Push Square lists it third in Chapter 2). PowerPyx numbers it 29th because it counts differently.", status: "confirmed" },
@@ -1888,7 +1888,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "VGC, PowerPyx, Push Square",
-    updated: "2026-11-20T03:14:00+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-2-mission-4",
@@ -1896,14 +1896,14 @@ export const MISSIONS: Mission[] = [
     chapter: 2,
     chapterOrder: 4,
     order: 26,
-    name: "Chapter 2, Mission 4",
-    seoTitle: "GTA 6 Chapter 2 Mission 4 Walkthrough & Tips",
+    name: "Girls' Trip",
+    seoTitle: "GTA 6 Girls' Trip Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 2 Mission 4 walkthrough: step-by-step objectives, where the outlets disagree, where it sits in the story order and what to know before you start.",
+      "GTA 6 Girls' Trip walkthrough: step-by-step objectives, where the outlets disagree, where it sits in the story order and what to know before you start.",
     teaser: "The fourth mission of Chapter 2, straight after Chapter 2, Mission 3.",
     intro: [
       "This is the fourth mission of Chapter 2 and the 26th story mission overall (VGC; Push Square lists it fourth in Chapter 2). It is a long one: PowerPyx lists 16 objectives. The outlets disagree on two points. PowerPyx says a standoff in the middle can be talked down, while VGC describes a fight, and they put the end of the chase in different places.",
-      "Our mission list keeps Chapter 2 names behind a blur, so this page uses a neutral title. The mission's name, the people, the places and the objective flow all stay behind the blur.",
+      "On our mission list, Chapter 2 names sit behind a blur. The people, the places and the objective flow stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 2, mission 4, and 26th overall (VGC; Push Square lists it fourth in Chapter 2). PowerPyx numbers it 30th because it counts differently.", status: "confirmed" },
@@ -1966,7 +1966,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "VGC, PowerPyx, Push Square",
-    updated: "2026-11-20T03:14:00+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-2-mission-5",
@@ -1974,14 +1974,14 @@ export const MISSIONS: Mission[] = [
     chapter: 2,
     chapterOrder: 5,
     order: 27,
-    name: "Chapter 2, Mission 5",
-    seoTitle: "GTA 6 Chapter 2 Mission 5 Walkthrough & Tips",
+    name: "Moses",
+    seoTitle: "GTA 6 Moses Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 2 Mission 5 walkthrough: how to get the slim jim, how car trackers work, step-by-step objectives and what the mission unlocks.",
+      "GTA 6 Moses walkthrough: how to get the slim jim, how car trackers work, step-by-step objectives and what the mission unlocks.",
     teaser: "The fifth mission of Chapter 2, straight after Chapter 2, Mission 4.",
     intro: [
       "This is the fifth mission of Chapter 2 and the 27th story mission overall (Push Square's list, and PC Gamer calls it the fifth in Chapter 2). It is where you get the slim jim, which PC Gamer says opens locked cars without breaking a window or setting off an alarm. What you bring with you matters: PowerPyx says a car without a tracker can be kept, and a tracked one means a detour later.",
-      "Our mission list keeps Chapter 2 names behind a blur, so this page uses a neutral title. The mission's name, the people, the places and the objective flow all stay behind the blur.",
+      "On our mission list, Chapter 2 names sit behind a blur. The people, the places and the objective flow stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 2, mission 5, and 27th overall (Push Square's list; PC Gamer calls it the fifth mission of Chapter 2). PowerPyx numbers it 31st because it counts differently.", status: "confirmed" },
@@ -2064,7 +2064,7 @@ export const MISSIONS: Mission[] = [
       },
     ],
     sourceLabel: "PowerPyx, PC Gamer, Push Square",
-    updated: "2026-11-20T04:13:00+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-2-mission-6",
@@ -2072,14 +2072,14 @@ export const MISSIONS: Mission[] = [
     chapter: 2,
     chapterOrder: 6,
     order: 28,
-    name: "Chapter 2, Mission 6",
-    seoTitle: "GTA 6 Chapter 2 Mission 6 Walkthrough & Tips",
+    name: "Daily Driver",
+    seoTitle: "GTA 6 Daily Driver Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 2 Mission 6 walkthrough: objectives, the payout and condition bonus, and the garage and real estate app rewards reported so far.",
+      "GTA 6 Daily Driver walkthrough: objectives, the payout and condition bonus, and the garage and real estate app rewards reported so far.",
     teaser: "The sixth mission of Chapter 2, straight after Chapter 2, Mission 5.",
     intro: [
       "This is the sixth mission of Chapter 2 and the 28th story mission overall (PC Gamer and Push Square list it in that order). It is a short car-theft job for Lucia: you get one specific car out of a spot with enemies around and bring it back. PowerPyx lists only two objectives, and says the car's condition decides a cash bonus.",
-      "Our mission list keeps Chapter 2 names behind a blur, so this page uses a neutral title. The mission's name, the people, the car and the places all stay behind the blur.",
+      "On our mission list, Chapter 2 names sit behind a blur. The people, the car and the places stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 2, mission 6, and 28th overall (PC Gamer and Push Square). PowerPyx numbers it 38th because it counts differently.", status: "confirmed" },
@@ -2159,7 +2159,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square",
-    updated: "2026-11-20T05:08:00+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-2-mission-7",
@@ -2167,14 +2167,14 @@ export const MISSIONS: Mission[] = [
     chapter: 2,
     chapterOrder: 7,
     order: 29,
-    name: "Chapter 2, Mission 7",
-    seoTitle: "GTA 6 Chapter 2 Mission 7 Walkthrough & Tips",
+    name: "Slam Dunk",
+    seoTitle: "GTA 6 Slam Dunk Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 2 Mission 7 walkthrough: the objectives, tips for the combat sections, cover and healing, and the rewards PowerPyx reports so far.",
+      "GTA 6 Slam Dunk walkthrough: the objectives, tips for the combat sections, cover and healing, and the rewards PowerPyx reports so far.",
     teaser: "The seventh mission of Chapter 2, straight after Chapter 2, Mission 6.",
     intro: [
       "This is the seventh mission of Chapter 2 and the 29th story mission overall (PC Gamer and Push Square list it in that order). You play as Lucia. PowerPyx lists nine objectives, including a driving escape and a large firefight where it advises staying in cover and healing, so go in with healing items.",
-      "Our mission list keeps Chapter 2 names behind a blur, so this page uses a neutral title. The mission's name, the people, the gang and the places all stay behind the blur.",
+      "On our mission list, Chapter 2 names sit behind a blur. The people, the gang and the places stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 2, mission 7, and 29th overall (PC Gamer and Push Square). PowerPyx numbers it 37th because it counts differently.", status: "confirmed" },
@@ -2240,7 +2240,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, Push Square",
-    updated: "2026-11-20T06:15:00+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-2-mission-8",
@@ -2248,14 +2248,14 @@ export const MISSIONS: Mission[] = [
     chapter: 2,
     chapterOrder: 8,
     order: 30,
-    name: "Chapter 2, Mission 8",
-    seoTitle: "GTA 6 Chapter 2 Mission 8 Walkthrough & Tips",
+    name: "Breakfast Run",
+    seoTitle: "GTA 6 Breakfast Run Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 2 Mission 8 walkthrough: the timed objectives, how to lose a two-star wanted level, and the rewards PowerPyx reports so far.",
+      "GTA 6 Breakfast Run walkthrough: the timed objectives, how to lose a two-star wanted level, and the rewards PowerPyx reports so far.",
     teaser: "The eighth mission of Chapter 2, straight after Chapter 2, Mission 7.",
     intro: [
       "This is the eighth mission of Chapter 2 and the 30th story mission overall (PC Gamer and Push Square list it in that order). PowerPyx lists six objectives, a run of timed sections that each give you one minute, and a police chase at the end that you can shake with a simple route.",
-      "Our mission list keeps Chapter 2 names behind a blur, so this page uses a neutral title. The mission's name, the people, the places and what happens at the end all stay behind the blur.",
+      "On our mission list, Chapter 2 names sit behind a blur. The people, the places and what happens at the end stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 2, mission 8, and 30th overall (PC Gamer and Push Square). PowerPyx numbers it 39th because it counts differently.", status: "confirmed" },
@@ -2319,7 +2319,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, Push Square",
-    updated: "2026-11-20T06:15:00+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-2-mission-9",
@@ -2327,14 +2327,14 @@ export const MISSIONS: Mission[] = [
     chapter: 2,
     chapterOrder: 9,
     order: 31,
-    name: "Chapter 2, Mission 9",
-    seoTitle: "GTA 6 Chapter 2 Mission 9 Walkthrough & Tips",
+    name: "Coffee Break",
+    seoTitle: "GTA 6 Coffee Break Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 2 Mission 9 walkthrough: every step in order, what the mission unlocks for switching characters, and tips before you move on.",
+      "GTA 6 Coffee Break walkthrough: every step in order, what the mission unlocks for switching characters, and tips before you move on.",
     teaser: "The ninth mission of Chapter 2, straight after Chapter 2, Mission 8.",
     intro: [
       "This is the ninth mission of Chapter 2 and the 31st story mission overall (PC Gamer and Push Square list it in that order). PowerPyx lists four objectives, says it needs no phone call to start, and says it is where free character switching opens up and four new jobs appear on the map.",
-      "Our mission list keeps Chapter 2 names behind a blur, so this page uses a neutral title. The mission's name, the people, the places, the plan and the names of the jobs all stay behind the blur.",
+      "On our mission list, Chapter 2 names sit behind a blur. The people, the places, the plan and the names of the jobs stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 2, mission 9, and 31st overall (PC Gamer and Push Square). PowerPyx numbers it 40th because it counts differently.", status: "confirmed" },
@@ -2393,7 +2393,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, Push Square",
-    updated: "2026-11-20T07:08:00+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-2-mission-10",
@@ -2401,14 +2401,14 @@ export const MISSIONS: Mission[] = [
     chapter: 2,
     chapterOrder: 10,
     order: 32,
-    name: "Chapter 2, Mission 10",
-    seoTitle: "GTA 6 Chapter 2 Mission 10 Walkthrough & Tips",
+    name: "Afternoon Delight",
+    seoTitle: "GTA 6 Afternoon Delight Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 2 Mission 10 walkthrough: every step in order, how to get through the fight and the chase, the payout, and tips to stay alive.",
+      "GTA 6 Afternoon Delight walkthrough: every step in order, how to get through the fight and the chase, the payout, and tips to stay alive.",
     teaser: "The tenth mission of Chapter 2, straight after Chapter 2, Mission 9.",
     intro: [
       "This is the tenth mission of Chapter 2 and the 32nd story mission overall (PC Gamer and Push Square list it in that order). Either lead can start it. PowerPyx lists five objectives, including a shootout and a chase, says the overall outcome is always the same, and gives a $10,000 payout.",
-      "Our mission list keeps Chapter 2 names behind a blur, so this page uses a neutral title. The mission's name, the people, the venue, the mid-mission steps and the code all stay behind the blur.",
+      "On our mission list, Chapter 2 names sit behind a blur. The people, the venue, the mid-mission steps and the code stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 2, mission 10, and 32nd overall (PC Gamer and Push Square). PowerPyx numbers it 42nd because it counts differently.", status: "confirmed" },
@@ -2471,7 +2471,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, Push Square",
-    updated: "2026-11-20T07:08:00+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-2-mission-11",
@@ -2479,14 +2479,14 @@ export const MISSIONS: Mission[] = [
     chapter: 2,
     chapterOrder: 11,
     order: 33,
-    name: "Chapter 2, Mission 11",
-    seoTitle: "GTA 6 Chapter 2 Mission 11 Walkthrough & Tips",
+    name: "Thrillbillies",
+    seoTitle: "GTA 6 Thrillbillies Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 2 Mission 11 walkthrough: how it starts, every step in order, what you need to finish, how the payout works, and tips to do well.",
+      "GTA 6 Thrillbillies walkthrough: how it starts, every step in order, what you need to finish, how the payout works, and tips to do well.",
     teaser: "The eleventh mission of Chapter 2 in our hub order, after Chapter 2, Mission 10.",
     intro: [
       "This is the eleventh mission of Chapter 2 and the 33rd overall in Push Square's list, which counts it as a story mission (Reported). PC Gamer's Chapter 2 list leaves it out and PowerPyx files it as an optional side mission, so outlets disagree on whether it counts. Either lead can start it. PowerPyx lists five objectives and says how well you finish decides the payout.",
-      "Our mission list keeps Chapter 2 names behind a blur, so this page uses a neutral title. The mission's name, the people, the venue and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 names sit behind a blur. The people, the venue and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 2, mission 11, and 33rd overall in Push Square's list (our hub also follows Press Start's Story Recap). PC Gamer's list leaves it out, and PowerPyx calls it an optional side mission.", status: "reported" },
@@ -2550,7 +2550,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, Push Square",
-    updated: "2026-11-20T08:16:52+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-2-mission-12",
@@ -2558,14 +2558,14 @@ export const MISSIONS: Mission[] = [
     chapter: 2,
     chapterOrder: 12,
     order: 34,
-    name: "Chapter 2, Mission 12",
-    seoTitle: "GTA 6 Chapter 2 Mission 12 Walkthrough & Tips",
+    name: "Twist Wrist, Smash, Grab",
+    seoTitle: "GTA 6 Twist Wrist, Smash, Grab Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 2 Mission 12 walkthrough: how to unlock it, every step in order, the payout, the vehicle you can keep, and tips to finish smoothly.",
+      "GTA 6 Twist Wrist, Smash, Grab walkthrough: how to unlock it, every step in order, the payout, the vehicle you can keep, and tips to finish smoothly.",
     teaser: "The twelfth mission of Chapter 2, after Chapter 2, Mission 11.",
     intro: [
       "This is the twelfth mission of Chapter 2 and the 34th overall in Push Square's list, which counts it as a story mission (Reported). PC Gamer's Chapter 2 list leaves it out and PowerPyx files it as an optional side mission. It comes from the same contact as Chapter 2, Mission 11 and either lead can start it. PowerPyx lists six objectives and a $2,000 payout, and says there is a vehicle from it that you can keep.",
-      "Our mission list keeps Chapter 2 names behind a blur, so this page uses a neutral title. The mission's name, the people, the premise, the start point and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 names sit behind a blur. The people, the premise, the start point and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 2, mission 12, and 34th overall in Push Square's list (our hub also follows Press Start's Story Recap). PC Gamer's list leaves it out, and PowerPyx calls it an optional side mission.", status: "reported" },
@@ -2628,7 +2628,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, Push Square",
-    updated: "2026-11-20T08:16:52+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-2-mission-13",
@@ -2636,14 +2636,14 @@ export const MISSIONS: Mission[] = [
     chapter: 2,
     chapterOrder: 13,
     order: 35,
-    name: "Chapter 2, Mission 13",
-    seoTitle: "GTA 6 Chapter 2 Mission 13 Walkthrough & Tips",
+    name: "Checking Out",
+    seoTitle: "GTA 6 Checking Out Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 2 Mission 13 walkthrough: how to unlock it, what to do before you start, every step in order, a known bug and its fix, plus quick tips.",
+      "GTA 6 Checking Out walkthrough: how to unlock it, what to do before you start, every step in order, a known bug and its fix, plus quick tips.",
     teaser: "The thirteenth and last mission of Chapter 2, after Chapter 2, Mission 12.",
     intro: [
       "This is the thirteenth and last mission of Chapter 2 and the 35th overall in Push Square's list. Push Square and PC Gamer both put it last in the chapter (Confirmed), but the number 13 and the overall position are Reported. Either lead can start it. PowerPyx lists five objectives and no cash reward, and says starting it is a point of no return, so save first.",
-      "Our mission list keeps Chapter 2 names behind a blur, so this page uses a neutral title. The mission's name, the unlock requirements, the start point, the people and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 names sit behind a blur. The unlock requirements, the start point, the people and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 2, and the last mission of the chapter in both Push Square's and PC Gamer's lists", status: "confirmed" },
@@ -2708,7 +2708,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, Push Square",
-    updated: "2026-11-20T09:17:06+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-1",
@@ -2716,14 +2716,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 1,
     order: 36,
-    name: "Chapter 3, Mission 1",
-    seoTitle: "GTA 6 Chapter 3 Mission 1 Walkthrough & Tips",
+    name: "Welcome to Vice City",
+    seoTitle: "GTA 6 Welcome to Vice City Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 1 walkthrough: how it starts, every step in order, the optional extra you can skip, and what you unlock when it ends.",
+      "GTA 6 Welcome to Vice City walkthrough: how it starts, every step in order, the optional extra you can skip, and what you unlock when it ends.",
     teaser: "The first mission of Chapter 3, straight after Chapter 2, Mission 13.",
     intro: [
       "This is the first mission of Chapter 3 and the 36th overall in Push Square's list. Push Square and PC Gamer both list it first in Chapter 3 (Confirmed), but the overall number is Reported. It starts automatically straight after Chapter 2, Mission 13, so there is no marker to find. PowerPyx lists eight objectives, describes no combat, and says one part is optional.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the places, the people and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the places, the people and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the first mission of the chapter in both Push Square's and PC Gamer's lists", status: "confirmed" },
@@ -2782,7 +2782,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, Push Square",
-    updated: "2026-11-20T09:17:06+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-2",
@@ -2790,14 +2790,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 2,
     order: 37,
-    name: "Chapter 3, Mission 2",
-    seoTitle: "GTA 6 Chapter 3 Mission 2 Walkthrough & Tips",
+    name: "Dealer's Choice",
+    seoTitle: "GTA 6 Dealer's Choice Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 2 walkthrough: how to start it, every step in order, what the one choice changes, and how to earn the bonus along the way.",
+      "GTA 6 Dealer's Choice walkthrough: how to start it, every step in order, what the one choice changes, and how to earn the bonus along the way.",
     teaser: "The second mission of Chapter 3, straight after Chapter 3, Mission 1.",
     intro: [
       "This is the second mission of Chapter 3 and the 37th overall in Push Square's list. Push Square and PC Gamer both list it second in Chapter 3 (Confirmed), but the overall number is Reported. PowerPyx lists six objectives, says Chapter 3, Mission 1 has to be finished first, and says there is one choice that has no later effect and a bonus for how you handle one moment.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the start point, the people, the choice and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the start point, the people, the choice and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the second mission of the chapter in both Push Square's and PC Gamer's lists", status: "confirmed" },
@@ -2862,7 +2862,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, Push Square",
-    updated: "2026-11-20T10:07:58+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-3",
@@ -2870,14 +2870,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 3,
     order: 38,
-    name: "Chapter 3, Mission 3",
-    seoTitle: "GTA 6 Chapter 3 Mission 3 Walkthrough & Tips",
+    name: "Meet the Heders",
+    seoTitle: "GTA 6 Meet the Heders Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 3 walkthrough: why it may not appear straight away, every step in order, tips for the chase, and the new tool you unlock.",
+      "GTA 6 Meet the Heders walkthrough: why it may not appear straight away, every step in order, tips for the chase, and the new tool you unlock.",
     teaser: "The third mission of Chapter 3, after Chapter 3, Mission 2.",
     intro: [
       "This is the third mission of Chapter 3 and the 38th overall in Push Square's list. Push Square and PC Gamer both list it third in Chapter 3 (Confirmed), but the overall number is Reported. It may not appear the moment Chapter 3, Mission 2 ends: PowerPyx says some in-game time has to pass first. PowerPyx lists eleven objectives and a new tool as the reward.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the start trigger, the people, the places and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the start trigger, the people, the places and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the third mission of the chapter in both Push Square's and PC Gamer's lists", status: "confirmed" },
@@ -2947,7 +2947,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, Push Square",
-    updated: "2026-11-20T10:07:58+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-4",
@@ -2955,14 +2955,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 4,
     order: 39,
-    name: "Chapter 3, Mission 4",
-    seoTitle: "GTA 6 Chapter 3 Mission 4 Walkthrough & Rewards",
+    name: "Dubious Provenance",
+    seoTitle: "GTA 6 Dubious Provenance Walkthrough & Rewards",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 4 walkthrough: every part in order, which parts are optional, how to start each part and every reward you can earn.",
+      "GTA 6 Dubious Provenance walkthrough: every part in order, which parts are optional, how to start each part and every reward you can earn.",
     teaser: "The fourth mission of Chapter 3, played in three parts.",
     intro: [
       "This is the fourth mission of Chapter 3 and the 39th overall in Push Square's list. Push Square and PC Gamer both list it fourth in Chapter 3 (Confirmed), but the overall number is Reported. PowerPyx says it comes in three parts that appear at different points, that only Part 1 is needed for the story, and that the rewards depend on how you play it.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places, the choices and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places, the choices and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the fourth mission of the chapter in both Push Square's and PC Gamer's lists", status: "confirmed" },
@@ -3037,7 +3037,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, Push Square",
-    updated: "2026-11-20T11:12:50+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-5",
@@ -3045,14 +3045,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 5,
     order: 40,
-    name: "Chapter 3, Mission 5",
-    seoTitle: "GTA 6 Chapter 3 Mission 5 Walkthrough & Tips",
+    name: "Mami Knows Best",
+    seoTitle: "GTA 6 Mami Knows Best Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 5 walkthrough: every step in order, how to handle the quick-reaction moment, what it rewards and the tips that matter most.",
+      "GTA 6 Mami Knows Best walkthrough: every step in order, how to handle the quick-reaction moment, what it rewards and the tips that matter most.",
     teaser: "The fifth mission of Chapter 3, with no choices and no reward.",
     intro: [
       "This is the fifth mission of Chapter 3 and the 40th overall in Push Square's list. Push Square and PC Gamer both list it fifth in Chapter 3 (Confirmed), but the overall number is Reported. PowerPyx lists twelve objectives, no reward, and no choices or optional objectives. One moment needs a quick reaction.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the fifth mission of the chapter in both Push Square's and PC Gamer's lists", status: "confirmed" },
@@ -3120,7 +3120,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, Push Square",
-    updated: "2026-11-20T11:12:50+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-6",
@@ -3128,14 +3128,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 6,
     order: 41,
-    name: "Chapter 3, Mission 6",
-    seoTitle: "GTA 6 Chapter 3 Mission 6 Walkthrough & Tips",
+    name: "South Leonida Real Estate",
+    seoTitle: "GTA 6 South Leonida Real Estate Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 6 walkthrough: how to make it appear, every step in order, tips for the tricky moments, and when the payout arrives.",
+      "GTA 6 South Leonida Real Estate walkthrough: how to make it appear, every step in order, tips for the tricky moments, and when the payout arrives.",
     teaser: "The sixth mission of Chapter 3, which can take a while to appear and pays out late.",
     intro: [
       "This is the sixth mission of Chapter 3 and the 41st overall in Push Square's list. Push Square and PC Gamer both list it sixth in Chapter 3 (Confirmed), but the overall number is Reported. PowerPyx says the call that unlocks it can take many in-game days, lists eleven objectives, and says the cash reward arrives long after the mission ends.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the sixth mission of the chapter in both Push Square's and PC Gamer's lists", status: "confirmed" },
@@ -3204,7 +3204,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, Push Square",
-    updated: "2026-11-20T12:07:48+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-8",
@@ -3212,14 +3212,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 8,
     order: 43,
-    name: "Chapter 3, Mission 8",
-    seoTitle: "GTA 6 Chapter 3 Mission 8 Walkthrough & Tips",
+    name: "Here, Kitty Kitty",
+    seoTitle: "GTA 6 Here, Kitty Kitty Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 8 walkthrough: how to start it, both ways to find your lead, every step in order, tips for the tricky moments and what it unlocks.",
+      "GTA 6 Here, Kitty Kitty walkthrough: how to start it, both ways to find your lead, every step in order, tips for the tricky moments and what it unlocks.",
     teaser: "The eighth mission of Chapter 3, with two ways to find your lead and no cash reward.",
     intro: [
       "This is the eighth mission of Chapter 3 and the 43rd overall in Push Square's list. Push Square and PC Gamer both list it eighth in Chapter 3 (Confirmed), but the overall number is Reported. PowerPyx lists six objectives, says one lead can start it, and lists no cash reward. There are two ways to find your lead: one costs a small amount of cash and the other costs a little searching.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the eighth mission of the chapter in both Push Square's and PC Gamer's lists", status: "confirmed" },
@@ -3291,7 +3291,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, Push Square",
-    updated: "2026-11-20T13:15:47+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-10",
@@ -3299,14 +3299,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 10,
     order: 45,
-    name: "Chapter 3, Mission 10",
-    seoTitle: "GTA 6 Chapter 3 Mission 10 Walkthrough & Tips",
+    name: "Car Service",
+    seoTitle: "GTA 6 Car Service Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 10 walkthrough: how to start it, optional gear, losing the police, every objective in order and what the mission pays.",
+      "GTA 6 Car Service walkthrough: how to start it, optional gear, losing the police, every objective in order and what the mission pays.",
     teaser: "The tenth mission of Chapter 3, a short job with optional gear near the start and a cash payout.",
     intro: [
       "This is the tenth mission of Chapter 3 and the 45th overall in Push Square's list. Push Square and PC Gamer both list it in Chapter 3 under almost the same name, but their numbering differs by one (10th in Push Square, 9th in PC Gamer), so the number is Reported. PowerPyx lists four objectives, says one lead can start it, and lists $3,000, a vehicle drop-off and some cleared wanted areas as the reward. It starts with a text message about a day after an earlier Chapter 3 mission, and PowerPyx says there is optional gear to pick up near the start.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, in both Push Square's and PC Gamer's lists", status: "confirmed" },
@@ -3387,7 +3387,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square",
-    updated: "2026-11-20T14:12:41+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-11",
@@ -3395,14 +3395,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 11,
     order: 46,
-    name: "Chapter 3, Mission 11",
-    seoTitle: "GTA 6 Chapter 3 Mission 11 Walkthrough & Tips",
+    name: "Top Billing",
+    seoTitle: "GTA 6 Top Billing Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 11 walkthrough: how to start it, every objective in order, how to get past the one blocker without a fight, and what it pays.",
+      "GTA 6 Top Billing walkthrough: how to start it, every objective in order, how to get past the one blocker without a fight, and what it pays.",
     teaser: "The eleventh mission of Chapter 3, a long string of short steps with no reward.",
     intro: [
       "This is the eleventh mission of Chapter 3 and the 46th overall in Push Square's list. Push Square and PC Gamer both list it in Chapter 3 under the same name, but their numbering differs by one (11th in Push Square, 10th in PC Gamer), so the number is Reported. PowerPyx lists fourteen objectives, says either lead can start it, and lists no reward. It is a long run of short steps rather than a combat job: PowerPyx's walkthrough has one melee knockout and mentions no gunfights, and control passes between the two leads at points.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, in both Push Square's and PC Gamer's lists", status: "confirmed" },
@@ -3472,7 +3472,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, Push Square",
-    updated: "2026-11-20T14:12:41+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-12",
@@ -3480,14 +3480,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 12,
     order: 47,
-    name: "Chapter 3, Mission 12",
-    seoTitle: "GTA 6 Chapter 3 Mission 12 Walkthrough & Tips",
+    name: "Boobie Time",
+    seoTitle: "GTA 6 Boobie Time Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 12 walkthrough: how to start it, each objective in order, tips for the chase, and the new way to sell stolen goods it opens.",
+      "GTA 6 Boobie Time walkthrough: how to start it, each objective in order, tips for the chase, and the new way to sell stolen goods it opens.",
     teaser: "The twelfth mission of Chapter 3, a mostly driving job that opens a new buyer for stolen goods.",
     intro: [
       "This is the twelfth mission of Chapter 3 and the 47th overall in Push Square's list. Push Square and our hub number it 12th in Chapter 3, while PC Gamer and GameSpot number it 11th because their lists have one fewer entry earlier in the chapter, so the number is Reported. PowerPyx lists eight objectives, says one lead can start it, and lists no cash reward. PowerPyx and PC Gamer's fence table both say it unlocks a new buyer for stolen goods (Confirmed). It is mostly a driving job, with a chase partway through.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, under the same name in Push Square's, PC Gamer's and GameSpot's lists", status: "confirmed" },
@@ -3566,7 +3566,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square",
-    updated: "2026-11-20T15:15:59+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-13",
@@ -3574,14 +3574,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 13,
     order: 48,
-    name: "Chapter 3, Mission 13",
-    seoTitle: "GTA 6 Chapter 3 Mission 13 Walkthrough & Tips",
+    name: "First Impressions",
+    seoTitle: "GTA 6 First Impressions Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 13 walkthrough: how to start it, every objective in order, getting through the police chase, protecting your rating, and the payout.",
+      "GTA 6 First Impressions walkthrough: how to start it, every objective in order, getting through the police chase, protecting your rating, and the payout.",
     teaser: "The thirteenth mission of Chapter 3, built around a police chase, with a $3,000 payout.",
     intro: [
       "This is the thirteenth mission of Chapter 3 and the 48th overall in Push Square's list. Push Square and our hub number it 13th in Chapter 3, while PC Gamer and GameSpot number it 12th because their lists have one fewer entry earlier in the chapter, so the number is Reported. PowerPyx lists eight objectives, says either lead can start it but you need both at the start, and lists $3,000 as the reward. It is built around a police chase where control switches between the two leads, and PowerPyx says how you shoot affects your criminal rating.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, under the same name in Push Square's, PC Gamer's and GameSpot's lists", status: "confirmed" },
@@ -3655,7 +3655,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square",
-    updated: "2026-11-20T15:15:59+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-14",
@@ -3663,14 +3663,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 14,
     order: 49,
-    name: "Chapter 3, Mission 14",
-    seoTitle: "GTA 6 Chapter 3 Mission 14 Walkthrough & Tips",
+    name: "Crosstown Traffic",
+    seoTitle: "GTA 6 Crosstown Traffic Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 14 walkthrough: how to start it, each objective in order, how the character swaps work, winning the final shootout, and what it pays.",
+      "GTA 6 Crosstown Traffic walkthrough: how to start it, each objective in order, how the character swaps work, winning the final shootout, and what it pays.",
     teaser: "The fourteenth mission of Chapter 3, with several character swaps, a final shootout and a $3,000 payout.",
     intro: [
       "This is the fourteenth mission of Chapter 3 and the 49th overall in Push Square's list. Push Square, PC Gamer and GameSpot all list it 14th in Chapter 3 (Confirmed), but the overall number is Reported. PowerPyx lists seven objectives, says either lead can start it from their own start point, and lists $3,000 as the reward. Control swaps between the two leads several times, with a chase, a close-quarters fight and a final shootout, so it helps to know what each part asks of you.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the 14th mission of the chapter in Push Square's, PC Gamer's and GameSpot's lists", status: "confirmed" },
@@ -3742,7 +3742,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square",
-    updated: "2026-11-20T16:13:00+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-15",
@@ -3750,14 +3750,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 15,
     order: 50,
-    name: "Chapter 3, Mission 15",
-    seoTitle: "GTA 6 Chapter 3 Mission 15 Walkthrough & Tips",
+    name: "Credit Check",
+    seoTitle: "GTA 6 Credit Check Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 15 walkthrough: how to start it, every objective in order, handling guards, a clean getaway, and what the mission unlocks.",
+      "GTA 6 Credit Check walkthrough: how to start it, every objective in order, handling guards, a clean getaway, and what the mission unlocks.",
     teaser: "The fifteenth mission of Chapter 3, a long one with 25 objectives, a $6,000 payout and new robbery options.",
     intro: [
       "This is the fifteenth mission of Chapter 3 and the 50th overall in Push Square's list. Push Square, PC Gamer and GameSpot all list it 15th in Chapter 3 (Confirmed), but the overall number is Reported. PowerPyx lists 25 objectives, says it needs both leads together, and lists $6,000 plus new robbery options as the reward. After a short setup it is a run of three robberies back to back, then a getaway. PowerPyx and GameSpot's robbery guide agree on how to control guards and how to split up to escape (Confirmed).",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the 15th mission of the chapter in Push Square's, PC Gamer's and GameSpot's lists", status: "confirmed" },
@@ -3850,7 +3850,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square",
-    updated: "2026-11-20T16:13:00+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-16",
@@ -3858,14 +3858,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 16,
     order: 51,
-    name: "Chapter 3, Mission 16",
-    seoTitle: "GTA 6 Chapter 3 Mission 16 Walkthrough & Tips",
+    name: "Steal the Zorrusso for Randy",
+    seoTitle: "GTA 6 Steal the Zorrusso for Randy Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 16 walkthrough: how to start it, each objective in order, keeping a tracked car quiet, the condition bonus, and what it unlocks.",
+      "GTA 6 Steal the Zorrusso for Randy walkthrough: how to start it, each objective in order, keeping a tracked car quiet, the condition bonus, and what it unlocks.",
     teaser: "The sixteenth mission of Chapter 3, a car job with a position-reporting tracker, a $21,250 payout and a condition bonus.",
     intro: [
       "This is the sixteenth mission of Chapter 3 and the 51st overall in Push Square's list. Push Square, PC Gamer and GameSpot all list it 16th in Chapter 3 (Confirmed), but the overall number is Reported. PowerPyx lists five objectives, says either lead can start it, and lists $21,250 plus a $10,000 bonus for delivering the car in good condition. You break into a parked car with a new method and drive it to a buyer. PowerPyx, PC Gamer and GameSpot all say the car's tracker reports your position to the police if you drive too slowly (Confirmed).",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places, the new tool and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places, the new tool and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the 16th mission of the chapter in Push Square's, PC Gamer's and GameSpot's lists", status: "confirmed" },
@@ -3955,7 +3955,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square",
-    updated: "2026-11-20T17:16:35+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-17",
@@ -3963,14 +3963,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 17,
     order: 52,
-    name: "Chapter 3, Mission 17",
-    seoTitle: "GTA 6 Chapter 3 Mission 17 Walkthrough & Tips",
+    name: "Sinfrontera National Bank",
+    seoTitle: "GTA 6 Sinfrontera National Bank Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 17 walkthrough: how to start it, each objective in order, what to look for when the game asks you to scout, and what it pays.",
+      "GTA 6 Sinfrontera National Bank walkthrough: how to start it, each objective in order, what to look for when the game asks you to scout, and what it pays.",
     teaser: "The seventeenth mission of Chapter 3, an on-foot mission with four objectives and no cash reward.",
     intro: [
       "This is the seventeenth mission of Chapter 3 and the 52nd overall in Push Square's list. Push Square, PC Gamer and GameSpot all list it 17th in Chapter 3 under the same name (Confirmed), but the overall number is Reported, and PowerPyx's own list places it later. PowerPyx lists four objectives, says either lead can start it, and lists no reward. Its steps cover walking in, waiting, inspecting a set of things the game highlights, and a meeting. They don't mention any shooting or driving.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places, what you inspect and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places, what you inspect and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the 17th mission of the chapter in Push Square's, PC Gamer's and GameSpot's lists, under the same name", status: "confirmed" },
@@ -4037,7 +4037,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square",
-    updated: "2026-11-20T17:16:35+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-18",
@@ -4045,14 +4045,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 18,
     order: 53,
-    name: "Chapter 3, Mission 18",
-    seoTitle: "GTA 6 Chapter 3 Mission 18 Walkthrough & Tips",
+    name: "Security Expert",
+    seoTitle: "GTA 6 Security Expert Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 18 walkthrough: how it starts, every objective in order, staying unseen on foot, getting clear afterwards, and what it pays.",
+      "GTA 6 Security Expert walkthrough: how it starts, every objective in order, staying unseen on foot, getting clear afterwards, and what it pays.",
     teaser: "The eighteenth mission of Chapter 3, with seven objectives, a stretch on foot where you avoid being seen, and no cash reward.",
     intro: [
       "This is the eighteenth mission of Chapter 3 and the 53rd overall in Push Square's list. Push Square, PC Gamer and GameSpot all list it 18th in Chapter 3 under the same name (Confirmed), but the overall number is Reported. PowerPyx lists seven objectives, says either lead can start it, says it starts by itself when the previous mission ends, and lists no reward. The objectives cover a slow drive, a stretch on foot and a drive away. PowerPyx's advice for the on-foot part is to stay right behind your partner so the guards don't spot you.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the 18th mission of the chapter in Push Square's, PC Gamer's and GameSpot's lists, under the same name", status: "confirmed" },
@@ -4122,7 +4122,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square",
-    updated: "2026-11-20T18:09:23+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-19",
@@ -4130,14 +4130,14 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 19,
     order: 54,
-    name: "Chapter 3, Mission 19",
-    seoTitle: "GTA 6 Chapter 3 Mission 19 Walkthrough & Tips",
+    name: "Ride or Die",
+    seoTitle: "GTA 6 Ride or Die Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 19 walkthrough: when it unlocks, every objective in order, a way to skip an optional cost, losing pursuers, and what it pays.",
+      "GTA 6 Ride or Die walkthrough: when it unlocks, every objective in order, a way to skip an optional cost, losing pursuers, and what it pays.",
     teaser: "The nineteenth mission of Chapter 3, with thirteen objectives, an optional cost you can skip, a chase at the end and no cash reward.",
     intro: [
       "This is the nineteenth mission of Chapter 3 and the 54th overall in Push Square's list. Push Square, PC Gamer and GameSpot all list it 19th in Chapter 3 under the same name (Confirmed), but the overall number is Reported. PowerPyx lists thirteen objectives, says only one of the two leads can start it, and lists no reward. PowerPyx says an item you need can be bought, but describes a way to get it without paying. It ends with a chase, and PowerPyx says you lose your pursuers by getting outside the red area on the map.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the 19th mission of the chapter in Push Square's, PC Gamer's and GameSpot's lists, under the same name", status: "confirmed" },
@@ -4210,7 +4210,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square",
-    updated: "2026-11-20T18:09:23+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-20",
@@ -4218,15 +4218,15 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 20,
     order: 55,
-    name: "Chapter 3, Mission 20",
-    seoTitle: "GTA 6 Chapter 3 Mission 20 Walkthrough & Tips",
+    name: "Company Property",
+    seoTitle: "GTA 6 Company Property Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 20 walkthrough: when it unlocks, every objective in order, a long firefight, a vehicle defence section and why it matters later.",
+      "GTA 6 Company Property walkthrough: when it unlocks, every objective in order, a long firefight, a vehicle defence section and why it matters later.",
     teaser: "The twentieth mission of Chapter 3, with nine objectives, a long firefight, a vehicle defence section and an effect on a later mission.",
     intro: [
       "This is the twentieth mission of Chapter 3 and the 55th overall in Push Square's list. Push Square, PC Gamer and GameSpot all list it 20th in Chapter 3 under the same name (Confirmed), but the overall number is Reported. PowerPyx lists nine objectives, says either lead can start it, and lists no cash reward.",
       "It is mostly action: a short drive, a long on-foot firefight, a fast getaway and a section where you stop chasing vehicles from ramming yours. PowerPyx says how much of the load survives that section decides how many resources you get in a later Chapter 3 mission, so it is the part to take care over.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the 20th mission of the chapter in Push Square's, PC Gamer's and GameSpot's lists, under the same name", status: "confirmed" },
@@ -4298,7 +4298,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square",
-    updated: "2026-11-20T19:17:26+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-21",
@@ -4306,15 +4306,15 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 21,
     order: 56,
-    name: "Chapter 3, Mission 21",
-    seoTitle: "GTA 6 Chapter 3 Mission 21 Walkthrough & Tips",
+    name: "The Missing Link",
+    seoTitle: "GTA 6 The Missing Link Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 21 walkthrough: when it unlocks, every objective in order, a unique pistol you can grab, the shootout and a careful final section.",
+      "GTA 6 The Missing Link walkthrough: when it unlocks, every objective in order, a unique pistol you can grab, the shootout and a careful final section.",
     teaser: "The twenty-first mission of Chapter 3, with eighteen objectives, a unique pistol you can pick up, a shootout and a careful final section.",
     intro: [
       "This is the twenty-first mission of Chapter 3 and the 56th overall in Push Square's list. Push Square, PC Gamer and GameSpot all list it 21st in Chapter 3 under the same name (Confirmed), but the overall number is Reported. PowerPyx lists eighteen objectives, several of them repeats in the final section, says only one of the two leads can start it, and lists no cash reward.",
       "It opens with some following and waiting, then a short minigame and a melee fight, then a room-by-room shootout and a drive, and it ends with a slow, careful section. PowerPyx says a unique pistol can be picked up early in the shootout, but you have to go back for it before pushing on, and it ties a Professional bonus to the final section.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the 21st mission of the chapter in Push Square's, PC Gamer's and GameSpot's lists, under the same name", status: "confirmed" },
@@ -4390,7 +4390,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square",
-    updated: "2026-11-20T19:17:26+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-22",
@@ -4398,15 +4398,15 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 22,
     order: 57,
-    name: "Chapter 3, Mission 22",
-    seoTitle: "GTA 6 Chapter 3 Mission 22 Walkthrough & Tips",
+    name: "Safe Word",
+    seoTitle: "GTA 6 Safe Word Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 22 walkthrough: when it unlocks, every objective in order, an optional minigame that pays a pistol and cash, and chase tips.",
+      "GTA 6 Safe Word walkthrough: when it unlocks, every objective in order, an optional minigame that pays a pistol and cash, and chase tips.",
     teaser: "The twenty-second mission of Chapter 3, with eighteen objectives, a chase, and an optional minigame that pays a unique pistol and $1,500.",
     intro: [
       "This is the twenty-second mission of Chapter 3 and the 57th overall in Push Square's list. Push Square, PC Gamer and GameSpot all list it 22nd in Chapter 3 under the same name (Confirmed), but the overall number is Reported. PowerPyx lists eighteen objectives, says either lead can start it, and says it changes pace several times: a quiet way in, a string of short on-screen prompts, a chase, and an optional practice minigame at the end.",
       "PowerPyx says the minigame is the only way to get the mission's rewards, a unique pistol and $1,500, and that you can repeat it as many times as you like. It also warns that hitting certain things during the chase gives you a Psycho criminal rating.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places, the choice and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places, the choice and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the 22nd mission of the chapter in Push Square's, PC Gamer's and GameSpot's lists, under the same name", status: "confirmed" },
@@ -4487,7 +4487,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square",
-    updated: "2026-11-20T20:18:43+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-23",
@@ -4495,15 +4495,15 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 23,
     order: 58,
-    name: "Chapter 3, Mission 23",
-    seoTitle: "GTA 6 Chapter 3 Mission 23 Walkthrough & Tips",
+    name: "Cooties",
+    seoTitle: "GTA 6 Cooties Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 23 walkthrough: when it unlocks, all three objectives, the scripted driving and prompts, the getaway and the weapon reward.",
+      "GTA 6 Cooties walkthrough: when it unlocks, all three objectives, the scripted driving and prompts, the getaway and the weapon reward.",
     teaser: "The twenty-third mission of Chapter 3, with just three objectives, a scripted opening, a getaway and a unique melee weapon as the reward.",
     intro: [
       "This is the twenty-third mission of Chapter 3 and the 58th overall in Push Square's list. Push Square, PC Gamer and GameSpot all list it 23rd in Chapter 3 under the same name (Confirmed), but the overall number is Reported. PowerPyx lists three objectives, says either lead can start it, and says most of the first part is scripted.",
       "After the scripted opening it turns into a getaway. PowerPyx's advice is to keep driving until nobody is chasing you and you are outside the red area on the map, then drop the car off. The reward is a unique melee weapon and no cash.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the 23rd mission of the chapter in Push Square's, PC Gamer's and GameSpot's lists, under the same name", status: "confirmed" },
@@ -4564,7 +4564,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square",
-    updated: "2026-11-20T20:18:43+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-24",
@@ -4572,15 +4572,15 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 24,
     order: 59,
-    name: "Chapter 3, Mission 24",
-    seoTitle: "GTA 6 Chapter 3 Mission 24 Walkthrough & Tips",
+    name: "Bricked Up",
+    seoTitle: "GTA 6 Bricked Up Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 24 walkthrough: when it unlocks, all nine objectives, an optional pickup that pays cash, and tips for each part of the mission.",
+      "GTA 6 Bricked Up walkthrough: when it unlocks, all nine objectives, an optional pickup that pays cash, and tips for each part of the mission.",
     teaser: "The twenty-fourth mission of Chapter 3, with nine objectives and an optional pickup near the start that decides whether you get paid.",
     intro: [
       "This is the twenty-fourth mission of Chapter 3 and the 59th overall in Push Square's list. Push Square, PC Gamer and GameSpot all list it 24th in Chapter 3 under the same name (Confirmed), but the overall number is Reported. PowerPyx lists nine objectives and says either lead can start it. It is mostly action, with a character switch partway through.",
       "There is one thing to know before you go in. Early on you can grab an optional item, and PowerPyx says the cash reward and a Professional bonus depend on it, so it is easy to walk past it and lose the money.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places, what you collect and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places, what you collect and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the 24th mission of the chapter in Push Square's, PC Gamer's and GameSpot's lists, under the same name", status: "confirmed" },
@@ -4648,7 +4648,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square",
-    updated: "2026-11-20T21:17:56+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-3-mission-25",
@@ -4656,15 +4656,15 @@ export const MISSIONS: Mission[] = [
     chapter: 3,
     chapterOrder: 25,
     order: 60,
-    name: "Chapter 3, Mission 25",
-    seoTitle: "GTA 6 Chapter 3 Mission 25 Walkthrough & Tips",
+    name: "Hidden Charges",
+    seoTitle: "GTA 6 Hidden Charges Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 3 Mission 25 walkthrough: when it unlocks, each objective, why the number of objectives can vary, the faster two-character method and the reward.",
+      "GTA 6 Hidden Charges walkthrough: when it unlocks, each objective, why the number of objectives can vary, the faster two-character method and the reward.",
     teaser: "The twenty-fifth mission of Chapter 3, a planning job with up to three objectives, no cash and a reward that carries into a later mission.",
     intro: [
       "This is the twenty-fifth mission of Chapter 3 and the 60th overall in Push Square's list. Push Square, PC Gamer and GameSpot all list it 25th in Chapter 3 under the same name (Confirmed), but the overall number is Reported. PowerPyx lists six objectives, says either lead can start it, and says it is a planning job rather than a big set piece. After a short drive you have up to three objectives to complete in any order.",
       "PowerPyx says how many of them you get depends on how you did earlier in the chapter, and that splitting the work between both leads is the quicker way to do it and also raises their relationship. There is no cash at the end. What you get instead is more time in a later story mission, so it is worth doing all of them if you can.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places, the targets and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places, the targets and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 3, and the 25th mission of the chapter in Push Square's, PC Gamer's and GameSpot's lists, under the same name", status: "confirmed" },
@@ -4734,7 +4734,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square",
-    updated: "2026-11-20T21:17:56+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-4-mission-1",
@@ -4742,15 +4742,15 @@ export const MISSIONS: Mission[] = [
     chapter: 4,
     chapterOrder: 1,
     order: 62,
-    name: "Chapter 4, Mission 1",
-    seoTitle: "GTA 6 Chapter 4 Mission 1 Walkthrough & Tips",
+    name: "Ocean Beach",
+    seoTitle: "GTA 6 Ocean Beach Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 4 Mission 1 walkthrough: when it unlocks, every objective in order, what you get for finishing and tips to keep the story moving.",
+      "GTA 6 Ocean Beach walkthrough: when it unlocks, every objective in order, what you get for finishing and tips to keep the story moving.",
     teaser: "The first mission of Chapter 4, a quiet one with nine objectives and a new base for the chapter as the reward.",
     intro: [
       "This is the first mission of Chapter 4 and the 62nd overall in Push Square's list. Push Square, PC Gamer, GameSpot, GamesRadar+ and VGC all list it first in Chapter 4 under the same name (Confirmed). The overall number follows Push Square's count (Reported). PowerPyx lists nine objectives and says either lead can start it.",
       "PowerPyx says you can start it straight after the last Chapter 3 mission or leave it for later. The reward is a new base for the chapter, with no cash listed. PowerPyx also says the next mission starts straight away once this one ends.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, the people, the places and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, the people, the places and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 4, and the first mission of the chapter in Push Square's, PC Gamer's, GameSpot's, GamesRadar+'s and VGC's lists, under the same name", status: "confirmed" },
@@ -4822,7 +4822,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square, GamesRadar+, VGC",
-    updated: "2026-11-20T22:12:33+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
   {
     slug: "chapter-4-mission-2",
@@ -4830,15 +4830,15 @@ export const MISSIONS: Mission[] = [
     chapter: 4,
     chapterOrder: 2,
     order: 63,
-    name: "Chapter 4, Mission 2",
-    seoTitle: "GTA 6 Chapter 4 Mission 2 Walkthrough & Tips",
+    name: "Another Life",
+    seoTitle: "GTA 6 Another Life Walkthrough & Tips",
     seoDescription:
-      "GTA 6 Chapter 4 Mission 2 walkthrough: how it starts, every objective in order, what the reward is and tips for finishing it without missing a prompt.",
+      "GTA 6 Another Life walkthrough: how it starts, every objective in order, what the reward is and tips for finishing it without missing a prompt.",
     teaser: "The second mission of Chapter 4, a short story mission with six objectives that starts by itself and pays out an account upgrade and a story trophy.",
     intro: [
       "This is the second mission of Chapter 4 and the 63rd overall in Push Square's list. Push Square, PC Gamer, GameSpot, GamesRadar+ and VGC all list it second in Chapter 4 under the same name (Confirmed). The overall number follows Push Square's count (Reported). PowerPyx lists six objectives and says either lead can start it.",
       "PowerPyx says it starts by itself as soon as Chapter 4 Mission 1 ends, so there is no marker to find. The objectives are short and you follow the on-screen prompts. The reward matters more than the mission itself: PowerPyx lists an account upgrade and a story trophy, with no cash.",
-      "Our mission list keeps Chapter 2 and later names behind a blur, so this page uses a neutral title. The mission's name, the premise, who you play, the setting, the people and the step-by-step all stay behind the blur.",
+      "On our mission list, Chapter 2 and later names sit behind a blur. The premise, who you play, the setting, the people and the step-by-step stay behind the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 4, and the second mission of the chapter in Push Square's, PC Gamer's, GameSpot's, GamesRadar+'s and VGC's lists, under the same name", status: "confirmed" },
@@ -4906,7 +4906,7 @@ export const MISSIONS: Mission[] = [
       PUSHSQUARE,
     ],
     sourceLabel: "PowerPyx, PC Gamer, GameSpot, Push Square, GamesRadar+, VGC",
-    updated: "2026-11-20T22:12:33+10:00",
+    updated: "2026-12-09T07:58:16+10:00",
   },
 ];
 
