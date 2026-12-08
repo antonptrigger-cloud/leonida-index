@@ -49,6 +49,7 @@ news | /news | News hub | live; categories: Launch, Servers & patches, Reviews, 
 news | /news/release-date | Release date, platforms & price | live; reference page (also in the archive)
 news | /news/gta-6-live-new-zealand-launch-report | Live in New Zealand | live
 news | /news/gta-6-reviews-metacritic-99 | GTA 6 reviews | live tracker
+news | /news/gta-6-patch-notes-december-8 | December 8 patch 1.003.001 | live (published 9 Dec 2026 8:11 AM AEST, owner approved); News category: Servers & patches; Rockstar Support (8 Dec section) + Push Square, Digital Foundry, VGC, GameSpot, GamesRadar+, IGN (stash glitch: confirmed patched by IGN and GamesRadar+ testing, not listed in Rockstar's notes); links /news/gta-6-patch-notes (PR #124)
 news | /news/gta-6-patch-notes-november-30 | November 30 patch notes | live (published 2 Dec 2026, owner approved); official Title Update 930.087.001 / 1.003.000
 news | /news/gta-6-patch-notes | Patch notes tracker (every update) | live (published 9 Dec 2026 8:11 AM AEST, owner approved); live tracker, News category: Servers & patches; data in src/lib/news/patches.ts (newest first, bump PATCHES_CHECKED on every edit); 23 Nov, 30 Nov, 8 Dec from Rockstar Support + main outlets
 news | /news/gta-6-ps5-update-patches-servers | Server status & known issues | live tracker
@@ -65,9 +66,9 @@ news | /news/gta-6-game-awards-nominations | Game Awards nominations | live
 news | /news/gta-6-no-prostitutes-rockstar | Rockstar statement on sex workers | live
 news | /news/gta-6-army-reenlistment-four-day-pass | Army reenlistment pass | live (in NEWS)
 news | /news/gta-6-the-album-tracklist | GTA 6: The Album | live; News category: Music
-news | /news/gta-6-first-person-glitch | First-person glitch | live; News category: Glitches; rewritten 8 Dec 2026 (draft, awaiting owner approval): original phone trick patched 30 Nov, garage method added
-news | /news/gta-6-stash-bag-money-glitch | Stash bag money glitch | live (owner approved 9 Dec 2026); News category: Glitches; PC Gamer + GamesRadar+, patch status checked 8 Dec 2026
-news | /news/gta-6-glitches-after-patch-1-003 | Glitches after the 30 Nov patch | live (owner approved 9 Dec 2026); live tracker, News category: Glitches; checked 8 Dec 2026
+news | /news/gta-6-first-person-glitch | First-person glitch | live; News category: Glitches; rewritten 8 Dec 2026: original phone trick patched 30 Nov, garage method added; 9 Dec update: names the 8 Dec update (1.003.001), garage method not patched (Reported, Kotaku + IGN)
+news | /news/gta-6-stash-bag-money-glitch | Stash bag money glitch | live; News category: Glitches; PC Gamer + GamesRadar+, patch status checked 8 Dec 2026; 9 Dec correction (owner approved 9 Dec 2026 8:11 AM AEST): patched by the 8 Dec update, Confirmed by IGN + GamesRadar+ tests, not in Rockstar's notes
+news | /news/gta-6-glitches-after-patch-1-003 | Glitches after the 8 Dec patch | live; News category: Glitches; checked 8 Dec 2026; 9 Dec update (owner approved 9 Dec 2026 8:11 AM AEST): 8 Dec patch added, stash bag row patched, phone map-clipping row added
 news | /news/gta-6-bank-vaults-how-to-open | GTA 6 bank vaults | published 26 Nov 2026 (owner approved)
 news | /news/gta-6-vice-city-portal-easter-egg | Vice City portal easter egg | published 26 Nov 2026 (owner approved)
 news | /news/gta-6-mario-luigi-hats-easter-egg | Mario and Luigi hats | published 26 Nov 2026 (owner approved)

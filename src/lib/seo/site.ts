@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { FAQ_UPDATED, LAST_VERIFIED, MISSIONS, missionPath } from "@/lib/guides/missions";
 import { HUB_VERIFIED } from "@/lib/guides/story";
 import { MONEY_VERIFIED } from "@/lib/guides/money";
-import { CHEATS_VERIFIED } from "@/lib/guides/cheats";
 import { TROPHIES_VERIFIED } from "@/lib/guides/trophies";
 import { COLLECT_VERIFIED } from "@/lib/guides/collectibles";
 import { SF_VERIFIED } from "@/lib/guides/strangers";
@@ -238,14 +237,15 @@ export const ROUTES: Record<string, RouteSeo> = {
     published: MONEY_VERIFIED,
   },
   "/guides/cheats": {
-    title: "GTA 6 Cheats: How to Unlock Them and Codes So Far",
-    description: "GTA 6 cheats only work after you finish the story, and each one has its own challenge. Here's how to unlock them, enter them and what they switch off.",
+    title: "GTA 6 Cheats: All 61 Codes and How to Unlock Them",
+    description:
+      "All 61 GTA 6 cheat codes, Drunk included, with each unlock challenge. Checked against five main outlets after the 8 Dec patch. None patched. How to enter them.",
     crumb: "Cheats",
     kind: "article",
     changeFrequency: "daily",
     priority: 0.85,
-    updated: CHEATS_VERIFIED,
-    published: CHEATS_VERIFIED,
+    updated: "2026-12-09T08:11:00+10:00",
+    published: "2026-11-19",
   },
   "/guides/trophies": {
     title: "GTA 6 Trophy List and Platinum Roadmap",

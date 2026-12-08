@@ -148,6 +148,11 @@ export const PATCH_NOV30_PUBLISHED = "2026-12-02T23:28:04+10:00";
  */
 export const GLITCHES_DEC8_PUBLISHED = "2026-12-08T17:59:00+10:00";
 
+/** 9 Dec dated story on the 8 Dec title update 1.003.001. Set to the draft time; set to the approval time at merge. */
+export const DEC09_PATCH_PUBLISHED = "2026-12-09T08:11:00+10:00";
+/** 9 Dec corrections (cheats refresh, stash bag patched, glitch tracker, first-person page). Set to the owner approval time (9 Dec 2026 8:11 AM AEST). */
+export const DEC09_UPDATED = "2026-12-09T08:11:00+10:00";
+
 /** 8 Dec batch (Take-Two PC wording, BnF archive). Set to the owner approval time (8 Dec 2026 5:59 PM AEST). */
 export const DEC08_PUBLISHED = "2026-12-08T17:59:00+10:00";
 
@@ -265,12 +270,12 @@ export const NEWS: NewsItem[] = [
   },
   {
     slug: "gta-6-glitches-after-patch-1-003",
-    title: "GTA 6 Glitches After the 30 Nov Patch: What Still Works",
+    title: "GTA 6 Glitches After the 8 Dec Patch: What Still Works",
     description:
-      "What the 30 November GTA 6 patch killed and what still works: first-person, Xbox frame-rate and money glitches, with sources, risks and patch status.",
+      "What the 30 Nov and 8 Dec GTA 6 patches did to each glitch: first-person, Xbox frame rate, stash bag money and loot respawns, with sources and patch status.",
     crumb: "Glitches after the patch",
     teaser:
-      "The 30 November update killed the phone first-person trick and the Xbox frame-rate unlock. GamesRadar+ says stash bag duplication and the garage first-person trick still worked on 4 Dec. Sources and dates.",
+      "The 30 Nov update killed the phone first-person trick and the Xbox frame-rate unlock. IGN and GamesRadar+ say the 8 Dec update ended stash bag duplication.",
     tag: "Glitches",
     category: "glitches",
     live: true,
@@ -283,7 +288,7 @@ export const NEWS: NewsItem[] = [
       "GTA 6 930.087.001",
     ],
     published: GLITCHES_DEC8_PUBLISHED,
-    updated: GLITCHES_DEC8_PUBLISHED,
+    updated: DEC09_UPDATED,
     citations: [
       "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
       "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
@@ -295,6 +300,13 @@ export const NEWS: NewsItem[] = [
       "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904",
       "https://www.gamesradar.com/games/grand-theft-auto/gta-6-at-60fps-is-actually-possible-thanks-to-an-xbox-series-x-glitch-but-you-might-need-to-stomach-double-speed-animations-too/",
       "https://www.pcgamer.com/games/grand-theft-auto/gta-6-infinite-money-glitch/",
+      "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
+      "https://in.ign.com/grand-theft-auto-vi/278791/gta-6-latest-patch-released-addresses-autosave-issues-and-critical-mission-progression-bugs",
+      "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155",
+      "https://www.digitalfoundry.net/news/2026/12/third-gta-6-patch-fixes-heat-haze-bug-pop-in-autosaves-and-more",
+      "https://in.ign.com/grand-theft-auto-vi/278829/gta-6-infinite-money-glitch-seemingly-removed-in-latest-update",
+      "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/",
     ],
     faq: [
       {
@@ -303,14 +315,19 @@ export const NEWS: NewsItem[] = [
           "Rockstar's notes list fixes for being stuck in first person after using the in-game phone and for incorrect frame rate on Xbox Series X|S after resuming. IGN, Kotaku and GameSpot read the first as the end of the first-person glitch, and Digital Foundry says the second ended the Quick Resume frame-rate unlock.",
       },
       {
-        question: "Does the GTA 6 money glitch still work after the patch?",
+        question: "Does the GTA 6 money glitch still work?",
         answer:
-          "GamesRadar+ says the stash bag value glitch still worked when it updated its guide on 4 December. Rockstar's notes don't list a fix for it. Check the date, because Rockstar can remove it in any update.",
+          "No, as far as the main outlets have tested. IGN and GamesRadar+ each tried the stash bag value glitch after Rockstar's 8 December update and say it no longer works. Rockstar's own notes for that update don't list the fix.",
       },
       {
         question: "What is the latest GTA 6 update?",
         answer:
-          "Title Update 930.087.001, called 01.003.000 on PS5 by Push Square, IGN and GameSpot, released on 30 November 2026. We found no newer update as of 8 December 2026.",
+          "The update of 8 December 2026. Rockstar added its notes as a new section of the Support article 'GTAVI Title Update 930.087.001 Notes', and IGN, Push Square and Digital Foundry call the console version 1.003.001. The update before it was released on 30 November. We found no newer update as of 9 December 2026.",
+      },
+      {
+        question: "Does the GTA 6 garage first-person glitch still work?",
+        answer:
+          "Kotaku says the latest first-person exploit has not been patched out by the 8 December update, and IGN says it isn't addressed in that update. Neither describes a test after the update, and the notes don't mention it, so this is Reported.",
       },
       {
         question: "Can you get banned for using GTA 6 glitches?",
@@ -364,12 +381,12 @@ export const NEWS: NewsItem[] = [
   },
   {
     slug: "gta-6-stash-bag-money-glitch",
-    title: "GTA 6 Stash Bag Money Glitch: Steps and Patch Status",
+    title: "GTA 6 Stash Bag Money Glitch: Patched in the 8 Dec Update",
     description:
-      "PC Gamer and GamesRadar+ both cover the GTA 6 stash bag money glitch. Steps, caps, risks, and whether it still works after the 30 Nov patch, as of 8 Dec.",
+      "The GTA 6 stash bag money glitch no longer works after the 8 Dec update, IGN and GamesRadar+ found. How it worked, the risks and what Rockstar's notes say.",
     crumb: "Stash bag money glitch",
     teaser:
-      "Drop a loaded stash bag, pick it back up, and its value climbs. PC Gamer and GamesRadar+ tested it, and GamesRadar+ says it still worked after the 30 November patch. Steps, caps and risks.",
+      "Drop a loaded stash bag, pick it back up, and its value used to climb. IGN and GamesRadar+ tested it after the 8 December update and say it no longer works.",
     tag: "Glitches",
     category: "glitches",
     keywords: [
@@ -381,23 +398,24 @@ export const NEWS: NewsItem[] = [
       "GTA 6 infinite money",
     ],
     published: GLITCHES_DEC8_PUBLISHED,
-    updated: GLITCHES_DEC8_PUBLISHED,
+    updated: DEC09_UPDATED,
     citations: [
       "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
       "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-glitch/",
+      "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
+      "https://in.ign.com/grand-theft-auto-vi/278829/gta-6-infinite-money-glitch-seemingly-removed-in-latest-update",
       "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
-      "https://in.ign.com/grand-theft-auto-vi/278127/gta-6-update-01003000-rolling-out-now-no-patch-notes-yet",
     ],
     faq: [
       {
         question: "What is the GTA 6 stash bag money glitch?",
         answer:
-          "Dropping a loaded stash bag and picking it straight back up raises its sale value without adding loot. PC Gamer and GamesRadar+ both tested it and then sell the bag at a fence.",
+          "Dropping a loaded stash bag and picking it straight back up raised its sale value without adding loot. PC Gamer and GamesRadar+ both tested it before the 8 December update.",
       },
       {
-        question: "Does the GTA 6 stash bag glitch still work after the 30 November patch?",
+        question: "Does the GTA 6 stash bag glitch still work?",
         answer:
-          "GamesRadar+ says it still works as of the 30 November patch notes (guide updated 4 December). Rockstar's only stash bag fix in those notes covers bags that couldn't be picked up after holding an exploded dye pack.",
+          "No, as far as the main outlets have tested. IGN and GamesRadar+ each tried it after Rockstar's 8 December update (version 1.003.001 on PS5) and say it no longer duplicates the bag's contents. Rockstar's own notes for that update don't list the fix.",
       },
       {
         question: "Why can't I pick the stash bag back up?",
@@ -407,7 +425,7 @@ export const NEWS: NewsItem[] = [
       {
         question: "Is there a cap on the stash bag glitch?",
         answer:
-          "PC Gamer says marked bills seem to max out around $320K, and GamesRadar+ says there appears to be a cap and that a bag's value can drop if you push it too far.",
+          "PC Gamer says marked bills seem to max out around $320K, and GamesRadar+ says there appears to be a cap and that a bag's value can drop if you push it too far. These figures are from before the 8 December update.",
       },
     ],
   },
@@ -615,7 +633,7 @@ export const NEWS: NewsItem[] = [
     category: "glitches",
     keywords: ["GTA 6 first person glitch", "GTA 6 first person glitch patched", "GTA 6 first person garage glitch", "how to play GTA 6 in first person", "GTA 6 first person mode", "GTA 6 glitch"],
     published: FIRSTPERSON_GLITCH_PUBLISHED,
-    updated: GLITCHES_DEC8_PUBLISHED,
+    updated: DEC09_UPDATED,
     citations: [
       "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
       "https://nordic.ign.com/grand-theft-auto-vi/116192/rockstar-just-killed-the-gta-6-first-person-glitch-sparking-community-debate",
@@ -626,15 +644,18 @@ export const NEWS: NewsItem[] = [
       "https://kotaku.com/grand-theft-auto-vi-gta6-first-person-exploit-mode-bug-patch-2001002056",
       "https://www.gamesradar.com/games/grand-theft-auto/gta-6-first-person-mode-explained/",
       "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-playable-in-first-person-heres-how-to-activate-it/",
+      "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155",
+      "https://in.ign.com/grand-theft-auto-vi/278791/gta-6-latest-patch-released-addresses-autosave-issues-and-critical-mission-progression-bugs",
+      "https://www.digitalfoundry.net/news/2026/12/third-gta-6-patch-fixes-heat-haze-bug-pop-in-autosaves-and-more",
     ],
     faq: [
       {
         question: "Is the GTA 6 first-person glitch patched?",
-        answer: "The original phone and button-remap method is. Rockstar's 30 November notes list a fix for being stuck in first person after using the in-game phone, and IGN, Kotaku and GameSpot read that as the end of the glitch.",
+        answer: "The original phone and button-remap method is. Rockstar's 30 November notes list a fix for being stuck in first person after using the in-game phone, and IGN, Kotaku and GameSpot read that as the end of the glitch. The garage method that replaced it isn't in Rockstar's 8 December notes.",
       },
       {
         question: "Can you still play GTA 6 in first person?",
-        answer: "A garage method turned up on 1 December and GamesRadar+ said it still worked when it updated its guide on 4 December. It needs two registered vehicles, one parked in a garage, and the phone out as you drive away. It isn't in Rockstar's notes and we found no later update.",
+        answer: "Probably, as far as the main outlets say. A garage method turned up on 1 December. Kotaku says Rockstar's 8 December update has not patched it out, and IGN says it isn't addressed in that update. Neither describes a test after the update, so this is Reported.",
       },
       {
         question: "How do you get out of the GTA 6 garage first-person glitch?",
@@ -1468,6 +1489,64 @@ export const NEWS: NewsItem[] = [
       {
         question: "How long does it take to 100% GTA 6?",
         answer: "Both outlets estimate over 200 hours. Neither team has confirmed a full completion.",
+      },
+    ],
+  },
+  {
+    slug: "gta-6-patch-notes-december-8",
+    title: "GTA 6 Patch 1.003.001: December 8 Update",
+    description:
+      "Rockstar's 8 December GTA 6 patch, version 1.003.001, is out on PS5 and Xbox. The 13 fixes in plain words, the download sizes and the stash glitch status.",
+    crumb: "December 8 patch notes",
+    teaser:
+      "Version 1.003.001 is out on PS5 and Xbox. Three story missions unstuck, more autosave work and visual fixes: the 13 fixes, the download sizes, and IGN and GamesRadar+ testing showing the stash bag glitch patched.",
+    tag: "Patches",
+    category: "servers",
+    keywords: [
+      "GTA 6 patch notes",
+      "GTA 6 1.003.001",
+      "GTA 6 December 8 update",
+      "GTA 6 latest update",
+      "GTA 6 title update",
+      "GTA 6 930.087.001",
+      "GTA 6 stash bag glitch patched",
+    ],
+    published: DEC09_PATCH_PUBLISHED,
+    updated: DEC09_PATCH_PUBLISHED,
+    citations: [
+      "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+      "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
+      "https://www.digitalfoundry.net/news/2026/12/third-gta-6-patch-fixes-heat-haze-bug-pop-in-autosaves-and-more",
+      "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs/",
+      "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/",
+      "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
+      "https://sea.ign.com/grand-theft-auto-vi-rumored-title/252929/gta-6-infinite-money-glitch-seemingly-removed-in-latest-update",
+    ],
+    faq: [
+      {
+        question: "What is the latest GTA 6 patch?",
+        answer:
+          "As of 9 December 2026, the latest update is the one Rockstar listed in the December 8, 2026 section of its GTAVI Title Update 930.087.001 notes, for PS5 and Xbox Series X|S. Push Square and Digital Foundry list the console version as 1.003.001, and Digital Foundry says Xbox shows 1.0.3.1.",
+      },
+      {
+        question: "What does the GTA 6 8 December update fix?",
+        answer:
+          "Rockstar lists 13 fixes: three story missions that could stop progressing, plus ten general fixes covering autosaves, a heat haze graphics bug, LOD pops, merged or invisible player models, getting stuck in Joey's Mod Shop, clipping through the map while using the phone, Wanted levels, Store page tile links and in-game text.",
+      },
+      {
+        question: "How big is the GTA 6 1.003.001 update?",
+        answer:
+          "About 600 MB on PS5, according to Push Square, Digital Foundry and VGC. On Xbox Series X|S the figures differ: 1.77 GB per Digital Foundry and around 1.7 GB per VGC.",
+      },
+      {
+        question: "Did the 8 December GTA 6 patch fix the stash bag money glitch?",
+        answer:
+          "Confirmed patched by IGN and GamesRadar+ testing, not listed in Rockstar's notes. IGN's Simon Cardy and a GamesRadar+ writer each tested the stash bag money exploit on 8 December and say it no longer works.",
+      },
+      {
+        question: "Does the 8 December GTA 6 patch add new content?",
+        answer:
+          "No. Rockstar's 8 December section is a list of bug fixes and does not mention new missions, vehicles or modes.",
       },
     ],
   },

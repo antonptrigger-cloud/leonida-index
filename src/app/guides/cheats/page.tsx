@@ -11,8 +11,7 @@ import {
   CHEATS_SOURCES,
   CHEATS_VERIFIED,
   CHEATS_VERIFIED_LABEL,
-  CODES,
-  OTHER_CHALLENGES,
+  CODE_GROUPS,
   arrows,
 } from "@/lib/guides/cheats";
 
@@ -21,6 +20,11 @@ export const metadata = metaFor("/guides/cheats");
 const R = () => (
   <span className="ml-1x whitespace-nowrap text-[0.65rem] font-bold uppercase tracking-[0.18em] text-orange" title="Reported by outlets after launch. Not confirmed by Rockstar.">
     Reported
+  </span>
+);
+const C = () => (
+  <span className="ml-1x whitespace-nowrap text-[0.65rem] font-bold uppercase tracking-[0.18em] text-turq" title="Two or more main outlets agree.">
+    Confirmed
   </span>
 );
 const A = ({ href, children }: { href: string; children: React.ReactNode }) => (
@@ -42,30 +46,30 @@ export default function CheatsGuide() {
       <Breadcrumbs path="/guides/cheats" />
       <PageHeader
         backdrop="boat"
-        kicker="Guide · How to unlock them, and the codes so far"
+        kicker="Guide · All 61 codes and how to unlock them"
         title="GTA 6 Cheats"
         verified={CHEATS_VERIFIED_LABEL}
-        source="PC Gamer, GameSpot, GamesRadar+, Push Square"
+        source="GamesRadar+, GameSpot, PowerPyx, PC Gamer, Polygon, VGC"
       />
 
       <div className="grid gap-10x lg:grid-cols-12">
         <div className="lg:col-span-8">
           <div className="max-w-2xl space-y-4x text-lg text-ink-2">
             <p>
-              If you are used to typing a code on day one in older GTA games, GTA 6 will surprise you. Cheats are back, but as a reward for finishing the game rather than a shortcut through it. Outlets that tested them in launch week report two gates: beat the story, then clear a separate challenge for each cheat.
+              If you are used to typing a code on day one in older GTA games, GTA 6 will surprise you. Cheats are back, but as a reward for finishing the game rather than a shortcut through it. Outlets that have played it report two gates: finish the story, then clear a separate challenge for each cheat.
             </p>
             <p>
-              Rockstar hasn&apos;t published a cheats list, so everything here is <strong className="text-orange">Reported</strong>. We only list a code when at least two of PC Gamer, GameSpot, GamesRadar+ and Push Square print the same input, and we leave out the rest for now. This page doesn&apos;t describe any story events.
+              Rockstar hasn&apos;t published a cheats list. <strong className="text-turq">Confirmed</strong> means two or more main outlets agree, and <strong className="text-orange">Reported</strong> means only one does or the outlets disagree. Every code below is Confirmed, because at least GamesRadar+ and GameSpot print the same input. This page doesn&apos;t describe any story events.
             </p>
           </div>
 
           <section aria-labelledby="quick" className="mt-16x">
             <H2 id="quick">The quick answer</H2>
             <ul className="mt-4x flex max-w-2xl flex-col gap-3x">
-              <li className="vc-bar text-ink-2">Cheats do nothing until you have finished the main story. PC Gamer and GameSpot both tested earlier saves to check<R /></li>
-              <li className="vc-bar text-ink-2">Each cheat then has its own unlock challenge, and challenges you have already completed count<R /></li>
-              <li className="vc-bar text-ink-2">Using a cheat switches off saving and trophies until you reload<R /></li>
-              <li className="vc-bar text-ink-2">GamesRadar+ and Push Square count 61 cheats in total<R /></li>
+              <li className="vc-bar text-ink-2">Cheats do nothing until you have finished the main story. PC Gamer and GameSpot both tested earlier saves to check<C /></li>
+              <li className="vc-bar text-ink-2">Each cheat then has its own unlock challenge, and challenges you have already completed count<C /></li>
+              <li className="vc-bar text-ink-2">Using a cheat switches off saving and trophies until you reload<C /></li>
+              <li className="vc-bar text-ink-2">There are 61 cheats in total, all listed below with their codes<C /></li>
             </ul>
           </section>
 
@@ -93,57 +97,55 @@ export default function CheatsGuide() {
             </ol>
           </section>
 
-          <section aria-labelledby="codes" className="mt-16x">
-            <H2 id="codes">Codes confirmed by two or more outlets</H2>
-            <p className="mt-2x max-w-2xl text-sm text-muted">
-              Arrows are D-pad directions. <span className="text-orange">Reported</span>: &ldquo;Seen in&rdquo; names the outlets that print the same input. Codes in the same family share an opening, so enter them slowly.
+          <section aria-labelledby="patches" className="mt-16x">
+            <H2 id="patches">Did the patches change cheats?</H2>
+            <p className="mt-4x max-w-2xl text-ink-2">
+              Rockstar&apos;s notes carry two dated sections, 30 November 2026 and 8 December 2026, and IGN says the 8 December update takes the game to version 1.003.001. Neither section mentions cheats, and we found no main outlet reporting a cheat being removed or changed. Because Rockstar can change things without listing it, we show when we last checked: <time dateTime={CHEATS_VERIFIED}>{CHEATS_VERIFIED_LABEL}</time>.
             </p>
-            <div className="mt-4x overflow-x-auto">
-              <table className="w-full min-w-[40rem] border-collapse text-left text-sm text-ink-2">
-                <thead>
-                  <tr className="border-b border-pink/20">
-                    <th className={TH}>Cheat</th>
-                    <th className={TH}>What it does</th>
-                    <th className={TH}>Unlock</th>
-                    <th className={TH}>Code</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {CODES.map((c) => (
-                    <tr key={c.name} className="border-b border-pink/10 align-top">
-                      <td className="py-2x pr-4x font-semibold text-ink">{c.name}</td>
-                      <td className="py-2x pr-4x">{c.effect}</td>
-                      <td className="py-2x pr-4x">{c.unlock}</td>
-                      <td className="py-2x pr-4x">
-                        <span className="whitespace-nowrap font-mono text-base text-ink" aria-label={c.code.split("").map((x) => ({ U: "up", D: "down", L: "left", R: "right" })[x]).join(", ")}>
-                          {arrows(c.code)}
-                        </span>
-                        <span className="mt-1x block text-xs text-muted">Seen in {c.seen}</span>
-                        {c.note ? <span className="mt-1x block text-xs text-faint">{c.note}</span> : null}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
           </section>
 
-          <section aria-labelledby="challenges" className="mt-16x">
-            <H2 id="challenges">Unlock challenges for the other cheats</H2>
+          <section aria-labelledby="codes" className="mt-16x">
+            <H2 id="codes">All 61 cheat codes</H2>
             <p className="mt-2x max-w-2xl text-sm text-muted">
-              Outlets agree on these challenges, but two of them haven&apos;t printed the button codes yet, so we&apos;ve left those out. <span className="text-orange">Reported</span>.
+              Arrows are D-pad directions. Every code here is <span className="text-turq">Confirmed</span>: at least GamesRadar+ and GameSpot print the same input, and &ldquo;Seen in&rdquo; names every outlet that does. An unlock marked <span className="text-orange">Reported</span> is one the outlets disagree on. Codes in the same family share an opening, so enter them slowly.
             </p>
-            <div className="mt-6x flex flex-col gap-8x">
-              {OTHER_CHALLENGES.map((g) => (
+            <div className="mt-6x flex flex-col gap-10x">
+              {CODE_GROUPS.map((g) => (
                 <div key={g.title}>
-                  <h3 className="vc-kicker">{g.title}</h3>
-                  <ul className="mt-3x grid gap-x-8x gap-y-2x text-sm text-ink-2 sm:grid-cols-2">
-                    {g.items.map(([name, how]) => (
-                      <li key={name} className="vc-bar">
-                        <strong className="text-ink">{name}:</strong> {how}
-                      </li>
-                    ))}
-                  </ul>
+                  <h3 className="vc-kicker">
+                    {g.title} ({g.codes.length})
+                  </h3>
+                  <div className="mt-3x overflow-x-auto">
+                    <table className="w-full min-w-[40rem] border-collapse text-left text-sm text-ink-2">
+                      <thead>
+                        <tr className="border-b border-pink/20">
+                          <th className={TH}>Cheat</th>
+                          <th className={TH}>What it does</th>
+                          <th className={TH}>Unlock</th>
+                          <th className={TH}>Code</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {g.codes.map((c) => (
+                          <tr key={c.name} className="border-b border-pink/10 align-top">
+                            <td className="py-2x pr-4x font-semibold text-ink">{c.name}</td>
+                            <td className="py-2x pr-4x">{c.effect}</td>
+                            <td className="py-2x pr-4x">
+                              {c.unlock}
+                              {c.unlockReported ? <R /> : null}
+                            </td>
+                            <td className="py-2x pr-4x">
+                              <span className="whitespace-nowrap font-mono text-base text-ink" aria-label={c.code.split("").map((x) => ({ U: "up", D: "down", L: "left", R: "right" })[x]).join(", ")}>
+                                {arrows(c.code)}
+                              </span>
+                              <span className="mt-1x block text-xs text-muted">Seen in {c.seen}</span>
+                              {c.note ? <span className="mt-1x block text-xs text-faint">{c.note}</span> : null}
+                            </td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
                 </div>
               ))}
             </div>
