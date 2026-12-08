@@ -97,4 +97,4 @@ export const HUB_SECTIONS: { id: HubSectionId; num: string; label: string; kicke
 
 /** Featured card in "Start here", and the numbered list beside it (only entries that exist are shown). */
 export const START_FEATURE = "/guides/missions";
-export const START_SIDE = ["/guides/beginner", "/guides/saving", "/guides/switch-characters", "/guides/first-person", "/guides/relationship", "/guides/fix-jason-lucia-relationship", "/guides/difficulty", "/guides/money", "/guides/cheats", "/guides/trophies"];
+export const START_SIDE = ["/guides/beginner", "/guides/saving", "/guides/switch-characters", "/guides/first-person", "/guides/relationship", "/guides/fix-jason-lucia-relationship", "/guides/difficulty", "/guides/find-next-mission", "/guides/retry-and-replay-missions", "/guides/money", "/guides/cheats", "/guides/trophies"];

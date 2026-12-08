@@ -52,7 +52,7 @@ export const PROFILE_FAQ: { question: string; answer: string }[] = [
       "Killing civilians and police, and cruelty to animals, push you toward Psycho (GamesRadar+ and PowerPyx, Confirmed). GamesRadar+ says acts a mission requires of you aren't counted, and that self-defence doesn't push you toward Violent (Reported).",
   },
   {
-    question: "Do threats during a robbery lower my profile?",
+    question: "Do threats during a robbery hurt my profile?",
     answer:
       "GamesRadar+ says threats don't affect a Professional profile (Reported). PowerPyx says to threaten staff without harming anyone, and to get away cleanly (Reported).",
   },
@@ -72,7 +72,7 @@ export const PROFILE_SOURCES = [
   {
     label: "PowerPyx: GTA 6 Criminal Profile Explained (18 Nov 2026)",
     url: "https://www.powerpyx.com/gta-6-criminal-profile-explained/",
-    used: "The five levels, the map tab, per-character profiles, how to push each level, Focus and police effects, and the Irredeemable note",
+    used: "The five levels, the map tab, holding right to see the profile icon, per-character profiles, how to push each level, Focus and police effects, and the Irredeemable note",
   },
   {
     label: "Push Square: GTA 6 Tips & Tricks You Need to Know",

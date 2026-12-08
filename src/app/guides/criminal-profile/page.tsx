@@ -70,7 +70,7 @@ export default function CriminalProfileGuide() {
             <H2 id="check">How to check your Criminal Profile</H2>
             <Steps>
               <li>
-                <strong className="text-ink">Hold right on the D-pad</strong> to see the profile icons beside Jason and Lucia (GamesRadar+)<R />.
+                <strong className="text-ink">Hold right on the D-pad</strong> to see the profile icons beside Jason and Lucia (GamesRadar+, PowerPyx)<C />.
               </li>
               <li>
                 <strong className="text-ink">Or open the Jason &amp; Lucia tab</strong> on the map or in the Index and pick a character. Their profile is shown at the top (GamesRadar+, PowerPyx)<C />.
