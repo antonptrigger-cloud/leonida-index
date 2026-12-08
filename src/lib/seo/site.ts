@@ -375,8 +375,8 @@ export const ROUTES: Record<string, RouteSeo> = {
     published: BIGFOOT_PUBLISHED,
   },
   "/guides/secret-vehicles": {
-    title: "GTA 6 Secret Vehicles: Where to Find Rare Cars and Jets",
-    description: "Where to find GTA 6's rare and special vehicles: the Lazer jet, free planes, Ultimate Edition rides and sports cars, each labelled Confirmed or Reported.",
+    title: "GTA 6 Rare Cars & Secret Vehicles: Where to Find Them",
+    description: "Where to find GTA 6's rare cars and secret vehicles: the Lazer jet, fastest cars, Girlypop standouts and Key Lento finds, each labelled Confirmed or Reported.",
     crumb: "Secret Vehicles",
     kind: "article",
     changeFrequency: "weekly",
