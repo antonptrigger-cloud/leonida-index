@@ -59,9 +59,9 @@ news | /news/gta-6-game-awards-nominations | Game Awards nominations | live
 news | /news/gta-6-no-prostitutes-rockstar | Rockstar statement on sex workers | live
 news | /news/gta-6-army-reenlistment-four-day-pass | Army reenlistment pass | live (in NEWS)
 news | /news/gta-6-the-album-tracklist | GTA 6: The Album | live; News category: Music
-news | /news/gta-6-first-person-glitch | First-person glitch | live; News category: Glitches; rewritten 8 Dec 2026 (draft, awaiting owner approval): original phone trick patched 30 Nov, garage method added
-news | /news/gta-6-stash-bag-money-glitch | Stash bag money glitch | draft (awaiting owner approval); News category: Glitches; PC Gamer + GamesRadar+, patch status checked 8 Dec 2026
-news | /news/gta-6-glitches-after-patch-1-003 | Glitches after the 30 Nov patch | draft (awaiting owner approval); live tracker, News category: Glitches; checked 8 Dec 2026
+news | /news/gta-6-first-person-glitch | First-person glitch | live; News category: Glitches; rewritten 8 Dec 2026: original phone trick patched 30 Nov, garage method added; 9 Dec update: names the 8 Dec update (1.003.001), garage method not patched (Reported, Kotaku + IGN)
+news | /news/gta-6-stash-bag-money-glitch | Stash bag money glitch | live; News category: Glitches; PC Gamer + GamesRadar+, patch status checked 8 Dec 2026; 9 Dec correction (owner approved 9 Dec 2026 8:11 AM AEST): patched by the 8 Dec update, Confirmed by IGN + GamesRadar+ tests, not in Rockstar's notes
+news | /news/gta-6-glitches-after-patch-1-003 | Glitches after the 8 Dec patch | live; News category: Glitches; checked 8 Dec 2026; 9 Dec update (owner approved 9 Dec 2026 8:11 AM AEST): 8 Dec patch added, stash bag row patched, phone map-clipping row added
 news | /news/gta-6-bank-vaults-how-to-open | GTA 6 bank vaults | published 26 Nov 2026 (owner approved)
 news | /news/gta-6-vice-city-portal-easter-egg | Vice City portal easter egg | published 26 Nov 2026 (owner approved)
 news | /news/gta-6-mario-luigi-hats-easter-egg | Mario and Luigi hats | published 26 Nov 2026 (owner approved)
