@@ -165,6 +165,7 @@ export default function FixJasonLuciaRelationshipGuide() {
               <li><A href="/guides/activities">Activities</A></li>
               <li><A href="/guides/missions/coming-home">Coming Home walkthrough</A></li>
               <li><A href="/guides/change-clothes">Change clothes</A></li>
+              <li><A href="/guides/criminal-profile">Criminal Profile</A></li>
               <li><A href="/map">Interactive map</A></li>
             </ul>
           </div>
