@@ -17,21 +17,28 @@ const KOTAKU_KILLED = "https://kotaku.com/some-gta-6-players-are-sad-after-rocks
 const KOTAKU_NEW = "https://kotaku.com/grand-theft-auto-vi-gta6-first-person-exploit-mode-bug-patch-2001002056";
 const GR = "https://www.gamesradar.com/games/grand-theft-auto/gta-6-first-person-mode-explained/";
 const PCGAMER = "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-playable-in-first-person-heres-how-to-activate-it/";
+const KOTAKU_DEC8 = "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155";
+const IGN_DEC8 = "https://in.ign.com/grand-theft-auto-vi/278791/gta-6-latest-patch-released-addresses-autosave-issues-and-critical-mission-progression-bugs";
+const DF_DEC8 = "https://www.digitalfoundry.net/news/2026/12/third-gta-6-patch-fixes-heat-haze-bug-pop-in-autosaves-and-more";
 
 // Sourcing (re-read 8 Dec 2026, afternoon AEST):
 // - Original glitch: patched. Rockstar's notes for Title Update 930.087.001 (30 Nov) list the fix; IGN, Kotaku and GameSpot each read it as the end of the glitch.
 // - Garage glitch: IGN (1 Dec), GameSpot (1 Dec), Kotaku (1 Dec, credits IGN), GamesRadar+ (guide updated 4 Dec, writer says he tried it). The route traces back to an X clip
 //   that IGN and Kotaku embed; the clip is a lead and is not cited. No main outlet re-tested after 4 Dec, and no later title update was found.
 // - Exit from the garage glitch: GamesRadar+ only. Earlier reload-a-save advice (PC Gamer, Dexerto) was for the original glitch and is not carried over.
+// - 9 Dec 2026 update: Rockstar added an 8 Dec section to the same Support article (PS5 1.003.001 per IGN, Push Square, Digital Foundry, Kotaku; Xbox 1.0.3.1 per Digital Foundry).
+//   Its list doesn't mention first person. Kotaku (8 Dec) says the latest first-person exploit "has yet to be patched out"; IGN (8 Dec) says the new method "isn't addressed in this
+//   latest update". Neither describes a test, so the garage method is "not patched (Reported)". An unlisted site (RetroBroker) claims players found it silently patched; no main
+//   outlet says so, so it is not cited.
 // - Not used: Pure Xbox / Dexerto arrest and hair-salon exit lines, Kotaku's "Rockstar previously said" line (never traced to Rockstar), unlisted tracker sites.
 // - Kotaku's idea that Rockstar may know of save or mission problems is the writer's speculation and is labelled as such.
 
 export default function Page() {
   return (
-    <NewsLayout slug={SLUG} kicker="News · Glitches" title="GTA 6 first-person glitch: patched, and what works now" source="Rockstar Support, IGN, GameSpot, Kotaku, GamesRadar+, PC Gamer">
+    <NewsLayout slug={SLUG} kicker="News · Glitches" title="GTA 6 first-person glitch: patched, and what works now" source="Rockstar Support, IGN, GameSpot, Kotaku, GamesRadar+, PC Gamer, Digital Foundry">
       <Lede>
         GTA 6 has no first-person mode, but players keep forcing one. Rockstar&rsquo;s 30 November update ended the original phone trick. Within a day a new one turned up, and it needs two registered vehicles and a garage.
-        As of 8 December we have found no later update, and GamesRadar+ says the garage version still worked when it updated its guide on 4 December.
+        Rockstar released another update on 8 December, version 1.003.001 on PS5 (Xbox 1.0.3.1, per Digital Foundry). Its notes don&rsquo;t mention the garage method, and Kotaku says it has not been patched out. No main outlet has tested it since that update.
       </Lede>
 
       <H2>The key facts</H2>
@@ -43,7 +50,7 @@ export default function Page() {
           <Lead>A garage version exists (Confirmed).</Lead> IGN, GameSpot and Kotaku each described it on 1 December, and GamesRadar+ added it to its guide, saying it still works at the time of writing on 4 December and that its writer tried it (<Ext href={IGN_NEW}>IGN</Ext>, <Ext href={GS_NEW}>GameSpot</Ext>, <Ext href={KOTAKU_NEW}>Kotaku</Ext>, <Ext href={GR}>GamesRadar+</Ext>).
         </li>
         <li>
-          <Lead>Not patched yet, as far as we can tell.</Lead> The 30 November notes don&rsquo;t mention it, and we found no newer title update as of 8 December. No main outlet has re-tested it since 4 December, so check before you rely on it.
+          <Lead>Garage version after the 8 December update: not patched (Reported).</Lead> Rockstar&rsquo;s 8 December notes don&rsquo;t mention first person. Kotaku&rsquo;s 8 December patch article says &ldquo;the latest exploit to force that mode has yet to be patched out&rdquo; (<Ext href={KOTAKU_DEC8}>Kotaku</Ext>). IGN&rsquo;s patch article says the new first-person method &ldquo;isn&rsquo;t addressed in this latest update&rdquo; (<Ext href={IGN_DEC8}>IGN</Ext>). Neither says it tested the trick after installing the update, and GamesRadar+&rsquo;s last check was on 4 December, before it. So we label this Reported, and it could change.
         </li>
         <li>
           <Lead>Still not an official mode.</Lead> IGN says Rockstar clearly doesn&rsquo;t think GTA 6 is ready to be played this way yet. We found no Rockstar statement about the glitch beyond the patch note.
@@ -83,11 +90,11 @@ export default function Page() {
 
       <H2>Patch status at a glance</H2>
       <DataTable
-        head={["Method", "Status", "Patch status (8 Dec 2026)", "Sources"]}
+        head={["Method", "Status", "Patch status (9 Dec 2026)", "Sources"]}
         minWidth="40rem"
         rows={[
           ["Original phone and button-remap trick", "Confirmed (was working 20 Nov)", "Patched 30 Nov in Title Update 930.087.001 (PS5 01.003.000)", "Rockstar Support, IGN, Kotaku, GameSpot, PC Gamer (original tests)"],
-          ["Garage and phone trick", "Confirmed", "Not mentioned in the notes. Last main-outlet check: GamesRadar+, 4 Dec", "IGN, GameSpot, Kotaku, GamesRadar+"],
+          ["Garage and phone trick", "Confirmed", "Not listed in the 8 Dec notes (PS5 1.003.001). Kotaku says it has not been patched out (Reported). IGN says it isn\u2019t addressed in the update. Last main-outlet test: GamesRadar+, 4 Dec", "IGN, GameSpot, Kotaku, GamesRadar+"],
         ]}
       />
 
@@ -104,7 +111,7 @@ export default function Page() {
         </li>
       </Bullets>
       <p>
-        For the first-person views the game officially supports, the inspect view and scoped aiming, see our <Link href="/guides/first-person" className={L}>GTA 6 first-person guide</Link>. For every other glitch since the patch, see our <Link href={newsPath("gta-6-glitches-after-patch-1-003")} className={L}>glitch tracker</Link>.
+        For the first-person views the game officially supports, the inspect view and scoped aiming, see our <Link href="/guides/first-person" className={L}>GTA 6 first-person guide</Link>. For every other glitch since the December patches, see our <Link href={newsPath("gta-6-glitches-after-patch-1-003")} className={L}>glitch tracker</Link>.
       </p>
 
       <Callout title="Confirmed, with a shelf life" tone="unconfirmed">
@@ -114,7 +121,7 @@ export default function Page() {
       </Callout>
 
       <Sources>
-        <Source href={RS} label="Rockstar Support: GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S), 30 Nov 2026" kind="Official. For the patch line on the phone and first-person view" />
+        <Source href={RS} label="Rockstar Support: GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S), sections dated 8 Dec and 30 Nov 2026" kind="Official. For the patch line on the phone and first-person view, and what the 8 Dec list leaves out" />
         <Source href={IGN_KILLED} label="IGN (Wesley Yin-Poole): Rockstar Just Killed the GTA 6 First-Person Glitch, 30 Nov 2026" kind="Main outlet. For the fix and why the old trick worked" />
         <Source href={IGN_NEW} label="IGN (Kirk Mckeand): Less Than 24 Hours After Rockstar Patched Out GTA 6's First-Person Glitch, Players Have Discovered a New One, 1 Dec 2026" kind="Main outlet. For the garage steps and the camera clipping" />
         <Source href={GS_KILLED} label="GameSpot (Darryn Bonthuys): GTA 6's New Patch May Have Killed An Xbox 60fps Trick, 30 Nov 2026" kind="Main outlet. For the patch of the original glitch" />
@@ -123,6 +130,9 @@ export default function Page() {
         <Source href={KOTAKU_NEW} label="Kotaku (John Walker): Worry Not GTA 6 First-Person Fans, People Have Immediately Found A New Glitch, 1 Dec 2026" kind="Main outlet. For the garage steps and the accidental-trigger point" />
         <Source href={GR} label="GamesRadar+ (Josh West): How to play GTA 6 in first-person mode, updated 4 and 5 Dec 2026" kind="Main outlet. For the 4 Dec still-works check, gameplay notes and the repair-shop exit" />
         <Source href={PCGAMER} label="PC Gamer (Jody Macgregor, with Morgan Park): GTA 6 is playable in first-person, here's how to activate it, 20 Nov 2026" kind="Main outlet. For the original glitch only (now patched)" />
+        <Source href={KOTAKU_DEC8} label="Kotaku (John Walker): Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That, 8 Dec 2026" kind="Main outlet. For the garage method 'has yet to be patched out'" />
+        <Source href={IGN_DEC8} label="IGN (Simon Cardy): GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes, 8 Dec 2026" kind="Main outlet. For the 1.003.001 version name and the garage method 'isn\u2019t addressed'" />
+        <Source href={DF_DEC8} label="Digital Foundry (William Judd): Third GTA 6 Patch Fixes 'Heat Haze' Bug, Pop-in, Autosaves and More, 8 Dec 2026" kind="Main outlet. For 1.003.001 and Xbox 1.0.3.1" />
       </Sources>
     </NewsLayout>
   );
