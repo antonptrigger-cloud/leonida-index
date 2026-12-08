@@ -337,6 +337,18 @@ export const NEWS_GUIDES: Record<string, string[]> = {
   "/news/gta-6-national-library-of-france": ["/guides/beginner", "/database/radio-stations", "/guides/missions"],
 };
 
+/**
+ * Guides a mission or guide page should send readers to, in order. Set by hand for pages whose own copy
+ * (or spoiler-gated objectives) names a topic that a newer guide explains. News stories keep using
+ * NEWS_GUIDES. Keys and values must be registered routes (checked by `npm run seo:audit`).
+ */
+export const PAGE_GUIDES: Record<string, string[]> = {
+  // Tourist Trap's objectives (spoiler-gated) say killing police there does not count against your criminal profile.
+  "/guides/missions/tourist-trap": ["/guides/criminal-profile"],
+  // Names the "Irredeemable Criminal Profile" caveat from GamesRadar+.
+  "/guides/fix-jason-lucia-relationship": ["/guides/criminal-profile"],
+};
+
 /** Fewest related links a content page may end up with (also enforced by `npm run seo:audit`). */
 export const MIN_LINKS = 4;
 
@@ -400,6 +412,8 @@ export function relatedFor(path: string, limit = 6): RelatedItem[] {
   if (path.startsWith("/secrets/")) add(hub("/secrets"));
   // 0b) News links to the guides it points readers at.
   for (const g of NEWS_GUIDES[path] ?? []) add(hub(g));
+  // 0d) Hand-picked guides for pages that name a topic a newer guide explains.
+  for (const g of PAGE_GUIDES[path] ?? []) add(hub(g));
   // 1) Own section: best two matches (falls back to latest, via the date tie-break).
   for (const r of ranked.filter((r) => r.item.section === self.section).slice(0, 2)) add(r.item);
   // 2) Best match from every other section, when it shares at least one tag.
