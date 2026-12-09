@@ -46,21 +46,39 @@ interface Candidate extends LatestItem {
 }
 
 /**
- * The homepage "Latest" 2x2 grid: the 4 newest pieces across news (src/lib/news/articles.ts) and guides
- * (the guides hub, built from ROUTES).
- *
- * Ranking, most important first:
+ * Ranking within each type, most important first:
  *  1. The newer of the page's published and updated date in the content registry.
  *  2. Newer first-publish first, so brand-new pages beat older pages that were only refreshed at the same time.
  *  3. Alphabetical by path, for a stable order when a batch shares one timestamp.
- *
- * Nothing is hand-picked. A new article or guide, or a refresh that bumps a page's "updated", moves it to the
- * front and pushes the oldest card out on the next build. The homepage is statically generated, so it changes
- * on every deploy.
  */
-export function latestContent(limit = 4): LatestItem[] {
+const byNewest = (a: Candidate, b: Candidate) =>
+  b.fresh - a.fresh || b.published - a.published || a.href.localeCompare(b.href);
+
+const strip = (c: Candidate): LatestItem => ({
+  href: c.href,
+  title: c.title,
+  blurb: c.blurb,
+  tag: c.tag,
+  date: c.date,
+  refreshed: c.refreshed,
+  shot: c.shot,
+});
+
+/**
+ * The homepage "Latest" 2x2 grid: the 2 newest news items (src/lib/news/articles.ts) plus the 2 newest guides
+ * (the guides hub, built from ROUTES), interleaved news, guide, news, guide (owner decision, 9 Dec 10:34 AM AEST).
+ *
+ * If one type has fewer than 2 items, the empty slots are filled with the next newest items of the other type,
+ * so the grid still shows `limit` cards when there are enough in total.
+ *
+ * Nothing is hand-picked. A new article moves to the front of the news pair, a new or refreshed guide to the
+ * front of the guides pair, and the older card of that type drops out on the next build. The homepage is
+ * statically generated, so it changes on every deploy.
+ */
+export function latestContent(limit = 4, perType = 2): LatestItem[] {
   const seen = new Set<string>();
-  const all: Candidate[] = [];
+  const news: Candidate[] = [];
+  const guides: Candidate[] = [];
 
   for (const n of NEWS) {
     const href = newsPath(n.slug);
@@ -68,7 +86,7 @@ export function latestContent(limit = 4): LatestItem[] {
     seen.add(href);
     const published = time(n.published);
     const fresh = Math.max(published, time(n.updated));
-    all.push({
+    news.push({
       href,
       title: n.crumb,
       blurb: n.teaser,
@@ -87,7 +105,7 @@ export function latestContent(limit = 4): LatestItem[] {
     const r = ROUTES[g.href];
     const published = time(r?.published);
     const fresh = Math.max(published, time(r?.updated));
-    all.push({
+    guides.push({
       href: g.href,
       title: g.title,
       blurb: g.blurb,
@@ -100,16 +118,23 @@ export function latestContent(limit = 4): LatestItem[] {
     });
   }
 
-  return all
-    .sort((a, b) => b.fresh - a.fresh || b.published - a.published || a.href.localeCompare(b.href))
-    .slice(0, limit)
-    .map((c): LatestItem => ({
-      href: c.href,
-      title: c.title,
-      blurb: c.blurb,
-      tag: c.tag,
-      date: c.date,
-      refreshed: c.refreshed,
-      shot: c.shot,
-    }));
+  news.sort(byNewest);
+  guides.sort(byNewest);
+
+  let nTake = Math.min(perType, news.length);
+  let gTake = Math.min(perType, guides.length);
+  // Fill empty slots from the other type.
+  while (nTake + gTake < limit && (nTake < news.length || gTake < guides.length)) {
+    if (nTake < news.length && (nTake <= gTake || gTake >= guides.length)) nTake++;
+    else gTake++;
+  }
+
+  const pickedNews = news.slice(0, nTake);
+  const pickedGuides = guides.slice(0, gTake);
+  const out: Candidate[] = [];
+  for (let i = 0; i < Math.max(pickedNews.length, pickedGuides.length) && out.length < limit; i++) {
+    if (pickedNews[i] && out.length < limit) out.push(pickedNews[i]);
+    if (pickedGuides[i] && out.length < limit) out.push(pickedGuides[i]);
+  }
+  return out.map(strip);
 }
