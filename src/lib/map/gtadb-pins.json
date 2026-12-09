@@ -767,8 +767,8 @@
     "y": 393.7,
     "approximate": false,
     "source": "gtadb",
-    "category": "fence",
-    "description": "Shop or vendor. Pawn-style shop. GTADB's research tags it as a likely fence (a place to sell stolen goods); that use is not confirmed in game. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L286, CC BY 4.0, map.gtadb.org)."
+    "category": "pawn",
+    "description": "Shop or vendor. Pawn shop, as classed in GTADB's research. It is not a fence: the fences are named characters (see the Fences filter). The Games Wiki reports pawn shops as smash-and-grab jewellery robbery targets. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L286, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L290",
@@ -1027,18 +1027,6 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L347, CC BY 4.0, map.gtadb.org)."
-  },
-  {
-    "id": "gtadb-L348",
-    "type": "shop",
-    "name": "Watkins Auto Parts",
-    "region": "Port Gellhorn",
-    "x": 315.5,
-    "y": 387.6,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "paynspray",
-    "description": "Shop or vendor. Respray garage (Pay 'n' Spray), as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L348, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L357",
@@ -1360,8 +1348,8 @@
     "y": 372.1,
     "approximate": false,
     "source": "gtadb",
-    "category": "fence",
-    "description": "Shop or vendor in Crosstown. Pawn-style shop. GTADB's research tags it as a likely fence (a place to sell stolen goods); that use is not confirmed in game. Placed at the in-game coordinates in GTADB's landmark data (record L539, CC BY 4.0, map.gtadb.org)."
+    "category": "pawn",
+    "description": "Shop or vendor in Crosstown. Pawn shop, as classed in GTADB's research. It is not a fence: the fences are named characters (see the Fences filter). The Games Wiki reports pawn shops as smash-and-grab jewellery robbery targets. Placed at the in-game coordinates in GTADB's landmark data (record L539, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L565",
@@ -1591,8 +1579,8 @@
     "y": 324.2,
     "approximate": false,
     "source": "gtadb",
-    "category": "fence",
-    "description": "Shop or vendor in La Perle. Pawn-style shop. GTADB's research tags it as a likely fence (a place to sell stolen goods); that use is not confirmed in game. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L910, CC BY 4.0, map.gtadb.org)."
+    "category": "pawn",
+    "description": "Shop or vendor in La Perle. Pawn shop, as classed in GTADB's research. It is not a fence: the fences are named characters (see the Fences filter). The Games Wiki reports pawn shops as smash-and-grab jewellery robbery targets. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L910, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L926",
@@ -1831,8 +1819,8 @@
     "y": 553.7,
     "approximate": false,
     "source": "gtadb",
-    "category": "fence",
-    "description": "Shop or vendor. Pawn-style shop. GTADB's research tags it as a likely fence (a place to sell stolen goods); that use is not confirmed in game. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L1117, CC BY 4.0, map.gtadb.org)."
+    "category": "pawn",
+    "description": "Shop or vendor. Pawn shop, as classed in GTADB's research. It is not a fence: the fences are named characters (see the Fences filter). The Games Wiki reports pawn shops as smash-and-grab jewellery robbery targets. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L1117, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1129",
@@ -2162,8 +2150,8 @@
     "y": 406.4,
     "approximate": false,
     "source": "gtadb",
-    "category": "fence",
-    "description": "Shop or vendor in Rockridge. Pawn-style shop. GTADB's research tags it as a likely fence (a place to sell stolen goods); that use is not confirmed in game. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L1711, CC BY 4.0, map.gtadb.org)."
+    "category": "pawn",
+    "description": "Shop or vendor in Rockridge. Pawn shop, as classed in GTADB's research. It is not a fence: the fences are named characters (see the Fences filter). The Games Wiki reports pawn shops as smash-and-grab jewellery robbery targets. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L1711, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1716",
@@ -2580,8 +2568,8 @@
     "y": 386.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or vendor in La Perle. Placed at the in-game coordinates in GTADB's landmark data (record L2397, CC BY 4.0, map.gtadb.org).",
-    "category": "fence"
+    "description": "Shop or vendor in La Perle. Pawn shop, as classed in GTADB's research. It is not a fence: the fences are named characters (see the Fences filter). The Games Wiki reports pawn shops as smash-and-grab jewellery robbery targets. Placed at the in-game coordinates in GTADB's landmark data (record L2397, CC BY 4.0, map.gtadb.org).",
+    "category": "pawn"
   },
   {
     "id": "gtadb-L2400",
@@ -3373,8 +3361,8 @@
     "y": 416.3,
     "approximate": false,
     "source": "gtadb",
-    "category": "fence",
-    "description": "Shop or vendor in Little Cuba. Pawn-style shop. GTADB's research tags it as a likely fence (a place to sell stolen goods); that use is not confirmed in game. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L4616, CC BY 4.0, map.gtadb.org)."
+    "category": "pawn",
+    "description": "Shop or vendor in Little Cuba. Pawn shop, as classed in GTADB's research. It is not a fence: the fences are named characters (see the Fences filter). The Games Wiki reports pawn shops as smash-and-grab jewellery robbery targets. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L4616, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L4620",
@@ -3920,8 +3908,8 @@
     "y": 440.5,
     "approximate": false,
     "source": "gtadb",
-    "category": "fence",
-    "description": "Shop or vendor in Salton. Pawn-style shop. GTADB's research classes it as a likely fence (a place to sell stolen goods); that use is not confirmed in game (GTADB tags it fence). Placed at the in-game coordinates in GTADB's landmark data (record L1009, CC BY 4.0, map.gtadb.org)."
+    "category": "pawn",
+    "description": "Shop or vendor in Salton. Pawn shop, as classed in GTADB's research. It is not a fence: the fences are named characters (see the Fences filter). The Games Wiki reports pawn shops as smash-and-grab jewellery robbery targets. Placed at the in-game coordinates in GTADB's landmark data (record L1009, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1161",
@@ -3932,8 +3920,8 @@
     "y": 714.4,
     "approximate": false,
     "source": "gtadb",
-    "category": "fence",
-    "description": "Shop or vendor in Route 1. Pawn-style shop. GTADB's research classes it as a likely fence (a place to sell stolen goods); that use is not confirmed in game (classed from its in-game name). Placed at the in-game coordinates in GTADB's landmark data (record L1161, CC BY 4.0, map.gtadb.org)."
+    "category": "pawn",
+    "description": "Shop or vendor in Route 1. Pawn shop, as classed in GTADB's research. It is not a fence: the fences are named characters (see the Fences filter). The Games Wiki reports pawn shops as smash-and-grab jewellery robbery targets. Placed at the in-game coordinates in GTADB's landmark data (record L1161, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1381",
@@ -4406,8 +4394,8 @@
     "y": 407.6,
     "approximate": false,
     "source": "gtadb",
-    "category": "fence",
-    "description": "Shop or vendor in Rockridge. Pawn-style shop. GTADB's research classes it as a likely fence (a place to sell stolen goods); that use is not confirmed in game (classed from its in-game name). Placed at the in-game coordinates in GTADB's landmark data (record L2747, CC BY 4.0, map.gtadb.org)."
+    "category": "pawn",
+    "description": "Shop or vendor in Rockridge. Pawn shop, as classed in GTADB's research. It is not a fence: the fences are named characters (see the Fences filter). The Games Wiki reports pawn shops as smash-and-grab jewellery robbery targets. Placed at the in-game coordinates in GTADB's landmark data (record L2747, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2831",
@@ -4824,8 +4812,8 @@
     "y": 397.6,
     "approximate": false,
     "source": "gtadb",
-    "category": "fence",
-    "description": "Shop or vendor in Rockridge. Pawn-style shop. GTADB's research classes it as a likely fence (a place to sell stolen goods); that use is not confirmed in game (classed from its in-game name). Placed at the in-game coordinates in GTADB's landmark data (record L3771, CC BY 4.0, map.gtadb.org)."
+    "category": "pawn",
+    "description": "Shop or vendor in Rockridge. Pawn shop, as classed in GTADB's research. It is not a fence: the fences are named characters (see the Fences filter). The Games Wiki reports pawn shops as smash-and-grab jewellery robbery targets. Placed at the in-game coordinates in GTADB's landmark data (record L3771, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3774",
@@ -5820,8 +5808,8 @@
     "y": 354.0,
     "approximate": false,
     "source": "gtadb",
-    "category": "fence",
-    "description": "Shop or vendor in Thompson Ave, Ocean Beach. Pawn-style shop. GTADB's research classes it as a likely fence (a place to sell stolen goods); that use is not confirmed in game (classed from its in-game name). Placed at the in-game coordinates in GTADB's landmark data (record L5076, CC BY 4.0, map.gtadb.org)."
+    "category": "pawn",
+    "description": "Shop or vendor in Thompson Ave, Ocean Beach. Pawn shop, as classed in GTADB's research. It is not a fence: the fences are named characters (see the Fences filter). The Games Wiki reports pawn shops as smash-and-grab jewellery robbery targets. Placed at the in-game coordinates in GTADB's landmark data (record L5076, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L5079",
@@ -6258,8 +6246,8 @@
     "y": 377.6,
     "approximate": false,
     "source": "gtadb",
-    "category": "fence",
-    "description": "Shop or vendor in Ondas Court, Shorefront Ave, Ocean Beach. Pawn-style shop. GTADB's research classes it as a likely fence (a place to sell stolen goods); that use is not confirmed in game (classed from its in-game name). Placed at the in-game coordinates in GTADB's landmark data (record L5692, CC BY 4.0, map.gtadb.org)."
+    "category": "pawn",
+    "description": "Shop or vendor in Ondas Court, Shorefront Ave, Ocean Beach. Pawn shop, as classed in GTADB's research. It is not a fence: the fences are named characters (see the Fences filter). The Games Wiki reports pawn shops as smash-and-grab jewellery robbery targets. Placed at the in-game coordinates in GTADB's landmark data (record L5692, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L5695",

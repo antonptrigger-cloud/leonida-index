@@ -1,0 +1,55 @@
+[
+  {
+    "id": "fence-brians-lockup",
+    "record": "L4395",
+    "gtadbName": "Brian's Lockup",
+    "name": "Brian's Lockup",
+    "category": "fence",
+    "description": "Fence in Key Lento: the first place you can sell stolen goods. You put narcotics, jewelry and marked bills in his drop box and are paid later, but his rates are the lowest in the game (Very Low for all three, PowerPyx). It opens in Chapter 1 after the mission Lab Fees (PowerPyx, PC Gamer) and is only open during Chapter 1, so move to a better buyer as soon as one unlocks. Sources: PowerPyx (fence list), PC Gamer (fence locations)."
+  },
+  {
+    "id": "fence-dunks-trailer",
+    "record": "L3956",
+    "gtadbName": "Dunk's Trailer",
+    "name": "Dunk's Trailer",
+    "category": "fence",
+    "spoiler": true,
+    "description": "Fence in Port Gellhorn. Pays Low for narcotics and jewelry and Very Low for marked bills (PowerPyx). Goods go in a drop box in the trunk of his car by the trailer and are paid later (PC Gamer). Opens in Chapter 2 after the mission Slam Dunk, goes quiet for a stretch of the story, and is still there afterwards (PowerPyx). Tip: a bag is sold whole at his rates, so keep jewelry and bills for Tyrone or Yasmani once they open. Sources: PowerPyx, PC Gamer, GamesRadar (trailer near the centre of Port Gellhorn)."
+  },
+  {
+    "id": "fence-tyrones-apartment",
+    "record": "L171",
+    "gtadbName": "?",
+    "name": "Tyrone's apartment",
+    "category": "fence",
+    "spoiler": true,
+    "description": "Fence in La Perle, Vice City. The best narcotics buyer in the game (High), with Medium for jewelry and marked bills (PowerPyx). He pays on the spot at his apartment (PC Gamer). Opens in Chapter 3 after the mission Here, Kitty Kitty (PC Gamer) and stays open after the story. Tip: sell narcotics here and take jewelry and marked bills to Yasmani. The building is the one GTADB links to Tyrone (its in-game name is not known); it sits in La Perle as PC Gamer and GamesRadar place him. Sources: PowerPyx, PC Gamer, GamesRadar."
+  },
+  {
+    "id": "fence-yasmanis-shop",
+    "record": "L3131",
+    "gtadbName": "Vape & Smoke Shop",
+    "name": "Yasmani's Vape & Smoke Shop",
+    "category": "fence",
+    "spoiler": true,
+    "description": "Fence in Little Cuba, Vice City. The best buyer for jewelry and marked bills (High for both) and Medium for narcotics (PowerPyx). You are paid on the spot at his shop (PC Gamer). He opens in Chapter 3 after the mission Boobie Time (PC Gamer) and stays open after the story. His robbery jobs (ATMs, security trucks, jewelry stores) feed the same buyer, and once he is unlocked you can leave loot in a garage for pickup for a fee (PowerPyx, PC Gamer). Sources: PowerPyx, PC Gamer, GamesRadar. GTADB links this shop to Yasmani."
+  },
+  {
+    "id": "buyer-moses-watkins",
+    "record": "L348",
+    "gtadbName": "Watkins Auto Parts",
+    "name": "Moses (Watkins Auto Parts)",
+    "category": "carbuyer",
+    "spoiler": true,
+    "description": "Vehicle buyer in Port Gellhorn: the first place you can sell stolen cars. He only takes cars with no tracker, so scan a car with the WAiNK app before you steal it (PowerPyx, GamesRadar). Opens in Chapter 2 after the mission Moses and stays open after the story (PowerPyx). He may refuse a car stolen right outside his garage, so steal one further away. Cars with a standard tracker go to a Pay 'n' Spray from Chapter 3 (GamesRadar). Sources: PowerPyx, PC Gamer, GamesRadar. GTADB links Watkins Auto Parts to Moses."
+  },
+  {
+    "id": "buyer-randy-balsero",
+    "record": "L3743",
+    "gtadbName": "?",
+    "name": "Randy's garage (Balsero)",
+    "category": "carbuyer",
+    "spoiler": true,
+    "description": "Vehicle buyer for Randy, in Balsero, Vice City (green RK icon). Takes certain high-end cars, including ones with Advanced Trackers, usually from his Wish List, and pays more for cars with no damage (PowerPyx, GamesRadar). Opens in Chapter 3 after the mission Clonin' Keys, Makin' GS, which gives you the key cloner (PowerPyx), and stays open after the story. Tip: scan cars with WAiNK first and drive fast, because an advanced tracker pings the police if you go too slowly. Sources: PowerPyx, PC Gamer, GamesRadar. GTADB links this building to Randy; it files it under Tisha-Wocka, next to Balsero."
+  }
+]

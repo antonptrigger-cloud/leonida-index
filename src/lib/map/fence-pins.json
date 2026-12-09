@@ -1,0 +1,103 @@
+[
+  {
+    "id": "fence-brians-lockup",
+    "type": "shop",
+    "name": "Brian's Lockup",
+    "region": "Leonida Keys",
+    "x": 631.5,
+    "y": 725.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "fence",
+    "description": "Fence in Key Lento: the first place you can sell stolen goods. You put narcotics, jewelry and marked bills in his drop box and are paid later, but his rates are the lowest in the game (Very Low for all three, PowerPyx). It opens in Chapter 1 after the mission Lab Fees (PowerPyx, PC Gamer) and is only open during Chapter 1, so move to a better buyer as soon as one unlocks. Sources: PowerPyx (fence list), PC Gamer (fence locations). Position: GTADB landmark data (record L4395, CC BY 4.0, map.gtadb.org).",
+    "gtadbPos": [
+      6563.6,
+      11470.5
+    ]
+  },
+  {
+    "id": "fence-dunks-trailer",
+    "type": "shop",
+    "name": "Dunk's Trailer",
+    "region": "Port Gellhorn",
+    "x": 308.7,
+    "y": 376.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "fence",
+    "description": "Fence in Port Gellhorn. Pays Low for narcotics and jewelry and Very Low for marked bills (PowerPyx). Goods go in a drop box in the trunk of his car by the trailer and are paid later (PC Gamer). Opens in Chapter 2 after the mission Slam Dunk, goes quiet for a stretch of the story, and is still there afterwards (PowerPyx). Tip: a bag is sold whole at his rates, so keep jewelry and bills for Tyrone or Yasmani once they open. Sources: PowerPyx, PC Gamer, GamesRadar (trailer near the centre of Port Gellhorn). Position: GTADB landmark data (record L3956, CC BY 4.0, map.gtadb.org).",
+    "spoiler": true,
+    "gtadbPos": [
+      4974.7,
+      6346.9
+    ]
+  },
+  {
+    "id": "fence-tyrones-apartment",
+    "type": "shop",
+    "name": "Tyrone's apartment",
+    "region": "Vice City",
+    "x": 777.0,
+    "y": 368.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "fence",
+    "description": "Fence in La Perle, Vice City. The best narcotics buyer in the game (High), with Medium for jewelry and marked bills (PowerPyx). He pays on the spot at his apartment (PC Gamer). Opens in Chapter 3 after the mission Here, Kitty Kitty (PC Gamer) and stays open after the story. Tip: sell narcotics here and take jewelry and marked bills to Yasmani. The building is the one GTADB links to Tyrone (its in-game name is not known); it sits in La Perle as PC Gamer and GamesRadar place him. Sources: PowerPyx, PC Gamer, GamesRadar. Position: GTADB landmark data (record L171, CC BY 4.0, map.gtadb.org).",
+    "spoiler": true,
+    "gtadbPos": [
+      7779.2,
+      7484.6
+    ]
+  },
+  {
+    "id": "fence-yasmanis-shop",
+    "type": "shop",
+    "name": "Yasmani's Vape & Smoke Shop",
+    "region": "Vice City",
+    "x": 764.6,
+    "y": 419.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "fence",
+    "description": "Fence in Little Cuba, Vice City. The best buyer for jewelry and marked bills (High for both) and Medium for narcotics (PowerPyx). You are paid on the spot at his shop (PC Gamer). He opens in Chapter 3 after the mission Boobie Time (PC Gamer) and stays open after the story. His robbery jobs (ATMs, security trucks, jewelry stores) feed the same buyer, and once he is unlocked you can leave loot in a garage for pickup for a fee (PowerPyx, PC Gamer). Sources: PowerPyx, PC Gamer, GamesRadar. GTADB links this shop to Yasmani. Position: GTADB landmark data (record L3131, CC BY 4.0, map.gtadb.org).",
+    "spoiler": true,
+    "gtadbPos": [
+      7583.7,
+      8150.8
+    ]
+  },
+  {
+    "id": "buyer-moses-watkins",
+    "type": "shop",
+    "name": "Moses (Watkins Auto Parts)",
+    "region": "Port Gellhorn",
+    "x": 315.8,
+    "y": 387.8,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "carbuyer",
+    "description": "Vehicle buyer in Port Gellhorn: the first place you can sell stolen cars. He only takes cars with no tracker, so scan a car with the WAiNK app before you steal it (PowerPyx, GamesRadar). Opens in Chapter 2 after the mission Moses and stays open after the story (PowerPyx). He may refuse a car stolen right outside his garage, so steal one further away. Cars with a standard tracker go to a Pay 'n' Spray from Chapter 3 (GamesRadar). Sources: PowerPyx, PC Gamer, GamesRadar. GTADB links Watkins Auto Parts to Moses. Position: GTADB landmark data (record L348, CC BY 4.0, map.gtadb.org).",
+    "spoiler": true,
+    "gtadbPos": [
+      4970.8,
+      6556.0
+    ]
+  },
+  {
+    "id": "buyer-randy-balsero",
+    "type": "shop",
+    "name": "Randy's garage (Balsero)",
+    "region": "Vice City",
+    "x": 623.9,
+    "y": 405.4,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "carbuyer",
+    "description": "Vehicle buyer for Randy, in Balsero, Vice City (green RK icon). Takes certain high-end cars, including ones with Advanced Trackers, usually from his Wish List, and pays more for cars with no damage (PowerPyx, GamesRadar). Opens in Chapter 3 after the mission Clonin' Keys, Makin' GS, which gives you the key cloner (PowerPyx), and stays open after the story. Tip: scan cars with WAiNK first and drive fast, because an advanced tracker pings the police if you go too slowly. Sources: PowerPyx, PC Gamer, GamesRadar. GTADB links this building to Randy; it files it under Tisha-Wocka, next to Balsero. Position: GTADB landmark data (record L3743, CC BY 4.0, map.gtadb.org).",
+    "spoiler": true,
+    "gtadbPos": [
+      6882.7,
+      7772.7
+    ]
+  }
+]

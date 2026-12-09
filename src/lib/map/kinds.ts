@@ -50,12 +50,12 @@ const DERIVED_INFO: Record<DerivedKind, KindInfo> = {
 
 const CAT_LABEL: Record<PinCategory, string> = {
   gas: "Gas stations", convenience: "Convenience", clothing: "Clothing", weapons: "Weapons", "barber-tattoo": "Barber & tattoo", vehicles: "Vehicles & garages", market: "Markets",
-  bank: "Banks", services: "Police & medical", "bar-club": "Bars & clubs", transport: "Transport", safehouse: "Safehouses", fence: "Fences & pawn",
+  bank: "Banks", services: "Police & medical", "bar-club": "Bars & clubs", transport: "Transport", safehouse: "Safehouses", fence: "Fences", pawn: "Pawn shops", carbuyer: "Vehicle buyers",
   modshop: "Mod shops", paynspray: "Pay 'n' Spray", jewelry: "Jewellers", electronics: "Electronics", food: "Food & drink",
 };
 const CAT_GROUP: Record<PinCategory, KindGroupId> = {
   gas: "getting-around", convenience: "shops", clothing: "shops", weapons: "shops", "barber-tattoo": "shops", vehicles: "getting-around", market: "shops",
-  bank: "money", services: "money", "bar-club": "going-out", transport: "getting-around", safehouse: "stay", fence: "shops", modshop: "shops", paynspray: "shops",
+  bank: "money", services: "money", "bar-club": "going-out", transport: "getting-around", safehouse: "stay", fence: "shops", pawn: "shops", carbuyer: "shops", modshop: "shops", paynspray: "shops",
   jewelry: "shops", electronics: "shops", food: "shops",
 };
 
@@ -67,7 +67,7 @@ export const KINDS: Record<KindId, KindInfo> = {
 const RULES: [RegExp, KindId][] = [
   [/\bgym\b|muscle sands/i, "gym"],
   [/casino|bingo/i, "casino"],
-  [/\bpawn\b/i, "fence"],
+  [/\bpawn\b/i, "pawn"],
   [/ammu.?nation/i, "weapons"],
   [/jewel/i, "jewelry"],
   [/liquor|pharmacy/i, "convenience"],
