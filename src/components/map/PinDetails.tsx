@@ -8,18 +8,30 @@ import { getLikedComments, getMyVote, getSavedGamerTag, getVoterId, saveGamerTag
 import Link from "next/link";
 import { ShareButtons } from "@/components/ShareButtons";
 import { SITE } from "@/lib/seo/site";
-import { relatedPagesForPin } from "@/lib/map/related-pages";
+import type { PinPageLink } from "@/lib/map/related-pages";
+import { guideLinksForPin } from "@/lib/map/pin-onward";
+import { regionSlug } from "@/lib/map/filters";
+
+const REGION_PAGE = new Set(["vice-city", "leonida-keys", "grassrivers", "port-gellhorn", "ambrosia", "mount-kalaga"]);
 
 export function PinDetails({
   pin,
   online,
   onClose,
   onCounts,
+  nearby = [],
+  onPickNearby,
+  regionLinks = [],
 }: {
   pin: PublicPin;
   online: boolean;
   onClose: () => void;
   onCounts: (id: string, up: number, down: number) => void;
+  /** The closest other pins (CommunityMap picks them; positions are never changed). */
+  nearby?: PublicPin[];
+  onPickNearby?: (p: PublicPin) => void;
+  /** Guides, database and news pages tied to this pin's region (server-computed from the related-content index). */
+  regionLinks?: PinPageLink[];
 }) {
   const [myVote, setVote] = useState<-1 | 0 | 1>(0);
   const [busy, setBusy] = useState(false);
@@ -110,7 +122,9 @@ export function PinDetails({
   }
 
   const type = PIN_TYPES[pin.type];
-  const related = relatedPagesForPin(pin.id);
+  const related = guideLinksForPin(pin);
+  const regionHref = pin.region && pin.type !== "region" && REGION_PAGE.has(regionSlug(pin.region)) ? `/map/${regionSlug(pin.region)}` : null;
+  const onward = regionLinks.filter((l) => !related.some((r) => r.href === l.href)).slice(0, 3);
 
   return (
     <div className="flex flex-col gap-4x" data-testid="pin-details">
@@ -148,16 +162,63 @@ export function PinDetails({
         <p className="border-l-2 border-orange bg-orange/10 px-3x py-1x text-xs text-orange">Approximate position: confirm in game.</p>
       ) : null}
 
-            {related.length ? (
-        <ul className="flex flex-col gap-2x" data-testid="pin-related">
-          {related.map((l) => (
-            <li key={l.href}>
-              <Link href={l.href} className="text-sm font-semibold text-orange hover:text-pink">
-                {l.label} <span aria-hidden>→</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+      {related.length ? (
+        <nav aria-label="Related guides" data-testid="pin-related" className="flex flex-col gap-1x border-l-2 border-orange/60 bg-orange/5 px-3x py-2x">
+          <p className="text-[0.62rem] font-bold uppercase tracking-[0.28em] text-orange">Related guides</p>
+          <ul className="flex flex-col gap-1x">
+            {related.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} className="text-sm font-semibold text-ink hover:text-pink">
+                  {l.label} <span aria-hidden className="text-orange">→</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      ) : null}
+
+      {nearby.length || regionHref || onward.length ? (
+        <section aria-labelledby="near-here" data-testid="pin-nearby" className="flex flex-col gap-2x border-t border-pink/20 pt-4x">
+          <h3 id="near-here" className="vc-display text-[1.6rem] leading-none text-ink">
+            What&apos;s near here
+          </h3>
+          {nearby.length && onPickNearby ? (
+            <ul className="flex flex-wrap gap-2x" data-testid="pin-nearby-pins">
+              {nearby.map((p) => (
+                <li key={p.id}>
+                  <button
+                    type="button"
+                    onClick={() => onPickNearby(p)}
+                    className="vc-chip text-xs"
+                    style={{ ["--chip" as string]: PIN_TYPES[p.type].color }}
+                    title={`Show ${p.name} on the map`}
+                  >
+                    {p.name}
+                    <span className="sr-only">{`, ${p.category ? CATEGORIES[p.category].short : typeSingular(p.type)}`}</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          ) : null}
+          {regionHref || onward.length ? (
+            <ul className="flex flex-col gap-1x">
+              {regionHref ? (
+                <li>
+                  <Link href={regionHref} className="text-sm font-semibold text-orange hover:text-pink">
+                    Explore {pin.region} <span aria-hidden>→</span>
+                  </Link>
+                </li>
+              ) : null}
+              {onward.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className="text-sm text-ink-2 hover:text-pink">
+                    {l.label} <span aria-hidden className="text-orange">→</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          ) : null}
+        </section>
       ) : null}
 
       {pin.image ? (
