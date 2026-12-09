@@ -16,6 +16,8 @@ import { MapSearch } from "./MapSearch";
 import { PinDetails } from "./PinDetails";
 import { SubmitForm } from "./SubmitForm";
 import { relatedPagesForSearch, type PinPageLink } from "@/lib/map/related-pages";
+import { nearestPins } from "@/lib/map/pin-onward";
+import { PopularGuides } from "./PopularGuides";
 
 const LeafletMap = dynamic(() => import("./LeafletMap"), {
   ssr: false,
@@ -65,6 +67,7 @@ export function CommunityMap({
   initialFilters = NO_FILTERS,
   breadcrumb,
   whatsNew = [],
+  regionLinks = {},
 }: {
   initialPins: PublicPin[];
   online: boolean;
@@ -74,6 +77,8 @@ export function CommunityMap({
   breadcrumb?: React.ReactNode;
   /** Latest news, for a slim "New this week" chip that does not block the map. */
   whatsNew?: PinPageLink[];
+  /** Guides, database and news pages per region name (server-computed), shown in a pin's "What's near here" block. */
+  regionLinks?: Record<string, PinPageLink[]>;
 }) {
   useHeaderOffset();
   const [pins, setPins] = useState<PublicPin[]>(initialPins);
@@ -244,6 +249,7 @@ export function CommunityMap({
     setPins((list) => list.map((p) => (p.id === id ? { ...p, upCount: up, downCount: down } : p)));
   }, []);
 
+  const nearby = useMemo(() => (selected ? nearestPins(selected, searchablePins, 4) : []), [selected, searchablePins]);
   const mapPins = useMemo(() => (selected && !visible.includes(selected) ? [...visible, selected] : visible), [visible, selected]);
   const listRef = useRef<HTMLUListElement>(null);
   const searchRef = useRef<HTMLInputElement>(null);
@@ -427,6 +433,8 @@ export function CommunityMap({
         ) : null}
       </div>
 
+      <PopularGuides />
+
       {/* Mobile: the main action sits at thumb height. */}
       {!panelMode || panelMode === "list" ? (
         <div data-map-ui className={`absolute bottom-[5.25rem] left-4x z-[1000] sm:hidden ${panelOpen === true ? "max-sm:hidden" : ""}`}>
@@ -457,7 +465,16 @@ export function CommunityMap({
           {panelMode === "submit" ? (
             <SubmitForm draft={draft} onCancel={endSubmit} onDone={endSubmit} />
           ) : panelMode === "details" && selected ? (
-            <PinDetails key={selected.id} pin={selected} online={online} onClose={() => setSelectedId(null)} onCounts={onCounts} />
+            <PinDetails
+              key={selected.id}
+              pin={selected}
+              online={online}
+              onClose={() => setSelectedId(null)}
+              onCounts={onCounts}
+              nearby={nearby}
+              onPickNearby={focus}
+              regionLinks={selected.region ? (regionLinks[selected.region] ?? []) : []}
+            />
           ) : (
             <div className="flex flex-col gap-4">
               <div className="flex items-start justify-between">
