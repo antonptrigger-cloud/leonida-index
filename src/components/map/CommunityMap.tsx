@@ -100,6 +100,10 @@ export function CommunityMap({
   /** null until the stored choice is read: desktop shows the panel, mobile keeps the sheet down. */
   const [panelOpen, setPanelOpen] = useState<boolean | null>(null);
   const [hydrated, setHydrated] = useState(false);
+  const fabRef = useRef<HTMLButtonElement>(null);
+  const hideRef = useRef<HTMLButtonElement>(null);
+  /** True once the player has opened or closed the panel themselves: only then does focus follow it. */
+  const panelTouched = useRef(false);
   const [listOpen, setListOpen] = useState(false);
   const [showCoords, setShowCoords] = useState(false);
 
@@ -198,11 +202,18 @@ export function CommunityMap({
     } catch {}
   }, [hydrated, kinds, kindsFiltered, officialOnly, showSpoilers, region]);
   const setPanel = useCallback((open: boolean) => {
+    panelTouched.current = true;
     setPanelOpen(open);
     try {
       window.localStorage.setItem(PANEL_KEY, open ? "open" : "closed");
     } catch {}
   }, []);
+
+  // Keyboard users: opening the panel moves focus into it, closing it returns focus to the Filters button.
+  useEffect(() => {
+    if (!panelTouched.current || panelOpen === null) return;
+    (panelOpen ? hideRef : fabRef).current?.focus();
+  }, [panelOpen]);
 
   const select = useCallback(
     (id: string) => {
@@ -274,43 +285,55 @@ export function CommunityMap({
         />
       </div>
 
-      {/* Controls: one panel (search, toggles, pin-type filters) that collapses to a single button for a bare map. */}
+      {/* Controls: one panel (search, toggles, pin-type filters) that minimises to a small floating "Filters" button. */}
       <button
         type="button"
         data-map-ui
         data-open={panelOpen === null ? "auto" : String(panelOpen)}
         data-busy={panelMode ? "true" : "false"}
+        ref={fabRef}
         onClick={() => setPanel(true)}
         aria-expanded={panelOpen === true}
         aria-controls="map-controls"
         className="mf-toggle mf-fab"
-        title="Show map controls"
+        title="Show filters and search"
       >
         <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>
-        Search &amp; filters
+        Filters
         {activeFilterCount ? <span className="mf-badge" aria-label={`${activeFilterCount} active`}>{activeFilterCount}</span> : null}
       </button>
+      {/* Phones: tapping the map behind the open sheet puts it away again. Not data-map-ui: it must not change the first frame. */}
+      <button
+        type="button"
+        tabIndex={-1}
+        aria-label="Close filters"
+        className="mf-scrim"
+        data-open={panelOpen === true && !panelMode ? "true" : "false"}
+        onClick={() => setPanel(false)}
+      />
       <div
         id="map-controls"
         data-map-ui
         data-open={panelOpen === null ? "auto" : String(panelOpen)}
         data-busy={panelMode && panelMode !== "list" ? "true" : "false"}
         className={`${card} vc-glass--cut mf-card p-3x sm:p-4x`}
-        aria-hidden={panelOpen === false ? true : undefined}
+        role="region"
+        aria-label="Map filters and search"
+        inert={panelOpen === false}
+        onKeyDown={(e) => {
+          if (e.key === "Escape" && panelOpen !== false && !e.defaultPrevented) setPanel(false);
+        }}
       >
         <span className="mf-grab" aria-hidden />
-        <div className="mf-top sm:hidden">
-          <p className="text-[0.6rem] font-bold uppercase tracking-[0.32em] text-turq">Map controls</p>
-          <button type="button" className="mf-toggle" onClick={() => setPanel(false)} aria-expanded={panelOpen !== false} aria-controls="map-controls" title="Hide for a bare map" aria-label="Hide map controls">
-            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>
-            Hide
-          </button>
-        </div>
-        <div className="-mb-1x flex items-baseline justify-between gap-3x">
-          {breadcrumb ? <div className="lvg-crumb">{breadcrumb}</div> : <span />}
+        <div className="mf-top">
+          {breadcrumb ? <div className="lvg-crumb min-w-0 flex-1">{breadcrumb}</div> : <span className="flex-1" />}
           <Link href="/map/leaderboard" className="vc-display shrink-0 text-[0.95rem] tracking-[0.08em] text-muted transition-colors hover:text-pink-2">
             Leaderboard →
           </Link>
+          <button type="button" ref={hideRef} className="mf-toggle mf-hide" onClick={() => setPanel(false)} aria-expanded={panelOpen !== false} aria-controls="map-controls" title="Minimise to the Filters button" aria-label="Hide filters">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>
+            Hide
+          </button>
         </div>
         {whatsNew[0] ? (
           <p className="flex flex-wrap items-baseline gap-x-2x text-[0.7rem] leading-snug" data-testid="map-whats-new">
@@ -323,26 +346,16 @@ export function CommunityMap({
             </Link>
           </p>
         ) : null}
-        <h2 className="sr-only">Map controls</h2>
-        <div className="hidden items-center justify-between gap-3x sm:flex">
-          <div className="leading-none">
-            <p className="text-[0.6rem] font-bold uppercase tracking-[0.32em] text-turq">Community map</p>
-            <p className="vc-display mt-1x text-[1.9rem] leading-[0.85] text-ink">Leonida</p>
-          </div>
-          <button
-            onClick={submitting ? endSubmit : startSubmit}
-            disabled={!online}
-            title={online ? undefined : "Submissions are offline"}
-            className="vc-cta ml-auto shrink-0 text-[1.1rem]"
-          >
-            <span aria-hidden className="text-[1.35rem] leading-none">{submitting ? "×" : "+"}</span>
-            {submitting ? "Cancel submission" : "Submit a location"}
-          </button>
-          <button type="button" className="mf-toggle shrink-0" onClick={() => setPanel(false)} aria-expanded={panelOpen !== false} aria-controls="map-controls" title="Hide for a bare map" aria-label="Hide map controls">
-            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>
-            Hide
-          </button>
-        </div>
+        <h2 className="sr-only">Map filters and search</h2>
+        <button
+          onClick={submitting ? endSubmit : startSubmit}
+          disabled={!online}
+          title={online ? undefined : "Submissions are offline"}
+          className="vc-cta mf-submit max-sm:hidden"
+        >
+          <span aria-hidden className="text-[1.25rem] leading-none">{submitting ? "×" : "+"}</span>
+          {submitting ? "Cancel submission" : "Submit a location"}
+        </button>
         <MapSearch
           query={query}
           onQueryChange={(next) => {
