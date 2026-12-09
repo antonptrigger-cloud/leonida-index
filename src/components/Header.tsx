@@ -24,10 +24,7 @@ export function Header() {
             <span className="mt-1 text-[0.6rem] font-bold uppercase tracking-[0.42em] text-pink-2">Vice Guide</span>
           </span>
         </Link>
-        <nav
-          className="flex w-full flex-wrap items-center justify-between gap-x-3x gap-y-1x sm:w-auto sm:flex-1 sm:justify-end sm:gap-6x"
-          aria-label="Main"
-        >
+        <nav className="vc-nav" aria-label="Main">
           <NavLinks items={NAV} />
         </nav>
         <span className="hidden items-center gap-2x border-l border-pink/30 pl-6x text-[0.65rem] font-bold uppercase tracking-[0.3em] text-turq lg:flex">
