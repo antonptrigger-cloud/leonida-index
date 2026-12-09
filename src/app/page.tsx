@@ -7,6 +7,7 @@ import { buildMissionSearchIndex } from "@/lib/guides/mission-search";
 import { SEED_PINS } from "@/lib/map/seed";
 import { toPublicPin } from "@/lib/map/types";
 import { HeroStats } from "@/components/home/HeroStats";
+import { HeroSearch } from "@/components/home/HeroSearch";
 import { latestContent } from "@/lib/home/latest";
 import { metaFor } from "@/lib/seo/site";
 import { PageSchema } from "@/lib/seo/jsonld";
@@ -81,15 +82,8 @@ export default function Home() {
             <p className="hp-lede mt-3x max-w-[38ch]">
               Map, guides, database and tools for Vice City and the state of Leonida.
             </p>
-            {/* Visual search bar: the site has no global search yet, so this opens the guides index. */}
-            <Link href="/guides" className="hpc__search" aria-label="Find anything: browse all guides">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
-                <circle cx="11" cy="11" r="7" />
-                <path d="m20 20-3.5-3.5" />
-              </svg>
-              <span className="hpc__search-text">Find anything: cheats, vehicles…</span>
-              <span className="hpc__search-go" aria-hidden>Browse</span>
-            </Link>
+            {/* Real search box: instant grouped results from /site-search-index.json (lazy-loaded on first use). */}
+            <HeroSearch />
             <div className="hpc__chips" aria-label="Popular">
               {CHIPS.map((c) => (
                 <Link key={c.href} href={c.href} className="hpc__chip">

@@ -20,6 +20,8 @@
 -- gtadb-L3215: in-game location unconfirmed in GTADB
 -- gtadb-L2598: in-game location unconfirmed in GTADB
 -- gtadb-L3341: in-game location unconfirmed in GTADB
+-- seed-bank-*: the 20 bank-job seed pins carried GTABase coordinates/text (disallowed source); the 7 that match a GTADB record are now gtadb-L pins in the seed files
+-- seed-lake-leonida, seed-one-eyed-willies: positions were guesses
 update public.pins set status = 'hidden' where is_seed and id in (
   'gtadb-L172',
   'gtadb-L629',
@@ -38,5 +40,27 @@ update public.pins set status = 'hidden' where is_seed and id in (
   'gtadb-L1141',
   'gtadb-L3215',
   'gtadb-L2598',
-  'gtadb-L3341'
+  'gtadb-L3341',
+  'seed-bank-01-fleeca-key-lento',
+  'seed-bank-02-shorefront-watson-bay',
+  'seed-bank-03-gibson-brothers-capri',
+  'seed-bank-04-lombank-peacock-bay',
+  'seed-bank-05-fleeca-peacock-bay',
+  'seed-bank-06-shorefront-downtown',
+  'seed-bank-07-shorefront-rockridge',
+  'seed-bank-10-lombank-ocean-beach',
+  'seed-bank-11-fleeca-ocean-beach',
+  'seed-bank-12-shorefront-ocean-beach',
+  'seed-bank-13-druthers-belville',
+  'seed-bank-14-shorefront-ambrosia',
+  'seed-bank-15-fleeca-vcia',
+  'seed-bank-16-fleeca-tequesta',
+  'seed-bank-17-lombank-downtown',
+  'seed-bank-18-fleeca-downtown',
+  'seed-bank-19-lombank-ocean-beach',
+  'seed-bank-20-fleeca-ocean-beach',
+  'seed-bank-21-lombank-ocean-beach',
+  'seed-bank-22-shorefront-ocean-beach',
+  'seed-lake-leonida',
+  'seed-one-eyed-willies'
 );

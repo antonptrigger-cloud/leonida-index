@@ -47,7 +47,6 @@ function BankTable({ rows, caption }: { rows: BankJob[]; caption: string }) {
             <th scope="col" className="py-2x pr-3x">Bank</th>
             <th scope="col" className="py-2x pr-3x">Area</th>
             <th scope="col" className="py-2x pr-3x">Take</th>
-            <th scope="col" className="py-2x pr-3x">Security</th>
             <th scope="col" className="py-2x">Map</th>
           </tr>
         </thead>
@@ -61,9 +60,8 @@ function BankTable({ rows, caption }: { rows: BankJob[]; caption: string }) {
                 <span className="block text-xs text-faint">{b.county}</span>
               </td>
               <td className="py-2x pr-3x whitespace-nowrap">{b.take}</td>
-              <td className="py-2x pr-3x">{b.security ?? <span className="text-faint">Not listed</span>}</td>
               <td className="py-2x whitespace-nowrap">
-                {b.pin ? <A href={`/map?pin=${b.pin}`}>Map pin</A> : <span className="text-faint" title="We could not confirm the exact spot yet">Not pinned yet</span>}
+                {b.pin ? <A href={`/map?pin=${b.pin}`}>Map pin</A> : <span className="text-faint" title="GTADB has no single matching record for this bank, so we don't guess a spot">Not pinned yet</span>}
               </td>
             </tr>
           ))}
@@ -83,7 +81,7 @@ export default function BankRobberyGuide() {
         kicker="Guide · Robberies"
         title="GTA 6 Bank Robbery Guide"
         verified={BANK_VERIFIED_LABEL}
-        source="PowerPyx, GTABase, GameSpot, PC Gamer"
+        source="PowerPyx, GameSpot, PC Gamer, GTADB"
       />
 
       <SpoilerWarning>
@@ -96,12 +94,12 @@ export default function BankRobberyGuide() {
           <div className="max-w-2xl space-y-4x text-lg text-ink-2">
             <p>
               There are <strong className="text-ink">22 banks</strong> you can rob in Leonida: <strong className="text-ink">14 small banks</strong> with a
-              cash drawer and a safe, and <strong className="text-ink">8 large banks</strong> that also have a vault, according to PowerPyx and GTABase
+              cash drawer and a safe, and <strong className="text-ink">8 large banks</strong> that also have a vault, according to PowerPyx
               <R />. Small jobs pay a reported $5,000 to $45,000 in marked bills. Vaults pay $65,000 to $205,000 and are the best money in the game.
             </p>
             <p>
               Below: how bank jobs work, the gear to bring, how to get into a vault, where safe codes turn up, how to get out, and every bank with its
-              payout and security. {pinned} of the 22 are pinned on our <A href="/map?cats=bank">interactive map</A>.
+              payout. {pinned} of the 22 are pinned individually on our <A href="/map?cats=bank">interactive map</A>.
             </p>
           </div>
 
@@ -273,7 +271,7 @@ export default function BankRobberyGuide() {
               <p>
                 <strong className="text-ink">Guards.</strong> GameSpot says banks have armed guards. PC Gamer says to expect multiple guards and staff
                 on the way to a vault<R />. No reliable source has published how many guards each bank has or what they carry, so we haven&apos;t
-                guessed. GTABase&apos;s security rating (Low, Medium or High, in the table below) is the best guide to how hard a branch is.
+                guessed, and we don&apos;t print a security rating for each branch.
               </p>
               <p>
                 <strong className="text-ink">Alarms.</strong> Gunfire, panicking staff and cameras can all trip it. Silenced weapons buy you time (PC
@@ -300,27 +298,28 @@ export default function BankRobberyGuide() {
           <section aria-labelledby="banks" className="mt-16x">
             <H2 id="banks">All 22 bank locations</H2>
             <p className="mt-4x max-w-2xl text-ink-2">
-              Numbered as PowerPyx lists them. Takes are reported ranges in marked bills, printed the same by PowerPyx and GTABase. Neither says how
-              it measured them, so treat them as a guide to which banks pay more<R />. Security ratings are from GTABase.
+              Numbered as PowerPyx lists them. Takes are the reported ranges in marked bills that PowerPyx prints. It doesn&apos;t say how it
+              measured them, so treat them as a guide to which banks pay more<R />.
             </p>
 
             <H3>Small banks (14)</H3>
-            <BankTable rows={small} caption="GTA 6 small banks: area, take and security" />
+            <BankTable rows={small} caption="GTA 6 small banks: area and take" />
 
             <H3>Large banks with vaults (8)</H3>
-            <BankTable rows={vaults} caption="GTA 6 bank vaults: area, take and security" />
+            <BankTable rows={vaults} caption="GTA 6 bank vaults: area and take" />
 
             <div className="vc-card mt-8x max-w-2xl p-6x text-sm text-ink-2">
               <h3 className="vc-kicker">About the map pins</h3>
               <p className="mt-3x">
-                Each pin comes from the bank&apos;s published in-game coordinates (GTABase&apos;s markers, via the Open GTA 6 Map dataset). We
-                checked each one against the district its source names. Seven also match a bank building in GTADB.org&apos;s independent landmark data. Pins are
-                approximate on our map, to within about a block.
+                A bank gets a pin only when GTADB.org&apos;s landmark data (CC BY 4.0) has one record with the same bank name and district as
+                PowerPyx&apos;s entry. The pin sits at that record&apos;s own in-game coordinates. Seven banks qualify: Key Lento, Watson Bay, Capri,
+                Downtown (Shorefront), Rockridge, Belville and Tequesta.
               </p>
               <p className="mt-3x">
-                <strong className="text-ink">Lombank Bayside isn&apos;t pinned yet.</strong> Its published point sits where Stockyard, Crosstown
-                and Bayside meet, so we can&apos;t confirm the building. Ocean Beach has three Lombanks, two Fleecas and two Shorefronts, so check
-                the payout in the pin to tell them apart.
+                <strong className="text-ink">The rest aren&apos;t pinned yet.</strong> GTADB has no record for Peacock Bay, Bayside, VCIA,
+                Ambrosia or the Downtown Lombank and Fleeca, and it can&apos;t tell us which Washington Beach Fleeca is meant. Ocean Beach has
+                seven jobs in PowerPyx&apos;s list (three Lombanks, two Fleecas, two Shorefronts) but GTADB lists fewer branches, so we can&apos;t say which
+                job is which. Its Lombank and Fleeca branches are on the bank map without a job number.
               </p>
               <p className="mt-3x">
                 <A href="/map?cats=bank">Show every bank on the map</A>
@@ -332,20 +331,16 @@ export default function BankRobberyGuide() {
             <H2 id="first">Which bank to hit first</H2>
             <ul className="mt-4x max-w-2xl list-disc space-y-2x pl-6x text-ink-2">
               <li>
-                <strong className="text-ink">Easiest:</strong> Shorefront, Ocean Beach (#12), the only bank GTABase rates Low security. It pays
-                $5,000–$15,000.
+                <strong className="text-ink">Best small banks:</strong> Lombank Bayside (#8), Lombank Ocean Beach (#10) and Druthers State Bank
+                (#13) share the top small-bank range, $15,000–$45,000 (PowerPyx)<R />.
               </li>
               <li>
-                <strong className="text-ink">Best small bank:</strong> Lombank, Bayside (#8). It shares the top small-bank range ($15,000–$45,000) with
-                Lombank Ocean Beach and Druthers State Bank, but it&apos;s rated Medium, not High.
+                <strong className="text-ink">Biggest vaults:</strong> Lombank Downtown (#17) and Lombank Ocean Beach (#19), both
+                $135,000–$205,000 (PowerPyx)<R />.
               </li>
               <li>
-                <strong className="text-ink">Biggest vaults:</strong> Lombank Downtown (#17) and Lombank Ocean Beach (#19), both $135,000–$205,000 and
-                both High security.
-              </li>
-              <li>
-                <strong className="text-ink">Softest vault:</strong> the second Lombank in Ocean Beach (#21), the only vault rated Medium, at
-                $75,000–$135,000.
+                <strong className="text-ink">Lowest-paying small banks:</strong> #6, #11, #12 and #14 top out at $15,000 (PowerPyx)<R />, so
+                they&apos;re the ones to skip once you&apos;re hunting for cash.
               </li>
               <li>
                 <strong className="text-ink">Farthest out:</strong> Gibson Brothers Bank in Capri, Druthers State Bank in Belville and Shorefront in
@@ -372,7 +367,7 @@ export default function BankRobberyGuide() {
             <h2 className="vc-kicker">At a glance</h2>
             <ul className="mt-4x flex flex-col gap-3x text-sm text-ink-2">
               <li>
-                <strong className="text-ink">22 banks:</strong> 14 small, 8 with vaults (PowerPyx, GTABase).
+                <strong className="text-ink">22 banks:</strong> 14 small, 8 with vaults (PowerPyx).
               </li>
               <li>
                 <strong className="text-ink">Small bank:</strong> cash drawer + safe, $5k–$45k.

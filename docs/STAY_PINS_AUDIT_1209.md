@@ -26,6 +26,12 @@ Removed (18): four duplicates of Rockstar-named seed pins (Jack of Hearts, Delig
 
 Renamed to match GTADB's record (13), filter kind fixes (golf and marina clubs, mud club, ballpark), reused or mismatched photos removed from 7 seed pins, one alt text fix.
 
-Not changed (listed in the CSV and the PR): coordinates (32 pins drift a few px against the pinned GTADB revision), the 22 bank-job pins whose text and positions cite GTABase, three guessed positions (Ocean View Hotel, Lake Leonida, One-Eyed Willie's).
+Not changed (listed in the CSV): coordinates of the other pins (32 pins drift a few px against the pinned GTADB revision).
 
-`supabase/migrations/20261209000700_hide_audited_seed_pins.sql` hides the removed ids in case an earlier seed migration was applied to production. It is not applied automatically.
+## Bank-job pins, guessed positions (owner rules: no GTABase data, no guessed pins)
+
+* The 20 `seed-bank-*` pins cited GTABase for take, security and position. All 20 are gone. A bank is pinned only where GTADB (rev 7c64dae0) has one record with the same brand and district as PowerPyx's entry, at that record's own coordinates. Seven qualify and are now GTADB pins: #1 L3267, #2 L4490, #3 L2842, #6 L224, #7 L1102 (existing pin, now category bank), #13 L3860, #16 L4869. The other 13 are removed (no GTADB record, or the Ocean Beach branches that GTADB cannot tell apart). The bank guide no longer shows security ratings or any GTABase-derived figure; takes are cited to PowerPyx only.
+* Ocean View Hotel moved from a guess to GTADB record L36's exact position.
+* Lake Leonida and One-Eyed Willie's Mod Shop pins removed (positions were guesses). Lake Leonida's old label (anchored to that pin, art base only) is removed too; the official poster label stays.
+
+`supabase/migrations/20261209000700_hide_audited_seed_pins.sql` hides the removed ids in case an earlier seed migration was applied to production. It is not applied automatically and was not applied.
