@@ -1481,8 +1481,7 @@ body:has(.lvg-fullmap) {
 .mf-only:focus-visible,
 .mf-gbtn:focus-visible,
 .mf-gall:focus-visible,
-.mf-gonly:focus-visible,
-.mf-find input:focus-visible {
+.mf-gonly:focus-visible {
   outline: 2px solid #00e5cc;
   outline-offset: 2px;
 }
