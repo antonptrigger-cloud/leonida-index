@@ -57,15 +57,39 @@ function nameScore(q: string, name: string, isPin: boolean): number | null {
   return null;
 }
 
+const wordsOf = (s: string) => s.toLowerCase().replace(/[\u2019']/g, "").split(/[^a-z0-9]+/).filter(Boolean);
+
+/** Match of the query's words against a pin's search aliases: every query word must start a word of some alias. */
+function aliasScore(q: string, p: PublicPin): number | null {
+  const aliases = p.aliases ?? [];
+  if (!aliases.length) return null;
+  const qWords = wordsOf(q);
+  if (!qWords.length) return null;
+  const aliasWords = aliases.flatMap(wordsOf);
+  if (!qWords.every((t) => aliasWords.some((w) => w.startsWith(t)))) return null;
+  // The person's own name ranks above a phrase match ("sell drugs") and above plain place-name prefixes.
+  const name = wordsOf(p.searchName ?? "");
+  return name.length && qWords.every((t) => name.some((w) => w.startsWith(t))) ? 1.5 : 3;
+}
+
 function pinScore(q: string, p: PublicPin): number | null {
   const byName = nameScore(q, p.name, true);
-  if (byName != null) return byName;
-  const extras = [p.description, p.region ?? "", p.occupant ?? "", p.gamerTag, categorySearchText(p.category)];
+  const byAlias = aliasScore(q, p);
+  if (byName != null) return byAlias != null ? Math.min(byName, byAlias) : byName;
+  if (byAlias != null) return byAlias;
+  if (p.searchName && nameScore(q, p.searchName, true) != null) return 3;
+  const extras = [p.description, p.region ?? "", p.occupant ?? "", p.gamerTag, categorySearchText(p.category), p.area ?? ""];
   return extras.some((v) => v.toLowerCase().includes(q)) ? 10 : null;
+}
+
+/** What a search result shows as the title: the person's name when the pin has one, otherwise the place name. */
+export function pinSearchTitle(p: PublicPin): string {
+  return p.searchName || p.name;
 }
 
 function pinSubtitle(p: PublicPin): string {
   const type = p.category ? CATEGORIES[p.category].short : typeSingular(p.type);
+  if (p.searchName && p.area) return [type, p.area].join(" \u00b7 ");
   const bits = [type];
   if (p.region && p.type !== "region") bits.push(p.region);
   if (p.source === "official") bits.push("official");
@@ -90,7 +114,7 @@ export function searchLocations(q: string, pins: PublicPin[], baseId: BaseId): {
     if (score == null) continue;
     scored.push({
       score,
-      hit: { kind: "pin", id: p.id, name: p.name, subtitle: pinSubtitle(p), x: p.x, y: p.y, pin: p },
+      hit: { kind: "pin", id: p.id, name: pinSearchTitle(p), subtitle: pinSubtitle(p), x: p.x, y: p.y, pin: p },
     });
   }
 

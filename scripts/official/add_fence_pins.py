@@ -63,6 +63,8 @@ for s in SPEC:
     row = dict(id=s['id'], type='shop', name=s['name'], region=region(sx, sy), x=round(px, 1), y=round(py, 1), approximate=False, source='gtadb',
                category=s['category'], description=s['description'] + ' ' + CREDIT.format(rec=s['record']))
     if s.get('spoiler'): row['spoiler'] = True
+    for k in ('searchName', 'area', 'aliases'):
+        if s.get(k): row[k] = s[k]
     row['gtadbPos'] = [round(sx, 1), round(sy, 1)]
     rows.append(row)
 json.dump(rows, open(f'{root}/src/lib/map/fence-pins.json', 'w'), indent=2, ensure_ascii=False); open(f'{root}/src/lib/map/fence-pins.json', 'a').write('\n')

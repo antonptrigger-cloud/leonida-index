@@ -21,6 +21,10 @@ interface SeedRow {
   image?: string;
   imageCredit?: string;
   imageAlt?: string;
+  /** Search helpers for pins that are a person (fences, car buyers): see Pin.searchName. */
+  searchName?: string;
+  area?: string;
+  aliases?: string[];
 }
 
 const SEED_CREATED_AT = "2026-11-18T00:00:00.000Z";
@@ -45,6 +49,9 @@ export const SEED_PINS: Pin[] = [...(seedData as SeedRow[]), ...(gtadbData as Se
   image: s.image ?? null,
   imageCredit: s.imageCredit ?? null,
   imageAlt: s.imageAlt ?? null,
+  searchName: s.searchName ?? null,
+  area: s.area ?? null,
+  aliases: s.aliases ?? null,
   upCount: 0,
   downCount: 0,
   needsReview: false,

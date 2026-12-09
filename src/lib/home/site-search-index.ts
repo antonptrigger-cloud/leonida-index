@@ -130,8 +130,13 @@ export function buildSiteSearchIndex(): SiteSearchIndex {
     if (p.region && p.type !== "region") bits.push(p.region);
     if (p.source === "official") bits.push("official");
     else if (p.approximate) bits.push("approx.");
-    const keywords = [p.description, p.region ?? "", categorySearchText(p.category)].join(" ");
-    rows.push(["locations", clean(p.name), bits.join(" · "), `/map?pin=${encodeURIComponent(p.id)}`, clean(keywords).toLowerCase()]);
+    const keywords = [p.description, p.region ?? "", categorySearchText(p.category), ...(p.aliases ?? [])].join(" ");
+    if (p.searchName && p.area) bits.splice(1, bits.length, p.area);
+    const title = clean(p.searchName || p.name);
+    const href = `/map?pin=${encodeURIComponent(p.id)}`;
+    const kw = clean(keywords).toLowerCase();
+    if (p.searchName) rows.push(["locations", title, bits.join(" · "), href, kw, "p"]);
+    else rows.push(["locations", title, bits.join(" · "), href, kw]);
   }
   const pinIds = new Set(pins.map((p) => p.id));
   const pinNames = new Set(pins.map((p) => p.name.toLowerCase()));
