@@ -171,20 +171,6 @@
       "placement": "Under the matching pin (approximate position; Rockstar publishes no coordinates)"
     },
     {
-      "id": "label-lake-leonida",
-      "name": "Lake Leonida",
-      "kind": "water",
-      "x": 610,
-      "y": 268,
-      "anchor": "seed-lake-leonida",
-      "minZoom": 4.0,
-      "approximate": true,
-      "source": "official",
-      "sourceUrl": "https://www.rockstargames.com/VI/ultimate-edition",
-      "sourceQuote": "This mod shop in Lake Leonida specializes in off-road modifications",
-      "placement": "Under the matching pin (approximate position; Rockstar publishes no coordinates)"
-    },
-    {
       "id": "label-stockyard",
       "name": "Stockyard",
       "kind": "district",

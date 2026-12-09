@@ -74,7 +74,7 @@ LABELS = [
     at_pin('seed-tisha-wocka', 'Tisha-Wocka', 'place', VC, 'the bootleg brands of the Tisha-Wocka flea market', 5.0),
     at_pin('seed-vc-port', 'VC Port', 'place', VC, 'out to the VC Port, the cruise ship capital of the world', 4.5),
     at_pin('seed-allied-crystal', 'Allied Crystal', 'place', VC, 'The Allied Crystal sugar refinery provides the jobs', 4.25),
-    at_pin('seed-lake-leonida', 'Lake Leonida', 'water', UE, 'This mod shop in Lake Leonida specializes in off-road modifications', 4.0),
+    # Lake Leonida: no label here. Its only anchor was a guessed pin (removed 9 Dec 2026); the official poster prints the name (official-labels.json).
     # Official district names with no pin: placed by direction only.
     by_direction('stockyard', 'Stockyard', 'district', (4980, 4560), UE, "Stockyard's premier destination for elevated streetwear", 'north of downtown', 4.25),
     by_direction('southside', 'Southside', 'district', (4400, 6650), UE, "one of Southside Vice City's loudest and most socially active gangs", 'south-west of downtown', 4.25),

@@ -3,7 +3,7 @@
  * Rules for this page:
  * - Confirmed = two main outlets (or Rockstar). Reported = one main outlet, always named. Main outlets used: PC Gamer, GameSpot, PowerPyx,
  *   Push Square, GamesRadar+. Several pages by one outlet still count as one outlet.
- * - Never use GTABase, tracker.gg, DayOne, gta.wiki or Gematsu.
+ * - Never use tracker.gg, DayOne, gta.wiki or Gematsu, or any fan database whose terms forbid reuse.
  * - Only vehicles that a main outlet places or explains are listed. Where two outlets give different spots, both are named and the row is Reported
  *   unless they agree on the place. Where they disagree on a detail (a car park level, a spelling), the note says so.
  * - Totals come from PowerPyx's Progress Database page: 557 vehicles, 277 base models and 280 standouts. GameSpot says "over 250" in the text of its

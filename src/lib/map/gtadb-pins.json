@@ -618,6 +618,18 @@
     "description": "Landmark in Salton. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L218, CC BY 4.0, map.gtadb.org)."
   },
   {
+    "id": "gtadb-L224",
+    "type": "landmark",
+    "name": "Shorefront – Downtown",
+    "region": "Vice City",
+    "x": 822.5,
+    "y": 447.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "bank",
+    "description": "Bank. Bank job #6 in our bank robbery guide (small bank). Placed at the in-game coordinates in GTADB's landmark data (record L224, CC BY 4.0, map.gtadb.org)."
+  },
+  {
     "id": "gtadb-L233",
     "type": "landmark",
     "name": "Penny Haus",
@@ -1755,14 +1767,15 @@
   },
   {
     "id": "gtadb-L1102",
-    "type": "shop",
-    "name": "ShoreFront",
+    "type": "landmark",
+    "name": "Shorefront – Rockridge",
     "region": "Vice City",
     "x": 740.5,
     "y": 404.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Shop or vendor in Rockridge. Placed at the in-game coordinates in GTADB's landmark data (record L1102, CC BY 4.0, map.gtadb.org)."
+    "description": "Bank. Bank job #7 in our bank robbery guide (small bank). Placed at the in-game coordinates in GTADB's landmark data (record L1102, CC BY 4.0, map.gtadb.org).",
+    "category": "bank"
   },
   {
     "id": "gtadb-L1105",
@@ -2735,6 +2748,18 @@
     "description": "Landmark in Rockridge. Emergency or public service building, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2760, CC BY 4.0, map.gtadb.org)."
   },
   {
+    "id": "gtadb-L2842",
+    "type": "landmark",
+    "name": "Gibson Brothers Bank (Capri)",
+    "region": "Port Gellhorn",
+    "x": 336.9,
+    "y": 471.7,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "bank",
+    "description": "Bank. Bank job #3 in our bank robbery guide (small bank). Placed at the in-game coordinates in GTADB's landmark data (record L2842, CC BY 4.0, map.gtadb.org)."
+  },
+  {
     "id": "gtadb-L2859",
     "type": "activity",
     "name": "Vice Seven Condominiums Gym",
@@ -2947,6 +2972,18 @@
     "source": "gtadb",
     "category": "food",
     "description": "Shop or vendor in Downtown. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3228, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L3267",
+    "type": "landmark",
+    "name": "Fleeca – Key Lento",
+    "region": "Leonida Keys",
+    "x": 667.0,
+    "y": 710.0,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "bank",
+    "description": "Bank. Bank job #1 in our bank robbery guide (small bank). Placed at the in-game coordinates in GTADB's landmark data (record L3267, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3290",
@@ -3281,6 +3318,18 @@
     "description": "Landmark. Placed at the in-game coordinates in GTADB's landmark data (record L3808, CC BY 4.0, map.gtadb.org)."
   },
   {
+    "id": "gtadb-L3860",
+    "type": "landmark",
+    "name": "Druthers State Bank (Belville)",
+    "region": "Ambrosia",
+    "x": 758.8,
+    "y": 258.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "bank",
+    "description": "Bank. Bank job #13 in our bank robbery guide (small bank). Placed at the in-game coordinates in GTADB's landmark data (record L3860, CC BY 4.0, map.gtadb.org)."
+  },
+  {
     "id": "gtadb-L4451",
     "type": "shop",
     "name": "Las Palomas Restaurant",
@@ -3302,6 +3351,18 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Landmark. Placed at the in-game coordinates in GTADB's landmark data (record L4452, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4490",
+    "type": "landmark",
+    "name": "Shorefront – Watson Bay",
+    "region": "Grassrivers",
+    "x": 521.6,
+    "y": 547.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "bank",
+    "description": "Bank. Bank job #2 in our bank robbery guide (small bank). Placed at the in-game coordinates in GTADB's landmark data (record L4490, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L4616",
@@ -3434,6 +3495,18 @@
     "source": "gtadb",
     "category": "food",
     "description": "Shop or vendor in Tequesta. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L4868, CC BY 4.0, map.gtadb.org)."
+  },
+  {
+    "id": "gtadb-L4869",
+    "type": "landmark",
+    "name": "Fleeca – Tequesta",
+    "region": "Vice City",
+    "x": 782.3,
+    "y": 462.7,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "bank",
+    "description": "Bank. Bank job #16 in our bank robbery guide (large bank with a vault). Placed at the in-game coordinates in GTADB's landmark data (record L4869, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L4870",
