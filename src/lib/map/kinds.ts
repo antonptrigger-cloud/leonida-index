@@ -38,8 +38,8 @@ const DERIVED_INFO: Record<DerivedKind, KindInfo> = {
   sport: { label: "Stadiums & tracks", group: "sport", keywords: ["stadium", "arena", "raceway", "speedway", "racetrack", "golf", "tennis", "baseball", "soccer", "rodeo", "mud club"], type: "activity" },
   casino: { label: "Casinos", group: "going-out", keywords: ["casino", "gambling", "bingo", "slots"], type: "activity" },
   venue: { label: "Theatres & halls", group: "going-out", keywords: ["theatre", "theater", "opera", "concert", "cinema", "movie", "music", "plaza"], type: "activity" },
-  hotel: { label: "Hotels", group: "stay", keywords: ["hotel", "motel", "inn", "suites", "resort", "lodging"], type: "landmark" },
-  residence: { label: "Apartments", group: "stay", keywords: ["apartment", "apts", "condo", "tower", "home", "house", "trailer"], type: "property" },
+  hotel: { label: "Hotels & motels", group: "places", keywords: ["hotel", "motel", "inn", "suites", "resort", "lodging"], type: "landmark" },
+  residence: { label: "Other properties", group: "places", keywords: ["property", "apartment", "apts", "condo", "tower", "home", "house", "trailer"], type: "property" },
   area: { label: "Islands & counties", group: "places", keywords: ["island", "key", "keys", "isle", "county", "beach"], type: "landmark" },
   region: { label: "Regions", group: "places", keywords: ["region", "area", "state"], type: "region" },
   landmark: { label: "Other landmarks", group: "places", keywords: ["landmark", "sight", "monument", "district", "neighbourhood"], type: "landmark" },
@@ -49,7 +49,7 @@ const DERIVED_INFO: Record<DerivedKind, KindInfo> = {
 };
 
 const CAT_LABEL: Record<PinCategory, string> = {
-  gas: "Gas stations", convenience: "Convenience", clothing: "Clothing", weapons: "Weapons", "barber-tattoo": "Barber & tattoo", vehicles: "Vehicles", market: "Markets",
+  gas: "Gas stations", convenience: "Convenience", clothing: "Clothing", weapons: "Weapons", "barber-tattoo": "Barber & tattoo", vehicles: "Vehicles & garages", market: "Markets",
   bank: "Banks", services: "Police & medical", "bar-club": "Bars & clubs", transport: "Transport", safehouse: "Safehouses", fence: "Fences & pawn",
   modshop: "Mod shops", paynspray: "Pay 'n' Spray", jewelry: "Jewellers", electronics: "Electronics", food: "Food & drink",
 };
@@ -72,11 +72,11 @@ const RULES: [RegExp, KindId][] = [
   [/jewel/i, "jewelry"],
   [/liquor|pharmacy/i, "convenience"],
   [/tattoo|\bnails\b|barber/i, "barber-tattoo"],
-  [/\bbar\b|\bclub\b/i, "bar-club"],
+  [/\bbar\b|(?<!marina |beach |golf |yacht |country |mud )\bclub\b/i, "bar-club"],
   [/burger|\bdeli\b|caf[eé](?![a-z])/i, "food"],
   [/^(fleeca|lombank)$/i, "bank"],
   [/hotel|motel|\binn\b|suites|resort/i, "hotel"],
-  [/stadium|arena|raceway|speedway|golf|tennis|baseball|soccer|rodeo|mud club/i, "sport"],
+  [/stadium|arena|raceway|speedway|golf|tennis|baseball|soccer|rodeo|mud club|\bfield\b/i, "sport"],
   [/theatre|theater|opera|concert hall|movie screen|panos plaza/i, "venue"],
   [/\b(island|islands|isle|key|keys|county)\b|\bbeach$/i, "area"],
 ];

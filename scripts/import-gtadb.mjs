@@ -39,7 +39,7 @@ const TYPE_BY_CATEGORY = [
   ["retail", "shop"],
   ["leisure", "activity"],
   ["events", "activity"],
-  ["residential", "property"],
+  ["residential", "landmark"],
   ["landmark", "landmark"],
   ["enterable", "landmark"],
 ];
