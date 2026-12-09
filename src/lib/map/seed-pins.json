@@ -201,7 +201,7 @@
     "category": "vehicles",
     "image": "/map/pins/one-eyed-willie.webp",
     "imageCredit": "© Rockstar Games",
-    "imageAlt": "Official GTA 6 screenshot of One-Eyed Willie's mod shop."
+    "imageAlt": "Official GTA 6 artwork of a hand-painted green off-road truck, the kind of build One-Eyed Willie's Mod Shop (Ultimate Edition) specialises in."
   },
   {
     "id": "seed-shore-court-garage",
@@ -212,11 +212,8 @@
     "y": 411,
     "approximate": true,
     "source": "official",
-    "description": "Personal garage with a weapon locker, a stone's throw from the sands of Ocean Beach (Shore Drive). Pin position is approximate. Source: rockstargames.com/VI, Vintage Vice City Pack.",
-    "category": "safehouse",
-    "image": "/map/pins/safehouse.webp",
-    "imageCredit": "© Rockstar Games",
-    "imageAlt": "Official GTA 6 screenshot of safehouse vehicles from the Ultimate Edition."
+    "description": "Bonus garage from the Vintage Vice City Pack: one car space with a weapon locker and a secure spot to stash stolen goods for fencing, a stone's throw from the sands of Ocean Beach (Shore Drive). A garage for storing a car, not a safehouse. Pin position is approximate. Source: rockstargames.com/VI, Vintage Vice City Pack; GTADB safehouses and properties list.",
+    "category": "vehicles"
   },
   {
     "id": "seed-ocean-view-hotel",
@@ -263,10 +260,7 @@
     "y": 547,
     "approximate": true,
     "source": "official",
-    "description": "Airboats, gators and mangroves: the Grassrivers are Rockstar's wetland playground. Pin position is approximate. Source: rockstargames.com/VI, Grassrivers description and gallery.",
-    "image": "/map/pins/grassrivers.webp",
-    "imageCredit": "© Rockstar Games",
-    "imageAlt": "Official GTA 6 screenshot of the Grassrivers wetlands."
+    "description": "Airboats, gators and mangroves: the Grassrivers are Rockstar's wetland playground. Pin position is approximate. Source: rockstargames.com/VI, Grassrivers description and gallery."
   },
   {
     "id": "seed-kalaga-outdoors",
@@ -277,10 +271,7 @@
     "y": 148,
     "approximate": true,
     "source": "official",
-    "description": "Mount Kalaga National Park offers prime hunting, fishing and off-road trails. Pin position is approximate. Source: rockstargames.com/VI, Mount Kalaga description.",
-    "image": "/map/pins/mount-kalaga.webp",
-    "imageCredit": "© Rockstar Games",
-    "imageAlt": "Official GTA 6 screenshot of Mount Kalaga National Park."
+    "description": "Mount Kalaga National Park offers prime hunting, fishing and off-road trails. Pin position is approximate. Source: rockstargames.com/VI, Mount Kalaga description."
   },
   {
     "id": "seed-electric-fang-tattoo",
@@ -336,11 +327,8 @@
     "y": 542.1,
     "approximate": true,
     "source": "official",
-    "category": "safehouse",
-    "description": "Garage in Watson Bay with a weapon locker and a secure place to deposit stolen goods to be fenced; the Mud Club monster off-roader can be stored here (Ultimate Edition). Pin position is approximate (placed on the south-west coast; direction from GTADB record L1495, CC BY 4.0). Source: rockstargames.com/VI, Ultimate Edition.",
-    "image": "/map/pins/safehouse.webp",
-    "imageCredit": "© Rockstar Games",
-    "imageAlt": "Official GTA 6 screenshot of safehouse vehicles from the Ultimate Edition."
+    "category": "vehicles",
+    "description": "Bonus garage in Watson Bay with a weapon locker and a secure place to deposit stolen goods to be fenced; the Mud Club monster off-roader can be stored here (Ultimate Edition). A garage for storing a car, not a safehouse. Pin position is approximate (placed on the south-west coast; direction from GTADB record L1495, CC BY 4.0). Source: rockstargames.com/VI, Ultimate Edition."
   },
   {
     "id": "seed-delights-cabaret",
@@ -352,10 +340,7 @@
     "approximate": true,
     "source": "official",
     "category": "bar-club",
-    "description": "Strip club in Port Gellhorn. PC Gamer, GamesRadar+, Polygon, GameSpot and PowerPyx all place it in the town; GamesRadar+ says central Port Gellhorn, GameSpot the heart of the Port Gellhorn highway strip. Pin position is approximate (placed in the central town near I-404 on Rockstar's official map; exact street not confirmed). Sources: pcgamer.com, gamesradar.com, polygon.com, gamespot.com, powerpyx.com.",
-    "image": "/map/pins/nightclub.webp",
-    "imageCredit": "© Rockstar Games",
-    "imageAlt": "Official GTA 6 screenshot of a Vice City club floor as cash rains down."
+    "description": "Strip club in Port Gellhorn. PC Gamer, GamesRadar+, Polygon, GameSpot and PowerPyx all place it in the town; GamesRadar+ says central Port Gellhorn, GameSpot the heart of the Port Gellhorn highway strip. Pin position is approximate (placed in the central town near I-404 on Rockstar's official map; exact street not confirmed). Sources: pcgamer.com, gamesradar.com, polygon.com, gamespot.com, powerpyx.com."
   },
   {
     "id": "seed-jack-of-hearts",
@@ -367,10 +352,7 @@
     "approximate": true,
     "source": "official",
     "category": "bar-club",
-    "description": "Strip club in Crosstown, Vice City. PC Gamer places it directly north of NINE1NINE; GamesRadar+ says it is at the north end of Crosstown and opens in Chapter 3. Pin position is approximate (placed in northern Crosstown on Rockstar's official map; exact street not confirmed). Sources: pcgamer.com, gamesradar.com, powerpyx.com, gamespot.com.",
-    "image": "/map/pins/nightclub.webp",
-    "imageCredit": "© Rockstar Games",
-    "imageAlt": "Official GTA 6 screenshot of a Vice City club floor as cash rains down."
+    "description": "Strip club in Crosstown, Vice City. PC Gamer places it directly north of NINE1NINE; GamesRadar+ says it is at the north end of Crosstown and opens in Chapter 3. Pin position is approximate (placed in northern Crosstown on Rockstar's official map; exact street not confirmed). Sources: pcgamer.com, gamesradar.com, powerpyx.com, gamespot.com."
   },
   {
     "id": "seed-lummox-county",
@@ -436,10 +418,7 @@
     "y": 711.95,
     "approximate": false,
     "source": "official",
-    "description": "The main island of the Leonida Keys, printed as its own area on Rockstar's official Leonida Map & Cover Art Poster. The pin sits at the printed label.",
-    "image": "/map/pins/leonida-keys.webp",
-    "imageCredit": "© Rockstar Games",
-    "imageAlt": "Official GTA 6 screenshot of the Leonida Keys."
+    "description": "The main island of the Leonida Keys, printed as its own area on Rockstar's official Leonida Map & Cover Art Poster. The pin sits at the printed label."
   },
   {
     "id": "seed-vice-beach",
@@ -494,10 +473,7 @@
     "y": 331.81,
     "approximate": false,
     "source": "official",
-    "description": "Neighbourhood or district printed on Rockstar's official Leonida Map & Cover Art Poster. The pin sits at the printed label.",
-    "image": "/map/pins/vice-city-marina.webp",
-    "imageCredit": "© Rockstar Games",
-    "imageAlt": "Official GTA 6 screenshot of a Vice City marina and skyline."
+    "description": "Neighbourhood or district printed on Rockstar's official Leonida Map & Cover Art Poster. The pin sits at the printed label."
   },
   {
     "id": "seed-la-perle",
@@ -838,10 +814,7 @@
     "y": 423.96,
     "approximate": false,
     "source": "official",
-    "description": "Neighbourhood or district printed on Rockstar's official Leonida Map & Cover Art Poster. The pin sits at the printed label.",
-    "image": "/map/pins/port-gellhorn.webp",
-    "imageCredit": "© Rockstar Games",
-    "imageAlt": "Official GTA 6 screenshot of Port Gellhorn."
+    "description": "Neighbourhood or district printed on Rockstar's official Leonida Map & Cover Art Poster. The pin sits at the printed label."
   },
   {
     "id": "seed-emerald-springs",

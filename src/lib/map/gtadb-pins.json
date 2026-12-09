@@ -2,7 +2,7 @@
   {
     "id": "gtadb-L1",
     "type": "landmark",
-    "name": "Vice Regal",
+    "name": "Vice Regal Hotel",
     "region": "Vice City",
     "x": 954.7,
     "y": 279.2,
@@ -46,14 +46,14 @@
   {
     "id": "gtadb-L16",
     "type": "property",
-    "name": "Y Vice City",
+    "name": "Y Hotel (Vice City)",
     "region": "Vice City",
     "x": 974.0,
     "y": 328.6,
     "approximate": false,
     "source": "gtadb",
     "category": "safehouse",
-    "description": "Safehouse or residence in Washington Beach. A building GTADB's research tags as a safehouse. Placed at the in-game coordinates in GTADB's landmark data (record L16, CC BY 4.0, map.gtadb.org)."
+    "description": "Hotel in Washington Beach where Jason and Lucia get a free suite (701) as their Chapter 4 safehouse. A story safehouse, not a room you pay for. Placed at the in-game coordinates in GTADB's landmark data (record L16, CC BY 4.0, map.gtadb.org). Sources: GTADB safehouses list, GTA 6 Wiki, VGC property guide."
   },
   {
     "id": "gtadb-L17",
@@ -367,17 +367,6 @@
     "description": "Landmark in Shore Dr, Ocean Beach. Placed at the in-game coordinates in GTADB's landmark data (record L58, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L86",
-    "type": "landmark",
-    "name": "Fence",
-    "region": "Vice City",
-    "x": 964.5,
-    "y": 329.2,
-    "approximate": false,
-    "source": "gtadb",
-    "description": "Landmark. Placed at the in-game coordinates in GTADB's landmark data (record L86, CC BY 4.0, map.gtadb.org)."
-  },
-  {
     "id": "gtadb-L91",
     "type": "shop",
     "name": "Eager Beaver Express",
@@ -460,18 +449,6 @@
     "description": "Shop or vendor. Gas station, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L161, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L172",
-    "type": "activity",
-    "name": "Jack of Hearts",
-    "region": "Vice City",
-    "x": 793.4,
-    "y": 371.8,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "bar-club",
-    "description": "Leisure or event venue in Miramar Dr, Crosstown. Bar, nightclub or club, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L172, CC BY 4.0, map.gtadb.org)."
-  },
-  {
     "id": "gtadb-L175",
     "type": "shop",
     "name": "Archez",
@@ -484,14 +461,14 @@
   },
   {
     "id": "gtadb-L179",
-    "type": "property",
-    "name": "Archipelago Apartment",
+    "type": "landmark",
+    "name": "Archipelago Apartments (N)",
     "region": "Vice City",
     "x": 813.9,
     "y": 363.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Safehouse or residence in Bayside. Placed at the in-game coordinates in GTADB's landmark data (record L179, CC BY 4.0, map.gtadb.org)."
+    "description": "Apartment building in Bayside, named on GTADB's map and shown for orientation only. It is not a safehouse: GTA 6 has no apartments to buy, and Jason and Lucia's safehouses come with the story. Placed at the in-game coordinates in GTADB's landmark data (record L179, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L182",
@@ -538,17 +515,6 @@
     "description": "Leisure or event venue in Catalan Blvd, Shoreline. Placed at the in-game coordinates in GTADB's landmark data (record L187, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L188",
-    "type": "landmark",
-    "name": "The Celtica Hotel",
-    "region": "Vice City",
-    "x": 821.2,
-    "y": 393.5,
-    "approximate": false,
-    "source": "gtadb",
-    "description": "Landmark in Catalan Blvd, Downtown. The name is uncertain in GTADB. Placed at the in-game coordinates in GTADB's landmark data (record L188, CC BY 4.0, map.gtadb.org)."
-  },
-  {
     "id": "gtadb-L190",
     "type": "activity",
     "name": "NINE1NINE",
@@ -562,25 +528,25 @@
   },
   {
     "id": "gtadb-L192",
-    "type": "property",
-    "name": "Venture Apts North",
+    "type": "landmark",
+    "name": "Parlor Apartments",
     "region": "Vice City",
     "x": 744.0,
     "y": 406.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Safehouse or residence in Rockridge. Placed at the in-game coordinates in GTADB's landmark data (record L192, CC BY 4.0, map.gtadb.org)."
+    "description": "Apartment building in Rockridge, named on GTADB's map and shown for orientation only. It is not a safehouse: GTA 6 has no apartments to buy, and Jason and Lucia's safehouses come with the story. Placed at the in-game coordinates in GTADB's landmark data (record L192, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L193",
-    "type": "property",
-    "name": "Venture Apts South",
+    "type": "landmark",
+    "name": "Venture Apartments",
     "region": "Vice City",
     "x": 745.5,
     "y": 407.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Safehouse or residence in Rockridge. Placed at the in-game coordinates in GTADB's landmark data (record L193, CC BY 4.0, map.gtadb.org)."
+    "description": "Apartment building in Rockridge, named on GTADB's map and shown for orientation only. It is not a safehouse: GTA 6 has no apartments to buy, and Jason and Lucia's safehouses come with the story. Placed at the in-game coordinates in GTADB's landmark data (record L193, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L195",
@@ -619,14 +585,14 @@
   },
   {
     "id": "gtadb-L205",
-    "type": "property",
+    "type": "landmark",
     "name": "Arcadia Towers (N)",
     "region": "Vice City",
     "x": 813.1,
     "y": 421.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Safehouse or residence in Downtown. Placed at the in-game coordinates in GTADB's landmark data (record L205, CC BY 4.0, map.gtadb.org)."
+    "description": "Apartment building in Downtown, named on GTADB's map and shown for orientation only. It is not a safehouse: GTA 6 has no apartments to buy, and Jason and Lucia's safehouses come with the story. Placed at the in-game coordinates in GTADB's landmark data (record L205, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L208",
@@ -729,7 +695,10 @@
     "approximate": false,
     "source": "gtadb",
     "category": "safehouse",
-    "description": "Safehouse or residence. A building GTADB's research tags as a safehouse. Placed at the in-game coordinates in GTADB's landmark data (record L266, CC BY 4.0, map.gtadb.org)."
+    "description": "Jason's first safehouse: Brian Heder's weathered green stilt house in Key Lento, free to live in during Chapter 1. Story safehouses come with the game and cannot be bought. Placed at the in-game coordinates in GTADB's landmark data (record L266, CC BY 4.0, map.gtadb.org). Sources: GTADB safehouses list, GTA 6 Wiki, VGC property guide.",
+    "image": "/map/pins/jasons-house.webp",
+    "imageCredit": "© Rockstar Games",
+    "imageAlt": "Official GTA 6 screenshot of Jason's green stilt house in Key Lento, Leonida Keys, with a pickup, a motorbike and a kayak outside."
   },
   {
     "id": "gtadb-L281",
@@ -883,7 +852,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "safehouse",
-    "description": "Safehouse or residence in Historic Route 628. A building GTADB's research tags as a safehouse. Placed at the in-game coordinates in GTADB's landmark data (record L304, CC BY 4.0, map.gtadb.org)."
+    "description": "Run-down motel in Port Gellhorn that Jason and Lucia use as their safehouse in Chapter 2. It is a story safehouse, not a room you can rent. Placed at the in-game coordinates in GTADB's landmark data (record L304, CC BY 4.0, map.gtadb.org). Sources: GTADB safehouses list, GTA 6 Wiki, VGC property guide."
   },
   {
     "id": "gtadb-L306",
@@ -1316,14 +1285,14 @@
   {
     "id": "gtadb-L475",
     "type": "property",
-    "name": "Bayside Apartments",
+    "name": "Vice City Heights Apartments (Bayside safehouse)",
     "region": "Vice City",
     "x": 811.6,
     "y": 360.9,
     "approximate": false,
     "source": "gtadb",
     "category": "safehouse",
-    "description": "Safehouse or residence in Bayside. A building GTADB's research tags as a safehouse. Placed at the in-game coordinates in GTADB's landmark data (record L475, CC BY 4.0, map.gtadb.org)."
+    "description": "Apartment block in Bayside, Vice City: the building GTADB tags as the Chapter 3 story safehouse (a borrowed apartment, free with the story, not for sale). Which unit is not mapped. Placed at the in-game coordinates in GTADB's landmark data (record L475, CC BY 4.0, map.gtadb.org). Sources: GTADB safehouses list, GTA 6 Wiki, VGC property guide."
   },
   {
     "id": "gtadb-L486",
@@ -1452,18 +1421,6 @@
     "description": "Landmark. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L619, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L629",
-    "type": "activity",
-    "name": "Delights",
-    "region": "Port Gellhorn",
-    "x": 314.9,
-    "y": 379.2,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "bar-club",
-    "description": "Leisure or event venue in Interstate 404. Bar, nightclub or club, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L629, CC BY 4.0, map.gtadb.org)."
-  },
-  {
     "id": "gtadb-L644",
     "type": "shop",
     "name": "The Amalfi",
@@ -1511,14 +1468,14 @@
   },
   {
     "id": "gtadb-L706",
-    "type": "property",
+    "type": "landmark",
     "name": "Arcadia Towers (S)",
     "region": "Vice City",
     "x": 808.5,
     "y": 424.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Safehouse or residence in Downtown. Placed at the in-game coordinates in GTADB's landmark data (record L706, CC BY 4.0, map.gtadb.org)."
+    "description": "Apartment building in Downtown, named on GTADB's map and shown for orientation only. It is not a safehouse: GTA 6 has no apartments to buy, and Jason and Lucia's safehouses come with the story. Placed at the in-game coordinates in GTADB's landmark data (record L706, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L720",
@@ -1535,14 +1492,14 @@
   {
     "id": "gtadb-L726",
     "type": "shop",
-    "name": "Barber or salon",
+    "name": "The Good Place",
     "region": "Grassrivers",
     "x": 527.8,
     "y": 543.9,
     "approximate": false,
     "source": "gtadb",
     "category": "barber-tattoo",
-    "description": "Shop or vendor. Barber, salon or tattoo shop, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L726, CC BY 4.0, map.gtadb.org)."
+    "description": "Shop or vendor. Barber, salon or tattoo shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L726, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L754",
@@ -1612,28 +1569,6 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Landmark in Shoreline. Placed at the in-game coordinates in GTADB's landmark data (record L883, CC BY 4.0, map.gtadb.org)."
-  },
-  {
-    "id": "gtadb-L902",
-    "type": "activity",
-    "name": "Outdoor Movie Screen",
-    "region": "Grassrivers",
-    "x": 539.1,
-    "y": 537.2,
-    "approximate": false,
-    "source": "gtadb",
-    "description": "Leisure or event venue. The name is uncertain in GTADB. Placed at the in-game coordinates in GTADB's landmark data (record L902, CC BY 4.0, map.gtadb.org)."
-  },
-  {
-    "id": "gtadb-L903",
-    "type": "shop",
-    "name": "Ammu Nation",
-    "region": "Leonida Keys",
-    "x": 499.9,
-    "y": 659.7,
-    "approximate": false,
-    "source": "gtadb",
-    "description": "Shop or vendor. Placed at the in-game coordinates in GTADB's landmark data (record L903, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L910",
@@ -1730,14 +1665,14 @@
   },
   {
     "id": "gtadb-L1062",
-    "type": "property",
+    "type": "landmark",
     "name": "Trailer Park",
     "region": "Port Gellhorn",
     "x": 279.2,
     "y": 370.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Safehouse or residence. Placed at the in-game coordinates in GTADB's landmark data (record L1062, CC BY 4.0, map.gtadb.org)."
+    "description": "Trailer park in Port Gellhorn, named on GTADB's map and shown for orientation only. It is not a safehouse: GTA 6 has no apartments to buy, and Jason and Lucia's safehouses come with the story. Placed at the in-game coordinates in GTADB's landmark data (record L1062, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1064",
@@ -1761,18 +1696,6 @@
     "source": "gtadb",
     "category": "weapons",
     "description": "Shop or vendor. Gun shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1074, CC BY 4.0, map.gtadb.org)."
-  },
-  {
-    "id": "gtadb-L1091",
-    "type": "shop",
-    "name": "Ammu-Nation",
-    "region": "Vice City",
-    "x": 752.5,
-    "y": 407.7,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "weapons",
-    "description": "Shop or vendor in Rockridge. Gun shop, as classed in GTADB's research. The name is uncertain in GTADB. Placed at the in-game coordinates in GTADB's landmark data (record L1091, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1096",
@@ -1923,18 +1846,6 @@
     "description": "Leisure or event venue in Ocean Beach. Bar, nightclub or club, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1133, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L1141",
-    "type": "shop",
-    "name": "Cafe Orquídea Cuban Restaurant",
-    "region": "Vice City",
-    "x": 957.0,
-    "y": 348.3,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "food",
-    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1141, CC BY 4.0, map.gtadb.org)."
-  },
-  {
     "id": "gtadb-L1186",
     "type": "shop",
     "name": "Billie's Key Lento Gift Shop",
@@ -2007,17 +1918,6 @@
     "description": "Shop or vendor in Miramar Dr, Crosstown. Convenience, liquor or pharmacy store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1320, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L1338",
-    "type": "activity",
-    "name": "Baseball Field",
-    "region": "Ambrosia",
-    "x": 544.7,
-    "y": 319.1,
-    "approximate": false,
-    "source": "gtadb",
-    "description": "Leisure or event venue. The name is uncertain in GTADB. Placed at the in-game coordinates in GTADB's landmark data (record L1338, CC BY 4.0, map.gtadb.org)."
-  },
-  {
     "id": "gtadb-L1355",
     "type": "shop",
     "name": "Food spot",
@@ -2076,40 +1976,16 @@
     "description": "Landmark. Airport, marina or rail and metro stop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1391, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L1482",
-    "type": "shop",
-    "name": "Electric Fang Tattoo",
-    "region": "Vice City",
-    "x": 826.7,
-    "y": 314.2,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "barber-tattoo",
-    "description": "Shop or vendor in Stockyard. Barber, salon or tattoo shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1482, CC BY 4.0, map.gtadb.org)."
-  },
-  {
-    "id": "gtadb-L1488",
-    "type": "shop",
-    "name": "Stock 305",
-    "region": "Vice City",
-    "x": 830.4,
-    "y": 317.8,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "clothing",
-    "description": "Shop or vendor in Stockyard. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1488, CC BY 4.0, map.gtadb.org)."
-  },
-  {
     "id": "gtadb-L1504",
     "type": "shop",
-    "name": "Clothing store",
+    "name": "Ferruccio Tucci",
     "region": "Vice City",
     "x": 834.4,
     "y": 301.1,
     "approximate": false,
     "source": "gtadb",
     "category": "clothing",
-    "description": "Shop or vendor in Vice Decor District. Clothing or shoe store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L1504, CC BY 4.0, map.gtadb.org)."
+    "description": "Shop or vendor in Vice Decor District. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L1504, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1543",
@@ -2239,18 +2115,6 @@
     "source": "gtadb",
     "category": "convenience",
     "description": "Shop or vendor in Southside. Convenience, liquor or pharmacy store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L1600, CC BY 4.0, map.gtadb.org)."
-  },
-  {
-    "id": "gtadb-L1608",
-    "type": "shop",
-    "name": "Motorcycle Customs Shop",
-    "region": "Grassrivers",
-    "x": 700.2,
-    "y": 489.3,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "modshop",
-    "description": "Shop or vendor in Southside. Garage or customising shop, as classed in GTADB's research. The name is uncertain in GTADB. Placed at the in-game coordinates in GTADB's landmark data (record L1608, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1614",
@@ -2472,17 +2336,6 @@
     "description": "Shop or vendor in Crosstown, Catalan Blvd. Placed at the in-game coordinates in GTADB's landmark data (record L1933, CC BY 4.0, map.gtadb.org)."
   },
   {
-    "id": "gtadb-L1934",
-    "type": "shop",
-    "name": "Bruiser? Skate Shop",
-    "region": "Vice City",
-    "x": 831.5,
-    "y": 323.3,
-    "approximate": false,
-    "source": "gtadb",
-    "description": "Shop or vendor in Catalan Blvd, Crosstown. Placed at the in-game coordinates in GTADB's landmark data (record L1934, CC BY 4.0, map.gtadb.org)."
-  },
-  {
     "id": "gtadb-L1954",
     "type": "landmark",
     "name": "Vice City Police Department",
@@ -2543,7 +2396,7 @@
   {
     "id": "gtadb-L2151",
     "type": "shop",
-    "name": "Frills & Fancy",
+    "name": "Frills & Fancy Costume Shop",
     "region": "Vice City",
     "x": 952.2,
     "y": 381.3,
@@ -2718,17 +2571,6 @@
     "category": "fence"
   },
   {
-    "id": "gtadb-L2398",
-    "type": "shop",
-    "name": "Oma Ponya Tattoo-Matheo's Jewelry-Variety Store",
-    "region": "Vice City",
-    "x": 756.3,
-    "y": 379.6,
-    "approximate": false,
-    "source": "gtadb",
-    "description": "Shop or vendor in La Perle. Placed at the in-game coordinates in GTADB's landmark data (record L2398, CC BY 4.0, map.gtadb.org)."
-  },
-  {
     "id": "gtadb-L2400",
     "type": "shop",
     "name": "Vetiver Minimarket",
@@ -2779,14 +2621,14 @@
   {
     "id": "gtadb-L2406",
     "type": "shop",
-    "name": "Gun shop",
+    "name": "Randy's Big Gas Mart",
     "region": "Grassrivers",
     "x": 533.6,
     "y": 539.8,
     "approximate": false,
     "source": "gtadb",
     "category": "weapons",
-    "description": "Shop or vendor. Gun shop, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L2406, CC BY 4.0, map.gtadb.org)."
+    "description": "Shop or vendor. Gun shop, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L2406, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2413",
@@ -2811,18 +2653,6 @@
     "source": "gtadb",
     "category": "food",
     "description": "Shop or vendor in SW 3rd Ave, Southside. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L2440, CC BY 4.0, map.gtadb.org)."
-  },
-  {
-    "id": "gtadb-L2444",
-    "type": "activity",
-    "name": "Gator's Piano Bar",
-    "region": "Vice City",
-    "x": 721.8,
-    "y": 432.6,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "bar-club",
-    "description": "Leisure or event venue. Bar, nightclub or club, as classed in GTADB's research. The name is uncertain in GTADB. Placed at the in-game coordinates in GTADB's landmark data (record L2444, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2471",
@@ -2857,17 +2687,6 @@
     "source": "gtadb",
     "category": "gas",
     "description": "Shop or vendor in Little Cuba. Gas station, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L2576, CC BY 4.0, map.gtadb.org)."
-  },
-  {
-    "id": "gtadb-L2598",
-    "type": "landmark",
-    "name": "Overkeel Boatyard & Marina",
-    "region": "Mount Kalaga",
-    "x": 734.7,
-    "y": 84.5,
-    "approximate": false,
-    "source": "gtadb",
-    "description": "Landmark. Placed at the in-game coordinates in GTADB's landmark data (record L2598, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2615",
@@ -3180,26 +2999,26 @@
   {
     "id": "gtadb-L3302",
     "type": "shop",
-    "name": "Clothing store",
+    "name": "Callus Footwear",
     "region": "Vice City",
     "x": 836.8,
     "y": 300.2,
     "approximate": false,
     "source": "gtadb",
     "category": "clothing",
-    "description": "Shop or vendor in Vice Decor District. Clothing or shoe store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3302, CC BY 4.0, map.gtadb.org)."
+    "description": "Shop or vendor in Vice Decor District. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3302, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3303",
     "type": "shop",
-    "name": "Clothing store",
+    "name": "This / That",
     "region": "Vice City",
     "x": 834.7,
     "y": 296.8,
     "approximate": false,
     "source": "gtadb",
     "category": "clothing",
-    "description": "Shop or vendor in Vice Decor District. Clothing or shoe store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3303, CC BY 4.0, map.gtadb.org)."
+    "description": "Shop or vendor in Vice Decor District. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3303, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3309",
@@ -3272,18 +3091,6 @@
     "source": "gtadb",
     "category": "food",
     "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3340, CC BY 4.0, map.gtadb.org)."
-  },
-  {
-    "id": "gtadb-L3341",
-    "type": "shop",
-    "name": "Food spot",
-    "region": "Vice City",
-    "x": 1002.8,
-    "y": 358.4,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "food",
-    "description": "Shop or vendor in Ocean Beach. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3341, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3343",
@@ -3384,14 +3191,14 @@
   {
     "id": "gtadb-L3745",
     "type": "shop",
-    "name": "Food spot",
+    "name": "Sipster",
     "region": "Vice City",
     "x": 828.0,
     "y": 297.6,
     "approximate": false,
     "source": "gtadb",
     "category": "food",
-    "description": "Shop or vendor in Decor District. Food or drink spot, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3745, CC BY 4.0, map.gtadb.org)."
+    "description": "Shop or vendor in Decor District. Food or drink spot, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3745, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3746",
@@ -3408,14 +3215,14 @@
   {
     "id": "gtadb-L3747",
     "type": "shop",
-    "name": "Clothing store",
+    "name": "Nola",
     "region": "Vice City",
     "x": 834.7,
     "y": 302.8,
     "approximate": false,
     "source": "gtadb",
     "category": "clothing",
-    "description": "Shop or vendor in Decor District. Clothing or shoe store, as classed in GTADB's research. The in-game name is not known yet. Placed at the in-game coordinates in GTADB's landmark data (record L3747, CC BY 4.0, map.gtadb.org)."
+    "description": "Shop or vendor in Decor District. Clothing or shoe store, as classed in GTADB's research. Placed at the in-game coordinates in GTADB's landmark data (record L3747, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3754",
@@ -4755,18 +4562,6 @@
     "source": "gtadb",
     "category": "food",
     "description": "Shop or vendor in Tequesta. Food or drink spot (classed from its in-game name). Placed at the in-game coordinates in GTADB's landmark data (record L3213, CC BY 4.0, map.gtadb.org)."
-  },
-  {
-    "id": "gtadb-L3215",
-    "type": "shop",
-    "name": "Roasters Coffee Cafe",
-    "region": "Vice City",
-    "x": 815.0,
-    "y": 445.4,
-    "approximate": false,
-    "source": "gtadb",
-    "category": "food",
-    "description": "Shop or vendor in Downtown. Food or drink spot (classed from its in-game name). Placed at the in-game coordinates in GTADB's landmark data (record L3215, CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3237",
