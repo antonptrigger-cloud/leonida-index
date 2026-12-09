@@ -26,6 +26,15 @@ export interface Pin {
   image: string | null;
   imageCredit: string | null;
   imageAlt: string | null;
+  /**
+   * Person the pin is for (a fence or car buyer). Search results then show "<searchName> · <kind> · <area>" instead of the place name.
+   * Seed-only; not stored in Supabase.
+   */
+  searchName?: string | null;
+  /** Neighbourhood shown after the kind in search results (e.g. "Little Cuba"). */
+  area?: string | null;
+  /** Extra words the search boxes match by prefix (person's name, "sell drugs", "marked bills" ...). */
+  aliases?: string[] | null;
   upCount: number;
   downCount: number;
   needsReview: boolean;
@@ -55,6 +64,9 @@ export type PublicPin = Pick<
   | "image"
   | "imageCredit"
   | "imageAlt"
+  | "searchName"
+  | "area"
+  | "aliases"
   | "upCount"
   | "downCount"
   | "createdAt"
@@ -131,6 +143,9 @@ export function toPublicPin(p: Pin): PublicPin {
     image: p.image,
     imageCredit: p.imageCredit,
     imageAlt: p.imageAlt,
+    searchName: p.searchName ?? null,
+    area: p.area ?? null,
+    aliases: p.aliases ?? null,
     upCount: p.upCount,
     downCount: p.downCount,
     createdAt: p.createdAt,

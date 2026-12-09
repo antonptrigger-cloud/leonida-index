@@ -27,10 +27,10 @@ export const FILTER_GROUPS: FilterGroup[] = [
   {
     id: "money",
     label: "Money & heists",
-    hint: "Bank jobs, jewellers to hit and places to fence stolen goods",
+    hint: "Bank jobs, jewellers to hit, fences who buy loot, car buyers and pawn shops",
     color: "#00d4ff",
     defaultOpen: true,
-    kinds: ["bank", "jewelry", "fence"],
+    kinds: ["bank", "jewelry", "fence", "carbuyer", "pawn"],
   },
   {
     id: "shopping",

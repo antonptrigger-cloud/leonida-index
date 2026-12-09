@@ -5,6 +5,7 @@ import officialManifest from "./base-official.json";
 import officialPositions from "./official-pin-positions.json";
 import gtadbManifest from "./base-gtadb.json";
 import gtadbPositions from "./gtadb-pin-positions.json";
+import fenceData from "./fence-pins.json";
 import gtadbTransform from "./official-to-gtadb.json";
 import { officialToPin, pinToOfficial } from "./official-transform";
 import { artToPin, pinToArt } from "./pin-transform";
@@ -128,7 +129,11 @@ const official: BaseMap = {
  * pin-space position and reach the tiles through the official-poster chain plus a fitted affine (official-to-gtadb.json, checked against
  * 24 places named on both). Pins imported from GTADB landmark data use that landmark's exact in-game coordinates instead.
  */
-const gtadbFixed = gtadbPositions as unknown as Record<string, [number, number]>;
+/** Exact GTADB positions: the imported landmarks plus the fence and vehicle-buyer pins (fence-pins.json carries its own `gtadbPos`). */
+const gtadbFixed: Record<string, [number, number]> = {
+  ...(gtadbPositions as unknown as Record<string, [number, number]>),
+  ...Object.fromEntries(fenceData.map((p) => [p.id, [p.gtadbPos[0], p.gtadbPos[1]]])),
+};
 const [[ga, gb], [gc, gd], [ge, gf]] = gtadbTransform.matrix as [[number, number], [number, number], [number, number]];
 const gdet = ga * gd - gb * gc;
 const gtadb: BaseMap = {

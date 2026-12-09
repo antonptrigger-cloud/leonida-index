@@ -25,6 +25,9 @@ export function applySeedLabels(pin: Pin): Pin {
     image: seed.image,
     imageCredit: seed.imageCredit,
     imageAlt: seed.imageAlt,
+    searchName: seed.searchName ?? null,
+    area: seed.area ?? null,
+    aliases: seed.aliases ?? null,
   };
 }
 

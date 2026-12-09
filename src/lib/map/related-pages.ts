@@ -45,6 +45,11 @@ const PIN_PAGES: Record<string, PinPageLink[]> = {
   "seed-jack-of-hearts": STRIP_CLUBS,
   "seed-mile-zero-air-station": SECRET_VEHICLES,
   "seed-wild-hog-point": [{ href: "/guides/secret-vehicles", label: "Secret vehicles guide" }],
+  "fence-brians-lockup": [{ href: "/database/characters/brian-heder", label: "Character profile: Brian Heder" }],
+  "fence-dunks-trailer": [{ href: "/database/characters/dunk", label: "Character profile: Dunk" }],
+  "fence-tyrones-apartment": [{ href: "/database/characters/tyrone", label: "Character profile: Tyrone" }],
+  "buyer-moses-watkins": [{ href: "/database/characters/moses", label: "Character profile: Moses" }],
+  "buyer-randy-balsero": [{ href: "/database/characters/randy", label: "Character profile: Randy" }],
   "seed-belville-ufo-house": [{ href: "/secrets/ufo", label: "UFO house secret" }],
   "seed-salton-chop-shop": [{ href: "/database/characters/raul-bautista", label: "Raul Bautista" }],
   "seed-bayside": [

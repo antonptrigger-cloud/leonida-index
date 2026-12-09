@@ -1,5 +1,6 @@
 import gtadbData from "./gtadb-pins.json";
 import seedData from "./seed-pins.json";
+import fenceData from "./fence-pins.json";
 import type { PinCategory } from "./categories";
 import { SEED_AUTHOR, type PinSource, type PinType } from "./config";
 import type { Pin } from "./types";
@@ -20,12 +21,16 @@ interface SeedRow {
   image?: string;
   imageCredit?: string;
   imageAlt?: string;
+  /** Search helpers for pins that are a person (fences, car buyers): see Pin.searchName. */
+  searchName?: string;
+  area?: string;
+  aliases?: string[];
 }
 
 const SEED_CREATED_AT = "2026-11-18T00:00:00.000Z";
 
 /** Official pins (named by Rockstar) plus the GTADB-imported landmarks. Shown even when the database is offline. */
-export const SEED_PINS: Pin[] = [...(seedData as SeedRow[]), ...(gtadbData as SeedRow[])].map((s) => ({
+export const SEED_PINS: Pin[] = [...(seedData as SeedRow[]), ...(gtadbData as SeedRow[]), ...(fenceData as SeedRow[])].map((s) => ({
   id: s.id,
   status: "approved",
   type: s.type,
@@ -44,6 +49,9 @@ export const SEED_PINS: Pin[] = [...(seedData as SeedRow[]), ...(gtadbData as Se
   image: s.image ?? null,
   imageCredit: s.imageCredit ?? null,
   imageAlt: s.imageAlt ?? null,
+  searchName: s.searchName ?? null,
+  area: s.area ?? null,
+  aliases: s.aliases ?? null,
   upCount: 0,
   downCount: 0,
   needsReview: false,

@@ -15,7 +15,10 @@ export const SEARCH_GROUPS: { id: SearchGroup; label: string }[] = [
 ];
 
 /** Compact tuple to keep the lazy-loaded JSON small: [group, title, subtitle, href, keywords]. */
-export type SearchRow = [SearchGroup, string, string, string, string?];
+export type SearchRow = [SearchGroup, string, string, string, string?, SearchFlags?];
+
+/** Optional 6th slot: "p" marks a row that is a named person (a fence or car buyer), which ranks above place-name matches. */
+export type SearchFlags = "p";
 
 export interface SiteSearchIndex {
   v: 1;
@@ -44,7 +47,7 @@ const PER_GROUP: Record<SearchGroup, number> = {
   news: 3,
   database: 4,
   secrets: 4,
-  locations: 5,
+  locations: 6,
 };
 
 const strip = (s: string) => s.replace(/[^a-z0-9]+/g, " ").trim();
@@ -102,9 +105,10 @@ export function searchSite(index: SiteSearchIndex, query: string): { groups: Sea
 
   const byGroup = new Map<SearchGroup, { score: number; order: number; r: SearchResult }[]>();
   index.rows.forEach((row, order) => {
-    const [group, title, subtitle, href, keywords] = row;
-    const s = score(tokens, title, subtitle, keywords);
+    const [group, title, subtitle, href, keywords, flags] = row;
+    let s = score(tokens, title, subtitle, keywords);
     if (s == null) return;
+    if (flags === "p") s -= 1.5;
     const list = byGroup.get(group) ?? [];
     list.push({ score: s, order, r: { id: `${group}-${order}`, group, title, subtitle, href } });
     byGroup.set(group, list);

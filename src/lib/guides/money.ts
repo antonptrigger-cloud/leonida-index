@@ -30,6 +30,16 @@ export const MONEY_FAQ: { question: string; answer: string }[] = [
       "It depends how much time you have. GameSpot says Kenton eventually pays tens of thousands of dollars if you find every piece at each dive spot, while PC Gamer calls diving mildly lucrative but very time-consuming (Reported).",
   },
   {
+    question: "Where do I sell stolen goods?",
+    answer:
+      "To a fence. Fences are named characters who buy narcotics, jewelry and marked bills, and each shows on the map as a green icon with their initials. PowerPyx and PC Gamer say they unlock one at a time through the story and pay different rates for each kind of loot. Brian, in Key Lento, is the first and pays the lowest rates. Brian, Donnie and Dunk pay through drop boxes, so the money arrives later; Tyrone and Yasmani pay you on the spot. Our map's Fences filter pins them (Reported).",
+  },
+  {
+    question: "Where do I sell stolen cars?",
+    answer:
+      "Not in Chapter 1: GamesRadar says the first car buyer only appears later in the story. Which buyer takes a car depends on its tracker (none, standard or advanced), which the WAiNK app shows before you steal it (Reported, GamesRadar and PowerPyx). Pay 'n' Spray shops also buy cars, up to a daily limit (Reported, GamesRadar). The map's Vehicle buyers filter pins the character buyers.",
+  },
+  {
     question: "Do small stores and pawn shops pay well?",
     answer:
       "Not compared with the bigger targets, according to GameSpot. It says small pawn shops are often not worth the trouble, and the better money is in higher-end stores and big banks (Reported).",
@@ -37,6 +47,16 @@ export const MONEY_FAQ: { question: string; answer: string }[] = [
 ];
 
 export const MONEY_SOURCES = [
+  {
+    label: "PowerPyx: GTA 6 all fence locations, how to fence stolen goods (18 Nov 2026)",
+    url: "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/",
+    used: "Which loot fences buy, how the fences unlock and what they pay",
+  },
+  {
+    label: "GamesRadar: how to sell stolen cars and bikes in GTA 6 (23 Nov 2026)",
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sell-cars-bikes-how-to/",
+    used: "Car buyers, trackers and the WAiNK scan",
+  },
   {
     label: "PowerPyx: GTA 6 money guide, how to get money fast (18 Nov 2026)",
     url: "https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/",
