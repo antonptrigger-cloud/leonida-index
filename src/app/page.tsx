@@ -1,18 +1,21 @@
 import Link from "next/link";
-import { PageBackdrop } from "@/components/PageBackdrop";
 import { ShotImage } from "@/components/media/ShotImage";
 import { SHOT_CREDIT, type ShotId } from "@/lib/media/shots";
 import { MissionSearch } from "@/components/guides/MissionSearch";
 import { HomeLocationSearch } from "@/components/home/HomeLocationSearch";
-import { WhatsNew } from "@/components/WhatsNew";
 import { buildMissionSearchIndex } from "@/lib/guides/mission-search";
 import { SEED_PINS } from "@/lib/map/seed";
 import { toPublicPin } from "@/lib/map/types";
+import { HeroStats } from "@/components/home/HeroStats";
+import { HeroMapBackdrop } from "@/components/home/HeroMapBackdrop";
+import { FollowCta } from "@/components/ShareButtons";
+import { latestContent } from "@/lib/home/latest";
 import { metaFor } from "@/lib/seo/site";
 import { PageSchema } from "@/lib/seo/jsonld";
 import "@/components/home/home-premium.css";
 
 const MISSION_SEARCH_ITEMS = buildMissionSearchIndex();
+const LATEST = latestContent(4);
 const HOME_PINS = SEED_PINS.filter((p) => !p.spoiler).map(toPublicPin);
 
 export const metadata = metaFor("/");
@@ -60,20 +63,20 @@ export default function Home() {
   return (
     <div className="hp flex flex-col gap-24x pb-16x">
       <PageSchema path="/" />
-      {/* ---------- Hero: big official photo, quiet overlay, one gradient word ---------- */}
-      <section className="hp-hero relative isolate -mt-10x grid items-end gap-10x pb-10x pt-[5rem] md:grid-cols-12 md:gap-6x md:pt-[9rem]">
-        <PageBackdrop id="car" dim="light" priority credit={false} />
-        <div className="relative z-10 md:col-span-7">
-          <p className="hp-eyebrow">The unofficial GTA 6 field guide</p>
+      {/* ---------- Hero (B, bold map): the map is the hero, a glass panel carries the message, latest content sits underneath ---------- */}
+      <section className="hpb relative isolate">
+        <HeroMapBackdrop />
+        <div className="hpb__panel">
+          <p className="hp-hero__eyebrow">The unofficial GTA 6 field guide</p>
           <h1 className="mt-4x">
             <span className="hp-hero__pre block">Welcome to </span>
-            <span className="vc-heading -ml-1 block text-[clamp(5.5rem,24vw,12rem)]">Leonida</span>
+            <span className="vc-heading hpb__word">Leonida</span>
             <span className="sr-only">: GTA 6 interactive map, guides and secrets</span>
           </h1>
-          <p className="hp-lede mt-6x max-w-[40ch]">
+          <p className="hp-lede mt-4x max-w-[60ch]">
             Map, guides, database and tools for Vice City and the state of Leonida.
           </p>
-          <div className="mt-10x flex flex-wrap items-center gap-3x">
+          <div className="mt-6x flex flex-wrap items-center gap-3x">
             <Link href="/map" className="hp-btn hp-btn--primary">
               Open the map <span aria-hidden>→</span>
             </Link>
@@ -81,39 +84,43 @@ export default function Home() {
               What’s confirmed
             </Link>
           </div>
+          <HeroStats />
         </div>
 
-        <div className="relative md:col-span-5">
-          <Link href="/map" className="hp-mapcard group" data-testid="hero-map-card">
-            <span className="hp-mapcard__img">
-              {/* Screenshot of our own map build (scripts/home/, GTADB tiles). Pre-sized WebP set, high priority: it is the LCP image on desktop. */}
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/home/map-teaser-800.webp"
-                srcSet="/home/map-teaser-480.webp 480w, /home/map-teaser-800.webp 800w, /home/map-teaser-1200.webp 1200w"
-                sizes="(min-width: 768px) 440px, 100vw"
-                width={800}
-                height={600}
-                alt="Screenshot of the new Leonida interactive map: Vice City in sharp detail, with floating place names and location pins"
-                fetchPriority="high"
-                decoding="async"
-              />
-              <span className="hp-mapcard__credit hp-mapcard__credit--d">Tiles gtadb.org CC BY 4.0 · © Rockstar Games</span>
-            </span>
-            <span className="hp-mapcard__text">
-              <strong className="hp-mapcard__title">The Map Just Got an Upgrade.</strong>
-              <span className="hp-mapcard__sub">Sharper detail. More locations. Built for the streets of Vice City.</span>
-              <span className="hp-link-arrow mt-3x">
-                Explore the map <span aria-hidden>→</span>
-              </span>
-            </span>
-            <span className="hp-mapcard__credit hp-mapcard__credit--m">Map tiles gtadb.org (CC BY 4.0) · Game map © Rockstar Games</span>
-          </Link>
+        <div className="hpb__fresh">
+          <div className="hpb__fresh-head">
+            <h2 className="hpb__fresh-title">What’s new this week</h2>
+            <div className="flex flex-wrap items-center gap-x-6x gap-y-1x">
+              <FollowCta className="hp-follow" />
+              <Link href="/news" className="hp-link-arrow">
+                All news <span aria-hidden>→</span>
+              </Link>
+            </div>
+          </div>
+          <ul className="hpb__cards">
+            {LATEST.map((it) => (
+              <li key={it.href}>
+                <Link href={it.href} className="hpb-card group">
+                  <span className="hpb-card__thumb">
+                    <ShotImage id={it.shot} sizes="96px" eager />
+                  </span>
+                  <span className="hpb-card__body">
+                    <span className="hpb-card__meta">
+                      {it.tag}
+                      {it.date ? ` · ${it.date}` : ""}
+                    </span>
+                    <span className="hpb-card__title">{it.title}</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <p className="hpb__credit">Map tiles gtadb.org CC BY 4.0 · Game map and screenshots © Rockstar Games</p>
         </div>
       </section>
 
       {/* ---------- Quick search: missions and locations (no map bundle) ---------- */}
-      <section aria-labelledby="home-find">
+      <section aria-labelledby="home-find" className="hp-find">
         <h2 id="home-find" className="sr-only">Find a mission or location</h2>
         <div className="hp-panel grid gap-10x md:grid-cols-2 md:gap-16x">
           <div>
@@ -150,8 +157,6 @@ export default function Home() {
           ))}
         </nav>
       </section>
-
-      <WhatsNew />
 
       {/* ---------- Destinations ---------- */}
       <section>
