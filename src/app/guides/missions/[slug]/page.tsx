@@ -47,6 +47,13 @@ function MissionHop({
     <nav aria-label="Continue reading" className="mt-6x border-t border-pink/20 pt-4x">
       <p className="vc-kicker">Keep going</p>
       <ul className="mt-3x flex flex-col gap-2x text-sm">
+        {prev ? (
+          <li>
+            <Link href={missionPath(prev.slug)} className="text-ink-2 hover:text-pink">
+              <span aria-hidden>←</span> Previous: {prev.hidden ? "Previous mission" : prev.name}
+            </Link>
+          </li>
+        ) : null}
         <li>
           {next ? (
             <Link href={missionPath(next.slug)} className="font-semibold text-orange hover:text-pink">

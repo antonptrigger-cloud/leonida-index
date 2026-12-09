@@ -7,6 +7,8 @@ import { PageSchema } from "@/lib/seo/jsonld";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ROUTES, metaFor } from "@/lib/seo/site";
 import { NEWS, newsPath } from "@/lib/news/articles";
+import { relatedFor } from "@/lib/seo/related";
+import { regionSlug } from "@/lib/map/filters";
 
 export const metadata = metaFor("/map");
 
@@ -20,6 +22,19 @@ const REGION_LINKS = [
   ["/map/ambrosia", "Ambrosia"],
   ["/map/mount-kalaga", "Mount Kalaga"],
 ] as const;
+
+/** Per region: a few existing guide, database, secret and news pages tied to it (never missions, never map pages). */
+function regionLinksFor(): Record<string, { href: string; label: string }[]> {
+  return Object.fromEntries(
+    REGION_LINKS.map(([, name]) => [
+      name,
+      relatedFor(`/map/${regionSlug(name)}`, 8)
+        .filter((r) => !r.href.startsWith("/map") && !r.href.startsWith("/guides/missions/"))
+        .slice(0, 3)
+        .map((r) => ({ href: r.href, label: `${r.title} · ${r.label}` })),
+    ]),
+  );
+}
 
 export default async function MapIndex({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const [{ pins, online }, sp] = await Promise.all([getLivePins(), searchParams]);
@@ -69,6 +84,7 @@ export default async function MapIndex({ searchParams }: { searchParams: Promise
         online={online}
         initialFilters={filters}
         breadcrumb={<Breadcrumbs path="/map" className="text-[11px] leading-none text-muted" />}
+        regionLinks={regionLinksFor()}
         whatsNew={[...NEWS]
           .sort((a, b) => {
             const byPub = Date.parse(b.published) - Date.parse(a.published);
