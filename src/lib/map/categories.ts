@@ -43,7 +43,7 @@ export const CATEGORY_GROUPS: { id: CategoryGroupId; label: string }[] = [
   { id: "money", label: "Money & services" },
   { id: "going-out", label: "Going out" },
   { id: "getting-around", label: "Getting around" },
-  { id: "stay", label: "Places to stay & store" },
+  { id: "stay", label: "Places to stay" },
 ];
 
 export const CATEGORIES: Record<PinCategory, CategoryInfo> = {
@@ -52,7 +52,7 @@ export const CATEGORIES: Record<PinCategory, CategoryInfo> = {
   clothing: { label: "Clothing & fashion", short: "Clothing", group: "shops", keywords: ["clothes", "outfit", "streetwear", "apparel", "boutique"] },
   weapons: { label: "Weapons", short: "Weapons", group: "shops", keywords: ["guns", "ammo", "ammunition", "firearms", "gun shop"] },
   "barber-tattoo": { label: "Barber, salon & tattoo", short: "Barber / tattoo", group: "shops", keywords: ["barber", "salon", "hair", "tattoo", "ink", "nails"] },
-  vehicles: { label: "Vehicles, dealers & mod shops", short: "Vehicles", group: "shops", keywords: ["car", "dealer", "dealership", "mod shop", "garage", "customs", "boat"] },
+  vehicles: { label: "Vehicles, garages, dealers & mod shops", short: "Vehicles", group: "shops", keywords: ["car", "dealer", "dealership", "mod shop", "garage", "customs", "boat"] },
   market: { label: "Markets & illegal goods", short: "Markets", group: "shops", keywords: ["flea market", "bootleg", "black market", "contraband", "fence", "illegal"] },
   bank: { label: "Banks & ATMs", short: "Banks", group: "money", keywords: ["atm", "cash", "money", "lombank"] },
   services: { label: "Services (police, hospital)", short: "Services", group: "money", keywords: ["police", "hospital", "fire", "emergency", "government"] },
@@ -64,7 +64,7 @@ export const CATEGORIES: Record<PinCategory, CategoryInfo> = {
   jewelry: { label: "Jewellers", short: "Jewellers", group: "shops", keywords: ["jewelry", "jewellery", "jeweler", "diamonds", "heist", "gems"] },
   electronics: { label: "Electronics stores", short: "Electronics", group: "shops", keywords: ["tech", "phones", "computers", "tv", "gadgets"] },
   food: { label: "Food & drink", short: "Food", group: "shops", keywords: ["restaurant", "cafe", "diner", "fast food", "burger", "vendor", "takeaway", "ice cream"] },
-  safehouse: { label: "Safehouses & properties", short: "Safehouses", group: "stay", keywords: ["safehouse", "property", "apartment", "garage", "hideout", "house"] },
+  safehouse: { label: "Safehouses", short: "Safehouses", group: "stay", keywords: ["safehouse", "apartment", "hideout", "house", "motel", "suite"] },
 };
 
 export const isCategory = (v: unknown): v is PinCategory => typeof v === "string" && (CATEGORY_IDS as readonly string[]).includes(v);

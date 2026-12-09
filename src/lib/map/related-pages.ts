@@ -25,27 +25,17 @@ const BANK_JOBS: PinPageLink[] = [
 
 /** Every bank pin from the bank robbery guide (src/lib/guides/bank-robbery.ts). */
 const BANK_PIN_IDS = [
-  "seed-bank-01-fleeca-key-lento",
-  "seed-bank-02-shorefront-watson-bay",
-  "seed-bank-03-gibson-brothers-capri",
-  "seed-bank-04-lombank-peacock-bay",
-  "seed-bank-05-fleeca-peacock-bay",
-  "seed-bank-06-shorefront-downtown",
-  "seed-bank-07-shorefront-rockridge",
-  "gtadb-L1786",
-  "seed-bank-10-lombank-ocean-beach",
-  "seed-bank-11-fleeca-ocean-beach",
-  "seed-bank-12-shorefront-ocean-beach",
-  "seed-bank-13-druthers-belville",
-  "seed-bank-14-shorefront-ambrosia",
-  "seed-bank-15-fleeca-vcia",
-  "seed-bank-16-fleeca-tequesta",
-  "seed-bank-17-lombank-downtown",
-  "seed-bank-18-fleeca-downtown",
-  "seed-bank-19-lombank-ocean-beach",
-  "seed-bank-20-fleeca-ocean-beach",
-  "seed-bank-21-lombank-ocean-beach",
-  "seed-bank-22-shorefront-ocean-beach",
+  "gtadb-L3267",
+  "gtadb-L4490",
+  "gtadb-L2842",
+  "gtadb-L224",
+  "gtadb-L1102",
+  "gtadb-L3860",
+  "gtadb-L4869",
+  "gtadb-L470",
+  "gtadb-L501",
+  "gtadb-L2150",
+  "gtadb-L2155",
 ];
 
 const PIN_PAGES: Record<string, PinPageLink[]> = {

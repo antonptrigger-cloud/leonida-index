@@ -540,7 +540,7 @@ export const ROUTES: Record<string, RouteSeo> = {
   },
   "/guides/bank-robbery": {
     title: "GTA 6 Bank Robbery Guide: All 22 Banks & Vaults",
-    description: "All 22 GTA 6 banks you can rob, with map pins: payouts, security, vault tips, safe codes, guards, wanted level and getaways. Sourced, nothing guessed.",
+    description: "All 22 GTA 6 banks you can rob, with map pins: payouts, vault tips, safe codes, guards, wanted level and getaways. Sourced, nothing guessed.",
     crumb: "Bank robbery",
     kind: "howto",
     steps: [

@@ -106,20 +106,17 @@ each link live in `src/lib/media/shots.ts`; every grid that shows them prints a 
 
 ## Bank job pins (`/guides/bank-robbery`)
 
-21 of the 22 bank jobs have a pin (`seed-bank-*` in `seed-pins.json`, plus `gtadb-L1786`, the Washington Beach Fleeca, which
-was already a GTADB landmark pin and is now its bank pin). How each spot was checked:
+7 of the 22 bank jobs have their own pin (9 Dec 2026 rework). The earlier 20 `seed-bank-*` pins took their coordinates, take and security text from a fan-site
+dataset our rules do not allow, so they were removed. Rules now:
 
-* **Coordinates:** in-game X, Y for every bank marker come from the **Open GTA 6 Map** dataset
-  (<https://github.com/fbritoferreira/gta6>, `public/data/locations.json`, ids `bank-001`..`bank-025`, CC BY 4.0), which carries
-  GTABase's bank markers. Its map units were converted to in-game metres with an affine fit on 14 banks that also have published
-  in-game coordinates on gta6.dexo.gg (fit residual under 3 m).
-* **Cross-check:** seven banks match a named GTADB.org landmark (CC BY 4.0) within 20 m: Fleeca Key Lento (L3267), Gibson
-  Brothers Bank Capri (L2842), ShoreFront Rockridge (L1102), Fleeca SW 4th St (L1786), Lombank Ocean Beach (L470, L2155) and
-  Fleeca Ocean Beach (L2150). The other 14 were checked against the district named by PowerPyx and GTABase, using the GTADB
-  landmarks within 250 m.
-* **Not pinned:** Lombank Bayside. Its point sits where Stockyard, Crosstown and Bayside meet, so the district can't be confirmed.
-* **Placement on the official poster:** a local affine fit (8 nearest anchors, weighted by distance) from in-game coordinates to
-  poster pixels. Anchors are the GTADB median position of each district or place the poster prints by name, paired with the
-  printed label. The leave-one-out error is roughly 50 to 190 px, so every bank pin is `approximate: true`. One point that fell in the
-  sea (Key Lento) was moved 14 px to the nearest land. Pin space and art positions come from `officialToPin` and `pinToArt`.
-* `scripts/import-gtadb.mjs` regenerates `gtadb-pins.json`. Re-apply the `gtadb-L1786` bank entry if you re-run it.
+* **List, numbering, areas, counties and take ranges:** PowerPyx, "GTA 6 All Bank Jobs Locations" (18 Nov 2026). No security ratings are shown.
+* **Pins:** a bank is pinned only when GTADB's landmark data (revision `7c64dae0`, CC BY 4.0) has exactly one record with the same brand and
+  district as PowerPyx's entry. The pin is that record itself (`gtadb-L<n>`, category `bank`) at the record's own in-game coordinates, converted
+  with the same chain as every other GTADB pin. Pinned: #1 Fleeca Key Lento (L3267), #2 Shorefront Watson Bay (L4490), #3 Gibson Brothers Bank
+  Capri (L2842), #6 Shorefront Downtown (L224), #7 Shorefront Rockridge (L1102), #13 Druthers State Bank Belville (L3860), #16 Fleeca Tequesta (L4869).
+* **Not pinned (15):** #4, #5 (Peacock Bay), #8 (Bayside), #14 (Ambrosia), #15 (VCIA), #17 and #18 (Downtown Lombank and Fleeca) have no GTADB record;
+  #9 (Washington Beach Fleeca): the only GTADB Fleeca on that stretch (L1786, "SW 4th St, Vice Beach") does not name the district, so it stays a
+  plain Fleeca pin; #10, #11, #12 and #19 to #22 (Ocean Beach): PowerPyx lists seven jobs but GTADB has fewer matching branches (Lombank L470 and L2155,
+  Fleeca L2150, ShoreFront L5081), so we cannot say which job is which. GTADB's Lombank and Fleeca Ocean Beach records stay on the map as plain bank pins.
+* Pins that stay exactly as GTADB lists them elsewhere on the bank filter: L470, L501, L2150, L2155.
+
