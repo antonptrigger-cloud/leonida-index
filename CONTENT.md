@@ -62,7 +62,7 @@ news | /news/gta-6-age-rating | Age rating | live
 news | /news/gta-6-gta-plus-story-perks | GTA+ perks | live
 news | /news/gta-6-nbn-australia-traffic-record | NBN traffic record | live; News category: Traffic records
 news | /news/gta-6-internet-traffic-record-de-cix | DE-CIX traffic record | live; News category: Traffic records
-news | /news/gta-6-game-awards-nominations | Game Awards nominations | live
+news | /news/gta-6-game-awards-nominations | Game Awards results (was nominations) | live
 news | /news/gta-6-no-prostitutes-rockstar | Rockstar statement on sex workers | live
 news | /news/gta-6-army-reenlistment-four-day-pass | Army reenlistment pass | live (in NEWS)
 news | /news/gta-6-the-album-tracklist | GTA 6: The Album | live; News category: Music
