@@ -771,17 +771,22 @@ export const NEWS: NewsItem[] = [
   },
   {
     slug: "gta-6-game-awards-nominations",
-    title: "GTA 6 Leads The Game Awards 2026",
+    title: "GTA 6 Game Awards 2026: Every Result",
     description:
-      "GTA 6 leads The Game Awards 2026 with eight nominations, including Game of the Year. Every category, its rivals, the Lucia actor question and voting dates.",
-    crumb: "Game Awards nominations",
-    teaser: "Eight nominations, Game of the Year included. Every category, the rivals, what the Best Performance nod confirms and when voting closes.",
+      "Every GTA 6 result at The Game Awards 2026 across its eight nominations: wins, losses, who beat it and what is still pending, with sources.",
+    crumb: "Game Awards results",
+    teaser: "Eight nominations, one results table. Wins, losses and anything still pending, sourced to The Game Awards' own posts.",
     tag: "Awards",
     category: "reviews",
-    keywords: ["GTA 6 Game Awards", "The Game Awards 2026 nominees", "GTA 6 Game of the Year", "GTA 6 nominations", "Manni L. Perez", "Game Awards 2026 date"],
+    keywords: ["GTA 6 Game Awards results", "Game Awards 2026 winners", "GTA 6 Game of the Year", "GTA 6 Best Performance Manni L. Perez", "GTA 6 Best Score and Music", "The Game Awards 2026 nominees"],
     published: TGA_NOMS_PUBLISHED,
-    updated: TGA_NOMS_PUBLISHED,
+    updated: "2026-12-11T12:31:51+10:00",
     citations: [
+      "https://x.com/thegameawards/status/2131191645152358833",
+      "https://x.com/thegameawards/status/2131196420438860047",
+      "https://x.com/thegameawards/status/2131207449742897574",
+      "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/",
+      "https://www.polygon.com/the-game-awards-2026-all-winners/",
       "https://thegameawards.com/nominees",
       "https://thegameawards.com/categories/best-performance",
       "https://www.shacknews.com/article/151383/gta-6-the-game-awards-2026-nominations",
@@ -790,24 +795,27 @@ export const NEWS: NewsItem[] = [
       "https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/",
       "https://www.theverge.com/games/1035602/gta-vis-voice-actor-for-lucia-was-revealed-by-the-game-awards",
       "https://www.polygon.com/gta-6-lucia-actor-confirmed-game-awards-2026/",
-      "https://www.pcgamer.com/games/live/news/grand-theft-auto-6-live-launch-coverage/",
     ],
     faq: [
+      {
+        question: "Did GTA 6 win Game of the Year at The Game Awards 2026?",
+        answer: "Result pending on this page. Game of the Year had not been announced when we last checked, at 12:32 pm AEST on Friday 11 December 2026. We only list results confirmed by The Game Awards or a major outlet quoting the live show.",
+      },
+      {
+        question: "How many Game Awards has GTA 6 won?",
+        answer: "Two so far, per The Game Awards' own posts: Best Performance (Manni L. Perez) and Best Score and Music. It lost Best Art Direction to The Legend of Zelda: Ocarina of Time. Game of the Year, Best Game Direction, Best Narrative, Best Audio Design and Best Action/Adventure were still pending at 12:32 pm AEST on Friday 11 December 2026.",
+      },
       {
         question: "How many Game Awards nominations did GTA 6 get?",
         answer: "Eight, the most of any game at The Game Awards 2026: Game of the Year, Best Game Direction, Best Narrative, Best Art Direction, Best Score and Music, Best Audio Design, Best Performance (Manni L. Perez) and Best Action/Adventure. GameSpot, Polygon, Shacknews and VGC all report eight.",
       },
       {
-        question: "Is GTA 6 nominated for Game of the Year?",
-        answer: "Yes. The other Game of the Year nominees are 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem and The Legend of Zelda: Ocarina of Time.",
+        question: "Does the Best Performance win confirm who plays Lucia?",
+        answer: "The Game Awards credits Manni L. Perez for Grand Theft Auto VI without naming a character. PC Gamer calls her the actress who portrayed Lucia Caminos, but when the nominations came out The Verge and Polygon said Rockstar had not publicly named its leads' performers.",
       },
       {
-        question: "Does the nomination confirm who plays Lucia?",
-        answer: "Not officially. The Game Awards lists Manni L. Perez as a Best Performance nominee for GTA VI without naming a character. Outlets link her to Lucia, but Polygon and The Verge say Rockstar has not confirmed its cast.",
-      },
-      {
-        question: "When are The Game Awards 2026?",
-        answer: "Thursday 10 December (US time), live from the Peacock Theater in Los Angeles, per VGC. Fan ballots must be finalised before 9pm ET on 9 December, which is 12:00 pm AEST on 10 December.",
+        question: "When were The Game Awards 2026?",
+        answer: "The show began at 10:30 am AEST on Friday 11 December, which was 7:30 pm ET on Thursday 10 December, live from the Peacock Theater in Los Angeles.",
       },
     ],
   },
@@ -1377,16 +1385,18 @@ export const NEWS: NewsItem[] = [
     slug: "gta-6-online-release-date",
     title: "GTA 6 Online and multiplayer: what's confirmed",
     description:
-      "As of 28 November 2026, GTA 6 is single-player only. What Rockstar and Take-Two have confirmed, what outlets report, and why there's no Online date.",
+      "GTA 6 is single-player only as of 11 December 2026. What Rockstar confirmed, plus Kotaku's report of summer 2027 for Online, which is unconfirmed.",
     crumb: "GTA 6 Online",
-    teaser: "Still no GTA 6 Online date or modes. What Rockstar and Take-Two have actually confirmed, and where the 2027 talk comes from.",
+    teaser: "Still no official GTA 6 Online date or modes. What's confirmed, plus Kotaku's report of summer 2027 at the earliest, reported and not confirmed.",
     tag: "Online",
     category: "launch",
     pinned: true,
-    keywords: ["GTA 6 Online", "GTA 6 Online release date", "GTA 6 multiplayer", "GTA 6 co-op", "GTA Online after GTA 6", "GTA 6 2027"],
+    keywords: ["GTA 6 Online", "GTA 6 Online release date", "GTA 6 multiplayer", "GTA 6 co-op", "GTA Online after GTA 6", "GTA 6 2027", "GTA 6 Online summer 2027"],
     published: GAPS_PUBLISHED,
-    updated: ONLINE_MP_UPDATED,
+    updated: "2026-12-11T12:31:51+10:00",
     citations: [
+      "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+      "https://www.gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says/",
       "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
       "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9NP019G7NZXT",
       "https://www.businesswire.com/news/home/20260624539426/en/Rockstar-Games-Announces-Pre-Orders-for-Grand-Theft-Auto-VI",
@@ -1400,11 +1410,11 @@ export const NEWS: NewsItem[] = [
     faq: [
       {
         question: "Does GTA 6 have online multiplayer?",
-        answer: "Not as of 28 November 2026. PlayStation and Xbox both list it as a single-player experience, and no GTA 6 online mode has been announced.",
+        answer: "Not as of 11 December 2026. PlayStation and Xbox both list it as a single-player experience, and no GTA 6 online mode has been announced.",
       },
       {
         question: "When is GTA 6 Online coming out?",
-        answer: "There is no announced date or window. The 2027 timing often repeated online is a partner's expectation, not a statement from Rockstar or Take-Two.",
+        answer: "There is no announced date or window. Kotaku reported on 9 December, citing multiple unnamed sources, that the online mode is likely to arrive in summer 2027 or later, and GameSpot repeated it on 10 December. Rockstar has not confirmed any of that. The earlier 2027 talk came from a Twitch executive, not from Rockstar or Take-Two.",
       },
       {
         question: "What modes will GTA 6 Online have?",
