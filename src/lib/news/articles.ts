@@ -773,15 +773,20 @@ export const NEWS: NewsItem[] = [
     slug: "gta-6-game-awards-nominations",
     title: "GTA 6 Game Awards 2026: Every Result",
     description:
-      "Every GTA 6 result at The Game Awards 2026 across its eight nominations: wins, losses, who beat it and what is still pending, with sources.",
+      "Every GTA 6 result at The Game Awards 2026: it won seven of its eight categories, including Game of the Year, and lost Best Art Direction. Sourced.",
     crumb: "Game Awards results",
-    teaser: "Eight nominations, one results table. Wins, losses and anything still pending, sourced to The Game Awards' own posts.",
+    teaser: "Seven wins from eight categories, Game of the Year included. The one loss, and who won it, sourced to The Game Awards' own posts.",
     tag: "Awards",
     category: "reviews",
     keywords: ["GTA 6 Game Awards results", "Game Awards 2026 winners", "GTA 6 Game of the Year", "GTA 6 Best Performance Manni L. Perez", "GTA 6 Best Score and Music", "The Game Awards 2026 nominees"],
     published: TGA_NOMS_PUBLISHED,
-    updated: "2026-12-11T12:31:51+10:00",
+    updated: "2026-12-11T14:45:53+10:00",
     citations: [
+      "https://x.com/thegameawards/status/2131243243039756779",
+      "https://x.com/thegameawards/status/2131239626673111415",
+      "https://x.com/thegameawards/status/2131222629679845511",
+      "https://x.com/thegameawards/status/2131217662206255469",
+      "https://x.com/thegameawards/status/2131235030609305872",
       "https://x.com/thegameawards/status/2131191645152358833",
       "https://x.com/thegameawards/status/2131196420438860047",
       "https://x.com/thegameawards/status/2131207449742897574",
@@ -799,11 +804,11 @@ export const NEWS: NewsItem[] = [
     faq: [
       {
         question: "Did GTA 6 win Game of the Year at The Game Awards 2026?",
-        answer: "Result pending on this page. Game of the Year had not been announced when we last checked, at 12:32 pm AEST on Friday 11 December 2026. We only list results confirmed by The Game Awards or a major outlet quoting the live show.",
+        answer: "Yes. The Game Awards announced Grand Theft Auto VI as Game of the Year, the final winner of the night, and PC Gamer says Rockstar's Rob Nelson accepted it. Checked at 2:46 pm AEST on Friday 11 December 2026.",
       },
       {
         question: "How many Game Awards has GTA 6 won?",
-        answer: "Two so far, per The Game Awards' own posts: Best Performance (Manni L. Perez) and Best Score and Music. It lost Best Art Direction to The Legend of Zelda: Ocarina of Time. Game of the Year, Best Game Direction, Best Narrative, Best Audio Design and Best Action/Adventure were still pending at 12:32 pm AEST on Friday 11 December 2026.",
+        answer: "Seven of its eight categories, per The Game Awards' own posts: Game of the Year, Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Performance (Manni L. Perez) and Best Action/Adventure. It lost Best Art Direction to The Legend of Zelda: Ocarina of Time. The Game Awards also gave it Players' Voice, which was not one of the eight nominations.",
       },
       {
         question: "How many Game Awards nominations did GTA 6 get?",
