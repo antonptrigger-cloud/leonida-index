@@ -78,7 +78,7 @@ export default function StrangersGuide() {
       </SpoilerWarning>
 
       <div className="grid gap-10x lg:grid-cols-12">
-        <div className="lg:col-span-8">
+        <div className="min-w-0 lg:col-span-8">
           <div className="max-w-2xl space-y-4x text-lg text-ink-2">
             <p>
               Strangers &amp; Freaks is GTA&apos;s name for its oddball side missions, and in GTA 6 it&apos;s also a silver trophy. The rule sounds simple: finish eight stranger questlines. The catch is that plenty of side characters with their own storylines don&apos;t add to the counter.

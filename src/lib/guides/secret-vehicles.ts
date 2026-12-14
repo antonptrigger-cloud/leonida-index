@@ -6,7 +6,7 @@
  * - Never use tracker.gg, DayOne, gta.wiki or Gematsu, or any fan database whose terms forbid reuse.
  * - Only vehicles that a main outlet places or explains are listed. Where two outlets give different spots, both are named and the row is Reported
  *   unless they agree on the place. Where they disagree on a detail (a car park level, a spelling), the note says so.
- * - Totals come from PowerPyx's Progress Database page: 557 vehicles, 277 base models and 280 standouts. GameSpot says "over 250" in the text of its
+ * - Totals come from PowerPyx's Progress Database page (re-read 14 Dec 2026): 558 vehicles, 277 base models and 281 standouts. GameSpot says "over 250" in the text of its
  *   best-standouts guide, so we quote PowerPyx.
  * - Spoiler rules: Randy, Moses, Wyman, the Key Cloner and other tools, Chapter 2+ unlocks and mission names sit inside <Spoiler> blocks only.
  *   Visible rows say "locked, needs a later-story tool". Title, meta, H1, FAQ and JSON-LD are spoiler-free.
@@ -20,8 +20,8 @@
 
 export const SECRETVEH_PUBLISHED = "2026-11-20T14:50:00+10:00";
 /** Last edit, ISO 8601 with offset (Brisbane). Drives sitemap lastmod and dateModified. */
-export const SECRETVEH_VERIFIED = "2026-12-09T08:11:00+10:00";
-export const SECRETVEH_VERIFIED_LABEL = "9 Dec 2026";
+export const SECRETVEH_VERIFIED = "2026-12-14T12:00:00+10:00";
+export const SECRETVEH_VERIFIED_LABEL = "14 Dec 2026";
 
 export type Label = "confirmed" | "reported";
 
@@ -45,8 +45,8 @@ const PG: MapLink = { href: "/map/port-gellhorn", label: "Port Gellhorn on the m
 const GR: MapLink = { href: "/map/grassrivers", label: "Grassrivers on the map" };
 const AM: MapLink = { href: "/map/ambrosia", label: "Ambrosia on the map" };
 
-/** Totals from PowerPyx's Progress Database page (18 Nov 2026, edited 2 Dec 2026). */
-export const POWERPYX_COUNTS = { vehicles: 557, base: 277, standout: 280, girlypop: 16, blingedUp: 15, throwback: 5 } as const;
+/** Totals from PowerPyx's Progress Database page (18 Nov 2026, re-read 14 Dec 2026). */
+export const POWERPYX_COUNTS = { vehicles: 558, base: 277, standout: 281, girlypop: 16, blingedUp: 15, throwback: 5 } as const;
 
 /** Jets, tanks, planes and helicopters: visible. */
 export const AIRCRAFT: VehicleRow[] = [
@@ -326,7 +326,7 @@ export const SECRETVEH_FAQ: { question: string; answer: string }[] = [
   },
   {
     question: "How many standout vehicles are there in GTA 6?",
-    answer: "PowerPyx's Progress Database counts 280 standout vehicles among 557 vehicles, with 277 base models. Standouts are one-off versions of ordinary vehicles. This page lists the ones a main outlet places on the map, and the list keeps growing.",
+    answer: "PowerPyx's Progress Database counts 281 standout vehicles among 558 vehicles, with 277 base models. Standouts are one-off versions of ordinary vehicles. This page lists the ones a main outlet places on the map, and the list keeps growing.",
   },
   {
     question: "Where are the Girlypop vehicles in GTA 6?",
@@ -350,7 +350,7 @@ export const SECRETVEH_FAQ: { question: string; answer: string }[] = [
   },
   {
     question: "Is there a complete list of GTA 6's rare vehicles?",
-    answer: "Not from any main outlet yet. PowerPyx counts 280 standouts and we list the ones a main outlet has located. Where two outlets give different spots for one car, we show both and mark the row Reported.",
+    answer: "Not from any main outlet yet. PowerPyx counts 281 standouts and we list the ones a main outlet has located. Where two outlets give different spots for one car, we show both and mark the row Reported.",
   },
 ];
 
@@ -453,7 +453,7 @@ export const SECRETVEH_SOURCES: { label: string; url: string; used: string; spoi
   {
     label: "PowerPyx: GTA 6 Collectible Guide: Progress Database (18 Nov 2026, edited 2 Dec 2026)",
     url: "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
-    used: "The 557-vehicle total, 277 base models, 280 standouts and the class counts",
+    used: "The 558-vehicle total, 277 base models, 281 standouts and the class counts (re-read 14 Dec 2026)",
   },
   {
     label: "PowerPyx: GTA 6 All Vehicles (Cars) (25 Nov 2026)",

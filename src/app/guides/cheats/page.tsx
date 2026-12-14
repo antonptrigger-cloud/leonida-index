@@ -6,6 +6,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Faq } from "@/components/Faq";
 import { Related } from "@/components/Related";
 import { SourcesList } from "@/components/guides/MissionBits";
+import { JumpChips } from "@/components/guides/JumpChips";
 import {
   CHEATS_FAQ,
   CHEATS_SOURCES,
@@ -38,6 +39,14 @@ const H2 = ({ id, children }: { id: string; children: React.ReactNode }) => (
   </h2>
 );
 const TH = "py-2x pr-4x text-xs font-normal uppercase tracking-[0.18em] text-muted";
+const groupId = (title: string) => "group-" + title.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+const JUMPS = [
+  { href: "#how", label: "How to enter" },
+  ...CODE_GROUPS.map((g) => ({ href: "#" + groupId(g.title), label: `${g.title} (${g.codes.length})` })),
+  { href: "#patches", label: "Patches" },
+  { href: "#tips", label: "Tips" },
+  { href: "#faq", label: "FAQ" },
+];
 
 export default function CheatsGuide() {
   return (
@@ -45,15 +54,20 @@ export default function CheatsGuide() {
       <PageSchema path="/guides/cheats" breadcrumbs={false} />
       <Breadcrumbs path="/guides/cheats" />
       <PageHeader
-        backdrop="boat"
-        kicker="Guide · All 61 codes and how to unlock them"
+        backdrop="cheats"
+        kicker="Guide · All 61 codes · PS5 and Xbox"
         title="GTA 6 Cheats"
         verified={CHEATS_VERIFIED_LABEL}
         source="GamesRadar+, GameSpot, PowerPyx, PC Gamer, Polygon, VGC"
       />
 
+      <JumpChips items={JUMPS} />
+
       <div className="grid gap-10x lg:grid-cols-12">
-        <div className="lg:col-span-8">
+        <div className="min-w-0 lg:col-span-8">
+          <p className="vc-card mb-6x max-w-2xl p-4x text-sm text-ink-2" data-platform-note>
+            <strong className="text-ink">PS5 and Xbox Series X|S only.</strong> There are no PC cheats, because GTA 6 isn&apos;t out on PC and Rockstar hasn&apos;t announced a PC version. See <A href="/news/gta-6-pc-release-status">GTA 6 on PC: latest status</A>.
+          </p>
           <div className="max-w-2xl space-y-4x text-lg text-ink-2">
             <p>
               If you are used to typing a code on day one in older GTA games, GTA 6 will surprise you. Cheats are back, but as a reward for finishing the game rather than a shortcut through it. Outlets that have played it report two gates: finish the story, then clear a separate challenge for each cheat.
@@ -100,7 +114,23 @@ export default function CheatsGuide() {
           <section aria-labelledby="patches" className="mt-16x">
             <H2 id="patches">Did the patches change cheats?</H2>
             <p className="mt-4x max-w-2xl text-ink-2">
-              Rockstar&apos;s notes carry two dated sections, 30 November 2026 and 8 December 2026, and IGN says the 8 December update takes the game to version 1.003.001. Neither section mentions cheats, and we found no main outlet reporting a cheat being removed or changed. Because Rockstar can change things without listing it, we show when we last checked: <time dateTime={CHEATS_VERIFIED}>{CHEATS_VERIFIED_LABEL}</time>.
+              No code has changed. Rockstar&apos;s notes carry two dated sections, 30 November 2026 and 8 December 2026, and IGN says the 8 December update takes the game to version 1.003.001. Neither section mentions cheats, and we found no main outlet reporting a cheat being removed or changed.
+            </p>
+            <div className="vc-card mt-4x max-w-2xl p-4x text-sm text-ink-2 [border-left-color:#00d4ff]">
+              <p>
+                <strong className="text-ink">Some unlock tracking was fixed on 30 November.</strong> That section of Rockstar&apos;s notes fixes three things cheat challenges rely on:
+              </p>
+              <ul className="mt-2x flex list-disc flex-col gap-1x pl-6x">
+                <li>Stunt jumps registering incorrectly, which stopped the reward unlocking. Unlimited Nitrous needs 50 stunt jumps.</li>
+                <li>Wanted levels not working correctly. Raise Heat Level and Raise Wanted Level count 3-star escapes.</li>
+                <li>Progress menu entries being wrong or not updating. The Cheats list lives in the Progress menu.</li>
+              </ul>
+              <p className="mt-2x">
+                Rockstar&apos;s notes don&apos;t link these fixes to cheats, but if a challenge looked stuck before 30 November, check it again. Our <A href="/news/gta-6-patch-notes-november-30">30 November patch notes</A> page has the full list.
+              </p>
+            </div>
+            <p className="mt-4x max-w-2xl text-sm text-muted">
+              Because Rockstar can change things without listing them, we show when we last checked: <time dateTime={CHEATS_VERIFIED}>{CHEATS_VERIFIED_LABEL}</time>.
             </p>
           </section>
 
@@ -112,7 +142,7 @@ export default function CheatsGuide() {
             <div className="mt-6x flex flex-col gap-10x">
               {CODE_GROUPS.map((g) => (
                 <div key={g.title}>
-                  <h3 className="vc-kicker">
+                  <h3 id={groupId(g.title)} className="vc-kicker scroll-mt-24">
                     {g.title} ({g.codes.length})
                   </h3>
                   <div className="mt-3x overflow-x-auto">

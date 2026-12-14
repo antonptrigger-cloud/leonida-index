@@ -90,7 +90,7 @@ export default function TrophyGuide() {
       </SpoilerWarning>
 
       <div className="grid gap-10x lg:grid-cols-12">
-        <div className="lg:col-span-8">
+        <div className="min-w-0 lg:col-span-8">
           <div className="max-w-2xl space-y-4x text-lg text-ink-2">
             <p>
               GTA 6 has a full trophy list on PS5 and a matching achievement list on Xbox. The platinum is earned by getting everything else, and most of the work is the 100% completion gold plus a handful of collection-style trophies. The trick is to tick things off as you play instead of leaving them for after the credits.
