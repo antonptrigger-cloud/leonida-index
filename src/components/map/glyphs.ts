@@ -39,6 +39,8 @@ const CATEGORY_GLYPHS: Record<PinCategory, string> = {
   jewelry: "M6 4h12l3.5 5L12 21 2.5 9zM2.5 9h19M9 4l-1.5 5L12 21M15 4l1.5 5L12 21",
   electronics: "M4 5h16v11H4zM9 20h6M12 16v4",
   food: "M7 3v7a2 2 0 004 0V3M9 3v18M17 3c-2 2-2.5 5-2.5 8h2.5v10",
+  // A car with a star over it: one named, one-off vehicle.
+  standout: "M3.5 19v-3.5l1.8-3.5h13.4l1.8 3.5V19M3 19h18M7 19v1.5M17 19v1.5M12 2.5l1.4 2.9 3.1.4-2.3 2.1.6 3.1-2.8-1.6-2.8 1.6.6-3.1-2.3-2.1 3.1-.4z",
 };
 
 export function categoryGlyphSvg(category: PinCategory, color = "currentColor", size = 14): string {

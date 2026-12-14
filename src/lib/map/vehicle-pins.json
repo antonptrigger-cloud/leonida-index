@@ -1,0 +1,453 @@
+[
+  {
+    "id": "vehicle-kinetic-dominator",
+    "type": "collectible",
+    "name": "Kinetic Dominator",
+    "region": "Vice City",
+    "x": 751.7,
+    "y": 400.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "standout",
+    "description": "Standout vehicle, Street Racer set: muscle car. Race-tuned Vapid Dominator muscle car with a custom paint job. Parked in the garage under the Synergy Plaza building in Rockridge (street level, below the middle of the building). If it isn't there, save and reload. Sources: PowerPyx (Street Racer #7), cross-checked with Open GTA 6 Map (CC BY 4.0). Position: GTADB landmark data (record L2961, CC BY 4.0, map.gtadb.org); the pin marks the named place, not the exact parking spot.",
+    "area": "Rockridge",
+    "aliases": [
+      "kinetic dominator",
+      "vapid kinetic dominator",
+      "vapid",
+      "dominator",
+      "street racer",
+      "muscle car",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "gtadbPos": [
+      7596.9,
+      7697.3
+    ]
+  },
+  {
+    "id": "vehicle-twinstripe-vigero",
+    "type": "collectible",
+    "name": "Twinstripe Vigero",
+    "region": "Leonida Keys",
+    "x": 631.5,
+    "y": 725.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "standout",
+    "description": "Standout vehicle, Street Racer set: muscle car. White Declasse Vigero muscle car with blue rally stripes. Parked outside Brian's Lockup in the south of Key Lento. It does not always spawn; save and reload or come back later. Sources: PowerPyx (Street Racer #13), cross-checked with Open GTA 6 Map (CC BY 4.0). Position: GTADB landmark data (record L4395, CC BY 4.0, map.gtadb.org); the pin marks the named place, not the exact parking spot.",
+    "area": "Key Lento",
+    "aliases": [
+      "twinstripe vigero",
+      "declasse twinstripe vigero",
+      "declasse",
+      "vigero",
+      "street racer",
+      "muscle car",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "gtadbPos": [
+      6563.6,
+      11470.5
+    ]
+  },
+  {
+    "id": "vehicle-thirsty-grouse",
+    "type": "collectible",
+    "name": "Thirsty Grouse",
+    "region": "Mount Kalaga",
+    "x": 583.7,
+    "y": 43.5,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "standout",
+    "description": "Standout vehicle, Demolition Derby set: sedan (derby build). Reinforced Willard Grouse sedan built for demolition derbies. Found at the fuel pumps of the Buck Creek store in Lummox County. It is a slightly random spawn and its owner sometimes drives it off, so save and reload if it is missing. Sources: PowerPyx (Demolition Derby #5), cross-checked with Open GTA 6 Map (CC BY 4.0). Position: GTADB landmark data (record L3801, CC BY 4.0, map.gtadb.org); the pin marks the named place, not the exact parking spot.",
+    "area": "Buck Creek, Lummox County",
+    "aliases": [
+      "thirsty grouse",
+      "willard thirsty grouse",
+      "willard",
+      "grouse",
+      "demolition derby",
+      "sedan (derby build)",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "gtadbPos": [
+      6534.4,
+      4192.1
+    ]
+  },
+  {
+    "id": "vehicle-pink-gin-tulip",
+    "type": "collectible",
+    "name": "Pink Gin Tulip",
+    "region": "Vice City",
+    "x": 742.5,
+    "y": 395.8,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "standout",
+    "description": "Standout vehicle, Donks set: donk (lifted muscle car). Pink Declasse Tulip donk on big wheels. Parked in the garage inside the San4San compound at Janjak's Garage in La Perle, an illegal gang operation; it is one of that operation's key valuables. Sources: PowerPyx (Donks #5), cross-checked with Open GTA 6 Map (CC BY 4.0). Position: GTADB landmark data (record L6384, CC BY 4.0, map.gtadb.org); the pin marks the named place, not the exact parking spot.",
+    "area": "La Perle",
+    "aliases": [
+      "pink gin tulip",
+      "declasse pink gin tulip",
+      "declasse",
+      "tulip",
+      "donks",
+      "donk (lifted muscle car)",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "gtadbPos": [
+      7565.4,
+      7593.7
+    ]
+  },
+  {
+    "id": "vehicle-blood-fever-sovereign",
+    "type": "collectible",
+    "name": "Blood Fever Sovereign",
+    "region": "Vice City",
+    "x": 775.1,
+    "y": 351.1,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "standout",
+    "description": "Standout vehicle, Hot Rods set: motorcycle. Western Sovereign motorcycle with hot-rod parts and its own livery. Inside a white garage at the La Perle fire station. Save and reload if it hasn't spawned. Sources: PowerPyx (Hot Rods #2), cross-checked with Open GTA 6 Map (CC BY 4.0). Position: GTADB landmark data (record L2785, CC BY 4.0, map.gtadb.org); the pin marks the named place, not the exact parking spot.",
+    "area": "La Perle",
+    "aliases": [
+      "blood fever sovereign",
+      "western blood fever sovereign",
+      "western",
+      "sovereign",
+      "hot rods",
+      "motorcycle",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "gtadbPos": [
+      7800.7,
+      7322.1
+    ]
+  },
+  {
+    "id": "vehicle-hellraiser-avarus",
+    "type": "collectible",
+    "name": "Hellraiser Avarus",
+    "region": "Mount Kalaga",
+    "x": 745.3,
+    "y": 130.0,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "standout",
+    "description": "Standout vehicle, Chopper set: motorcycle (chopper). One-off LCC Avarus chopper with a custom finish. Parked outside Jacob's Tavern in Millport. Sources: PowerPyx (Chopper #5), cross-checked with Open GTA 6 Map (CC BY 4.0). Position: GTADB landmark data (record L3398, CC BY 4.0, map.gtadb.org); the pin marks the named place, not the exact parking spot.",
+    "area": "Millport",
+    "aliases": [
+      "hellraiser avarus",
+      "lcc hellraiser avarus",
+      "lcc",
+      "avarus",
+      "chopper",
+      "motorcycle (chopper)",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "gtadbPos": [
+      7640.3,
+      4951.3
+    ]
+  },
+  {
+    "id": "vehicle-gold-rush-tempesta",
+    "type": "collectible",
+    "name": "Gold Rush Tempesta",
+    "region": "Vice City",
+    "x": 983.1,
+    "y": 370.9,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "standout",
+    "description": "Standout vehicle, Blinged Up set: supercar. Gold Pegassi Tempesta supercar. Parked at the roadside by the entrance of Cirque de Cuisine in Ocean Beach. Save and reload if it is missing. Sources: PowerPyx (Blinged Up #9), cross-checked with Open GTA 6 Map (CC BY 4.0). Position: GTADB landmark data (record L29, CC BY 4.0, map.gtadb.org); the pin marks the named place, not the exact parking spot.",
+    "area": "Ocean Beach",
+    "aliases": [
+      "gold rush tempesta",
+      "pegassi gold rush tempesta",
+      "pegassi",
+      "tempesta",
+      "blinged up",
+      "supercar",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "gtadbPos": [
+      9180.3,
+      7788.9
+    ]
+  },
+  {
+    "id": "vehicle-ghosts-exposed-parkland",
+    "type": "collectible",
+    "name": "Ghosts Exposed Parkland",
+    "region": "Grassrivers",
+    "x": 361.1,
+    "y": 477.5,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "standout",
+    "description": "Standout vehicle, Leonida Man set: sedan. Declasse Parkland with a home-made ghost-hunting paint job. Parked in front of the Halloween-decorated house in Capri (the black house on the map). Sources: PowerPyx (Leonida Man #16), cross-checked with Open GTA 6 Map (CC BY 4.0). Position: GTADB landmark data (record L3844, CC BY 4.0, map.gtadb.org); the pin marks the named place, not the exact parking spot.",
+    "area": "Capri",
+    "aliases": [
+      "ghosts exposed parkland",
+      "declasse ghosts exposed parkland",
+      "declasse",
+      "parkland",
+      "leonida man",
+      "sedan",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "gtadbPos": [
+      4870.6,
+      8170.3
+    ]
+  },
+  {
+    "id": "vehicle-yesteryear-boomazoom",
+    "type": "collectible",
+    "name": "Yesteryear Boomazoom",
+    "region": "Port Gellhorn",
+    "x": 327.2,
+    "y": 401.2,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "standout",
+    "description": "Standout vehicle, Leonida Man set: mobility scooter. Blue-and-red Maibatsu mobility scooter. Parked in the back corner behind the Dirt Merchants bike shop in the south of Port Gellhorn. Save and reload if it isn't there. Sources: PowerPyx (Leonida Man #30), cross-checked with Open GTA 6 Map (CC BY 4.0). Position: GTADB landmark data (record L3308, CC BY 4.0, map.gtadb.org); the pin marks the named place, not the exact parking spot.",
+    "area": "Port Gellhorn",
+    "aliases": [
+      "yesteryear boomazoom",
+      "maibatsu yesteryear boomazoom",
+      "maibatsu",
+      "boomazoom",
+      "leonida man",
+      "mobility scooter",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "gtadbPos": [
+      4988.8,
+      6801.6
+    ]
+  },
+  {
+    "id": "vehicle-pop-art-cypher",
+    "type": "collectible",
+    "name": "Pop Art Cypher",
+    "region": "Vice City",
+    "x": 840.6,
+    "y": 375.5,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "standout",
+    "description": "Standout vehicle, Fine Art set: coupe. Übermacht Cypher coupe covered in a bright pop-art design. In the middle of the parking garage under Panos Plaza in Bayside, between the two staircases. Save and reload if it hasn't spawned. Sources: PowerPyx (Fine Art #11), cross-checked with Open GTA 6 Map (CC BY 4.0). Position: GTADB landmark data (record L486, CC BY 4.0, map.gtadb.org); the pin marks the named place, not the exact parking spot.",
+    "area": "Bayside",
+    "aliases": [
+      "pop art cypher",
+      "übermacht pop art cypher",
+      "übermacht",
+      "ubermacht",
+      "cypher",
+      "fine art",
+      "coupe",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "gtadbPos": [
+      8070.8,
+      7848.5
+    ]
+  },
+  {
+    "id": "vehicle-enforcer-coquette",
+    "type": "collectible",
+    "name": "Enforcer Coquette",
+    "region": "Port Gellhorn",
+    "x": 329.2,
+    "y": 475.0,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "standout",
+    "description": "Standout vehicle, Law & Order set: sports car. Promotional police-themed Invetero Coquette. On the round display stand in front of the Capri police station entrance. You need the Key Cloner to take it. Sources: PowerPyx (Law & Order #3), cross-checked with Open GTA 6 Map (CC BY 4.0). Position: GTADB landmark data (record L3685, CC BY 4.0, map.gtadb.org); the pin marks the named place, not the exact parking spot.",
+    "area": "Capri",
+    "aliases": [
+      "enforcer coquette",
+      "invetero enforcer coquette",
+      "invetero",
+      "coquette",
+      "law & order",
+      "sports car",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "gtadbPos": [
+      4671.1,
+      8095.7
+    ]
+  },
+  {
+    "id": "vehicle-millionaire-bmx",
+    "type": "collectible",
+    "name": "Millionaire BMX",
+    "region": "Vice City",
+    "x": 751.5,
+    "y": 411.8,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "standout",
+    "description": "Standout vehicle, Pedal Power set: BMX bike. Gold Tuff BMX. In the garage downstairs at the Payday Loans store in Little Cuba. You can only break in after a Chapter 3 story mission. Sources: PowerPyx (Pedal Power #6), cross-checked with Open GTA 6 Map (CC BY 4.0). Position: GTADB landmark data (record L6315, CC BY 4.0, map.gtadb.org); the pin marks the named place, not the exact parking spot.",
+    "area": "Little Cuba",
+    "aliases": [
+      "millionaire bmx",
+      "tuff millionaire bmx",
+      "tuff",
+      "bmx",
+      "pedal power",
+      "bmx bike",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "gtadbPos": [
+      7545.6,
+      7970.0
+    ]
+  },
+  {
+    "id": "vehicle-king-of-swing-youga",
+    "type": "collectible",
+    "name": "King of Swing Youga",
+    "region": "Grassrivers",
+    "x": 568.5,
+    "y": 505.3,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "standout",
+    "description": "Standout vehicle, Fine Art set: van. Bravado Youga van painted in bright floral patterns. In the parking area of Paradise RV Park, east of Watson Bay. Sources: PowerPyx (Fine Art #10), cross-checked with Open GTA 6 Map (CC BY 4.0). Position: GTADB landmark data (record L4779, CC BY 4.0, map.gtadb.org); the pin marks the named place, not the exact parking spot.",
+    "area": "Paradise RV Park, east of Watson Bay",
+    "aliases": [
+      "king of swing youga",
+      "bravado king of swing youga",
+      "bravado",
+      "youga",
+      "fine art",
+      "van",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "gtadbPos": [
+      6142.5,
+      9732.2
+    ]
+  },
+  {
+    "id": "vehicle-darkling-dominator",
+    "type": "collectible",
+    "name": "Darkling Dominator",
+    "region": "Port Gellhorn",
+    "x": 313.3,
+    "y": 414.7,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "standout",
+    "description": "Standout vehicle, Stock Car set: stock car (muscle car). Pink Vapid Dominator track car with white rally stripes. In a garage in the middle of Gellhorn International Raceway, Port Gellhorn. Sources: PowerPyx (Stock Car #5), cross-checked with Open GTA 6 Map (CC BY 4.0). Position: GTADB landmark data (record L281, CC BY 4.0, map.gtadb.org); the pin marks the named place, not the exact parking spot.",
+    "area": "Gellhorn International Raceway",
+    "aliases": [
+      "darkling dominator",
+      "vapid darkling dominator",
+      "vapid",
+      "dominator",
+      "stock car",
+      "stock car (muscle car)",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "gtadbPos": [
+      4825.3,
+      7029.3
+    ]
+  },
+  {
+    "id": "vehicle-blood-moon-bandito",
+    "type": "collectible",
+    "name": "Blood Moon Bandito",
+    "region": "Grassrivers",
+    "x": 624.9,
+    "y": 522.6,
+    "approximate": false,
+    "source": "gtadb",
+    "category": "standout",
+    "description": "Standout vehicle, All-Terrain set: off-road buggy. Off-road BF Bandito. At Boone Speedway in Hamlet, under a blue tent near the race car rental. The pin marks the speedway, so look around the tents. Sources: PowerPyx (All-Terrain #1), cross-checked with Open GTA 6 Map (CC BY 4.0). Position: GTADB landmark data (record L1570, CC BY 4.0, map.gtadb.org); the pin marks the named place, not the exact parking spot.",
+    "area": "Boone Speedway, Hamlet",
+    "aliases": [
+      "blood moon bandito",
+      "bf blood moon bandito",
+      "bf",
+      "bandito",
+      "all-terrain",
+      "off-road buggy",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "gtadbPos": [
+      6643.4,
+      9873.1
+    ]
+  }
+]

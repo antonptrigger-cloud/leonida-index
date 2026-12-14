@@ -41,6 +41,13 @@ export default function Page() {
         records GTADB marks with a confirmed in-game name and location, and leave out anything it flags as unconfirmed, from the 2022 events list or duplicated.
         Players can add a category when they submit a place.
       </p>
+      <p className="mt-3 max-w-xl text-ink-2" data-testid="sources-standout">
+        Standout vehicle pins mark the named place a vehicle is parked at, using that place&apos;s GTADB.org landmark coordinates (CC BY 4.0). We only pin a vehicle
+        when PowerPyx&apos;s standout list puts it at that exact place and the community marker for the same vehicle in{" "}
+        <a href="https://github.com/fbritoferreira/gta6" className="underline" target="_blank" rel="noopener">Open GTA 6 Map</a> (fbritoferreira and contributors,{" "}
+        <a href="https://creativecommons.org/licenses/by/4.0/" className="underline" target="_blank" rel="noopener">CC BY 4.0</a>) sits right next to it. We used
+        those markers only to check, not to place pins, and wrote every description ourselves. No vehicle photos are used.
+      </p>
     </div>
   );
 }

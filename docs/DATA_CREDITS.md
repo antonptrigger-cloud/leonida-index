@@ -28,10 +28,17 @@ Some pins on `/map` come from the community landmark research published by **GTA
   pins are `approximate: true`, and the official map swap will realign them.
 - **December 2026 addition:** 223 more pins and 7 category fixes from revision `7c64dae0` (2026-12-05) with stricter gates (no `unconfirmed`, `events`, `reused`, `mirrored` or `?` records; in-game name and location confirmed). Licence re-checked on gtadb.org (`/LICENSE-DATA`, `/readme.md`) on 2026-12-08. Every pin quotes its record id; full id lists and exclusions: `docs/MORE_PINS_DEC8.md`. Script: `python3 scripts/official/import_gtadb_more.py <landmarks.json>`.
 - **9 Dec 2026, fences and vehicle buyers:** six records from the live landmark file (revision `7d0c15f`, 2026-12-09 07:08 AEST) are now character pins in `src/lib/map/fence-pins.json` (built by `scripts/official/add_fence_pins.py`): three matched by the record's own name (Brian's Lockup, Dunk's Trailer, Watkins Auto Parts) and three by GTADB's `@tyrone`, `@yasmani` and `@randy` character links, each cross-checked against where PowerPyx, PC Gamer, GamesRadar and other guides put the buyer (La Perle east of Aline's Thrift Store; Little Cuba between Spire Theatre and Backyard Barbers; Tisha-Wocka about 200 m east of the flea market, as Randy's garage is reported). This is the one place the `@character` tag is used. Donnie has no GTADB record and is not pinned. The 13 pawn-shop pins moved from category `fence` to `pawn`.
+- **14 Dec 2026, standout vehicles:** 15 records from revision `d9a12321` (2026-12-13 19:38 AEST) are the positions of the standout-vehicle pins in `src/lib/map/vehicle-pins.json` (built by `scripts/official/add_vehicle_pins.py`). Each pin sits on the named place PowerPyx puts the vehicle at, and only where the community marker for that vehicle in Open GTA 6 Map (CC BY 4.0, see below) is within 100 m of the record (170 m for big venues). Licence re-checked 2026-12-14. Details: `docs/STANDOUT_VEHICLES.md`.
 - Re-run (exact positions): `python3 scripts/official/import_gtadb_exact.py <landmarks.json>`; the old district-box importer is `node scripts/import-gtadb.mjs`. Then `node scripts/gen-seed-sql.mjs` and paste the output
   between the markers in `supabase/migrations/20261118000400_pin_types_and_source.sql`.
 
 GTADB.net and gtadb.org are separate projects; this site is not affiliated with or endorsed by GTADB, Rockstar Games or Take-Two.
+
+## Open GTA 6 Map (CC BY 4.0), cross-check only
+
+<https://github.com/fbritoferreira/gta6> (fbritoferreira and contributors), `public/data/locations.json` at commit `7b56ff30` (2026-12-13). Its 716 player-reported standout-vehicle markers
+(the data gtadb.gg's "570 standout vehicles" list mirrors; gtadb.gg itself states no licence and is not used) were used only to check that a vehicle is where PowerPyx says,
+next to a GTADB landmark. No marker position, text or screenshot is copied; vehicle makes and types were cross-read. Credited on /sources and in each standout pin's details.
 
 ## Rockstar-named places
 
