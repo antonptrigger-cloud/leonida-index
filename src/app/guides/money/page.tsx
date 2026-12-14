@@ -52,7 +52,7 @@ export default function MoneyGuide() {
       </SpoilerWarning>
 
       <div className="grid gap-10x lg:grid-cols-12">
-        <div className="lg:col-span-8">
+        <div className="min-w-0 lg:col-span-8">
           <div className="max-w-2xl space-y-4x text-lg text-ink-2">
             <p>
               Money in GTA 6 isn&apos;t one grind you can repeat all game. The best earner changes as the story moves on, because each chapter hands you new buyers, new tools and new kinds of targets. The smart plan is to know what is worth doing right now, and save the big grinds for when they pay.

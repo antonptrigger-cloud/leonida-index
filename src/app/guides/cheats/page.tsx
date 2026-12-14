@@ -6,14 +6,16 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Faq } from "@/components/Faq";
 import { Related } from "@/components/Related";
 import { SourcesList } from "@/components/guides/MissionBits";
+import { JumpChips } from "@/components/guides/JumpChips";
 import {
   CHEATS_FAQ,
   CHEATS_SOURCES,
   CHEATS_VERIFIED,
   CHEATS_VERIFIED_LABEL,
   CODE_GROUPS,
-  arrows,
+  groupId,
 } from "@/lib/guides/cheats";
+import { CheatBrowser, type FindLinks } from "@/components/guides/CheatBrowser";
 
 export const metadata = metaFor("/guides/cheats");
 
@@ -37,7 +39,18 @@ const H2 = ({ id, children }: { id: string; children: React.ReactNode }) => (
     {children}
   </h2>
 );
-const TH = "py-2x pr-4x text-xs font-normal uppercase tracking-[0.18em] text-muted";
+/** Spawnable vehicles our secret vehicles guide places in the open world (no cheat needed). */
+const FIND_LINKS: FindLinks = {
+  "Hauners P-996 Lazer": { href: "/guides/secret-vehicles#aircraft", label: "Where to find a Lazer without the cheat" },
+  "Hauners Rhino Tank": { href: "/guides/secret-vehicles#aircraft", label: "Where to find a Rhino without the cheat" },
+};
+const JUMPS = [
+  { href: "#how", label: "How to enter" },
+  ...CODE_GROUPS.map((g) => ({ href: "#" + groupId(g.title), label: `${g.title} (${g.codes.length})` })),
+  { href: "#patches", label: "Patches" },
+  { href: "#tips", label: "Tips" },
+  { href: "#faq", label: "FAQ" },
+];
 
 export default function CheatsGuide() {
   return (
@@ -45,15 +58,20 @@ export default function CheatsGuide() {
       <PageSchema path="/guides/cheats" breadcrumbs={false} />
       <Breadcrumbs path="/guides/cheats" />
       <PageHeader
-        backdrop="boat"
-        kicker="Guide · All 61 codes and how to unlock them"
+        backdrop="cheats"
+        kicker="Guide · All 61 codes · PS5 and Xbox"
         title="GTA 6 Cheats"
         verified={CHEATS_VERIFIED_LABEL}
         source="GamesRadar+, GameSpot, PowerPyx, PC Gamer, Polygon, VGC"
       />
 
+      <JumpChips items={JUMPS} />
+
       <div className="grid gap-10x lg:grid-cols-12">
-        <div className="lg:col-span-8">
+        <div className="min-w-0 lg:col-span-8">
+          <p className="vc-card mb-6x max-w-2xl p-4x text-sm text-ink-2" data-platform-note>
+            <strong className="text-ink">PS5 and Xbox Series X|S only.</strong> There are no PC cheats, because GTA 6 isn&apos;t out on PC and Rockstar hasn&apos;t announced a PC version. See <A href="/news/gta-6-pc-release-status">GTA 6 on PC: latest status</A>.
+          </p>
           <div className="max-w-2xl space-y-4x text-lg text-ink-2">
             <p>
               If you are used to typing a code on day one in older GTA games, GTA 6 will surprise you. Cheats are back, but as a reward for finishing the game rather than a shortcut through it. Outlets that have played it report two gates: finish the story, then clear a separate challenge for each cheat.
@@ -83,7 +101,7 @@ export default function CheatsGuide() {
                 <strong className="text-ink">Check the Progress tab.</strong> GamesRadar+ says to open the menu with the touchpad or Menu button, press R1/RB to reach Progress, and look for the new Cheats option. Push Square adds that the tab stays hidden until you have unlocked at least one cheat<R />.
               </li>
               <li>
-                <strong className="text-ink">Clear each cheat&apos;s challenge.</strong> The tables below list what each one asks for.
+                <strong className="text-ink">Clear each cheat&apos;s challenge.</strong> Each card below lists what it asks for, and you can tick the ones you&apos;ve cleared.
               </li>
               <li>
                 <strong className="text-ink">Make a separate save first.</strong> You can&apos;t save once a cheat is on, so Push Square suggests creating a dedicated save file for cheating.
@@ -100,55 +118,32 @@ export default function CheatsGuide() {
           <section aria-labelledby="patches" className="mt-16x">
             <H2 id="patches">Did the patches change cheats?</H2>
             <p className="mt-4x max-w-2xl text-ink-2">
-              Rockstar&apos;s notes carry two dated sections, 30 November 2026 and 8 December 2026, and IGN says the 8 December update takes the game to version 1.003.001. Neither section mentions cheats, and we found no main outlet reporting a cheat being removed or changed. Because Rockstar can change things without listing it, we show when we last checked: <time dateTime={CHEATS_VERIFIED}>{CHEATS_VERIFIED_LABEL}</time>.
+              No code has changed. Rockstar&apos;s notes carry two dated sections, 30 November 2026 and 8 December 2026, and IGN says the 8 December update takes the game to version 1.003.001. Neither section mentions cheats, and we found no main outlet reporting a cheat being removed or changed.
+            </p>
+            <div className="vc-card mt-4x max-w-2xl p-4x text-sm text-ink-2 [border-left-color:#00d4ff]">
+              <p>
+                <strong className="text-ink">Some unlock tracking was fixed on 30 November.</strong> That section of Rockstar&apos;s notes fixes three things cheat challenges rely on:
+              </p>
+              <ul className="mt-2x flex list-disc flex-col gap-1x pl-6x">
+                <li>Stunt jumps registering incorrectly, which stopped the reward unlocking. Unlimited Nitrous needs 50 stunt jumps.</li>
+                <li>Wanted levels not working correctly. Raise Heat Level and Raise Wanted Level count 3-star escapes.</li>
+                <li>Progress menu entries being wrong or not updating. The Cheats list lives in the Progress menu.</li>
+              </ul>
+              <p className="mt-2x">
+                Rockstar&apos;s notes don&apos;t link these fixes to cheats, but if a challenge looked stuck before 30 November, check it again. Our <A href="/news/gta-6-patch-notes-november-30">30 November patch notes</A> page has the full list.
+              </p>
+            </div>
+            <p className="mt-4x max-w-2xl text-sm text-muted">
+              Because Rockstar can change things without listing them, we show when we last checked: <time dateTime={CHEATS_VERIFIED}>{CHEATS_VERIFIED_LABEL}</time>.
             </p>
           </section>
 
           <section aria-labelledby="codes" className="mt-16x">
             <H2 id="codes">All 61 cheat codes</H2>
             <p className="mt-2x max-w-2xl text-sm text-muted">
-              Arrows are D-pad directions. Every code here is <span className="text-turq">Confirmed</span>: at least GamesRadar+ and GameSpot print the same input, and &ldquo;Seen in&rdquo; names every outlet that does. An unlock marked <span className="text-orange">Reported</span> is one the outlets disagree on. Codes in the same family share an opening, so enter them slowly.
+              Arrows are D-pad directions. Every code here is <span className="text-turq">Confirmed</span>: at least GamesRadar+ and GameSpot print the same input, and &ldquo;Seen in&rdquo; names every outlet that does. An unlock marked <span className="text-orange">Reported</span> is one the outlets disagree on. Codes in the same family share an opening, so enter them slowly. Tap Copy to grab a code as words (Up, Right, Down…) to paste into notes.
             </p>
-            <div className="mt-6x flex flex-col gap-10x">
-              {CODE_GROUPS.map((g) => (
-                <div key={g.title}>
-                  <h3 className="vc-kicker">
-                    {g.title} ({g.codes.length})
-                  </h3>
-                  <div className="mt-3x overflow-x-auto">
-                    <table className="w-full min-w-[40rem] border-collapse text-left text-sm text-ink-2">
-                      <thead>
-                        <tr className="border-b border-pink/20">
-                          <th className={TH}>Cheat</th>
-                          <th className={TH}>What it does</th>
-                          <th className={TH}>Unlock</th>
-                          <th className={TH}>Code</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        {g.codes.map((c) => (
-                          <tr key={c.name} className="border-b border-pink/10 align-top">
-                            <td className="py-2x pr-4x font-semibold text-ink">{c.name}</td>
-                            <td className="py-2x pr-4x">{c.effect}</td>
-                            <td className="py-2x pr-4x">
-                              {c.unlock}
-                              {c.unlockReported ? <R /> : null}
-                            </td>
-                            <td className="py-2x pr-4x">
-                              <span className="whitespace-nowrap font-mono text-base text-ink" aria-label={c.code.split("").map((x) => ({ U: "up", D: "down", L: "left", R: "right" })[x]).join(", ")}>
-                                {arrows(c.code)}
-                              </span>
-                              <span className="mt-1x block text-xs text-muted">Seen in {c.seen}</span>
-                              {c.note ? <span className="mt-1x block text-xs text-faint">{c.note}</span> : null}
-                            </td>
-                          </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-              ))}
-            </div>
+            <CheatBrowser groups={CODE_GROUPS} findLinks={FIND_LINKS} />
           </section>
 
           <section aria-labelledby="tips" className="mt-16x">
