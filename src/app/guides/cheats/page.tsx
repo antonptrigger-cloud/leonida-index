@@ -13,8 +13,9 @@ import {
   CHEATS_VERIFIED,
   CHEATS_VERIFIED_LABEL,
   CODE_GROUPS,
-  arrows,
+  groupId,
 } from "@/lib/guides/cheats";
+import { CheatBrowser, type FindLinks } from "@/components/guides/CheatBrowser";
 
 export const metadata = metaFor("/guides/cheats");
 
@@ -38,8 +39,11 @@ const H2 = ({ id, children }: { id: string; children: React.ReactNode }) => (
     {children}
   </h2>
 );
-const TH = "py-2x pr-4x text-xs font-normal uppercase tracking-[0.18em] text-muted";
-const groupId = (title: string) => "group-" + title.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+/** Spawnable vehicles our secret vehicles guide places in the open world (no cheat needed). */
+const FIND_LINKS: FindLinks = {
+  "Hauners P-996 Lazer": { href: "/guides/secret-vehicles#aircraft", label: "Where to find a Lazer without the cheat" },
+  "Hauners Rhino Tank": { href: "/guides/secret-vehicles#aircraft", label: "Where to find a Rhino without the cheat" },
+};
 const JUMPS = [
   { href: "#how", label: "How to enter" },
   ...CODE_GROUPS.map((g) => ({ href: "#" + groupId(g.title), label: `${g.title} (${g.codes.length})` })),
@@ -97,7 +101,7 @@ export default function CheatsGuide() {
                 <strong className="text-ink">Check the Progress tab.</strong> GamesRadar+ says to open the menu with the touchpad or Menu button, press R1/RB to reach Progress, and look for the new Cheats option. Push Square adds that the tab stays hidden until you have unlocked at least one cheat<R />.
               </li>
               <li>
-                <strong className="text-ink">Clear each cheat&apos;s challenge.</strong> The tables below list what each one asks for.
+                <strong className="text-ink">Clear each cheat&apos;s challenge.</strong> Each card below lists what it asks for, and you can tick the ones you&apos;ve cleared.
               </li>
               <li>
                 <strong className="text-ink">Make a separate save first.</strong> You can&apos;t save once a cheat is on, so Push Square suggests creating a dedicated save file for cheating.
@@ -137,48 +141,9 @@ export default function CheatsGuide() {
           <section aria-labelledby="codes" className="mt-16x">
             <H2 id="codes">All 61 cheat codes</H2>
             <p className="mt-2x max-w-2xl text-sm text-muted">
-              Arrows are D-pad directions. Every code here is <span className="text-turq">Confirmed</span>: at least GamesRadar+ and GameSpot print the same input, and &ldquo;Seen in&rdquo; names every outlet that does. An unlock marked <span className="text-orange">Reported</span> is one the outlets disagree on. Codes in the same family share an opening, so enter them slowly.
+              Arrows are D-pad directions. Every code here is <span className="text-turq">Confirmed</span>: at least GamesRadar+ and GameSpot print the same input, and &ldquo;Seen in&rdquo; names every outlet that does. An unlock marked <span className="text-orange">Reported</span> is one the outlets disagree on. Codes in the same family share an opening, so enter them slowly. Tap Copy to grab a code as words (Up, Right, Down…) to paste into notes.
             </p>
-            <div className="mt-6x flex flex-col gap-10x">
-              {CODE_GROUPS.map((g) => (
-                <div key={g.title}>
-                  <h3 id={groupId(g.title)} className="vc-kicker scroll-mt-24">
-                    {g.title} ({g.codes.length})
-                  </h3>
-                  <div className="mt-3x overflow-x-auto">
-                    <table className="w-full min-w-[40rem] border-collapse text-left text-sm text-ink-2">
-                      <thead>
-                        <tr className="border-b border-pink/20">
-                          <th className={TH}>Cheat</th>
-                          <th className={TH}>What it does</th>
-                          <th className={TH}>Unlock</th>
-                          <th className={TH}>Code</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        {g.codes.map((c) => (
-                          <tr key={c.name} className="border-b border-pink/10 align-top">
-                            <td className="py-2x pr-4x font-semibold text-ink">{c.name}</td>
-                            <td className="py-2x pr-4x">{c.effect}</td>
-                            <td className="py-2x pr-4x">
-                              {c.unlock}
-                              {c.unlockReported ? <R /> : null}
-                            </td>
-                            <td className="py-2x pr-4x">
-                              <span className="whitespace-nowrap font-mono text-base text-ink" aria-label={c.code.split("").map((x) => ({ U: "up", D: "down", L: "left", R: "right" })[x]).join(", ")}>
-                                {arrows(c.code)}
-                              </span>
-                              <span className="mt-1x block text-xs text-muted">Seen in {c.seen}</span>
-                              {c.note ? <span className="mt-1x block text-xs text-faint">{c.note}</span> : null}
-                            </td>
-                          </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-              ))}
-            </div>
+            <CheatBrowser groups={CODE_GROUPS} findLinks={FIND_LINKS} />
           </section>
 
           <section aria-labelledby="tips" className="mt-16x">
