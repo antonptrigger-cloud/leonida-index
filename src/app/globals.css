@@ -786,6 +786,25 @@ a.vc-card:hover {
   color: #ff8c42;
 }
 
+[data-vcard][hidden],
+[data-vsection][hidden] {
+  display: none !important;
+}
+/* Secret vehicles card grids: phones show the first 4 cards until "Show all" (or a filter) opens the grid. */
+@media (max-width: 767px) {
+  .vc-vgrid:not([data-open]):not([data-filtering]) > li:nth-child(n + 4) {
+    display: none !important;
+  }
+}
+
+/* Secret vehicles: on phones a closed spoiler shows a short blurred preview instead of its full height. */
+@media (max-width: 767px) {
+  .vc-sv-page .vc-spoiler[data-open="false"] .vc-spoiler__body {
+    max-height: 14rem;
+    overflow: hidden;
+  }
+}
+
 /* Missions hub search. */
 .vc-mission-search__field {
   position: relative;
