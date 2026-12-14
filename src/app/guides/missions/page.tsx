@@ -6,6 +6,8 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Faq } from "@/components/Faq";
 import { Related } from "@/components/Related";
 import { MissionSearch } from "@/components/guides/MissionSearch";
+import { MissionProgress, MissionRows } from "@/components/guides/MissionTracker";
+import type { TrackerChapter, TrackerRow } from "@/lib/guides/mission-tracker";
 import { Spoiler } from "@/components/guides/Spoiler";
 import { SourcesList, SpoilerWarning } from "@/components/guides/MissionBits";
 import { JumpChips } from "@/components/guides/JumpChips";
@@ -17,7 +19,7 @@ import {
   PATCHED_MISSIONS,
   PATCH_NOTES_LINKS,
 } from "@/lib/guides/missions-hub";
-import { MISSIONS, ORDER_NOTE, missionChapter, missionPath } from "@/lib/guides/missions";
+import { ORDER_NOTE, missionPath } from "@/lib/guides/missions";
 import { buildMissionSearchIndex, guideForStoryMission } from "@/lib/guides/mission-search";
 import {
   HUB_FAQ,
@@ -41,9 +43,8 @@ const HUB_EXTRA_SOURCES = [
   },
 ];
 const JUMPS = [
-  { href: "#before", label: "Before you start" },
   { href: "#find", label: "Find a mission" },
-  ...STORY_CHAPTERS.map((c) => ({ href: `#ch${c.number}`, label: `Chapter ${c.number}` })),
+  { href: "#before", label: "Before you start" },
   { href: "#patch-fixes", label: "Patch fixes" },
   { href: "#tips", label: "Tips" },
   { href: "#faq", label: "FAQ" },
@@ -54,58 +55,35 @@ const Label = ({ label, by }: { label: "confirmed" | "reported"; by: string }) =
   </span>
 );
 
-function ChapterList({ chapterNumber }: { chapterNumber: number }) {
+/** Rows for one chapter, with the same naming and spoiler rules the hub has always used. */
+function rowsFor(chapterNumber: number): TrackerRow[] {
   const chapter = STORY_CHAPTERS.find((c) => c.number === chapterNumber)!;
   const start = chapterStart(chapterNumber);
-  return (
-    <ol className="flex flex-col border-t border-pink/20">
-      {chapter.missions.map((mission, i) => {
-        const guide = guideForStoryMission(mission, chapterNumber, i);
-        const num = (
-          <span className="vc-index-row__num">{String(i + 1).padStart(2, "0")}</span>
-        );
-        const overall = <span className="text-faint"> · overall {start + i}</span>;
-        if (guide) {
-          return (
-            <li key={`${chapterNumber}-${i}`}>
-              <Link href={missionPath(guide.slug)} className="vc-index-row">
-                {num}
-                <span className="relative">
-                  <span className="vc-display block text-[1.75rem] leading-none text-ink">{guide.hidden ? (chapterNumber > 1 ? mission.title ?? HIDDEN_LABEL : HIDDEN_LABEL) : guide.name}</span>
-                  <span className="mt-1x block text-[0.8rem] text-muted">
-                    {guide.teaser}
-                    {guide.startLabel && !guide.hidden ? <span className="text-faint"> · starts as &ldquo;{guide.startLabel}&rdquo;</span> : null}
-                    {overall}
-                  </span>
-                </span>
-                <span className="vc-index-row__arrow relative text-xl" aria-hidden>
-                  →
-                </span>
-              </Link>
-            </li>
-          );
-        }
-        return (
-          <li key={`${chapterNumber}-${i}`} className="vc-index-row !cursor-default">
-            {num}
-            <span className="relative">
-              <span className="vc-display block text-[1.75rem] leading-none text-ink">{mission.title ?? HIDDEN_LABEL}</span>
-              <span className="mt-1x block text-[0.8rem] text-muted">
-                Guide coming
-                {mission.optional ? <span className="text-faint"> · optional per PowerPyx</span> : null}
-                {overall}
-              </span>
-            </span>
-            <span aria-hidden />
-          </li>
-        );
-      })}
-    </ol>
-  );
+  return chapter.missions.map((mission, i) => {
+    const guide = guideForStoryMission(mission, chapterNumber, i);
+    const base = { id: chapterNumber + "-" + (i + 1), chapter: chapterNumber, position: i + 1, overall: start + i, optional: Boolean(mission.optional) };
+    if (guide) {
+      return {
+        ...base,
+        name: guide.hidden ? (chapterNumber > 1 ? mission.title ?? HIDDEN_LABEL : HIDDEN_LABEL) : guide.name,
+        teaser: guide.teaser,
+        startLabel: guide.startLabel && !guide.hidden ? guide.startLabel : null,
+        href: missionPath(guide.slug),
+      };
+    }
+    return { ...base, name: mission.title ?? HIDDEN_LABEL, teaser: null, startLabel: null, href: null };
+  });
 }
 
+const ALL_ROWS = STORY_CHAPTERS.flatMap((c) => rowsFor(c.number));
+const TRACKER_CHAPTERS: TrackerChapter[] = STORY_CHAPTERS.map((c) => {
+  const rows = ALL_ROWS.filter((r) => r.chapter === c.number);
+  return { number: c.number, total: rows.length, ids: rows.map((r) => r.id), guides: rows.filter((r) => r.href).length };
+});
+/** For the "Next up" button. Only Chapter 1 names are passed; later chapters are named by number only. */
+const NEXT_ROWS = ALL_ROWS.map((r) => ({ id: r.id, chapter: r.chapter, position: r.position, name: r.chapter === 1 ? r.name : "" }));
+
 export default function MissionsIndex() {
-  const withGuides = MISSIONS.filter((x) => missionChapter(x) === 1).length;
   return (
     <div>
       <PageSchema path="/guides/missions" breadcrumbs={false} />
@@ -118,15 +96,62 @@ export default function MissionsIndex() {
         source="PC Gamer, Press Start, Push Square, VGC, PowerPyx"
       />
 
-      <SpoilerWarning>
-        Chapter 1 mission titles are visible. Chapters 2 to 5 sit behind the spoiler blur, and three missions are hidden outright because their names alone give away major story moments.
-      </SpoilerWarning>
-
-      <JumpChips items={JUMPS} />
 
       <div className="grid gap-10x lg:grid-cols-12">
         <div className="min-w-0 lg:col-span-8">
-          <section aria-labelledby="before" className="mb-16x">
+          <MissionProgress chapters={TRACKER_CHAPTERS} next={NEXT_ROWS} />
+          <section aria-labelledby="ch1" className="mt-6x">
+            <h2 id="ch1" className="vc-display text-3xl text-ink">
+              Chapter 1: {STORY_CHAPTERS[0].name} <span className="text-lg text-muted">({STORY_CHAPTERS[0].missions.length} missions)</span>
+            </h2>
+            <div className="mt-6x">
+              <MissionRows rows={rowsFor(1)} />
+            </div>
+          </section>
+          <div className="mt-6x">
+            <JumpChips items={JUMPS} compact />
+          </div>
+
+          <section aria-labelledby="find" className="mt-16x">
+            <h2 id="find" className="vc-display text-3xl text-ink">Find a mission</h2>
+            <p className="mt-2x max-w-2xl text-sm text-muted">
+              Search by mission name, or by chapter and number, such as &ldquo;chapter 3 mission 22&rdquo; or &ldquo;ch3 m22&rdquo;. Matching names appear in the results. Chapters 2 to 5 stay blurred until you reveal them.
+            </p>
+            <div className="mt-6x">
+              <MissionSearch items={SEARCH_ITEMS} />
+            </div>
+          </section>
+
+          <div className="mt-16x">
+          <SpoilerWarning>
+            Chapter 1 mission titles are visible. Chapters 2 to 5 sit behind the spoiler blur, and three missions are hidden outright because their names alone give away major story moments.
+          </SpoilerWarning>
+          </div>
+          {STORY_CHAPTERS.filter((c) => c.number > 1).map((c) => (
+            <section key={c.number} aria-labelledby={`ch${c.number}`} className="mt-16x">
+              <h2 id={`ch${c.number}`} className="vc-display text-3xl text-ink">
+                Chapter {c.number} ({c.missions.length} missions, overall {chapterStart(c.number)}–{chapterStart(c.number) + c.missions.length - 1})
+              </h2>
+              <div className="mt-4x">
+                <Spoiler label={`Chapter ${c.number} missions`}>
+                  <p className="mb-4x vc-display text-2xl text-pink">{c.name}</p>
+                  <MissionRows rows={rowsFor(c.number)} />
+                  {c.note ? <p className="mt-4x max-w-2xl text-sm text-muted">{c.note}</p> : null}
+                  {c.number === 3 ? (
+                    <p className="mt-3x max-w-2xl text-sm text-muted">
+                      Entry 9 in Push Square&apos;s list is covered as a side job:{" "}
+                      <Link href="/guides/chapter-3-side-job-locations" className="text-orange hover:text-pink">
+                        Chapter 3 side job locations and pay
+                      </Link>
+                      .
+                    </p>
+                  ) : null}
+                </Spoiler>
+              </div>
+            </section>
+          ))}
+
+          <section aria-labelledby="before" className="mt-16x">
             <h2 id="before" className="vc-display text-3xl text-ink">Before you start</h2>
             <ul className="mt-4x grid max-w-2xl gap-3x sm:grid-cols-2">
               {BEFORE_YOU_START.map((b) => (
@@ -142,7 +167,7 @@ export default function MissionsIndex() {
             </p>
           </section>
 
-          <section aria-labelledby="intro">
+          <section aria-labelledby="intro" className="mt-16x">
             <h2 id="intro" className="sr-only">Overview</h2>
             <div className="max-w-2xl space-y-4x text-lg text-ink-2">
               <p>
@@ -154,26 +179,16 @@ export default function MissionsIndex() {
             </div>
           </section>
 
-          <section aria-labelledby="find" className="mt-16x">
-            <h2 id="find" className="vc-display text-3xl text-ink">Find a mission</h2>
-            <p className="mt-2x max-w-2xl text-sm text-muted">
-              Search by mission name, or by chapter and number, such as &ldquo;chapter 3 mission 22&rdquo; or &ldquo;ch3 m22&rdquo;. Matching names appear in the results. The lists below stay blurred until you reveal them.
-            </p>
-            <div className="mt-6x">
-              <MissionSearch items={SEARCH_ITEMS} />
-            </div>
-          </section>
-
           <section aria-labelledby="how" className="mt-16x">
             <h2 id="how" className="vc-display text-3xl text-ink">How to use this list</h2>
             <ol className="mt-4x flex max-w-2xl list-decimal flex-col gap-3x pl-6x text-ink-2 marker:font-bold marker:text-pink">
               <li>Check the title of the mission you just finished in your phone or pause menu.</li>
               <li>Find it with the search bar, or in the chapter lists below. You can type a name, or a chapter and number such as &ldquo;ch3 m22&rdquo;. The big number is its place inside the chapter, and the overall number is its place in the whole story.</li>
               <li>To work out what is left, count the rest of your chapter, then add the totals of every later chapter from the table below.</li>
-              <li>Linked titles open a full walkthrough. Rows that say &ldquo;Guide coming&rdquo; are filled in as each walkthrough is verified.</li>
+              <li>Linked titles open a full walkthrough. Rows marked &ldquo;Coming soon&rdquo; get one as each walkthrough is verified.</li>
+              <li>Tick the box on a row when you finish it. The rings at the top and the &ldquo;Next up&rdquo; button follow your ticks, which are saved on this device only.</li>
             </ol>
           </section>
-
 
           <section aria-labelledby="glance" className="mt-16x">
             <h2 id="glance" className="vc-display text-3xl text-ink">Chapters at a glance</h2>
@@ -212,41 +227,12 @@ export default function MissionsIndex() {
             </p>
           </section>
 
-          <section aria-labelledby="ch1" className="mt-16x">
-            <h2 id="ch1" className="vc-display text-3xl text-ink">
-              Chapter 1: {STORY_CHAPTERS[0].name} ({STORY_CHAPTERS[0].missions.length} missions)
-            </h2>
-            <p className="mt-2x max-w-2xl text-sm text-muted">
-              Walkthroughs are live for missions 1 to {withGuides}. The rest follow as we verify them.
-            </p>
-            <div className="mt-6x">
-              <ChapterList chapterNumber={1} />
-            </div>
-          </section>
 
-          {STORY_CHAPTERS.filter((c) => c.number > 1).map((c) => (
-            <section key={c.number} aria-labelledby={`ch${c.number}`} className="mt-16x">
-              <h2 id={`ch${c.number}`} className="vc-display text-3xl text-ink">
-                Chapter {c.number} ({c.missions.length} missions, overall {chapterStart(c.number)}–{chapterStart(c.number) + c.missions.length - 1})
-              </h2>
-              <div className="mt-4x">
-                <Spoiler label={`Chapter ${c.number} missions`}>
-                  <p className="mb-4x vc-display text-2xl text-pink">{c.name}</p>
-                  <ChapterList chapterNumber={c.number} />
-                  {c.note ? <p className="mt-4x max-w-2xl text-sm text-muted">{c.note}</p> : null}
-                  {c.number === 3 ? (
-                    <p className="mt-3x max-w-2xl text-sm text-muted">
-                      Entry 9 in Push Square&apos;s list is covered as a side job:{" "}
-                      <Link href="/guides/chapter-3-side-job-locations" className="text-orange hover:text-pink">
-                        Chapter 3 side job locations and pay
-                      </Link>
-                      .
-                    </p>
-                  ) : null}
-                </Spoiler>
-              </div>
-            </section>
-          ))}
+
+
+
+
+
 
           <section aria-labelledby="patch-fixes" className="mt-16x">
             <h2 id="patch-fixes" className="vc-display text-3xl text-ink">Patch fixes that affect missions</h2>
