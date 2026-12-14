@@ -51,12 +51,12 @@ const DERIVED_INFO: Record<DerivedKind, KindInfo> = {
 const CAT_LABEL: Record<PinCategory, string> = {
   gas: "Gas stations", convenience: "Convenience", clothing: "Clothing", weapons: "Weapons", "barber-tattoo": "Barber & tattoo", vehicles: "Vehicles & garages", market: "Markets",
   bank: "Banks", services: "Police & medical", "bar-club": "Bars & clubs", transport: "Transport", safehouse: "Safehouses", fence: "Fences", pawn: "Pawn shops", carbuyer: "Vehicle buyers",
-  modshop: "Mod shops", paynspray: "Pay 'n' Spray", jewelry: "Jewellers", electronics: "Electronics", food: "Food & drink",
+  modshop: "Mod shops", paynspray: "Pay 'n' Spray", jewelry: "Jewellers", electronics: "Electronics", food: "Food & drink", standout: "Standout vehicles",
 };
 const CAT_GROUP: Record<PinCategory, KindGroupId> = {
   gas: "getting-around", convenience: "shops", clothing: "shops", weapons: "shops", "barber-tattoo": "shops", vehicles: "getting-around", market: "shops",
   bank: "money", services: "money", "bar-club": "going-out", transport: "getting-around", safehouse: "stay", fence: "shops", pawn: "shops", carbuyer: "shops", modshop: "shops", paynspray: "shops",
-  jewelry: "shops", electronics: "shops", food: "shops",
+  jewelry: "shops", electronics: "shops", food: "shops", standout: "places",
 };
 
 export const KINDS: Record<KindId, KindInfo> = {

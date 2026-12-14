@@ -7,7 +7,8 @@ import type { KindId } from "./kinds";
  *
  * A kind that is not listed in any group falls back to "Landmarks & places" (see groupKinds), so no pin type can ever drop
  * out of the panel. Groups with no pins are hidden by the panel.
- * Not here because the data has no such pins yet: story missions, collectibles (only one secret so far), robbable stores.
+ * Not here because the data has no such pins yet: story missions, robbable stores. Standout vehicles (one-off named cars and bikes, tracked in
+ * Progress > Vehicles > Standout) sit with the collectibles: they are something to find and tick off, not a place to shop.
  */
 export type FilterGroupId = "money" | "shopping" | "nightlife" | "activities" | "services" | "safehouses" | "secrets" | "places";
 
@@ -70,9 +71,9 @@ export const FILTER_GROUPS: FilterGroup[] = [
   {
     id: "secrets",
     label: "Collectibles & secrets",
-    hint: "Easter eggs and hidden things (spoilers hidden unless you turn them on)",
+    hint: "Standout vehicles, Easter eggs and hidden things (spoilers hidden unless you turn them on)",
     color: "#e6e36a",
-    kinds: ["secret"],
+    kinds: ["standout", "secret"],
   },
   {
     id: "places",

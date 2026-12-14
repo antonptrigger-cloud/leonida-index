@@ -54,6 +54,7 @@ const BY_CATEGORY: Partial<Record<PinCategory, PinPageLink[]>> = {
   convenience: [G.money, G.wanted],
   electronics: [G.money, G.activities],
   food: [G.activities, G.beginner],
+  standout: [G.secretVehicles, G.vehiclesDb, G.garages],
 };
 
 const BY_TYPE: Partial<Record<PinType, PinPageLink[]>> = {

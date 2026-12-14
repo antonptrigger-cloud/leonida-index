@@ -1,0 +1,468 @@
+[
+  {
+    "id": "vehicle-kinetic-dominator",
+    "record": "L2961",
+    "gtadbName": "Synergy Plaza",
+    "name": "Kinetic Dominator",
+    "category": "standout",
+    "type": "collectible",
+    "area": "Rockridge",
+    "make": "Vapid",
+    "set": "Street Racer",
+    "vehicleType": "muscle car",
+    "aliases": [
+      "kinetic dominator",
+      "vapid kinetic dominator",
+      "vapid",
+      "dominator",
+      "street racer",
+      "muscle car",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "description": "Standout vehicle, Street Racer set: muscle car. Race-tuned Vapid Dominator muscle car with a custom paint job. Parked in the garage under the Synergy Plaza building in Rockridge (street level, below the middle of the building). If it isn't there, save and reload. Sources: PowerPyx (Street Racer #7), cross-checked with Open GTA 6 Map (CC BY 4.0).",
+    "check": {
+      "powerpyx": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+      "powerpyxEntry": "Street Racer #7",
+      "ogm": "standout-vehicle-233"
+    }
+  },
+  {
+    "id": "vehicle-twinstripe-vigero",
+    "record": "L4395",
+    "gtadbName": "Brian's Lockup",
+    "name": "Twinstripe Vigero",
+    "category": "standout",
+    "type": "collectible",
+    "area": "Key Lento",
+    "make": "Declasse",
+    "set": "Street Racer",
+    "vehicleType": "muscle car",
+    "aliases": [
+      "twinstripe vigero",
+      "declasse twinstripe vigero",
+      "declasse",
+      "vigero",
+      "street racer",
+      "muscle car",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "description": "Standout vehicle, Street Racer set: muscle car. White Declasse Vigero muscle car with blue rally stripes. Parked outside Brian's Lockup in the south of Key Lento. It does not always spawn; save and reload or come back later. Sources: PowerPyx (Street Racer #13), cross-checked with Open GTA 6 Map (CC BY 4.0).",
+    "check": {
+      "powerpyx": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+      "powerpyxEntry": "Street Racer #13",
+      "ogm": "standout-vehicle-088"
+    }
+  },
+  {
+    "id": "vehicle-thirsty-grouse",
+    "record": "L3801",
+    "gtadbName": "Buck Creek County Store",
+    "name": "Thirsty Grouse",
+    "category": "standout",
+    "type": "collectible",
+    "area": "Buck Creek, Lummox County",
+    "make": "Willard",
+    "set": "Demolition Derby",
+    "vehicleType": "sedan (derby build)",
+    "aliases": [
+      "thirsty grouse",
+      "willard thirsty grouse",
+      "willard",
+      "grouse",
+      "demolition derby",
+      "sedan (derby build)",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "description": "Standout vehicle, Demolition Derby set: sedan (derby build). Reinforced Willard Grouse sedan built for demolition derbies. Found at the fuel pumps of the Buck Creek store in Lummox County. It is a slightly random spawn and its owner sometimes drives it off, so save and reload if it is missing. Sources: PowerPyx (Demolition Derby #5), cross-checked with Open GTA 6 Map (CC BY 4.0).",
+    "check": {
+      "powerpyx": "https://www.powerpyx.com/gta-6-demolition-derby-standout-vehicle-locations/",
+      "powerpyxEntry": "Demolition Derby #5",
+      "ogm": "standout-vehicle-151"
+    }
+  },
+  {
+    "id": "vehicle-pink-gin-tulip",
+    "record": "L6384",
+    "gtadbName": "Janjak's Garage",
+    "name": "Pink Gin Tulip",
+    "category": "standout",
+    "type": "collectible",
+    "area": "La Perle",
+    "make": "Declasse",
+    "set": "Donks",
+    "vehicleType": "donk (lifted muscle car)",
+    "aliases": [
+      "pink gin tulip",
+      "declasse pink gin tulip",
+      "declasse",
+      "tulip",
+      "donks",
+      "donk (lifted muscle car)",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "description": "Standout vehicle, Donks set: donk (lifted muscle car). Pink Declasse Tulip donk on big wheels. Parked in the garage inside the San4San compound at Janjak's Garage in La Perle, an illegal gang operation; it is one of that operation's key valuables. Sources: PowerPyx (Donks #5), cross-checked with Open GTA 6 Map (CC BY 4.0).",
+    "check": {
+      "powerpyx": "https://www.powerpyx.com/gta-6-donks-standout-vehicle-locations/",
+      "powerpyxEntry": "Donks #5",
+      "ogm": "standout-vehicle-045"
+    }
+  },
+  {
+    "id": "vehicle-blood-fever-sovereign",
+    "record": "L2785",
+    "gtadbName": "Fire Station",
+    "name": "Blood Fever Sovereign",
+    "category": "standout",
+    "type": "collectible",
+    "area": "La Perle",
+    "make": "Western",
+    "set": "Hot Rods",
+    "vehicleType": "motorcycle",
+    "aliases": [
+      "blood fever sovereign",
+      "western blood fever sovereign",
+      "western",
+      "sovereign",
+      "hot rods",
+      "motorcycle",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "description": "Standout vehicle, Hot Rods set: motorcycle. Western Sovereign motorcycle with hot-rod parts and its own livery. Inside a white garage at the La Perle fire station. Save and reload if it hasn't spawned. Sources: PowerPyx (Hot Rods #2), cross-checked with Open GTA 6 Map (CC BY 4.0).",
+    "check": {
+      "powerpyx": "https://www.powerpyx.com/gta-6-hot-rods-standout-vehicle-locations/",
+      "powerpyxEntry": "Hot Rods #2",
+      "ogm": "standout-vehicle-211"
+    }
+  },
+  {
+    "id": "vehicle-hellraiser-avarus",
+    "record": "L3398",
+    "gtadbName": "Jacob's Tavern Bar",
+    "name": "Hellraiser Avarus",
+    "category": "standout",
+    "type": "collectible",
+    "area": "Millport",
+    "make": "LCC",
+    "set": "Chopper",
+    "vehicleType": "motorcycle (chopper)",
+    "aliases": [
+      "hellraiser avarus",
+      "lcc hellraiser avarus",
+      "lcc",
+      "avarus",
+      "chopper",
+      "motorcycle (chopper)",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "description": "Standout vehicle, Chopper set: motorcycle (chopper). One-off LCC Avarus chopper with a custom finish. Parked outside Jacob's Tavern in Millport. Sources: PowerPyx (Chopper #5), cross-checked with Open GTA 6 Map (CC BY 4.0).",
+    "check": {
+      "powerpyx": "https://www.powerpyx.com/gta-6-chopper-standout-vehicle-locations/",
+      "powerpyxEntry": "Chopper #5",
+      "ogm": "standout-vehicle-159"
+    }
+  },
+  {
+    "id": "vehicle-gold-rush-tempesta",
+    "record": "L29",
+    "gtadbName": "Cirque de Cuisine",
+    "name": "Gold Rush Tempesta",
+    "category": "standout",
+    "type": "collectible",
+    "area": "Ocean Beach",
+    "make": "Pegassi",
+    "set": "Blinged Up",
+    "vehicleType": "supercar",
+    "aliases": [
+      "gold rush tempesta",
+      "pegassi gold rush tempesta",
+      "pegassi",
+      "tempesta",
+      "blinged up",
+      "supercar",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "description": "Standout vehicle, Blinged Up set: supercar. Gold Pegassi Tempesta supercar. Parked at the roadside by the entrance of Cirque de Cuisine in Ocean Beach. Save and reload if it is missing. Sources: PowerPyx (Blinged Up #9), cross-checked with Open GTA 6 Map (CC BY 4.0).",
+    "check": {
+      "powerpyx": "https://www.powerpyx.com/gta-6-blinged-up-standout-vehicle-locations/",
+      "powerpyxEntry": "Blinged Up #9",
+      "ogm": "standout-vehicle-240"
+    }
+  },
+  {
+    "id": "vehicle-ghosts-exposed-parkland",
+    "record": "L3844",
+    "gtadbName": "Halloween House",
+    "name": "Ghosts Exposed Parkland",
+    "category": "standout",
+    "type": "collectible",
+    "area": "Capri",
+    "make": "Declasse",
+    "set": "Leonida Man",
+    "vehicleType": "sedan",
+    "aliases": [
+      "ghosts exposed parkland",
+      "declasse ghosts exposed parkland",
+      "declasse",
+      "parkland",
+      "leonida man",
+      "sedan",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "description": "Standout vehicle, Leonida Man set: sedan. Declasse Parkland with a home-made ghost-hunting paint job. Parked in front of the Halloween-decorated house in Capri (the black house on the map). Sources: PowerPyx (Leonida Man #16), cross-checked with Open GTA 6 Map (CC BY 4.0).",
+    "check": {
+      "powerpyx": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+      "powerpyxEntry": "Leonida Man #16",
+      "ogm": "standout-vehicle-055"
+    }
+  },
+  {
+    "id": "vehicle-yesteryear-boomazoom",
+    "record": "L3308",
+    "gtadbName": "Dirt Merchant",
+    "name": "Yesteryear Boomazoom",
+    "category": "standout",
+    "type": "collectible",
+    "area": "Port Gellhorn",
+    "make": "Maibatsu",
+    "set": "Leonida Man",
+    "vehicleType": "mobility scooter",
+    "aliases": [
+      "yesteryear boomazoom",
+      "maibatsu yesteryear boomazoom",
+      "maibatsu",
+      "boomazoom",
+      "leonida man",
+      "mobility scooter",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "description": "Standout vehicle, Leonida Man set: mobility scooter. Blue-and-red Maibatsu mobility scooter. Parked in the back corner behind the Dirt Merchants bike shop in the south of Port Gellhorn. Save and reload if it isn't there. Sources: PowerPyx (Leonida Man #30), cross-checked with Open GTA 6 Map (CC BY 4.0).",
+    "check": {
+      "powerpyx": "https://www.powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/",
+      "powerpyxEntry": "Leonida Man #30",
+      "ogm": "standout-vehicle-122"
+    }
+  },
+  {
+    "id": "vehicle-pop-art-cypher",
+    "record": "L486",
+    "gtadbName": "Panos Plaza",
+    "name": "Pop Art Cypher",
+    "category": "standout",
+    "type": "collectible",
+    "area": "Bayside",
+    "make": "Übermacht",
+    "set": "Fine Art",
+    "vehicleType": "coupe",
+    "aliases": [
+      "pop art cypher",
+      "übermacht pop art cypher",
+      "übermacht",
+      "ubermacht",
+      "cypher",
+      "fine art",
+      "coupe",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "description": "Standout vehicle, Fine Art set: coupe. Übermacht Cypher coupe covered in a bright pop-art design. In the middle of the parking garage under Panos Plaza in Bayside, between the two staircases. Save and reload if it hasn't spawned. Sources: PowerPyx (Fine Art #11), cross-checked with Open GTA 6 Map (CC BY 4.0).",
+    "check": {
+      "powerpyx": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+      "powerpyxEntry": "Fine Art #11",
+      "ogm": "standout-vehicle-241"
+    }
+  },
+  {
+    "id": "vehicle-enforcer-coquette",
+    "record": "L3685",
+    "gtadbName": "Capri Police Station",
+    "name": "Enforcer Coquette",
+    "category": "standout",
+    "type": "collectible",
+    "area": "Capri",
+    "make": "Invetero",
+    "set": "Law & Order",
+    "vehicleType": "sports car",
+    "aliases": [
+      "enforcer coquette",
+      "invetero enforcer coquette",
+      "invetero",
+      "coquette",
+      "law & order",
+      "sports car",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "description": "Standout vehicle, Law & Order set: sports car. Promotional police-themed Invetero Coquette. On the round display stand in front of the Capri police station entrance. You need the Key Cloner to take it. Sources: PowerPyx (Law & Order #3), cross-checked with Open GTA 6 Map (CC BY 4.0).",
+    "check": {
+      "powerpyx": "https://www.powerpyx.com/gta-6-law-order-standout-vehicle-locations/",
+      "powerpyxEntry": "Law & Order #3",
+      "ogm": "standout-vehicle-053"
+    }
+  },
+  {
+    "id": "vehicle-millionaire-bmx",
+    "record": "L6315",
+    "gtadbName": "Payday Loans Store",
+    "name": "Millionaire BMX",
+    "category": "standout",
+    "type": "collectible",
+    "area": "Little Cuba",
+    "make": "Tuff",
+    "set": "Pedal Power",
+    "vehicleType": "BMX bike",
+    "aliases": [
+      "millionaire bmx",
+      "tuff millionaire bmx",
+      "tuff",
+      "bmx",
+      "pedal power",
+      "bmx bike",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "description": "Standout vehicle, Pedal Power set: BMX bike. Gold Tuff BMX. In the garage downstairs at the Payday Loans store in Little Cuba. You can only break in after a Chapter 3 story mission. Sources: PowerPyx (Pedal Power #6), cross-checked with Open GTA 6 Map (CC BY 4.0).",
+    "check": {
+      "powerpyx": "https://www.powerpyx.com/gta-6-pedal-power-standout-vehicle-locations/",
+      "powerpyxEntry": "Pedal Power #6",
+      "ogm": "standout-vehicle-244"
+    }
+  },
+  {
+    "id": "vehicle-king-of-swing-youga",
+    "record": "L4779",
+    "gtadbName": "Paradise RV Park",
+    "name": "King of Swing Youga",
+    "category": "standout",
+    "type": "collectible",
+    "area": "Paradise RV Park, east of Watson Bay",
+    "make": "Bravado",
+    "set": "Fine Art",
+    "vehicleType": "van",
+    "aliases": [
+      "king of swing youga",
+      "bravado king of swing youga",
+      "bravado",
+      "youga",
+      "fine art",
+      "van",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "description": "Standout vehicle, Fine Art set: van. Bravado Youga van painted in bright floral patterns. In the parking area of Paradise RV Park, east of Watson Bay. Sources: PowerPyx (Fine Art #10), cross-checked with Open GTA 6 Map (CC BY 4.0).",
+    "check": {
+      "powerpyx": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+      "powerpyxEntry": "Fine Art #10",
+      "ogm": "standout-vehicle-281"
+    }
+  },
+  {
+    "id": "vehicle-darkling-dominator",
+    "record": "L281",
+    "gtadbName": "Gellhorn International Raceway",
+    "name": "Darkling Dominator",
+    "category": "standout",
+    "type": "collectible",
+    "area": "Gellhorn International Raceway",
+    "make": "Vapid",
+    "set": "Stock Car",
+    "vehicleType": "stock car (muscle car)",
+    "aliases": [
+      "darkling dominator",
+      "vapid darkling dominator",
+      "vapid",
+      "dominator",
+      "stock car",
+      "stock car (muscle car)",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "description": "Standout vehicle, Stock Car set: stock car (muscle car). Pink Vapid Dominator track car with white rally stripes. In a garage in the middle of Gellhorn International Raceway, Port Gellhorn. Sources: PowerPyx (Stock Car #5), cross-checked with Open GTA 6 Map (CC BY 4.0).",
+    "check": {
+      "powerpyx": "https://www.powerpyx.com/gta-6-stock-car-standout-vehicle-locations/",
+      "powerpyxEntry": "Stock Car #5",
+      "ogm": "standout-vehicle-204"
+    }
+  },
+  {
+    "id": "vehicle-blood-moon-bandito",
+    "record": "L1570",
+    "gtadbName": "Boone Speedway",
+    "name": "Blood Moon Bandito",
+    "category": "standout",
+    "type": "collectible",
+    "area": "Boone Speedway, Hamlet",
+    "make": "BF",
+    "set": "All-Terrain",
+    "vehicleType": "off-road buggy",
+    "aliases": [
+      "blood moon bandito",
+      "bf blood moon bandito",
+      "bf",
+      "bandito",
+      "all-terrain",
+      "off-road buggy",
+      "standout vehicle",
+      "standout",
+      "rare car",
+      "unique car",
+      "secret car"
+    ],
+    "description": "Standout vehicle, All-Terrain set: off-road buggy. Off-road BF Bandito. At Boone Speedway in Hamlet, under a blue tent near the race car rental. The pin marks the speedway, so look around the tents. Sources: PowerPyx (All-Terrain #1), cross-checked with Open GTA 6 Map (CC BY 4.0).",
+    "check": {
+      "powerpyx": "https://www.powerpyx.com/gta-6-all-terrain-standout-vehicle-locations/",
+      "powerpyxEntry": "All-Terrain #1",
+      "ogm": "standout-vehicle-077"
+    }
+  }
+]

@@ -26,6 +26,7 @@ export const CATEGORY_IDS = [
   "jewelry",
   "electronics",
   "food",
+  "standout",
 ] as const;
 export type PinCategory = (typeof CATEGORY_IDS)[number];
 
@@ -38,7 +39,8 @@ export interface CategoryInfo {
   keywords: string[];
 }
 
-export type CategoryGroupId = "shops" | "money" | "going-out" | "getting-around" | "stay";
+/** "collect" is map-only: it is left out of CATEGORY_GROUPS on purpose, so the submit form does not offer it (standout vehicles are curated pins). */
+export type CategoryGroupId = "shops" | "money" | "going-out" | "getting-around" | "stay" | "collect";
 
 export const CATEGORY_GROUPS: { id: CategoryGroupId; label: string }[] = [
   { id: "shops", label: "Shops & vendors" },
@@ -69,6 +71,12 @@ export const CATEGORIES: Record<PinCategory, CategoryInfo> = {
   electronics: { label: "Electronics stores", short: "Electronics", group: "shops", keywords: ["tech", "phones", "computers", "tv", "gadgets"] },
   food: { label: "Food & drink", short: "Food", group: "shops", keywords: ["restaurant", "cafe", "diner", "fast food", "burger", "vendor", "takeaway", "ice cream"] },
   safehouse: { label: "Safehouses", short: "Safehouses", group: "stay", keywords: ["safehouse", "apartment", "hideout", "house", "motel", "suite"] },
+  standout: {
+    label: "Standout vehicles",
+    short: "Standout vehicle",
+    group: "collect",
+    keywords: ["standout", "standout vehicle", "standout car", "rare car", "rare vehicle", "unique car", "secret car", "one-off", "special car", "vehicle collection", "waink"],
+  },
 };
 
 export const isCategory = (v: unknown): v is PinCategory => typeof v === "string" && (CATEGORY_IDS as readonly string[]).includes(v);
