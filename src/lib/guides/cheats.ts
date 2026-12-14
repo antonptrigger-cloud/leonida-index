@@ -28,6 +28,8 @@ export interface CheatCode {
 const A: Record<string, string> = { U: "↑", D: "↓", L: "←", R: "→" };
 export const arrows = (code: string) => code.split("").map((c) => A[c]).join(" ");
 const WORD: Record<string, string> = { U: "Up", D: "Down", L: "Left", R: "Right" };
+/** Anchor id for a code group heading, e.g. "group-spawn-vehicles". */
+export const groupId = (title: string) => "group-" + title.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 /** "Up, Right, Down…" for screen readers and copy-to-clipboard. */
 export const spoken = (code: string) => code.split("").map((c) => WORD[c]).join(", ");
 
