@@ -250,7 +250,7 @@ function buildItems(): Item[] {
 
   // Section hubs, pinned by rule (see relatedFor): all missions for mission pages, all guides for news.
   items.push(
-    { href: "/guides/missions", title: "All missions in order", label: "Walkthrough hub", section: "guide", blurb: "Every story mission in order, with walkthroughs as they go live.", hub: true, tags: new Set(), date: "" },
+    { href: "/guides/missions", title: "All missions in order", label: "Walkthrough hub", section: "guide", blurb: "All 93 story missions in order across all 5 chapters, with walkthroughs.", hub: true, tags: new Set(), date: "" },
     { href: "/guides", title: "All guides", label: "Guides hub", section: "guide", blurb: "Missions, money, trophies, the wanted system and more.", hub: true, tags: new Set(), date: "" },
   );
 

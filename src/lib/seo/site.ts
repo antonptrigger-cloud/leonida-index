@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { FAQ_UPDATED, LAST_VERIFIED, MISSIONS, missionPath } from "@/lib/guides/missions";
-import { HUB_VERIFIED } from "@/lib/guides/story";
+import { MISSIONS_HUB_CHECKED } from "@/lib/guides/missions-hub";
 import { MONEY_VERIFIED } from "@/lib/guides/money";
 import { TROPHIES_VERIFIED } from "@/lib/guides/trophies";
 import { COLLECT_VERIFIED } from "@/lib/guides/collectibles";
@@ -218,13 +218,13 @@ export const ROUTES: Record<string, RouteSeo> = {
     updated: BASICS_UPDATED,
   },
   "/guides/missions": {
-    title: "GTA 6 Walkthrough: All Missions in Order",
-    description: "Every GTA 6 story mission in order across five chapters, with mission counts, spoiler-blurred chapter lists and links to each walkthrough as it goes live.",
+    title: "GTA 6 Missions in Order: All 93 Across All 5 Chapters",
+    description: "All 93 GTA 6 story missions in order across all 5 chapters. Find your next mission, check what's missable, see patch fixes and open spoiler-safe walkthroughs.",
     crumb: "Missions",
     kind: "collection",
     changeFrequency: "daily",
     priority: 0.9,
-    updated: HUB_VERIFIED,
+    updated: MISSIONS_HUB_CHECKED,
   },
   "/guides/money": {
     title: "GTA 6 Money Guide: Fastest Ways to Earn Cash",
@@ -239,12 +239,12 @@ export const ROUTES: Record<string, RouteSeo> = {
   "/guides/cheats": {
     title: "GTA 6 Cheats: All 61 Codes and How to Unlock Them",
     description:
-      "All 61 GTA 6 cheat codes, Drunk included, with each unlock challenge. Checked against five main outlets after the 8 Dec patch. None patched. How to enter them.",
+      "All 61 GTA 6 cheat codes for PS5 and Xbox, with D-pad inputs, what each does and how to unlock it. Cheats switch off saving and trophies. Updated 14 Dec.",
     crumb: "Cheats",
     kind: "article",
     changeFrequency: "daily",
     priority: 0.85,
-    updated: "2026-12-09T08:11:00+10:00",
+    updated: "2026-12-14T12:00:00+10:00",
     published: "2026-11-19",
   },
   "/guides/trophies": {
@@ -382,8 +382,8 @@ export const ROUTES: Record<string, RouteSeo> = {
     published: BIGFOOT_PUBLISHED,
   },
   "/guides/secret-vehicles": {
-    title: "GTA 6 Rare Cars & Secret Vehicles: Where to Find Them",
-    description: "Where to find GTA 6's rare cars and secret vehicles: the Lazer jet, fastest cars, Girlypop standouts and Key Lento finds, each labelled Confirmed or Reported.",
+    title: "GTA 6 Standout Vehicles & Rare Cars: Where to Find Them",
+    description: "Updated 14 Dec: where to find GTA 6's standout vehicles and rare cars, from the Lazer jet and the fastest car to all 16 Girlypop cars, with sources.",
     crumb: "Secret Vehicles",
     kind: "article",
     changeFrequency: "weekly",
