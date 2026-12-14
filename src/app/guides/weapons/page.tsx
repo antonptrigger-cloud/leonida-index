@@ -51,7 +51,7 @@ export default function WeaponsGuide() {
       </SpoilerWarning>
 
       <div className="grid gap-10x lg:grid-cols-12">
-        <div className="lg:col-span-8">
+        <div className="min-w-0 lg:col-span-8">
           <div className="max-w-2xl space-y-4x text-lg text-ink-2">
             <p>
               Picking up a gun in GTA 6 is not the same as owning it. GameSpot and GamesRadar+ both say the weapons system was reworked: a firearm can vanish after a mission, after you sleep, or after you are busted, unless you have actually saved it

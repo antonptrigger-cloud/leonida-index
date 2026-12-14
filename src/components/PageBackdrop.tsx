@@ -27,6 +27,12 @@ export const BACKDROPS = {
   marina: { file: "official-marina", w: 1600, h: 900, pos: "50% 55%", official: true },
   /** Alias for region and swamp-mood pages. */
   swamp: { file: "official-swamp", w: 1600, h: 900, pos: "50% 45%", official: true },
+  /** Neon street at night with a police car (Ocean View). Cheats guide. Same file as the "wanted" card shot. */
+  cheats: { file: "wanted", dir: "/images/topics", w: 1280, h: 720, pos: "62% 45%", official: true },
+  /** Jason and Lucia holding up a store in masks. Missions hub. Same file as the "missions" card shot. */
+  missions: { file: "money-store-job", dir: "/secrets", w: 1600, h: 900, pos: "60% 35%", official: true },
+  /** Pink custom car on a Vice City street. Secret vehicles guide. Same file as the "cars" card shot. */
+  vehicles: { file: "cars", dir: "/images/topics", w: 1280, h: 720, pos: "65% 55%", official: true },
 } as const;
 
 export type BackdropId = keyof typeof BACKDROPS;
@@ -64,7 +70,7 @@ export function PageBackdrop({
 }) {
   const b = BACKDROPS[id];
   const d = DIM[dim];
-  const base = `/backgrounds/${b.file}`;
+  const base = `${"dir" in b ? b.dir : "/backgrounds"}/${b.file}`;
   const mask = fadeTop
     ? "linear-gradient(180deg, transparent 0%, #000 22%, #000 100%)"
     : undefined;

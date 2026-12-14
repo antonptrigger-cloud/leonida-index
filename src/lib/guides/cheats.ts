@@ -8,8 +8,9 @@
  * Must not import from src/lib/seo (site.ts imports it).
  */
 
-export const CHEATS_VERIFIED = "2026-12-09";
-export const CHEATS_VERIFIED_LABEL = "9 Dec 2026";
+/** 14 Dec 2026: all 61 codes re-checked against GamesRadar+, GameSpot and PowerPyx; patch notes re-read. */
+export const CHEATS_VERIFIED = "2026-12-14";
+export const CHEATS_VERIFIED_LABEL = "14 Dec 2026";
 
 export interface CheatCode {
   name: string;
@@ -26,6 +27,9 @@ export interface CheatCode {
 
 const A: Record<string, string> = { U: "↑", D: "↓", L: "←", R: "→" };
 export const arrows = (code: string) => code.split("").map((c) => A[c]).join(" ");
+const WORD: Record<string, string> = { U: "Up", D: "Down", L: "Left", R: "Right" };
+/** "Up, Right, Down…" for screen readers and copy-to-clipboard. */
+export const spoken = (code: string) => code.split("").map((c) => WORD[c]).join(", ");
 
 export interface CodeGroup {
   title: string;
@@ -147,11 +151,21 @@ export const CHEATS_FAQ: { question: string; answer: string }[] = [
   {
     question: "Were any cheats patched?",
     answer:
-      "Rockstar's notes for the 30 November update and the 8 December update (version 1.003.001 on PS5, per IGN) don't mention cheats, and we found no main outlet reporting a cheat being removed or changed (as of 9 December 2026).",
+      "No code has changed. Rockstar's notes for the 30 November and 8 December updates don't mention cheats, and we found no main outlet reporting a cheat removed or changed (as of 14 December 2026). The 30 November notes do fix stunt jumps not registering, wanted levels not working correctly and Progress menu entries not updating. Some unlock challenges count stunt jumps and wanted escapes, and the Cheats list lives in the Progress menu, so if a challenge looked stuck before 30 November, check it again. Rockstar's notes don't link those fixes to cheats.",
   },
   {
     question: "Do cheats work on Xbox as well as PS5?",
-    answer: "GamesRadar+ lists the same entry method for PS5 and Xbox Series X|S: hold LB and RB instead of L1 and R1.",
+    answer: "Yes. GamesRadar+ lists the same entry method for PS5 and Xbox Series X|S: hold LB and RB instead of L1 and R1.",
+  },
+  {
+    question: "Are there GTA 6 cheats on PC?",
+    answer:
+      "No. GTA 6 is out on PS5 and Xbox Series X|S only, and Rockstar hasn't announced a PC version (as of 14 December 2026), so there are no PC cheat codes. Be wary of sites offering them.",
+  },
+  {
+    question: "Is there an invincibility or god mode cheat?",
+    answer:
+      "Not among the 61 codes the outlets list. The closest are No Fall Damage, Body Armor and Repair Vehicle, all in the Player group.",
   },
 ];
 
@@ -194,7 +208,7 @@ export const CHEATS_SOURCES = [
   {
     label: "Rockstar Support: GTAVI Title Update 930.087.001 Notes (sections dated 8 Dec and 30 Nov 2026)",
     url: "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
-    used: "Patch notes: neither update mentions cheats",
+    used: "Patch notes: neither update mentions cheats; the 30 Nov section fixes stunt jumps, wanted levels and Progress menu entries",
   },
   {
     label: "IGN: GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes (8 Dec 2026)",

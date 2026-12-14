@@ -8,13 +8,20 @@ import { Related } from "@/components/Related";
 import { MissionSearch } from "@/components/guides/MissionSearch";
 import { Spoiler } from "@/components/guides/Spoiler";
 import { SourcesList, SpoilerWarning } from "@/components/guides/MissionBits";
+import { JumpChips } from "@/components/guides/JumpChips";
+import {
+  BEFORE_YOU_START,
+  HUB_FAQ_EXTRA,
+  MISSIONS_HUB_CHECKED,
+  MISSIONS_HUB_CHECKED_LABEL,
+  PATCHED_MISSIONS,
+  PATCH_NOTES_LINKS,
+} from "@/lib/guides/missions-hub";
 import { MISSIONS, ORDER_NOTE, missionChapter, missionPath } from "@/lib/guides/missions";
 import { buildMissionSearchIndex, guideForStoryMission } from "@/lib/guides/mission-search";
 import {
   HUB_FAQ,
   HUB_SOURCES,
-  HUB_VERIFIED,
-  HUB_VERIFIED_LABEL,
   STORY_CHAPTERS,
   PCGAMER_TOTAL,
   STORY_TOTAL,
@@ -25,6 +32,27 @@ export const metadata = metaFor("/guides/missions");
 
 const HIDDEN_LABEL = "Hidden (major spoiler)";
 const SEARCH_ITEMS = buildMissionSearchIndex();
+const FAQ_ITEMS = [...HUB_FAQ, ...HUB_FAQ_EXTRA];
+const HUB_EXTRA_SOURCES = [
+  {
+    label: "Rockstar Support: GTAVI Title Update 930.087.001 Notes (sections dated 8 Dec and 30 Nov 2026)",
+    url: "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+    used: "The four patched missions in the patch-fix box",
+  },
+];
+const JUMPS = [
+  { href: "#before", label: "Before you start" },
+  { href: "#find", label: "Find a mission" },
+  ...STORY_CHAPTERS.map((c) => ({ href: `#ch${c.number}`, label: `Chapter ${c.number}` })),
+  { href: "#patch-fixes", label: "Patch fixes" },
+  { href: "#tips", label: "Tips" },
+  { href: "#faq", label: "FAQ" },
+];
+const Label = ({ label, by }: { label: "confirmed" | "reported"; by: string }) => (
+  <span className={`mt-2x block text-[0.65rem] font-bold uppercase tracking-[0.18em] ${label === "confirmed" ? "text-turq" : "text-orange"}`}>
+    {label === "confirmed" ? "Confirmed" : "Reported"} · <span className="normal-case tracking-normal text-muted">{by}</span>
+  </span>
+);
 
 function ChapterList({ chapterNumber }: { chapterNumber: number }) {
   const chapter = STORY_CHAPTERS.find((c) => c.number === chapterNumber)!;
@@ -83,10 +111,10 @@ export default function MissionsIndex() {
       <PageSchema path="/guides/missions" breadcrumbs={false} />
       <Breadcrumbs path="/guides/missions" />
       <PageHeader
-        backdrop="boat"
-        kicker={`Mission guides · ${STORY_CHAPTERS.length} chapters · ${STORY_TOTAL} story missions`}
+        backdrop="missions"
+        kicker={`Mission guides · all ${STORY_CHAPTERS.length} chapters · ${STORY_TOTAL} story missions`}
         title="GTA 6 Missions in Order"
-        verified={HUB_VERIFIED_LABEL}
+        verified={MISSIONS_HUB_CHECKED_LABEL}
         source="PC Gamer, Press Start, Push Square, VGC, PowerPyx"
       />
 
@@ -94,8 +122,26 @@ export default function MissionsIndex() {
         Chapter 1 mission titles are visible. Chapters 2 to 5 sit behind the spoiler blur, and three missions are hidden outright because their names alone give away major story moments.
       </SpoilerWarning>
 
+      <JumpChips items={JUMPS} />
+
       <div className="grid gap-10x lg:grid-cols-12">
-        <div className="lg:col-span-8">
+        <div className="min-w-0 lg:col-span-8">
+          <section aria-labelledby="before" className="mb-16x">
+            <h2 id="before" className="vc-display text-3xl text-ink">Before you start</h2>
+            <ul className="mt-4x grid max-w-2xl gap-3x sm:grid-cols-2">
+              {BEFORE_YOU_START.map((b) => (
+                <li key={b.title} className="vc-card p-4x">
+                  <p className="font-semibold text-ink">{b.title}</p>
+                  <p className="mt-1x text-sm text-ink-2">{b.body}</p>
+                  <Label label={b.label} by={b.by} />
+                </li>
+              ))}
+            </ul>
+            <p className="mt-3x max-w-2xl text-sm text-muted">
+              More on saves and replays in our <Link href="/guides/retry-and-replay-missions" className="text-orange hover:text-pink">retry and replay guide</Link> and <Link href="/guides/saving" className="text-orange hover:text-pink">saving guide</Link>.
+            </p>
+          </section>
+
           <section aria-labelledby="intro">
             <h2 id="intro" className="sr-only">Overview</h2>
             <div className="max-w-2xl space-y-4x text-lg text-ink-2">
@@ -105,6 +151,16 @@ export default function MissionsIndex() {
               <p>
                 Press Start counts <strong className="text-ink">{STORY_TOTAL} story missions across five chapters</strong>, taken from the in-game Story Recap. PC Gamer&apos;s list totals {PCGAMER_TOTAL}, so treat the count as <strong className="text-orange">Reported</strong>. We flag the differences inside the affected chapters.
               </p>
+            </div>
+          </section>
+
+          <section aria-labelledby="find" className="mt-16x">
+            <h2 id="find" className="vc-display text-3xl text-ink">Find a mission</h2>
+            <p className="mt-2x max-w-2xl text-sm text-muted">
+              Search by mission name, or by chapter and number, such as &ldquo;chapter 3 mission 22&rdquo; or &ldquo;ch3 m22&rdquo;. Matching names appear in the results. The lists below stay blurred until you reveal them.
+            </p>
+            <div className="mt-6x">
+              <MissionSearch items={SEARCH_ITEMS} />
             </div>
           </section>
 
@@ -118,15 +174,6 @@ export default function MissionsIndex() {
             </ol>
           </section>
 
-          <section aria-labelledby="find" className="mt-16x">
-            <h2 id="find" className="vc-display text-3xl text-ink">Find a mission</h2>
-            <p className="mt-2x max-w-2xl text-sm text-muted">
-              Search by mission name, or by chapter and number, such as &ldquo;chapter 3 mission 22&rdquo; or &ldquo;ch3 m22&rdquo;. Matching names appear in the results. The lists below stay blurred until you reveal them.
-            </p>
-            <div className="mt-6x">
-              <MissionSearch items={SEARCH_ITEMS} />
-            </div>
-          </section>
 
           <section aria-labelledby="glance" className="mt-16x">
             <h2 id="glance" className="vc-display text-3xl text-ink">Chapters at a glance</h2>
@@ -201,14 +248,38 @@ export default function MissionsIndex() {
             </section>
           ))}
 
+          <section aria-labelledby="patch-fixes" className="mt-16x">
+            <h2 id="patch-fixes" className="vc-display text-3xl text-ink">Patch fixes that affect missions</h2>
+            <p className="mt-4x max-w-2xl text-ink-2">
+              Stuck on a mission? Rockstar&apos;s 30 November and 8 December updates fixed blockers in four missions. Update the game first, then try again. The mission names come from Chapters 2 to 4, so they&apos;re blurred.
+            </p>
+            <div className="mt-4x max-w-2xl">
+              <Spoiler label="the four patched missions">
+                <ul className="flex flex-col gap-3x">
+                  {PATCHED_MISSIONS.map((p) => (
+                    <li key={p.mission} className="vc-bar text-ink-2">
+                      <strong className="text-ink">{p.mission}</strong> <span className="text-xs text-muted">({p.date})</span>
+                      <span className="block text-sm">{p.fix}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-3x text-sm text-muted">Confirmed: Rockstar Support patch notes. The 30 November notes also fix the map blip for &lsquo;It&apos;s a Date&rsquo; disappearing.</p>
+              </Spoiler>
+            </div>
+            <p className="mt-4x flex flex-wrap gap-3x">
+              {PATCH_NOTES_LINKS.map((l) => (
+                <Link key={l.href} href={l.href} className="vc-chip min-h-[2.5rem] px-4x text-sm hover:text-ink">
+                  {l.label} →
+                </Link>
+              ))}
+            </p>
+          </section>
+
           <section aria-labelledby="tips" className="mt-16x">
             <h2 id="tips" className="vc-display text-3xl text-ink">Tips</h2>
             <ul className="mt-4x flex max-w-2xl flex-col gap-4x">
               <li className="vc-bar text-ink-2">
-                <strong className="text-ink">Don&apos;t grind cash in Chapter 1.</strong> PowerPyx says the money you hold at the end of the chapter doesn&apos;t carry into the next one. Our <Link href="/guides/money" className="text-orange hover:text-pink">money guide</Link> has the details.
-              </li>
-              <li className="vc-bar text-ink-2">
-                <strong className="text-ink">Keep a manual save before each chapter.</strong> PowerPyx says GTA 6 has no mission replay.
+                <strong className="text-ink">Don&apos;t grind cash in Chapter 1.</strong> It&apos;s lost when the chapter ends (see Before you start). Our <Link href="/guides/money" className="text-orange hover:text-pink">money guide</Link> has better ways to earn later.
               </li>
               <li className="vc-bar text-ink-2">
                 <strong className="text-ink">The list isn&apos;t strict.</strong> {ORDER_NOTE}
@@ -224,9 +295,9 @@ export default function MissionsIndex() {
             </ul>
           </section>
 
-          <Faq items={HUB_FAQ} />
+          <Faq items={FAQ_ITEMS} />
 
-          <SourcesList sources={HUB_SOURCES} verified={{ iso: HUB_VERIFIED, label: HUB_VERIFIED_LABEL }} />
+          <SourcesList sources={[...HUB_SOURCES, ...HUB_EXTRA_SOURCES]} verified={{ iso: MISSIONS_HUB_CHECKED, label: MISSIONS_HUB_CHECKED_LABEL }} />
         </div>
 
         <aside className="flex flex-col gap-6x lg:col-span-4">
@@ -240,7 +311,7 @@ export default function MissionsIndex() {
               Mission names are facts, but the order and counts come from outlet lists. We use PC Gamer, Press Start, Push Square and VGC, with PowerPyx for the optional labels, and mark anything the lists disagree on as <strong className="text-orange">Reported</strong>.
             </p>
             <p className="mt-3x text-xs text-muted">
-              Last verified <time dateTime={HUB_VERIFIED}>{HUB_VERIFIED_LABEL}</time>.
+              Last verified <time dateTime={MISSIONS_HUB_CHECKED}>{MISSIONS_HUB_CHECKED_LABEL}</time>.
             </p>
           </div>
           <div className="vc-card p-6x">

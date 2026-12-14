@@ -8,6 +8,8 @@ import { Related } from "@/components/Related";
 import { Spoiler } from "@/components/guides/Spoiler";
 import { SourcesList } from "@/components/guides/MissionBits";
 import { namesStory } from "@/lib/spoiler-sources";
+import { JumpChips } from "@/components/guides/JumpChips";
+import { CODES, arrows, spoken } from "@/lib/guides/cheats";
 import {
   AIRCRAFT,
   BEST,
@@ -100,6 +102,19 @@ function VehicleTable({ caption, rows }: { caption: string; rows: VehicleRow[] }
   );
 }
 
+/** Cheats whose unlock is discovering a vehicle (Girlypop set, Ridgway, Martha's Vamos and three spawn cheats). */
+const VEHICLE_CHEATS = CODES.filter((c) => c.unlock.startsWith("Discover"));
+const JUMPS = [
+  { href: "#aircraft", label: "Jets & planes" },
+  { href: "#best", label: "Fastest cars" },
+  { href: "#girlypop", label: "Girlypop" },
+  { href: "#key-lento", label: "Key Lento" },
+  { href: "#needed-for", label: "Unlocks cheats" },
+  { href: "#parked", label: "Parked supercars" },
+  { href: "#tips", label: "Tips" },
+  { href: "#faq", label: "FAQ" },
+];
+
 const hiddenSources = SECRETVEH_SOURCES.filter((s) => s.spoiler || namesStory(s.label, s.url, s.used));
 const openSources = SECRETVEH_SOURCES.filter((s) => !hiddenSources.includes(s));
 
@@ -109,12 +124,14 @@ export default function SecretVehiclesGuide() {
       <PageSchema path="/guides/secret-vehicles" breadcrumbs={false} />
       <Breadcrumbs path="/guides/secret-vehicles" />
       <PageHeader
-        backdrop="boat"
-        kicker="Guide · Jets, supercars, Girlypop cars and Key Lento standouts"
-        title="GTA 6 Rare Cars and Secret Vehicles: Where to Find Them"
+        backdrop="vehicles"
+        kicker={`Guide · ${POWERPYX_COUNTS.standout} standouts · Jets, supercars and Girlypop cars`}
+        title="GTA 6 Secret and Standout Vehicles"
         verified={SECRETVEH_VERIFIED_LABEL}
         source="PC Gamer, GameSpot, PowerPyx, Push Square, GamesRadar+"
       />
+
+      <JumpChips items={JUMPS} />
 
       <div className="grid gap-10x lg:grid-cols-12">
         <div className="min-w-0 lg:col-span-8">
@@ -176,7 +193,7 @@ export default function SecretVehiclesGuide() {
           <section aria-labelledby="best" className="mt-16x">
             <H2 id="best">The fastest and best standout vehicles</H2>
             <p className="mt-4x max-w-2xl text-ink-2">
-              Standout vehicles are one-off versions of ordinary models. PowerPyx says they sit at fixed spots or come as rewards, and that none are needed for the 100% checklist<R />. These ten are the ones GameSpot, PC Gamer and GamesRadar+ single out.
+              Standout vehicles are one-off versions of ordinary models. PowerPyx says they sit at fixed spots or come as rewards. Outlets disagree on 100% completion: PowerPyx says standouts aren&apos;t needed for the checklist, while GameSpot says you&apos;ll need quite a few for 100% and for some cheats<R />. Some vehicles definitely unlock cheats: see <a href="#needed-for" className="text-orange hover:text-pink">vehicles that unlock cheats</a>. These ten are the ones GameSpot, PC Gamer and GamesRadar+ single out.
             </p>
             <VehicleTable caption="The fastest and best standout vehicles" rows={BEST} />
             <div className="mt-4x max-w-2xl">
@@ -189,7 +206,7 @@ export default function SecretVehiclesGuide() {
           <section aria-labelledby="girlypop" className="mt-16x">
             <H2 id="girlypop">Girlypop standouts</H2>
             <p className="mt-4x max-w-2xl text-ink-2">
-              GameSpot and PowerPyx both count {POWERPYX_COUNTS.girlypop} Girlypop vehicles<C />. PowerPyx says finding them all unlocks the Neon Jungle screen filter<R />. GameSpot says some are locked behind later chapters, and that you may need to reload your save before a car appears. Names are spelled as GameSpot prints them. The 16th car is in the blurred section below.
+              GameSpot and PowerPyx both count {POWERPYX_COUNTS.girlypop} Girlypop vehicles<C />. <strong className="text-ink">Needed for a cheat:</strong> finding all 16 unlocks the Neon Jungle screen filter, per GamesRadar+, GameSpot and PowerPyx<C />. See our <A href="/guides/cheats">cheats guide</A> for the code. GameSpot says some are locked behind later chapters, and that you may need to reload your save before a car appears. Names are spelled as GameSpot prints them. The 16th car is in the blurred section below.
             </p>
             <VehicleTable caption="Girlypop standout vehicles" rows={GIRLYPOP} />
           </section>
@@ -208,6 +225,23 @@ export default function SecretVehiclesGuide() {
               PowerPyx counts {POWERPYX_COUNTS.blingedUp} Blinged Up vehicles<R />. PowerPyx and PC Gamer both count {POWERPYX_COUNTS.throwback} throwback cars<C />. Each row below comes from one outlet, so each is Reported.
             </p>
             <VehicleTable caption="More standout vehicles" rows={MORE_STANDOUTS} />
+          </section>
+
+          <section aria-labelledby="needed-for" className="mt-16x">
+            <H2 id="needed-for">Vehicles that unlock cheats</H2>
+            <p className="mt-4x max-w-2xl text-ink-2">
+              After the story, these {VEHICLE_CHEATS.length} cheats unlock when you discover a vehicle, so they&apos;re worth ticking off while you explore. Unlock wording is as the outlets print it. Codes, sources and how to enter them are in our <A href="/guides/cheats">cheats guide</A>.
+            </p>
+            <ul className="mt-4x grid max-w-2xl gap-3x sm:grid-cols-2">
+              {VEHICLE_CHEATS.map((c) => (
+                <li key={c.name} className="vc-card p-4x">
+                  <p className="text-xs font-bold uppercase tracking-[0.18em] text-muted">Needed for</p>
+                  <p className="font-semibold text-ink">{c.name} cheat</p>
+                  <p className="mt-1x text-sm text-ink-2">{c.unlock}</p>
+                  <p className="mt-1x font-mono text-sm text-ink" aria-label={`Code: ${spoken(c.code)}`}>{arrows(c.code)}</p>
+                </li>
+              ))}
+            </ul>
           </section>
 
           <section aria-labelledby="parked" className="mt-16x">

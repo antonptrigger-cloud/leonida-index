@@ -48,7 +48,7 @@ export default function StripClubsGuide() {
       </SpoilerWarning>
 
       <div className="grid gap-10x lg:grid-cols-12">
-        <div className="lg:col-span-8">
+        <div className="min-w-0 lg:col-span-8">
           <div className="max-w-2xl space-y-4x text-lg text-ink-2">
             <p>
               There are three strip clubs in Leonida, according to PC Gamer, GameSpot, GamesRadar+, Polygon and PowerPyx: <strong className="text-ink">NINE1NINE</strong>, <strong className="text-ink">Delights Cabaret</strong> and <strong className="text-ink">Jack of Hearts</strong>
