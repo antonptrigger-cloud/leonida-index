@@ -1,5 +1,5 @@
 /**
- * Data for /guides/fix-jason-lucia-relationship. Checked 1 Dec 2026 against the cited pages.
+ * Data for /guides/fix-jason-lucia-relationship. Checked 1 Dec 2026 against the cited pages. Break-up wording corrected 15 Dec 2026: a permanent break-up is Reported (IGN puts the choice at Ch4 #25, VGC, Screen Rant, Beebom, Game8 and Games.gg at Ch5 #6).
  *
  * Rules: Confirmed = two main outlets or Rockstar. Reported = one main outlet, or outlets that differ, always named.
  * Main outlets used: IGN (Rob Nelson), VGC, PC Gamer, Polygon, GameSpot, GamesRadar+.
@@ -11,8 +11,8 @@
  */
 
 export const FIX_REL_PUBLISHED = "2026-12-01";
-export const FIX_REL_VERIFIED = "2026-12-01T22:40:00+10:00";
-export const FIX_REL_VERIFIED_LABEL = "1 Dec 2026";
+export const FIX_REL_VERIFIED = "2026-12-15T13:30:00+10:00";
+export const FIX_REL_VERIFIED_LABEL = "15 Dec 2026";
 
 export const FIX_REL_STEPS = [
   { name: "Check the meter", text: "Open the Jason and Lucia menu. VGC and Polygon both say your current level is shown there." },
@@ -41,7 +41,7 @@ export const FIX_REL_FAQ: { question: string; answer: string }[] = [
   {
     question: "Can Jason and Lucia break up for good?",
     answer:
-      "No. VGC and Polygon both say you cannot fully break them up, and Rob Nelson told IGN they remain partners in crime either way (Confirmed).",
+      "A permanent break-up is reported, not ruled out. VGC and Polygon said before release that you could not fully break them up, but IGN and several other outlets now describe a break-up choice for couples at a low relationship level, and IGN says it cannot be changed afterwards. The outlets disagree on where in the story the choice comes, so the details are blurred on this page (Reported). Rob Nelson told IGN they remain partners in crime either way (Confirmed).",
   },
   {
     question: "Does a low relationship change the story?",
@@ -69,7 +69,7 @@ export const FIX_REL_SOURCES = [
   {
     label: "Polygon: How romance works in GTA 6 (19 Nov 2026)",
     url: "https://www.polygon.com/gta-6-romance-guide-how-to-improve-relationship-level-grand-theft-auto/",
-    used: "Four levels, you cannot fully break them up, what raises and lowers the meter, and that a few mistakes will not ruin Hot Together",
+    used: "Four levels, its pre-release view that you cannot fully break them up (later reports differ, see the FAQ), what raises and lowers the meter, and that a few mistakes will not ruin Hot Together",
   },
   {
     label: "GameSpot: GTA 6 Romance Guide (18 Nov 2026)",

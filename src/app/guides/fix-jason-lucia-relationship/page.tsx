@@ -65,9 +65,25 @@ export default function FixJasonLuciaRelationshipGuide() {
             <H2 id="can-fix">Yes, you can usually fix it</H2>
             <div className="mt-4x max-w-2xl space-y-4x text-ink-2">
               <p>
-                You cannot break the pair up for good. VGC and Polygon both say so, and Rob Nelson told{" "}
-                <A href="https://www.ign.com/articles/gta-6-the-big-interview">IGN</A> that they remain partners in crime either way, with the benefit of working together whether they are romantically close or not<C />.
+                A permanent break-up is reported, not ruled out<R />. Before release, VGC and Polygon said you could not fully break them up, and Rob Nelson told{" "}
+                <A href="https://www.ign.com/articles/gta-6-the-big-interview">IGN</A> that they remain partners in crime either way, with the benefit of working together whether they are romantically close or not<C />. IGN and several other outlets have since described a break-up choice for couples at a low relationship level, and the outlets disagree on where in the story it comes. The details are blurred below.
               </p>
+              <div className="max-w-2xl">
+                <Spoiler label="where the break-up choice is reported">
+                  <p className="text-ink-2">
+                    IGN puts the choice at Chapter 4, Mission 25 (<A href="/guides/missions/chapter-4-mission-25">our guide</A>) and says the result cannot be changed afterwards. Five other outlets put it at Chapter 5, Mission 6 (<A href="/guides/missions/chapter-5-mission-6">our guide</A>): VGC, Screen Rant, Beebom, Game8 and Games.gg. IGN and Games.gg say it only appears at lower relationship levels, so keeping the meter up avoids it. Because the outlets differ, treat the placement as unsettled<R />.
+                  </p>
+                  <p className="mt-3x text-sm text-ink-2">
+                    Sources:{" "}
+                    <a href="https://www.ign.com/wikis/gta-6/Starting_From_Zero_Walkthrough" target="_blank" rel="noopener noreferrer nofollow" className="text-blue hover:text-pink">IGN</a>,{" "}
+                    <a href="https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/" target="_blank" rel="noopener noreferrer nofollow" className="text-blue hover:text-pink">VGC</a>,{" "}
+                    <a href="https://screenrant.com/gta-6-jason-lucia-stay-together-split-up-protective-custody/" target="_blank" rel="noopener noreferrer nofollow" className="text-blue hover:text-pink">Screen Rant</a>,{" "}
+                    <a href="https://beebom.com/gta-6-jason-lucia-break-up/" target="_blank" rel="noopener noreferrer nofollow" className="text-blue hover:text-pink">Beebom</a>,{" "}
+                    <a href="https://game8.co/games/GTA-6/archives/638905" target="_blank" rel="noopener noreferrer nofollow" className="text-blue hover:text-pink">Game8</a> and{" "}
+                    <a href="https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-can-you-break-up-with-lucia-or-jason/" target="_blank" rel="noopener noreferrer nofollow" className="text-blue hover:text-pink">Games.gg</a>.
+                  </p>
+                </Spoiler>
+              </div>
               <p>
                 GamesRadar+ adds one caveat: if a character has an Irredeemable Criminal Profile, the relationship may never recover<R />. No second main outlet has repeated that, so treat it as reported. The rest of this page assumes the meter can still move.
               </p>
@@ -148,7 +164,7 @@ export default function FixJasonLuciaRelationshipGuide() {
           <div className="vc-card p-6x">
             <h2 className="vc-kicker">The short version</h2>
             <p className="mt-4x text-sm text-ink-2">
-              Reply to texts, spend time together and use the affection prompts. You can usually rebuild the meter, even from the bottom. They will not break up for good.
+              Reply to texts, spend time together and use the affection prompts. You can usually rebuild the meter, even from the bottom. A permanent break-up is reported, not ruled out<R />, and the outlets disagree on where it happens (blurred in the guide).
             </p>
           </div>
           <div className="vc-card p-6x [border-left-color:#00d4ff]">
