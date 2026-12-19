@@ -8,7 +8,29 @@ export const metadata = metaFor(newsPath(SLUG));
 
 const L = "text-pink underline underline-offset-2";
 
+const TT_LAUNCH = "https://ir.take2games.com/node/32701";
+const POLY_60 = "https://www.polygon.com/grand-theft-auto-6-60-million-units-sold/";
+const GS_60 = "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/";
+const VICE_SALES = "https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/";
+const CIRCANA = "https://www.circana.com/post/top-10-video-games";
+const VERGE_CIRCANA = "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us";
+
+// 19 Dec 2026 update (approved by owner 19 Dec 2026, 7:58 PM AEST; re-read 19 Dec 2026, afternoon AEST):
+// - Take-Two, 20 Nov: "sold 32.5 million units pre-release" and "day one retail sales* reached $3.79 billion" (official release).
+// - Alinea Analytics: about 60 million copies in the first three weeks (Polygon and GameSpot, 10 Dec); 61.4 million copies and about $5.4 billion
+//   gross revenue as of 14 Dec, per Alinea's 15 Dec update (Vice, 16 Dec). Split 46.8 million PS5 (76.3%) and 14.6 million Xbox Series X|S (23.7%).
+//   All Alinea figures are estimates. GameSpot says Take-Two "has not shared any sales data about GTA 6 since November 20".
+// - Circana (November 2026 report, covered by The Verge on 17 Dec): "Grand Theft Auto VI delivered the biggest video game launch in US history in dollar sales."
+// - The brief mentioned "about 61.4M from an analyst"; every source we read attributes 61.4 million to Alinea Analytics, not a separate analyst.
+
 // Snapshot figures. Each row: figure, who estimated it, who reported it, as-of time.
+const LATEST_ROWS: React.ReactNode[][] = [
+  ["About 61.4 million copies and about $5.4 billion gross revenue (PS5: 46.8 million, 76.3%; Xbox Series X|S: 14.6 million, 23.7%)", "Alinea Analytics (estimate)", <Ext key="v" href={VICE_SALES}>Vice</Ext>, "As of 14 Dec, from Alinea's 15 Dec update"],
+  ["About 60 million copies in the first three weeks (21 days)", "Alinea Analytics (estimate)", <><Ext key="p" href={POLY_60}>Polygon</Ext>, <Ext key="g" href={GS_60}>GameSpot</Ext></>, "Reported 10 Dec"],
+  ["Biggest video game launch in US history in dollar sales; best-selling game life-to-date on PS5 and Xbox Series (dollar sales). No unit count given", "Circana (US market data)", <><Ext key="c" href={CIRCANA}>Circana</Ext>, <Ext key="tv" href={VERGE_CIRCANA}>The Verge</Ext></>, "November 2026 report, covered 17 Dec"],
+  ["32.5 million units sold pre-release; $3.79 billion in day-one retail sales", "Take-Two (official)", <Ext key="t" href={TT_LAUNCH}>Take-Two</Ext>, "20 Nov"],
+];
+
 const ROWS: React.ReactNode[][] = [
   ["24.58 million units via pre-purchases and launch-day sales, about $2.36 billion gross revenue (PS5: 18.44 million, $1.77 billion; Xbox Series X|S: 6.15 million, $588 million)", "Sensor Tower tracker (estimate)", <Ext key="g2" href="https://www.gamespot.com/articles/gta-6-has-sold-almost-8-million-copies-so-far-and-ps5-is-dominating-the-split-of-course/">GameSpot</Ext>, "Reported 19 Nov, 4:19 p.m. PST (10:19 AEST, 20 Nov)"],
   ["24.59 million units, over $2.36 billion; 75% on PlayStation", "Sensor Tower (estimate). Deadline names it for the $2.36 billion only", <Ext key="d" href="https://deadline.com/2026/11/gta-6-sales-launch-day-surge-videogame-1237229514/">Deadline</Ext>, "Reported 19 Nov (US time), \u201cless than 24 hours\u201d after launch"],
@@ -20,14 +42,36 @@ const ROWS: React.ReactNode[][] = [
 
 export default function Page() {
   return (
-    <NewsLayout slug={SLUG} kicker="News · Sales" title="GTA 6 sales: 24.6 million copies, estimated" source="GameSpot, Deadline, Reuters, CNBC, Sensor Tower">
+    <NewsLayout slug={SLUG} kicker="News · Sales" title="GTA 6 sales: 61.4 million copies estimated, and the biggest US launch ever" source="Take-Two, Alinea Analytics via Vice, Polygon and GameSpot, Circana, Sensor Tower">
       <Lede>
-        Sensor Tower now estimates GTA 6 at 24.58 million units and about $2.36 billion in gross revenue across pre-purchases and launch-day sales, GameSpot reports, up from the 19.05 million units and
-        $1.84 billion it estimated earlier on 19 November. PS5 makes up about 75% of the units. These are third-party estimates, not official numbers, but GameSpot reports that Take-Two CEO
-        Strauss Zelnick said on TBPN that the company is going to share official sales data soon. Rockstar and Take-Two had not published a GTA 6 sales figure in anything we found as of 11:05 AEST on 20 Nov.
+        Alinea Analytics estimates GTA 6 had sold about 61.4 million copies and made about $5.4 billion in gross revenue by 14 December, Vice reports, after estimating about 60 million in the first three weeks. Circana says GTA VI delivered the biggest video game launch in US history in dollar sales. The only official figures are still Take-Two&rsquo;s from 20 November: 32.5 million units sold pre-release and $3.79 billion in day-one retail sales. The launch-day estimates this page first tracked, including Sensor Tower&rsquo;s 24.6 million, are kept below.
       </Lede>
 
-      <H2>The estimates so far</H2>
+      <H2>The latest figures</H2>
+      <DataTable head={["Figure", "From", "Reported by", "As of"]} rows={LATEST_ROWS} minWidth="38rem" />
+      <Bullets>
+        <li>
+          <Lead>Take-Two (official, 20 Nov):</Lead> Rockstar&rsquo;s parent company said GTA VI &ldquo;sold 32.5 million units pre-release, a new record across all platforms&rdquo;, and that day-one retail sales reached $3.79 billion, &ldquo;becoming the biggest entertainment launch in history&rdquo; (<Ext href={TT_LAUNCH}>Take-Two</Ext>). GameSpot said on 10 December that Take-Two &ldquo;has not shared any sales data about GTA 6 since November 20&rdquo; (<Ext href={GS_60}>GameSpot</Ext>), and we found no newer official figure as of 19 December.
+        </li>
+        <li>
+          <Lead>Alinea Analytics, about 60 million in 21 days (estimate):</Lead> Polygon and GameSpot reported on 10 December that Alinea estimated about 60 million copies sold within the first three weeks. GameSpot said that would put GTA 6 past Animal Crossing: New Horizons (50.63 million) at No. 10 of all time, and both noted GTA 5 took 869 days to reach 60 million (<Ext href={POLY_60}>Polygon</Ext>, <Ext href={GS_60}>GameSpot</Ext>).
+        </li>
+        <li>
+          <Lead>Alinea Analytics, about 61.4 million by 14 Dec (estimate):</Lead> Vice reports that Alinea&rsquo;s 15 December update put GTA 6 at an estimated 61.4 million copies and $5.4 billion in gross revenue as of 14 December, 25 days after launch. Alinea&rsquo;s split is 46.8 million on PS5 (76.3%) and 14.6 million on Xbox Series X|S (23.7%), counting copies bought by players and not unsold shop stock (<Ext href={VICE_SALES}>Vice</Ext>).
+        </li>
+        <li>
+          <Lead>Circana, biggest US launch ever by dollar sales:</Lead> Circana&rsquo;s November 2026 report says &ldquo;Grand Theft Auto VI delivered the biggest video game launch in US history in dollar sales&rdquo; and that it &ldquo;debuted as the best-selling game life-to-date across both PlayStation 5 and Xbox Series consoles (dollar sales)&rdquo;. It was also November&rsquo;s best-selling game in the US (<Ext href={CIRCANA}>Circana</Ext>, <Ext href={VERGE_CIRCANA}>The Verge</Ext>). Circana gives no unit count.
+        </li>
+      </Bullets>
+
+      <H2>Launch-day estimates (19 and 20 November)</H2>
+      <p>
+        On 19 November, Sensor Tower estimated GTA 6 at 24.58 million units and about $2.36 billion in gross revenue across pre-purchases and launch-day sales, GameSpot reported, up from the 19.05 million units and
+        $1.84 billion it estimated earlier that day. PS5 made up about 75% of the units. These were third-party estimates, not official numbers. GameSpot reported that Take-Two CEO
+        Strauss Zelnick said on TBPN that the company was going to share official sales data soon, and Take-Two did so on 20 November (see above).
+      </p>
+
+      <H2>The launch-day estimates, outlet by outlet</H2>
       <DataTable head={["Figure", "Estimated by", "Reported by", "As of"]} rows={ROWS} minWidth="38rem" />
       <Bullets>
         <li>
@@ -59,7 +103,10 @@ export default function Page() {
 
       <H2>What Take-Two has said</H2>
       <p>
-        GameSpot reports that CEO Strauss Zelnick said on TBPN on 19 November (US time) that Take-Two is going to share official GTA 6 sales data soon. GameSpot gives no date (
+        On 20 November, Take-Two announced 32.5 million units sold pre-release and $3.79 billion in day-one retail sales (<Ext href={TT_LAUNCH}>Take-Two</Ext>). It has not published a newer GTA 6 sales figure in anything we found as of 19 December.
+      </p>
+      <p>
+        Before the official figures came out, GameSpot reported that CEO Strauss Zelnick said on TBPN on 19 November (US time) that Take-Two is going to share official GTA 6 sales data soon. GameSpot gives no date (
         <Ext href="https://www.gamespot.com/articles/gta-6-has-sold-almost-8-million-copies-so-far-and-ps5-is-dominating-the-split-of-course/">GameSpot</Ext>).
       </p>
       <p>
@@ -80,16 +127,22 @@ export default function Page() {
 
       <Callout title="How to read these numbers" tone="unconfirmed">
         <p>
-          Sensor Tower&rsquo;s figures are estimates from an independent analytics firm, not totals from Rockstar, Take-Two, Sony or Microsoft. Reuters calls them copies sold, and Sensor Tower&rsquo;s earlier snapshots were pre-orders, which can be cancelled. GameSpot described the 19.05 million figure as units &ldquo;via pre-purchases&rdquo;, and the 24.58 million figure as pre-purchases plus copies sold at launch, without splitting the two. CNBC dates its 17.1 million figure to early Wednesday US time, before the first regions unlocked, so we expect most of it is pre-orders. That is our inference, not something the outlets say.
-          GameSpot reports Take-Two says official data is coming soon; we will add it here when Rockstar or Take-Two publishes it.
+          Alinea Analytics and Sensor Tower figures are estimates from independent analytics firms, not totals from Rockstar, Take-Two, Sony or Microsoft. Circana reports a US dollar-sales record, not a unit count. The only official numbers are Take-Two&rsquo;s 32.5 million pre-release units and $3.79 billion in day-one retail sales. Reuters calls them copies sold, and Sensor Tower&rsquo;s earlier snapshots were pre-orders, which can be cancelled. GameSpot described the 19.05 million figure as units &ldquo;via pre-purchases&rdquo;, and the 24.58 million figure as pre-purchases plus copies sold at launch, without splitting the two. CNBC dates its 17.1 million figure to early Wednesday US time, before the first regions unlocked, so we expect most of it is pre-orders. That is our inference, not something the outlets say.
+          Take-Two published official figures on 20 November: 32.5 million units sold pre-release and $3.79 billion in day-one retail sales. We will add any newer official figures here.
         </p>
       </Callout>
 
       <p>
-        Still deciding? Compare the editions with our <Link href="/tools/edition-compare" className={L}>edition comparison</Link> and the <Link href={newsPath("gta-6-preload-editions-pricing")} className={L}>preload, editions and pricing</Link> guide, or start with the <Link href="/guides/beginner" className={L}>beginner guide</Link>.
+        For the Circana US launch record and the full running count, see our <Link href={newsPath("gta-6-sales-record-circana")} className={L}>GTA 6 sales record story</Link>. Still deciding? Compare the editions with our <Link href="/tools/edition-compare" className={L}>edition comparison</Link> and the <Link href={newsPath("gta-6-preload-editions-pricing")} className={L}>preload, editions and pricing</Link> guide, or start with the <Link href="/guides/beginner" className={L}>beginner guide</Link>.
       </p>
 
       <Sources>
+        <Source href={TT_LAUNCH} label="Take-Two Interactive: Grand Theft Auto VI Shatters Entertainment Box Office Records with $3.79 Billion in Day One Retail Sales, 20 Nov 2026 (read 19 Dec 2026)" kind="Official, publisher. For 32.5 million pre-release units and $3.79 billion" />
+        <Source href={VICE_SALES} label="Vice (Brent Koepp): How Much Money Has GTA 6 Made So Far? December 2026 Sales Update, 16 Dec 2026 (read 19 Dec 2026)" kind="Outlet. For Alinea's 61.4 million and $5.4 billion estimate" />
+        <Source href={POLY_60} label="Polygon (Elijah Gonzalez): GTA 6 is about to enter an elite club as sales hit 60 million, 10 Dec 2026 (read 19 Dec 2026)" kind="Reputable outlet. For Alinea's 60 million estimate" />
+        <Source href={GS_60} label="GameSpot (Eddie Makuch): GTA 6 Passes 60 Million Copies Sold In 21 Days, Report Says, 10 Dec 2026 (read 19 Dec 2026)" kind="Reputable outlet. For Alinea's 60 million estimate and no newer Take-Two data" />
+        <Source href={CIRCANA} label="Circana (Mat Piscatella): November 2026 US video game spending, 'Grand Theft Auto VI Delivered Biggest Video Game Launch in US History' (read 19 Dec 2026)" kind="Market research firm" />
+        <Source href={VERGE_CIRCANA} label="The Verge (Andrew Webster): GTA VI had the biggest game launch in US history, 17 Dec 2026 (read 19 Dec 2026)" kind="Reputable outlet. For the Circana report" />
         <Source href="https://www.gamespot.com/articles/gta-6-has-sold-almost-8-million-copies-so-far-and-ps5-is-dominating-the-split-of-course/" label="GameSpot (Eddie Makuch), 19 Nov 2026, updated 4:19 p.m. PST" kind="Reputable outlet" />
         <Source href="https://deadline.com/2026/11/gta-6-sales-launch-day-surge-videogame-1237229514/" label="Deadline (Dominic Patten), 19 Nov 2026" kind="Reputable outlet" />
         <Source href="https://gamingbolt.com/grand-theft-auto-6-nears-20-million-units-sold-and-2-billion-revenue-per-analyst-firm" label="GamingBolt, 19 Nov 2026" kind="News outlet" />

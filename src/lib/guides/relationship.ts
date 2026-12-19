@@ -14,13 +14,15 @@
  * - Intimate scenes: PC Gamer and GameSpot both mention non-interactive scenes at higher levels. We keep one neutral line, with no triggers and no detail.
  * - Cut: VGC's D-pad-right line (self-contradictory), PC Gamer's scene triggers, GameSpot's scene section, and the strip club lines.
  * - No banned sources. No standalone Jason's house page (the Coming Home mission page already covers the repairs).
+ * - Break-up wording corrected 19 Dec 2026 to match /guides/fix-jason-lucia-relationship (PR #147): a permanent break-up is Reported
+ *   (IGN puts the choice at Ch4 #25; VGC, Screen Rant, Beebom, Game8 and Games.gg at Ch5 #6). Placement only inside the blur and never in the FAQ.
  * Must not import from src/lib/seo (site.ts imports it).
  */
 
 export const RELATIONSHIP_PUBLISHED = "2026-11-19";
 /** Last edit, ISO 8601 with offset (Brisbane). Drives sitemap lastmod and dateModified. */
-export const RELATIONSHIP_VERIFIED = "2026-11-19T23:20:00+10:00";
-export const RELATIONSHIP_VERIFIED_LABEL = "19 Nov 2026";
+export const RELATIONSHIP_VERIFIED = "2026-12-19T20:00:00+10:00";
+export const RELATIONSHIP_VERIFIED_LABEL = "19 Dec 2026";
 
 export const RELATIONSHIP_FAQ: { question: string; answer: string }[] = [
   {
@@ -37,7 +39,8 @@ export const RELATIONSHIP_FAQ: { question: string; answer: string }[] = [
   },
   {
     question: "Can Jason and Lucia break up for good?",
-    answer: "No. VGC and Polygon both say you can't fully break them up. You can let the romance fade until they act like platonic partners (Confirmed).",
+    answer:
+      "A permanent break-up is reported, not ruled out. VGC and Polygon said before release that you could not fully break them up, but IGN and several other outlets now describe a break-up choice for couples at a low relationship level, and IGN says it cannot be changed afterwards. The outlets disagree on where in the story the choice comes, so the details are blurred on this page (Reported). You can let the romance fade until they act like platonic partners.",
   },
   {
     question: "Does it matter if I play mostly as one character?",
@@ -59,7 +62,7 @@ export const RELATIONSHIP_SOURCES = [
   {
     label: "Polygon: How romance works in GTA 6",
     url: "https://www.polygon.com/gta-6-romance-guide-how-to-improve-relationship-level-grand-theft-auto/",
-    used: "Four levels and their heart icons, the menu, how to raise and lose hearts, the Chapter 1 head start",
+    used: "Four levels and their heart icons, the menu, how to raise and lose hearts, the Chapter 1 head start, and its pre-release view that you cannot fully break them up (later reports differ, see the FAQ)",
   },
   {
     label: "GameSpot: GTA 6 romance guide",

@@ -162,9 +162,248 @@ export const DEC08_PUBLISHED = "2026-12-08T17:59:00+10:00";
  */
 export const SEO_GAPS_DEC9_PUBLISHED = "2026-12-09T08:11:00+10:00";
 
+/**
+ * 19 Dec 2026 stale-page refresh (stash bag glitch, sales, reviews, album, relationship guide). Approved by owner 19 Dec 2026, 7:58 PM AEST.
+ * Set to 19 Dec 2026, 20:00 AEST for the publish PR.
+ */
+export const DEC19_UPDATED = "2026-12-19T20:00:00+10:00";
+
 export const newsPath = (slug: string) => `/news/${slug}`;
 
 export const NEWS: NewsItem[] = [
+  // 19 Dec 2026 news batch (eight stories). Approved by owner 19 Dec 2026, 7:58 PM AEST. Published/updated set to 19 Dec 2026, 20:00 AEST.
+  {
+    slug: "gta-6-ladder-money-glitch",
+    title: "GTA 6 Ladder Money Glitch: Solo Stash Bag Duplication",
+    description:
+      "A new GTA 6 money glitch doubles a stash bag's value by climbing a ladder, and it works solo. How Vice, TheGamer and GameRant say it works, and patch status.",
+    crumb: "Ladder money glitch",
+    teaser: "Drop a stash bag by a ladder, pick it up and climb, and the bag's value doubles. Three outlets covered it on 18 December, and it works solo.",
+    tag: "Glitches",
+    category: "glitches",
+    keywords: ["GTA 6 ladder money glitch", "GTA 6 ladder glitch", "GTA 6 solo money glitch", "GTA 6 stash bag glitch", "GTA 6 money glitch"],
+    published: DEC19_UPDATED,
+    updated: DEC19_UPDATED,
+    citations: [
+      "https://www.vice.com/en/article/gta-6-new-money-glitch-ladder/",
+      "https://www.thegamer.com/a-new-unlimited-money-glitch-has-been-discovered-in-gta-6/",
+      "https://gamerant.com/gta-6-infinite-money-glitch-ladders/",
+      "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+    ],
+    faq: [
+      {
+        question: "Does the GTA 6 ladder money glitch work solo?",
+        answer: "Yes, according to Vice, TheGamer and GameRant, all on 18 December 2026.",
+      },
+      {
+        question: "Has the ladder money glitch been patched?",
+        answer:
+          "Not as far as we can find. Rockstar's notes page was last updated on 8 December 2026, and the three outlets covered the glitch as working on 18 December.",
+      },
+    ],
+  },
+  {
+    slug: "gta-6-register-tank-exploit",
+    title: "GTA 6 Tank Glitch: Register Tanks, Boats and More",
+    description:
+      "A GTA 6 exploit lets you register a tank, boat or normally banned vehicle at the mechanic's garage, but only once. How Polygon, IGN and TheGamer describe it.",
+    crumb: "Tank registration exploit",
+    teaser: "Players found a way to register a tank, a boat or other normally banned vehicles, but it only works once per playthrough.",
+    tag: "Glitches",
+    category: "glitches",
+    keywords: ["GTA 6 tank glitch", "GTA 6 tank exploit", "GTA 6 register tank", "GTA 6 register boat", "GTA 6 mechanic garage exploit"],
+    published: DEC19_UPDATED,
+    updated: DEC19_UPDATED,
+    citations: [
+      "https://www.polygon.com/gta-6-hidden-exploit-register-tanks-boats/",
+      "https://in.ign.com/grand-theft-auto-vi/279965/gta-6-exploit-lets-you-permanently-register-a-tank-or-any-other-restricted-vehicle-of-your-choice",
+      "https://www.thegamer.com/gta-6-exploit-register-tanks/",
+      "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+    ],
+    faq: [
+      {
+        question: "Can you keep a tank in GTA 6?",
+        answer: "Normally no, but Polygon, IGN and TheGamer report an exploit that registers one. It works once per playthrough.",
+      },
+      {
+        question: "Can you register a boat in GTA 6 with this exploit?",
+        answer: "Polygon and IGN say boats and other normally banned vehicles can be registered this way.",
+      },
+    ],
+  },
+  {
+    slug: "gta-6-sales-record-circana",
+    title: "GTA 6 Sales: Biggest US Launch Ever, 61.4M Estimated",
+    description:
+      "Circana says GTA 6 had the biggest US video game launch ever by dollar sales. Alinea estimates 61.4M copies by 14 Dec. What's official and what's an estimate.",
+    crumb: "Sales record",
+    teaser: "Circana says GTA 6 is the biggest US launch ever by dollar sales, and Alinea estimates 61.4 million copies sold by 14 December.",
+    tag: "Sales",
+    category: "sales",
+    keywords: ["GTA 6 sales", "GTA 6 sales record", "GTA 6 Circana", "GTA 6 biggest US launch", "GTA 6 61.4 million", "GTA 6 60 million", "GTA 6 copies sold"],
+    published: DEC19_UPDATED,
+    updated: DEC19_UPDATED,
+    citations: [
+      "https://www.circana.com/post/top-10-video-games",
+      "https://gamesbeat.com/grand-theft-auto-vi-sets-records-for-november-and-every-other-month-circana/",
+      "https://www.radiotimes.com/technology/gaming/gta-6-sales-numbers/",
+      "https://ir.take2games.com/node/32701",
+      "https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/",
+      "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/",
+      "https://www.polygon.com/grand-theft-auto-6-60-million-units-sold/",
+    ],
+    faq: [
+      {
+        question: "Is GTA 6 the biggest US game launch ever?",
+        answer: "Circana says it delivered the biggest video game launch in US history by dollar sales (report published 17 December 2026).",
+      },
+      {
+        question: "How many copies has GTA 6 sold?",
+        answer:
+          "Take-Two confirmed 32.5 million units pre-release. Alinea Analytics estimates 61.4 million worldwide as of 14 December 2026. Take-Two hasn't published an updated figure.",
+      },
+    ],
+  },
+  {
+    slug: "gta-6-sideshow-figures",
+    title: "GTA 6 Figures: Rockstar & Sideshow Sixth-Scale Collectibles",
+    description:
+      "Sideshow and Rockstar Games are teaming up on official sixth-scale GTA 6 collectibles. What's announced, what's still secret, and why no price is out yet.",
+    crumb: "Sideshow figures",
+    teaser: "Sideshow and Rockstar are teaming up on official sixth-scale GTA 6 collectibles. No characters, prices or dates yet.",
+    tag: "Events",
+    category: "events",
+    keywords: ["GTA 6 figures", "GTA 6 Sideshow", "GTA 6 collectibles", "GTA 6 sixth scale figures", "GTA 6 merch"],
+    published: DEC19_UPDATED,
+    updated: DEC19_UPDATED,
+    citations: [
+      "https://www.sideshow.com/whats-new/grand-theft-auto-vi",
+      "https://www.gtaboom.com/sideshow-is-making-official-gta-6-sixth-scale-figures-with-rockstar-games-dafe",
+      "https://sea.ign.com/grand-theft-auto-vi-rumored-title/253503/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+      "https://www.gamingbible.com/news/gta-6-rockstar-sideshow-collectable-figures-price-695347-20261218",
+    ],
+    faq: [
+      {
+        question: "Are there official GTA 6 figures?",
+        answer: "Sideshow and Rockstar Games announced official sixth-scale GTA VI collectibles on 17 December 2026. None has been shown yet.",
+      },
+      {
+        question: "How much will the GTA 6 Sideshow figures cost?",
+        answer: "No price has been announced.",
+      },
+    ],
+  },
+  {
+    slug: "xbox-gta-6-achievement-suspensions",
+    title: "GTA 6 Xbox Bans: The Achievement Name Behind the Suspensions",
+    description:
+      "Xbox wrongly suspended GTA 6 players over a rude achievement name, said it fixed it on 14 Dec, then new bans came on 15 Dec. What happened and how to avoid it.",
+    crumb: "Xbox achievement suspensions",
+    teaser: "Xbox suspended players over a rude GTA 6 achievement name, said it was fixed, and new bans were reported the next day.",
+    tag: "Platforms",
+    category: "platforms",
+    keywords: ["GTA 6 Xbox ban", "GTA 6 Xbox suspension", "GTA 6 achievement suspension", "Xbox GTA 6 achievement ban", "GTA 6 Xbox activity feed"],
+    published: DEC19_UPDATED,
+    updated: DEC19_UPDATED,
+    citations: [
+      "https://x.com/XBOXSupport/status/2132340890689585367",
+      "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+      "https://www.vice.com/en/article/xbox-responds-grand-theft-auto-6-suspensions-achievement/",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-achievement-seemingly-still-causing-suspensions-for-xbox-players-despite-microsoft-having-issued-a-fix-already/",
+      "https://www.gtaboom.com/gta-6-achievement-suspensions-are-back-on-xbox-after-the-fix-2ef6",
+      "https://gigazine.net/gsc_news/en/20261215-gta6-achievement-ban/",
+    ],
+    faq: [
+      {
+        question: "Why were Xbox players suspended for a GTA 6 achievement?",
+        answer:
+          "The achievement was automatically shared to the Activity Feed, other users reported it for profanity, and Xbox's automated moderation suspended the accounts. Xbox said this was incorrect.",
+      },
+      {
+        question: "Are Xbox players still being suspended for the GTA 6 achievement?",
+        answer:
+          "New suspensions were reported on 15 December 2026, a day after Xbox said it had issued a fix. Xbox hasn't issued a further statement that we could find as of 19 December.",
+      },
+    ],
+  },
+  {
+    slug: "gta-6-hidden-radio-message-sunken-ruins",
+    title: "GTA 6 Hidden Radio Message: Sunken Ruins in Leonida Bay",
+    description:
+      "A voice in a GTA 6 radio song points to a town you should not see. Players found sunken ruins in Leonida Bay. What fits, what doesn't and what's still unsolved.",
+    crumb: "Hidden radio message",
+    teaser: "A distorted voice in a radio song points to a hidden town. Players found sunken ruins in Leonida Bay, but the riddle isn't solved.",
+    tag: "Easter egg",
+    category: "launch",
+    keywords: ["GTA 6 hidden radio message", "GTA 6 Rhythm of the Night", "GTA 6 sunken ruins", "GTA 6 Atlantis", "GTA 6 Leonida Bay", "GTA 6 mystery"],
+    published: DEC19_UPDATED,
+    updated: DEC19_UPDATED,
+    citations: [
+      "https://ew.com/gta-vi-hidden-radio-message-explained-12356896",
+      "https://www.notebookcheck.net/GTA-6-hidden-city-Player-finds-promising-clue-and-calls-on-others-to-join.1472707.0.html",
+      "https://gtanswers.com/news/news-gta-6-hidden-radio-message-sunken-ruins/",
+      "https://rockstarintel.com/gta-vi-players-may-have-discovered-the-lost-city-of-atlantis/",
+      "https://neonbay.gg/news/gta-vi-players-find-sunken-ruins-in-leonida-bay-nicknamed-atlantis",
+    ],
+    faq: [
+      {
+        question: "What does the hidden message in Rhythm of the Night say?",
+        answer:
+          "It seems to describe a route past the marshes to the edge of the map, a road that shouldn't be, a town you should not see, a burning lighthouse and a city under grass. Some words are disputed.",
+      },
+      {
+        question: "Has the GTA 6 sunken ruins mystery been solved?",
+        answer: "Not as of 19 December 2026. The entrance hasn't been opened, and Rockstar hasn't commented.",
+      },
+    ],
+  },
+  {
+    slug: "gta-6-community-finds-mid-december",
+    title: "GTA 6 Secrets: Simulation Garage, Warehouse, Swamp Stash",
+    description:
+      "Three GTA 6 finds from mid-December: a garage in Belville covered in simulation notes, a locked warehouse in Bluegrass, and an abandoned car stash in the swamp.",
+    crumb: "Community finds",
+    teaser: "A garage full of simulation notes in Belville, a locked warehouse in Bluegrass, and an abandoned car with a stash in the swamp.",
+    tag: "Easter egg",
+    category: "launch",
+    keywords: ["GTA 6 secrets", "GTA 6 simulation garage", "GTA 6 Belville", "GTA 6 hidden warehouse", "GTA 6 Bluegrass", "GTA 6 swamp stash", "GTA 6 abandoned car"],
+    published: DEC19_UPDATED,
+    updated: DEC19_UPDATED,
+    citations: [
+      "https://www.middleeastgamer.com/gta-6-self-aware-npc/",
+      "https://gamerant.com/gta-6-hidden-warehouse-weapons-vice-dale-location/",
+      "https://www.gamingbible.com/news/gta-6-abandoned-car-money-stash-location-guide-315429-20261214",
+    ],
+  },
+  {
+    slug: "gta-6-stash-bag-handover-money-glitch",
+    title: "GTA 6 Money Glitch After 8 Dec Patch: New Stash Bag Method",
+    description:
+      "Rockstar patched the first stash bag glitch on 8 Dec. A handover method with Jason and Lucia doubles a bag's value. How GamesRadar+ and GameRant say it works.",
+    crumb: "Stash bag handover glitch",
+    teaser: "A new stash bag method found after the 8 December patch doubles a bag's value with a quick handover between Jason and Lucia.",
+    tag: "Glitches",
+    category: "glitches",
+    keywords: ["GTA 6 stash bag glitch", "GTA 6 handover glitch", "GTA 6 money glitch after patch", "GTA 6 new money glitch", "GTA 6 money glitch"],
+    published: DEC19_UPDATED,
+    updated: DEC19_UPDATED,
+    citations: [
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-discover-new-stash-bag-money-glitch-just-2-days-after-rockstar-killed-the-last-one-ive-tried-it-but-its-harder-to-pull-off/",
+      "https://gamerant.com/gta-6-stash-bag-money-glitch-after-patch-1003001/",
+      "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+    ],
+    faq: [
+      {
+        question: "Does the GTA 6 stash bag glitch still work?",
+        answer:
+          "The original drop-and-pickup version was patched on 8 December. A handover method was reported working by GamesRadar+ on 10 December and GameRant on 12 December.",
+      },
+      {
+        question: "Do you need both Jason and Lucia for the handover glitch?",
+        answer: "Yes, according to GamesRadar+ and GameRant.",
+      },
+    ],
+  },
   {
     slug: "gta-6-patch-notes",
     title: "GTA 6 Patch Notes: Every Update So Far",
@@ -275,7 +514,7 @@ export const NEWS: NewsItem[] = [
       "What the 30 Nov and 8 Dec GTA 6 patches did to each glitch: first-person, Xbox frame rate, stash bag money and loot respawns, with sources and patch status.",
     crumb: "Glitches after the patch",
     teaser:
-      "The 30 Nov update killed the phone first-person trick and the Xbox frame-rate unlock. IGN and GamesRadar+ say the 8 Dec update ended stash bag duplication.",
+      "The 30 Nov update killed the phone first-person trick and the Xbox frame-rate unlock. IGN and GamesRadar+ say the 8 Dec update ended the original stash bag duplication, but newer stash bag methods have worked since.",
     tag: "Glitches",
     category: "glitches",
     live: true,
@@ -288,7 +527,7 @@ export const NEWS: NewsItem[] = [
       "GTA 6 930.087.001",
     ],
     published: GLITCHES_DEC8_PUBLISHED,
-    updated: DEC09_UPDATED,
+    updated: DEC19_UPDATED,
     citations: [
       "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
       "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
@@ -307,6 +546,11 @@ export const NEWS: NewsItem[] = [
       "https://in.ign.com/grand-theft-auto-vi/278829/gta-6-infinite-money-glitch-seemingly-removed-in-latest-update",
       "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
       "https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-discover-new-stash-bag-money-glitch-just-2-days-after-rockstar-killed-the-last-one-ive-tried-it-but-its-harder-to-pull-off/",
+      "https://gamerant.com/gta-6-stash-bag-money-glitch-after-patch-1003001/",
+      "https://www.vice.com/en/article/gta-6-new-money-glitch-ladder/",
+      "https://www.thegamer.com/a-new-unlimited-money-glitch-has-been-discovered-in-gta-6/",
+      "https://beebom.com/how-to-do-gta-6-ladder-money-glitch/",
     ],
     faq: [
       {
@@ -317,12 +561,12 @@ export const NEWS: NewsItem[] = [
       {
         question: "Does the GTA 6 money glitch still work?",
         answer:
-          "No, as far as the main outlets have tested. IGN and GamesRadar+ each tried the stash bag value glitch after Rockstar's 8 December update and say it no longer works. Rockstar's own notes for that update don't list the fix.",
+          "The original drop-and-pick-up stash bag method doesn't, as far as the main outlets have tested: IGN and GamesRadar+ each tried it after Rockstar's 8 December update and say it no longer works. Two newer stash bag methods have worked since. GamesRadar+ (10 December) and GameRant (12 December) tested a handover between Jason and Lucia, and Vice, TheGamer and Beebom tested a solo ladder method on 18 December. Rockstar's notes still stop at 8 December.",
       },
       {
         question: "What is the latest GTA 6 update?",
         answer:
-          "The update of 8 December 2026. Rockstar added its notes as a new section of the Support article 'GTAVI Title Update 930.087.001 Notes', and IGN, Push Square and Digital Foundry call the console version 1.003.001. The update before it was released on 30 November. We found no newer update as of 9 December 2026.",
+          "The update of 8 December 2026. Rockstar added its notes as a new section of the Support article 'GTAVI Title Update 930.087.001 Notes', and IGN, Push Square and Digital Foundry call the console version 1.003.001. The update before it was released on 30 November. We found no newer update as of 19 December 2026.",
       },
       {
         question: "Does the GTA 6 garage first-person glitch still work?",
@@ -381,12 +625,12 @@ export const NEWS: NewsItem[] = [
   },
   {
     slug: "gta-6-stash-bag-money-glitch",
-    title: "GTA 6 Stash Bag Money Glitch: Patched in the 8 Dec Update",
+    title: "GTA 6 Stash Bag Money Glitch: New Methods After the Patch",
     description:
-      "The GTA 6 stash bag money glitch no longer works after the 8 Dec update, IGN and GamesRadar+ found. How it worked, the risks and what Rockstar's notes say.",
+      "The original GTA 6 stash bag glitch was patched on 8 Dec, but a handover method and a solo ladder method have worked since. Steps, results and patch status.",
     crumb: "Stash bag money glitch",
     teaser:
-      "Drop a loaded stash bag, pick it back up, and its value used to climb. IGN and GamesRadar+ tested it after the 8 December update and say it no longer works.",
+      "The original drop-and-pick-up glitch was patched on 8 December. A handover method (10 and 12 Dec) and a solo ladder method (18 Dec) have worked since. Steps, results and patch status.",
     tag: "Glitches",
     category: "glitches",
     keywords: [
@@ -396,15 +640,22 @@ export const NEWS: NewsItem[] = [
       "GTA 6 money glitch patched",
       "GTA 6 money glitch after update",
       "GTA 6 infinite money",
+      "GTA 6 ladder money glitch",
+      "GTA 6 new money glitch",
     ],
     published: GLITCHES_DEC8_PUBLISHED,
-    updated: DEC09_UPDATED,
+    updated: DEC19_UPDATED,
     citations: [
       "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
       "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-glitch/",
       "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
       "https://in.ign.com/grand-theft-auto-vi/278829/gta-6-infinite-money-glitch-seemingly-removed-in-latest-update",
       "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-discover-new-stash-bag-money-glitch-just-2-days-after-rockstar-killed-the-last-one-ive-tried-it-but-its-harder-to-pull-off/",
+      "https://gamerant.com/gta-6-stash-bag-money-glitch-after-patch-1003001/",
+      "https://www.vice.com/en/article/gta-6-new-money-glitch-ladder/",
+      "https://www.thegamer.com/a-new-unlimited-money-glitch-has-been-discovered-in-gta-6/",
+      "https://beebom.com/how-to-do-gta-6-ladder-money-glitch/",
     ],
     faq: [
       {
@@ -415,7 +666,7 @@ export const NEWS: NewsItem[] = [
       {
         question: "Does the GTA 6 stash bag glitch still work?",
         answer:
-          "No, as far as the main outlets have tested. IGN and GamesRadar+ each tried it after Rockstar's 8 December update (version 1.003.001 on PS5) and say it no longer duplicates the bag's contents. Rockstar's own notes for that update don't list the fix.",
+          "The original drop-and-pick-up method doesn't: IGN and GamesRadar+ each tried it after Rockstar's 8 December update (version 1.003.001 on PS5) and say it no longer duplicates the bag's contents. Two newer methods have worked since. GamesRadar+ (10 December) and GameRant (12 December) tested a handover method with Jason and Lucia together, and Vice, TheGamer and Beebom tested a solo ladder method on 18 December. Rockstar's notes page still shows 8 December as its last update, so no newer patch is listed as of 19 December.",
       },
       {
         question: "Why can't I pick the stash bag back up?",
@@ -672,15 +923,19 @@ export const NEWS: NewsItem[] = [
     slug: "gta-6-the-album-tracklist",
     title: "GTA 6 Album: Full 34-Track List",
     description:
-      "Grand Theft Auto VI: The Album from Rockstar and Atlantic Records is out with 34 tracks. The full tracklist, release timing, vinyl editions and score date.",
+      "Grand Theft Auto VI: The Album is out with 34 tracks. The full tracklist, vinyl editions, Justice's 51-track Original Score and the Real Dimez single.",
     crumb: "GTA 6: The Album tracklist",
-    teaser: "Rockstar and Atlantic's 34-track soundtrack is on streaming. The full tracklist, when it landed, vinyl and CD exclusives, and the Justice score date.",
+    teaser: "Rockstar and Atlantic's 34-track soundtrack is on streaming. The full tracklist, vinyl and CD exclusives, Justice's 51-track score and the Real Dimez single.",
     tag: "Music",
     category: "music",
-    keywords: ["GTA 6 album", "Grand Theft Auto VI: The Album", "GTA 6 soundtrack tracklist", "GTA 6 Atlantic Records", "GTA 6 album vinyl", "GTA 6 Justice score"],
+    keywords: ["GTA 6 album", "Grand Theft Auto VI: The Album", "GTA 6 soundtrack tracklist", "GTA 6 Atlantic Records", "GTA 6 album vinyl", "GTA 6 Justice score", "GTA 6 original score", "GTA 6 Real Dimez song"],
     published: ALBUM_PUBLISHED,
-    updated: ALBUM_PUBLISHED,
+    updated: DEC19_UPDATED,
     citations: [
+      "https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6844984231",
+      "https://beebom.com/gta-6-real-dimez-song-jason-easter-egg/",
+      "https://www.independent.co.uk/bulletin/culture/grand-theft-auto-vi-real-dimez-b3103899.html",
+      "https://www.deezer.com/album/1167704862",
       "https://www.take2games.com/ir/news/rockstar-games-announces-grand-theft-auto-vi-now-available",
       "https://www.rockstargames.com/VI/music",
       "https://music.apple.com/us/album/grand-theft-auto-vi-the-album/6812476961",
@@ -699,7 +954,11 @@ export const NEWS: NewsItem[] = [
       },
       {
         question: "Is the Justice score on the album?",
-        answer: "No. Grand Theft Auto VI: Original Score by Justice is a separate album that Rockstar says arrives on 11 December, with 30 tracks plus digital bonus tracks. Justice do have two songs on The Album itself.",
+        answer: "No. Grand Theft Auto VI: Original Score by Justice is a separate album, released on 11 December. Rockstar says it has 30 tracks on all formats plus 21 digital bonus tracks, 51 in all, and Apple Music lists 51 songs. Justice do have two songs on The Album itself.",
+      },
+      {
+        question: "Is the Real Dimez song from GTA 6 on streaming?",
+        answer: "Real Dimez's 'F**k These H**s' was released on Apple Music on 14 December 2026, Beebom and The Independent report, with Jason Duval credited as Creative Director. Deezer lists it with the same release date. On 19 December the Apple Music page returned an error for us, and we did not find the single on Spotify.",
       },
     ],
   },
@@ -990,16 +1249,22 @@ export const NEWS: NewsItem[] = [
   },
   {
     slug: "gta-6-sales-17-million-sensor-tower",
-    title: "GTA 6 Sales: 24.6M Copies Estimated",
+    title: "GTA 6 Sales: 61.4M Estimated, Biggest US Launch",
     description:
-      "Sensor Tower now estimates GTA 6 at 24.58M units and $2.36B, GameSpot reports, 75% on PS5. GameSpot says Take-Two will share official data soon.",
+      "Alinea estimates GTA 6 at 61.4M copies by 14 Dec. Circana says it had the biggest US launch ever by dollar sales. Take-Two's official 32.5M and $3.79B.",
     crumb: "Sales estimate",
-    teaser: "Sensor Tower's latest estimate puts GTA 6 at 24.58 million copies and $2.36B on day one. GameSpot reports Take-Two will share official figures soon.",
+    teaser: "Alinea estimates about 61.4 million copies by 14 Dec, and Circana says GTA 6 had the biggest US launch ever by dollar sales. Take-Two's official figures, plus the launch-day estimates.",
     tag: "Sales",
-    keywords: ["GTA 6 sales", "GTA 6 24 million", "GTA 6 19 million", "GTA 6 copies sold", "GTA 6 Sensor Tower", "GTA 6 pre-orders", "Take-Two shares GTA 6", "GTA 6 record"],
+    keywords: ["GTA 6 sales", "GTA 6 60 million", "GTA 6 61 million", "GTA 6 Alinea", "GTA 6 Circana", "GTA 6 24 million", "GTA 6 19 million", "GTA 6 copies sold", "GTA 6 Sensor Tower", "GTA 6 pre-orders", "Take-Two shares GTA 6", "GTA 6 record"],
     published: SALES_PUBLISHED,
-    updated: SALES_UPDATED_1100_AT,
+    updated: DEC19_UPDATED,
     citations: [
+      "https://ir.take2games.com/node/32701",
+      "https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/",
+      "https://www.polygon.com/grand-theft-auto-6-60-million-units-sold/",
+      "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/",
+      "https://www.circana.com/post/top-10-video-games",
+      "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
       "https://deadline.com/2026/11/gta-6-sales-launch-day-surge-videogame-1237229514/",
       "https://www.gamespot.com/articles/gta-6-has-sold-almost-8-million-copies-so-far-and-ps5-is-dominating-the-split-of-course/",
       "https://gamingbolt.com/grand-theft-auto-6-nears-20-million-units-sold-and-2-billion-revenue-per-analyst-firm",
@@ -1012,11 +1277,15 @@ export const NEWS: NewsItem[] = [
     faq: [
       {
         question: "How many copies has GTA 6 sold?",
-        answer: "There is no official figure yet. Sensor Tower's latest estimate, reported by GameSpot at 4:19 p.m. PST on 19 Nov (10:19 AEST, 20 Nov), is 24.58 million units via pre-purchases and launch-day sales, about $2.36 billion in gross revenue: 18.44 million on PS5 and 6.15 million on Xbox Series X|S. Deadline gives 24.59 million units and cites Sensor Tower for the $2.36 billion. The previous estimate was 19.05 million units and about $1.84 billion. Before that, Reuters and CNBC reported over 17 million copies for more than $1.65 billion.",
+        answer: "Take-Two's only official figure is 32.5 million units sold pre-release, announced on 20 Nov with $3.79 billion in day-one retail sales. Since then, Alinea Analytics estimates about 60 million copies in the first three weeks (reported 10 Dec) and about 61.4 million copies and $5.4 billion in gross revenue by 14 Dec (reported by Vice). These are third-party estimates. On launch day, Sensor Tower's latest estimate, reported by GameSpot at 4:19 p.m. PST on 19 Nov (10:19 AEST, 20 Nov), is 24.58 million units via pre-purchases and launch-day sales, about $2.36 billion in gross revenue: 18.44 million on PS5 and 6.15 million on Xbox Series X|S. Deadline gives 24.59 million units and cites Sensor Tower for the $2.36 billion. The previous estimate was 19.05 million units and about $1.84 billion. Before that, Reuters and CNBC reported over 17 million copies for more than $1.65 billion.",
       },
       {
         question: "Has Rockstar or Take-Two announced GTA 6 sales?",
-        answer: "Not in anything we found as of 11:05 AEST on 20 Nov. GameSpot reports that Take-Two CEO Strauss Zelnick said on TBPN on 19 Nov (US time) that the company will share official GTA 6 sales data soon. Take-Two's last official written word, on 9 Nov, was that pre-orders were continuing to reach unprecedented levels.",
+        answer: "Yes. On 20 Nov Take-Two announced that GTA 6 sold 32.5 million units pre-release and reached $3.79 billion in day-one retail sales. GameSpot said on 10 Dec that Take-Two had not shared any sales data since 20 Nov, and we found no newer official figure as of 19 Dec.",
+      },
+      {
+        question: "Is GTA 6 the biggest game launch ever?",
+        answer: "Circana says Grand Theft Auto VI delivered the biggest video game launch in US history in dollar sales, and Take-Two calls its $3.79 billion day-one retail sales the biggest entertainment launch in history.",
       },
     ],
   },
@@ -1060,17 +1329,19 @@ export const NEWS: NewsItem[] = [
   },
   {
     slug: "gta-6-reviews-metacritic-99",
-    title: "GTA 6 Reviews: Metacritic 99 Ties the Record",
+    title: "GTA 6 Reviews: Metacritic 98 After a Launch-Day 99",
     description:
-      "GTA 6 reviews are live. Metacritic opened at 99, tying Ocarina of Time. Named scores, the performance notes critics flag, and no spoilers.",
+      "GTA 6 opened at Metacritic 99, tying Ocarina of Time, and is now 98 on PS5. Named scores, the performance notes critics flag, and no spoilers.",
     crumb: "GTA 6 reviews",
-    teaser: "Metacritic opened at 99, level with Ocarina of Time. Scores, performance notes and what is still unconfirmed.",
+    teaser: "Metacritic opened at 99, level with Ocarina of Time, and is now 98 on PS5. Scores, performance notes and what is still unconfirmed.",
     tag: "Reviews",
     live: true,
     keywords: ["GTA 6 reviews", "Metacritic", "GTA 6 score", "Ocarina of Time", "performance", "PS5 Pro"],
     published: NEWS_PUBLISHED,
-    updated: UPDATES_0800_AT,
+    updated: DEC19_UPDATED,
     citations: [
+      "https://www.thegamer.com/grand-theft-auto-6-metacritic-score-drops-98/",
+      "https://opencritic.com/game/15398/grand-theft-auto-vi",
       "https://www.bbc.com/news/live/c60rkg21dl22t",
       "https://insider-gaming.com/gta-6-gets-a-99-in-early-metacritic-review-scores/",
       "https://www.gamingbible.com/news/gta-6-review-round-up-highest-rated-game-all-time-916887-20261118",
