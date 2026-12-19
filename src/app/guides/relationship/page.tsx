@@ -55,7 +55,7 @@ export default function RelationshipGuide() {
         <div className="min-w-0 lg:col-span-8">
           <div className="max-w-2xl space-y-4x text-lg text-ink-2">
             <p>
-              Jason and Lucia share a relationship meter, and how you play moves it up or down. You can&apos;t break them up for good, but you can let the romance fade until they are just business partners. This guide covers the four levels, how to check where you stand, the everyday actions that add hearts and the things that cost you. If the meter has already dropped, start with <A href="/guides/fix-jason-lucia-relationship">how to fix Jason and Lucia&apos;s relationship</A>.
+              Jason and Lucia share a relationship meter, and how you play moves it up or down. A permanent break-up is reported, not ruled out<R />, though before release VGC and Polygon said you couldn&apos;t fully break them up. You can let the romance fade until they are just business partners. This guide covers the four levels, how to check where you stand, the everyday actions that add hearts and the things that cost you. If the meter has already dropped, start with <A href="/guides/fix-jason-lucia-relationship">how to fix Jason and Lucia&apos;s relationship</A>.
             </p>
             <p>
               <strong className="text-turq">Confirmed</strong> means at least two main outlets say so. <strong className="text-orange">Reported</strong> means one outlet does, or the outlets differ, and we name them. One short section about story effects is blurred.
@@ -236,7 +236,24 @@ export default function RelationshipGuide() {
               </p>
               <p className="text-sm text-muted">The bit below covers story effects, so it stays blurred until you ask for it.</p>
             </div>
-            <div className="mt-4x max-w-2xl">
+            <div className="mt-4x max-w-2xl space-y-4x">
+              <p className="text-ink-2">
+                IGN and several other outlets have since described a break-up choice for couples at a low relationship level, and the outlets disagree on where in the story it comes. The details are blurred below.
+              </p>
+              <Spoiler label="where the break-up choice is reported">
+                <p className="text-ink-2">
+                  IGN puts the choice at Chapter 4, Mission 25 (<A href="/guides/missions/chapter-4-mission-25">our guide</A>) and says the result cannot be changed afterwards. Five other outlets put it at Chapter 5, Mission 6 (<A href="/guides/missions/chapter-5-mission-6">our guide</A>): VGC, Screen Rant, Beebom, Game8 and Games.gg. IGN and Games.gg say it only appears at lower relationship levels, so keeping the meter up avoids it. Because the outlets differ, treat the placement as unsettled<R />.
+                </p>
+                <p className="mt-3x text-sm text-ink-2">
+                  Sources:{" "}
+                  <a href="https://www.ign.com/wikis/gta-6/Starting_From_Zero_Walkthrough" target="_blank" rel="noopener noreferrer nofollow" className="text-blue hover:text-pink">IGN</a>,{" "}
+                  <a href="https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/" target="_blank" rel="noopener noreferrer nofollow" className="text-blue hover:text-pink">VGC</a>,{" "}
+                  <a href="https://screenrant.com/gta-6-jason-lucia-stay-together-split-up-protective-custody/" target="_blank" rel="noopener noreferrer nofollow" className="text-blue hover:text-pink">Screen Rant</a>,{" "}
+                  <a href="https://beebom.com/gta-6-jason-lucia-break-up/" target="_blank" rel="noopener noreferrer nofollow" className="text-blue hover:text-pink">Beebom</a>,{" "}
+                  <a href="https://game8.co/games/GTA-6/archives/638905" target="_blank" rel="noopener noreferrer nofollow" className="text-blue hover:text-pink">Game8</a> and{" "}
+                  <a href="https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-can-you-break-up-with-lucia-or-jason/" target="_blank" rel="noopener noreferrer nofollow" className="text-blue hover:text-pink">Games.gg</a>.
+                </p>
+              </Spoiler>
               <Spoiler label="story effects of a low relationship">
                 <p className="text-ink-2">
                   VGC says a low relationship costs you some dialogue and some mission options, and locks you out of one of the game&apos;s endings. VGC also says one point in the story drops the meter by one level automatically, and that it is easy to win back. No second main outlet covers either point, and PC Gamer says it doesn&apos;t yet know how a 1/4 run differs from a 4/4 one<R />.

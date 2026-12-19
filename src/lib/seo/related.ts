@@ -342,6 +342,14 @@ export const NEWS_GUIDES: Record<string, string[]> = {
   "/news/gta-6-patch-notes": ["/guides/saving", "/guides/beginner", "/guides/missions"],
   "/news/gta-6-dlc-story-expansion": ["/guides/money", "/guides/collectibles"],
   "/news/gta-6-national-library-of-france": ["/guides/beginner", "/database/radio-stations", "/guides/missions"],
+  "/news/gta-6-ladder-money-glitch": ["/guides/money", "/guides/saving"],
+  "/news/gta-6-register-tank-exploit": ["/guides/secret-vehicles", "/guides/cheats", "/guides/garages"],
+  "/news/gta-6-sales-record-circana": ["/guides/beginner", "/guides/missions"],
+  "/news/gta-6-sideshow-figures": ["/guides/beginner"],
+  "/news/xbox-gta-6-achievement-suspensions": ["/guides/trophies", "/guides/beginner"],
+  "/news/gta-6-hidden-radio-message-sunken-ruins": ["/guides/beginner", "/guides/activities"],
+  "/news/gta-6-community-finds-mid-december": ["/guides/money", "/guides/secret-vehicles"],
+  "/news/gta-6-stash-bag-handover-money-glitch": ["/guides/money", "/guides/saving"],
 };
 
 /**

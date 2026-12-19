@@ -6716,7 +6716,7 @@ export const MISSIONS: Mission[] = [
       "PowerPyx's objective wording is: Go to the Aqua Stadium, Find Andrea, Go to Big House Storage Inc, Go to the elevator, Follow the hostess, Take the elevator to the terrace, Follow Giorgio, Follow Dardan (Reported, PowerPyx).",
     ],
     spoiler:
-      "The mission is called Starting From Zero in Push Square's, VGC's and PowerPyx's lists (Confirmed for the name and position). We keep the name hidden on the hub because it is a major spoiler. With the police after them and their accounts frozen, Jason and Lucia get the hard drive from Andrea and the statue from storage, then a message from Mattia leads them to Giorgio Gallo, the shipping magnate the bag belonged to (Confirmed: PowerPyx and VGC). Giorgio hands Jason a gun and tests him with Mattia, but the gun isn't loaded, so Mattia survives whatever you do (Confirmed: PowerPyx and VGC). Relationship choice: IGN says that early in the mission, at the two lower relationship levels, Lucia raises splitting up. Choosing to split ends the relationship for good, setting it to Breakdown, while staying together gives a boost. At the two higher levels the choice doesn't appear (Reported, IGN). PowerPyx also says the pair discuss whether to stay together (Reported). This conflicts with our relationship guide's FAQ, which says the pair can't break up for good. Trophy: PowerPyx lists a trophy as this mission's reward, and TrueTrophies lists a trophy for finishing Chapter 4. Its name isn't given here. PowerPyx gives its own count as the 107th main mission (Reported).",
+      "The mission is called Starting From Zero in Push Square's, VGC's and PowerPyx's lists (Confirmed for the name and position). We keep the name hidden on the hub because it is a major spoiler. With the police after them and their accounts frozen, Jason and Lucia get the hard drive from Andrea and the statue from storage, then a message from Mattia leads them to Giorgio Gallo, the shipping magnate the bag belonged to (Confirmed: PowerPyx and VGC). Giorgio hands Jason a gun and tests him with Mattia, but the gun isn't loaded, so Mattia survives whatever you do (Confirmed: PowerPyx and VGC). Relationship choice: IGN says that early in the mission, at the two lower relationship levels, Lucia raises splitting up. Choosing to split ends the relationship for good, setting it to Breakdown, while staying together gives a boost. At the two higher levels the choice doesn't appear (Reported, IGN). PowerPyx also says the pair discuss whether to stay together (Reported). Our guide on fixing Jason and Lucia's relationship says a permanent break-up is reported, not ruled out. VGC, Screen Rant, Beebom, Game8 and Games.gg describe a break-up choice too, but place it at Chapter 5, Mission 6, so treat the placement as unsettled (Reported). Trophy: PowerPyx lists a trophy as this mission's reward, and TrueTrophies lists a trophy for finishing Chapter 4. Its name isn't given here. PowerPyx gives its own count as the 107th main mission (Reported).",
     tips: [
       { text: "Stay out of sight on the way to the first stop. PowerPyx and VGC both say being spotted changes how the meeting goes (Confirmed).", reported: false },
       { text: "Raise your relationship level before Mission 24 if you want to avoid a hard choice. IGN says the choice in this mission only appears at lower levels (Reported).", reported: true, link: { href: "/guides/relationship", label: "Relationship guide" } },
@@ -6726,7 +6726,7 @@ export const MISSIONS: Mission[] = [
     notes: [
       "Order: Push Square, VGC and PowerPyx all end Chapter 4 on this mission. The overall number follows Push Square's count.",
       "Three walkthroughs were checked: VGC, IGN and PowerPyx. Steps backed by two of them are marked Confirmed. The relationship choice rests on IGN alone. Trophy facts are from TrueTrophies, and the trophy isn't named on this page. No source gives a playtime.",
-      "Conflict: IGN describes a permanent split here, which disagrees with our relationship guide's FAQ. See the blur.",
+      "Placement: IGN describes a permanent split here. Where in the story the break-up choice falls is disputed, and our relationship guides say a permanent break-up is reported, not ruled out. See the blur.",
       "PowerPyx's objective list has eight entries. It hasn't been checked against the on-screen prompts.",
     ],
     faq: [
@@ -6757,7 +6757,7 @@ export const MISSIONS: Mission[] = [
       GR_LIST_CH4,
     ],
     sourceLabel: "VGC, IGN, PowerPyx, TrueTrophies, Push Square",
-    updated: UPDATED_1214,
+    updated: "2026-12-19T20:00:00+10:00",
   },
   {
     slug: "chapter-5-mission-1",
@@ -7163,6 +7163,7 @@ export const MISSIONS: Mission[] = [
       "This is the sixth mission of Chapter 5 and the 92nd overall in Push Square's list. Push Square and VGC both list it sixth in Chapter 5 under the same name (Confirmed). The overall number follows Push Square's count (Reported).",
       "This is the point of no return. VGC and PowerPyx both say the game asks you to confirm before it starts, that you can postpone and go back to free roam, and that once you go ahead the rest of the story plays back to back (Confirmed). Finish anything you still want to do first, and make a manual save.",
       "PowerPyx says it only opens after a $150,000 payment through BuckMe, set up after Chapter 5 Mission 5 (Reported). The mission itself is a long fight in several places, swapping between both leads, with a boss fight at the end (VGC and PowerPyx). The people, places and story stay behind the blur.",
+      "Several outlets also report a relationship choice tied to this mission. That is Reported, and IGN places the same choice earlier in the story, so the details are in the blur.",
     ],
     facts: [
       { label: "Chapter", value: "Chapter 5, and the sixth mission of the chapter in Push Square's and VGC's lists, under the same name", status: "confirmed" },
@@ -7191,7 +7192,7 @@ export const MISSIONS: Mission[] = [
       "PowerPyx's objective wording is: Go to the penthouse, Sink the 8-ball, Go to the drop location, Sit on the bench, Return to Dardan, Go to the cell, Escape the ambush, Go to the precinct, Escape the precinct, Barricade the door with the lockers, Escape upstairs, Go to the east exit, Escape over the railing, Go to the armory, Defend the precinct, Clear a path to the warehouse, Survive the NOOSE assault, Get to Jason, Take out Méndez' task force (Reported, PowerPyx).",
     ],
     spoiler:
-      "The mission is called Protective Custody in our mission list, Push Square's list and VGC's Chapter 5 list, and both number it sixth in Chapter 5 (Confirmed for the name and chapter). VGC and PowerPyx both say Giorgio betrays Jason and Lucia after the drop, and they are arrested separately (Confirmed). PowerPyx says statewide prosecutor Danica Howard tells Lucia they'll never be free unless they get the hard drive from Giorgio, and that the pair fight off dirty cops before a final showdown with Méndez (Reported). The choice at the end: VGC says that after the fight you get the option to shoot Méndez, and if you wait about a minute a second option, Take Deal, appears. VGC says shooting him leads into the final mission, while taking the deal leads to a separate ending and skips it (Reported, VGC). GamesRadar+ lists the Méndez choice as one of the factors in the ending, but places it in the final mission (Reported, the outlets differ on where it falls). After the credits: PowerPyx says you return to the point before this mission for post-story free roam. GamesRadar+ says the game loads back in before the final mission (Reported, the outlets differ on the exact point). PowerPyx says Pay Abe's Fee is the requirement, and that Abe is the quest giver (Reported).",
+      "The mission is called Protective Custody in our mission list, Push Square's list and VGC's Chapter 5 list, and both number it sixth in Chapter 5 (Confirmed for the name and chapter). VGC and PowerPyx both say Giorgio betrays Jason and Lucia after the drop, and they are arrested separately (Confirmed). PowerPyx says statewide prosecutor Danica Howard tells Lucia they'll never be free unless they get the hard drive from Giorgio, and that the pair fight off dirty cops before a final showdown with Méndez (Reported). The choice at the end: VGC says that after the fight you get the option to shoot Méndez, and if you wait about a minute a second option, Take Deal, appears. VGC says shooting him leads into the final mission, while taking the deal leads to a separate ending and skips it (Reported, VGC). GamesRadar+ lists the Méndez choice as one of the factors in the ending, but places it in the final mission (Reported, the outlets differ on where it falls). After the credits: PowerPyx says you return to the point before this mission for post-story free roam. GamesRadar+ says the game loads back in before the final mission (Reported, the outlets differ on the exact point). PowerPyx says Pay Abe's Fee is the requirement, and that Abe is the quest giver (Reported). Relationship choice: VGC and Games.gg, along with Screen Rant, Beebom and Game8, describe a break-up choice for couples at a low relationship level and place it in this mission, while IGN places it at Chapter 4, Mission 25 and says the result cannot be changed afterwards. IGN and Games.gg say the choice only appears at lower relationship levels, so keeping the meter up avoids it. Because the outlets differ, treat the placement as unsettled (Reported). Our relationship guides cover the meter.",
     tips: [
       { text: "Choose Postpone if you have anything left to do. VGC and PowerPyx both say the game offers it before the mission, and that going ahead takes you through the rest of the story without stopping (Confirmed).", reported: false },
       { text: "Make a manual save before you go in. VGC recommends one here and another before Chapter 5 Mission 7 (Reported). PowerPyx suggests a manual save at the start and end of each chapter.", reported: true, link: { href: "/guides/saving", label: "How to save" } },
@@ -7233,9 +7234,12 @@ export const MISSIONS: Mission[] = [
       gr("gta-6-endings", "GamesRadar+: GTA 6 endings explained", "Where the major choice falls and where the game puts you after the credits (blurred notes only)"),
       vgc("gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return", "VGC: GTA 6 Chapter 5 mission list (7 Dec 2026)", "Mission name and Chapter 5 order, point of no return and save advice"),
       PUSHSQUARE,
+      { id: "vgc", label: "VGC: GTA 6 all endings explained", url: "https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/", used: "The break-up choice placed in this mission (blurred notes only)" },
+      { id: "gamesgg", label: "Games.gg: Can you break up with Lucia or Jason in GTA 6?", url: "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-can-you-break-up-with-lucia-or-jason/", used: "The break-up choice placed in this mission, and that it only appears at lower relationship levels (blurred notes only)" },
+      ign("Starting_From_Zero_Walkthrough", "IGN: Chapter 4 finale walkthrough", "IGN's placement of the relationship choice at Chapter 4, Mission 25 (blurred notes only)"),
     ],
-    sourceLabel: "VGC, PowerPyx, GamesRadar+, Push Square",
-    updated: "2026-12-14T12:00:00+10:00",
+    sourceLabel: "VGC, PowerPyx, GamesRadar+, Push Square, Games.gg, IGN",
+    updated: "2026-12-19T20:00:00+10:00",
   },
   {
     slug: "chapter-5-mission-7",

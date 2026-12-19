@@ -8,6 +8,17 @@ export const metadata = metaFor(newsPath(SLUG));
 
 const L = "text-pink underline underline-offset-2";
 
+const MC = "https://www.metacritic.com/game/grand-theft-auto-vi/";
+const OC = "https://opencritic.com/game/15398/grand-theft-auto-vi";
+const TGM_98 = "https://www.thegamer.com/grand-theft-auto-6-metacritic-score-drops-98/";
+
+// 19 Dec 2026 update (approved by owner 19 Dec 2026, 7:58 PM AEST; read 19 Dec 2026, 17:24 AEST):
+// - Metacritic PS5 listing: Metascore 98, "Universal Acclaim", "Based on 161 Critic Reviews"; 99% Positive (160), 1% Mixed (1), 0% Negative.
+// - Metacritic "All Platforms": 98 from 167 critic reviews. Xbox Series X card: 99 from 14 critic reviews.
+// - Metacritic user score (PS5): 6.2, "Mixed or Average", from 136,217 user ratings (55% positive, 9% mixed, 36% negative).
+// - OpenCritic: Top Critic Average 98, 100% Critics Recommend, Player Rating 100.
+// - TheGamer (James Lucas, 12 Dec), citing Forbes: a 7/10 from The Jimquisition, "the lowest so far", dropped the score to 98.
+
 const SCORES: string[][] = [
   ["IGN", "10/10"],
   ["Game Informer", "10/10"],
@@ -24,12 +35,32 @@ const SCORES: string[][] = [
 
 export default function Page() {
   return (
-    <NewsLayout slug={SLUG} kicker="News · Reviews" title="Reviews are in" source="Reputable outlets">
+    <NewsLayout slug={SLUG} kicker="News · Reviews" title="GTA 6 reviews: Metacritic 98 after a launch-day 99" source="Metacritic, OpenCritic, TheGamer, reputable outlets">
       <Lede>
-        GTA 6 reviews landed within minutes of the game unlocking in New Zealand. Metacritic opened at a Metascore of 99 on the PS5 listing, which ties The Legend of
-        Zelda: Ocarina of Time for the highest score on the site.
+        GTA 6 reviews landed within minutes of the game unlocking in New Zealand. Metacritic opened at a Metascore of 99 on the PS5 listing, which tied The Legend of
+        Zelda: Ocarina of Time for the highest score on the site. It has since slipped to 98: as of 17:24 AEST on 19 December, the PS5 listing shows 98 from 161 critic reviews.
       </Lede>
 
+      <H2>Update, 19 December: Metacritic is now 98</H2>
+      <Bullets>
+        <li>
+          <Lead>Metacritic PS5 (as of 17:24 AEST, 19 Dec):</Lead> Metascore 98, &ldquo;Universal Acclaim&rdquo;, from 161 critic reviews, read directly from <Ext href={MC}>Metacritic</Ext>. Of those, 160 are positive (99%), 1 is mixed (1%) and none are negative.
+        </li>
+        <li>
+          <Lead>All platforms and Xbox:</Lead> Metacritic&rsquo;s all-platforms score is 98 from 167 critic reviews, and its Xbox Series X listing is still 99 from 14 reviews.
+        </li>
+        <li>
+          <Lead>Why it dropped:</Lead> TheGamer reported on 12 December, citing Forbes, that a new review &ldquo;nearly a month after launch&rdquo; dropped the score to 98. That review was a 7/10 from The Jimquisition, which TheGamer calls &ldquo;the lowest so far&rdquo; (<Ext href={TGM_98}>TheGamer</Ext>). At 98, GTA 6 sits level with GTA IV&rsquo;s 98, Rockstar&rsquo;s previous best.
+        </li>
+        <li>
+          <Lead>OpenCritic (19 Dec):</Lead> Top Critic Average 98, with 100% of critics recommending it, and a player rating of 100 (<Ext href={OC}>OpenCritic</Ext>).
+        </li>
+        <li>
+          <Lead>Players:</Lead> Metacritic&rsquo;s PS5 user score is 6.2, &ldquo;Mixed or Average&rdquo;, from 136,217 ratings: 55% positive, 9% mixed and 36% negative.
+        </li>
+      </Bullets>
+
+      <H2>Launch week (19 November)</H2>
       <H2>The numbers</H2>
       <Bullets>
         <li>
@@ -83,7 +114,7 @@ export default function Page() {
           embargo time.
         </li>
         <li>
-          <Lead>Final score.</Lead> The Metascore is a live aggregate and the review count was still rising when we checked. It may shift.
+          <Lead>Final score.</Lead> The Metascore is a live aggregate. We said at launch that it might shift, and it has: it dropped from 99 to 98 after a 7/10 review arrived in December.
         </li>
       </Bullets>
 
@@ -95,6 +126,9 @@ export default function Page() {
       </p>
 
       <Sources>
+        <Source href={MC} label="Metacritic: Grand Theft Auto VI, PS5, all-platforms and Xbox Series X listings (read 17:24 AEST, 19 Dec 2026)" kind="Review aggregator. For the current scores" />
+        <Source href={OC} label="OpenCritic: Grand Theft Auto VI (read 19 Dec 2026)" kind="Review aggregator. For the current Top Critic Average" />
+        <Source href={TGM_98} label="TheGamer (James Lucas): GTA 6 Drops To 98 On Metacritic After Review Jabs 'Zelnick's Sweaty Little Pockets', 12 Dec 2026" kind="Outlet. For the drop to 98 and The Jimquisition's 7/10" />
         <Source href="https://www.bbc.com/news/live/c60rkg21dl22t" label="BBC News live page, 18 Nov 2026" kind="Reputable outlet" />
         <Source href="https://insider-gaming.com/gta-6-gets-a-99-in-early-metacritic-review-scores/" label="Insider Gaming, 18 Nov 2026" kind="Reputable outlet" />
         <Source href="https://www.gamingbible.com/news/gta-6-review-round-up-highest-rated-game-all-time-916887-20261118" label="GAMINGbible, 18 Nov 2026" kind="Reputable outlet" />
