@@ -27,7 +27,10 @@
     "gtadbPos": [
       7596.9,
       7697.3
-    ]
+    ],
+    "image": "/map/pins/gtadb/L2961.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of the landmark where Kinetic Dominator spawns in Vice City."
   },
   {
     "id": "vehicle-twinstripe-vigero",
@@ -57,7 +60,10 @@
     "gtadbPos": [
       6563.6,
       11470.5
-    ]
+    ],
+    "image": "/map/pins/gtadb/L4395.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of the landmark where Twinstripe Vigero spawns in Leonida Keys."
   },
   {
     "id": "vehicle-thirsty-grouse",
@@ -87,7 +93,10 @@
     "gtadbPos": [
       6534.4,
       4192.1
-    ]
+    ],
+    "image": "/map/pins/gtadb/L3801.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of the landmark where Thirsty Grouse spawns in Mount Kalaga."
   },
   {
     "id": "vehicle-pink-gin-tulip",
@@ -117,7 +126,10 @@
     "gtadbPos": [
       7565.4,
       7593.7
-    ]
+    ],
+    "image": "/map/pins/gtadb/L6384.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of the landmark where Pink Gin Tulip spawns in Vice City."
   },
   {
     "id": "vehicle-blood-fever-sovereign",
@@ -147,7 +159,10 @@
     "gtadbPos": [
       7800.7,
       7322.1
-    ]
+    ],
+    "image": "/map/pins/gtadb/L2785.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of the landmark where Blood Fever Sovereign spawns in Vice City."
   },
   {
     "id": "vehicle-hellraiser-avarus",
@@ -177,7 +192,10 @@
     "gtadbPos": [
       7640.3,
       4951.3
-    ]
+    ],
+    "image": "/map/pins/gtadb/L3398.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of the landmark where Hellraiser Avarus spawns in Mount Kalaga."
   },
   {
     "id": "vehicle-gold-rush-tempesta",
@@ -267,7 +285,10 @@
     "gtadbPos": [
       4988.8,
       6801.6
-    ]
+    ],
+    "image": "/map/pins/gtadb/L3308.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of the landmark where Yesteryear Boomazoom spawns in Port Gellhorn."
   },
   {
     "id": "vehicle-pop-art-cypher",
@@ -298,7 +319,10 @@
     "gtadbPos": [
       8070.8,
       7848.5
-    ]
+    ],
+    "image": "/map/pins/gtadb/L486.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of the landmark where Pop Art Cypher spawns in Vice City."
   },
   {
     "id": "vehicle-enforcer-coquette",
@@ -328,7 +352,10 @@
     "gtadbPos": [
       4671.1,
       8095.7
-    ]
+    ],
+    "image": "/map/pins/gtadb/L3685.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of the landmark where Enforcer Coquette spawns in Port Gellhorn."
   },
   {
     "id": "vehicle-millionaire-bmx",
@@ -388,7 +415,10 @@
     "gtadbPos": [
       6142.5,
       9732.2
-    ]
+    ],
+    "image": "/map/pins/gtadb/L4779.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of the landmark where King of Swing Youga spawns in Grassrivers."
   },
   {
     "id": "vehicle-darkling-dominator",
@@ -418,7 +448,10 @@
     "gtadbPos": [
       4825.3,
       7029.3
-    ]
+    ],
+    "image": "/map/pins/gtadb/L281.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of the landmark where Darkling Dominator spawns in Port Gellhorn."
   },
   {
     "id": "vehicle-blood-moon-bandito",
@@ -448,6 +481,9 @@
     "gtadbPos": [
       6643.4,
       9873.1
-    ]
+    ],
+    "image": "/map/pins/gtadb/L1570.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of the landmark where Blood Moon Bandito spawns in Grassrivers."
   }
 ]

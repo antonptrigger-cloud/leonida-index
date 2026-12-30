@@ -128,3 +128,8 @@ dataset our rules do not allow, so they were removed. Rules now:
   Fleeca L2150, ShoreFront L5081), so we cannot say which job is which. GTADB's Lombank and Fleeca Ocean Beach records stay on the map as plain bank pins.
 * Pins that stay exactly as GTADB lists them elsewhere on the bank filter: L470, L501, L2150, L2155.
 
+## GTADB.org in-game photos & Dec 30, 2026 landmark update (CC BY 4.0)
+
+- **Revision:** `2bee6fac` (2026-12-30 00:47:08 +0100), <https://github.com/rolux/gtadb.org>.
+- **Licence re-checked 2026-12-30:** `LICENSE-DATA` explicitly licenses both `map/data/*/landmarks.json` and `map/photos/**.jpg` under **CC BY 4.0**.
+- **Changes made:** 404 verified in-game photos (`map/photos/6/L*,ig.jpg`) were resized to max 640 px width and re-encoded as WebP in `public/map/pins/gtadb/` (10.23 MB total; never hotlinked). Each pin displays `In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org`.
