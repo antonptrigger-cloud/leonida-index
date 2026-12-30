@@ -9,7 +9,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ultra-Luxe set. PowerPyx places it in Starfish Island. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Starfish Island, and PowerPyx's area for Ultra-Luxe #2 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ultra-Luxe set. Custom Truffade Thrax owned by Andrew Node. It's kept in the garage of his mansion on Starfish Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "andrew node's thrax",
    "ultra-luxe",
@@ -36,7 +36,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ultra-Luxe set. PowerPyx places it in VCIA. The pin uses the Open GTA 6 Map marker in VCIA, and PowerPyx's area for Ultra-Luxe #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ultra-Luxe set, VCIA. Buckingham Volatus helicopter painted in blue and white camouflage. Look in the hangar at the north-eastern corner of Vice City International Airport. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "atlantic volatus",
    "ultra-luxe",
@@ -63,7 +63,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ultra-Luxe set. PowerPyx places it in Bellville. The pin uses the Open GTA 6 Map marker in Bellville, and PowerPyx's area for Ultra-Luxe #5 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ultra-Luxe set. Private Buckingham Shamal jet belonging to the Cellerica cult. It appears in front of a house north of Bellville after you finish Andy's questline. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "cellerica shamal",
    "ultra-luxe",
@@ -90,7 +90,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ultra-Luxe set. PowerPyx places it in Starfish Island. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Starfish Island, and PowerPyx's area for Ultra-Luxe #6 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ultra-Luxe set. Pegassi Vitello with custom green and yellow paint. It's inside the locked garage of Dante Fresh's mansion on Starfish Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "dante's vitello",
    "ultra-luxe",
@@ -117,7 +117,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ultra-Luxe set. PowerPyx places it in Downtown. The pin uses the Open GTA 6 Map marker in Downtown, and PowerPyx's area for Ultra-Luxe #9 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ultra-Luxe set. Green Buckingham Volatus helicopter on a rooftop helipad in Downtown Vice City. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "dragonfly volatus",
    "ultra-luxe",
@@ -144,7 +144,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ultra-Luxe set. PowerPyx places it in Starfish Island. The pin uses the Open GTA 6 Map marker in Starfish Island, and PowerPyx's area for Ultra-Luxe #11 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ultra-Luxe set. Black Benefactor Dubsta parked out in the open in front of a Starfish Island mansion. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "fatstaks dubsta",
    "ultra-luxe",
@@ -171,7 +171,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ultra-Luxe set. PowerPyx places it in Crosstown. The pin uses the Open GTA 6 Map marker in Crosstown, and PowerPyx's area for Ultra-Luxe #13 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ultra-Luxe set, Crosstown. Black and yellow Progen Emerus with a honeycomb design. Find it beside a yellow tent in the parking lot of Dolos Exotic Car Rental. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "honeycomb emerus",
    "ultra-luxe",
@@ -198,7 +198,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ultra-Luxe set. PowerPyx places it in Dalton Island. The pin uses the Open GTA 6 Map marker in Dalton Island, and PowerPyx's area for Ultra-Luxe #14 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ultra-Luxe set. Calder Dibnah boat with a mosaic design, docked south of Dalton Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "mosaic dibnah",
    "ultra-luxe",
@@ -225,7 +225,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ultra-Luxe set. PowerPyx places it in Waxman Island. The pin uses the Open GTA 6 Map marker in Waxman Island, and PowerPyx's area for Ultra-Luxe #15 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ultra-Luxe set, Waxman Island. Purple modified Progen Emerus hidden inside a blue container. It's a key valuable at the Chatfield Storage & Logistics gang operation. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "purple drank emerus",
    "ultra-luxe",
@@ -252,7 +252,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ultra-Luxe set. PowerPyx places it in Vespucci Island. The pin uses the Open GTA 6 Map marker in Vespucci Island, and PowerPyx's area for Ultra-Luxe #17 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ultra-Luxe set, Vespucci Island. Blood-red Progen Emerus parked at the Vespucci Mansion. It's part of an illegal gang operation at that property. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "royal ruby emerus",
    "ultra-luxe",
@@ -279,7 +279,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ultra-Luxe set. PowerPyx places it in Washington Beach. It is an Ultimate Edition exclusive. The pin uses the Open GTA 6 Map marker in Washington Beach, and PowerPyx's area for Ultra-Luxe #18 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ultra-Luxe set. Ultimate Edition exclusive. This boat is docked in Washington Beach from Chapter 4 onward, including after the story ends. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "typhoon squalo",
    "ultra-luxe",
@@ -306,7 +306,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ultra-Luxe set. PowerPyx places it in Tequesta Retreat. It is an Ultimate Edition exclusive. It is a reward, and it stays at a fixed spot once it is available. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Tequesta Retreat, and PowerPyx's area for Ultra-Luxe #19 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ultra-Luxe set, Tequesta Retreat. Ultimate Edition exclusive. Kept in the underground garage beneath Pegassi Residences, and marked with a purple icon after the Chapter 5 mission Honest Abe. It stays there once unlocked. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "preziosa cheetah",
    "ultra-luxe",
@@ -333,7 +333,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Street Racer set. PowerPyx places it in Crosstown. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Crosstown, and PowerPyx's area for Street Racer #1 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Street Racer set. Red Übermacht Cypher tuned for street racing, with an exposed engine, in Crosstown. PowerPyx places it in front of a white garage, while Open GTA 6 Map places it in a garage. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "bareback cypher",
    "street racer",
@@ -360,7 +360,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Street Racer set. PowerPyx places it in Port Vice City. The pin uses the Open GTA 6 Map marker in Port Vice City, and PowerPyx's area for Street Racer #2 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Street Racer set, Port Vice City. Black Progen Emerus inside a yellow container at the Vice City port. Use the Cut-Off Tool, available from Chapter 3, to break the red lock, and watch out for guards. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "black widow emerus",
    "street racer",
@@ -387,7 +387,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Street Racer set. PowerPyx places it in Belville. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Belville, and PowerPyx's area for Street Racer #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Street Racer set. Ocelot Jugular prepared for racing. It's parked inside a garage in Belville. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "bloodless jugular",
    "street racer",
@@ -414,7 +414,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Street Racer set. PowerPyx places it in Ocean Beach. The pin uses the Open GTA 6 Map marker in Ocean Beach, and PowerPyx's area for Street Racer #4 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Street Racer set. Purple '90 Annis Elegy in the parking lot of the big park in Ocean Beach. If it's missing, save and reload until it appears. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "chameleon elegy",
    "street racer",
@@ -441,7 +441,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Street Racer set. PowerPyx places it in Ocean Beach. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Ocean Beach, and PowerPyx's area for Street Racer #6 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Street Racer set, Ocean Beach. Golden car parked in the middle section of the second floor of a car park. Drive up one floor from street level. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "hornet growler",
    "street racer",
@@ -468,7 +468,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Street Racer set. PowerPyx places it in Ocean Beach. The pin uses the Open GTA 6 Map marker in Ocean Beach, and PowerPyx's area for Street Racer #8 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Street Racer set. Hidden in a yellow SCOOP container in Ocean Beach's park, next to the baseball field. Break the red lock with the Cut-Off Tool. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "lagoon schafter",
    "street racer",
@@ -495,7 +495,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Street Racer set. PowerPyx places it in Tequesta Retreat. The pin uses the Open GTA 6 Map marker in Tequesta Retreat, and PowerPyx's area for Street Racer #9 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Street Racer set. Pegassi Tempesta with a custom livery, parked in front of the Akio building entrance in the south-west of Tequesta Retreat. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "mojito tempesta",
    "street racer",
@@ -522,7 +522,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Street Racer set. PowerPyx places it in Little Cuba. The pin uses the Open GTA 6 Map marker in Little Cuba, and PowerPyx's area for Street Racer #11 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Street Racer set, Little Cuba. Orange Benefactor Schafter S with racing mods, at the back of the Casa Guardia gang operation. You can climb over the walls to get in. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "nightlight schafter",
    "street racer",
@@ -549,7 +549,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Street Racer set. PowerPyx places it in Capri. The pin uses the Open GTA 6 Map marker in Capri, and PowerPyx's area for Street Racer #12 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Street Racer set, Capri. Modified '90 Annis Elegy inside a yellow container at the back of a construction site. Use the bulldozer to push away the portable toilets blocking it, then cut the lock with the Cut-Off Tool. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "pixel elegy",
    "street racer",
@@ -576,7 +576,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Street Racer set. PowerPyx places it in Peacock Bay. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Peacock Bay, and PowerPyx's area for Street Racer #14 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Street Racer set, Peacock Bay. Modified Granforma Zorrusso in a villa's locked garage. Break open the brown garage door to reach it. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "tsunami zorrusso",
    "street racer",
@@ -603,7 +603,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Street Racer set. PowerPyx places it in Vespucci Island. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Vespucci Island, and PowerPyx's area for Street Racer #15 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Street Racer set. Parked inside the locked white garage of a mansion on Vespucci Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "vice vinyl coquette",
    "street racer",
@@ -629,7 +629,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Stock Car set. PowerPyx places it in Capri. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Capri, and PowerPyx's area for Stock Car #6 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Stock Car set. Fast race car inside a villa's locked garage in northern Capri, behind a brown door. If another vehicle spawns there, drive it out, save and reload. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "seaspray emerus",
    "stock car",
@@ -656,7 +656,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Race Bikes set. PowerPyx places it in Starfish Island. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Starfish Island, and PowerPyx's area for Race Bikes #1 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Race Bikes set. Purple Principe Alvino V1 motorcycle in an open garage to the left of a Starfish Island mansion's entrance. Save and reload if it isn't there. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "burnished alvino",
    "race bikes",
@@ -683,7 +683,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Race Bikes set. PowerPyx places it in Rockridge. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Rockridge, and PowerPyx's area for Race Bikes #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Race Bikes set, Rockridge. Principe Lectro variant in Emilio's garage behind a gas station. Open the red garage door or enter through the store. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "emilio's lectro",
    "race bikes",
@@ -710,7 +710,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Race Bikes set. PowerPyx places it in Waning Sands. The pin uses the Open GTA 6 Map marker in Waning Sands, and PowerPyx's area for Race Bikes #6 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Race Bikes set. Custom Maibatsu Sanchez at a house in Waning Sands. Players report that it appears only after Alvan's questline in Port Gellhorn. Try saving and reloading or visiting at another time. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "memorial sanchez",
    "race bikes",
@@ -737,7 +737,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Race Bikes set. PowerPyx places it in Wild Hog Point. The pin uses the Open GTA 6 Map marker in Wild Hog Point, and PowerPyx's area for Race Bikes #8 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Race Bikes set. Racing-tuned Maibatsu Sanchez parked outside a house south of the Wild Hog Point airstrip. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "pharaoh sanchez",
    "race bikes",
@@ -764,7 +764,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Race Bikes set. PowerPyx places it in Port Gellhorn. The pin uses the Open GTA 6 Map marker in Port Gellhorn, and PowerPyx's area for Race Bikes #10 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Race Bikes set. Inside a yellow SCOOP container at a construction site just east of Port Gellhorn. Move the two concrete pipes with the nearby bulldozer, then break the red lock with the Cut-Off Tool. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "smokescreen carbon rs",
    "race bikes",
@@ -791,7 +791,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Race Bikes set. PowerPyx places it in Southside. The pin uses the Open GTA 6 Map marker in Southside, and PowerPyx's area for Race Bikes #11 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Race Bikes set, Southside. Custom Maibatsu Manchez belonging to PTT Youngin$, kept in the south-east corner of their warehouse. It's also listed as an Ultimate Edition reward. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "tropical manchez",
    "race bikes",
@@ -818,7 +818,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Demolition Derby set. PowerPyx places it in Port Gellhorn. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Port Gellhorn, and PowerPyx's area for Demolition Derby #2 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Demolition Derby set. Purple truck with racing styling, parked in a garage north-east of Port Gellhorn. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "cheshire rebel",
    "demolition derby",
@@ -845,7 +845,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Demolition Derby set. PowerPyx places it in Ambrosia. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Ambrosia, and PowerPyx's area for Demolition Derby #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Demolition Derby set. '92 Willard Grouse converted for demolition derbies. It's in a garage in northern Ambrosia, near the Blood Sugar Tattoo parlor. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "getaway grouse",
    "demolition derby",
@@ -872,7 +872,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Demolition Derby set. PowerPyx places it in Grayson. The pin uses the Open GTA 6 Map marker in Grayson, and PowerPyx's area for Demolition Derby #4 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Demolition Derby set. '81 Declasse Walton behind a house in Grayson. Look for the large white skull with flaming eyes on its back. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "gravekeeper walton",
    "demolition derby",
@@ -899,7 +899,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Demolition Derby set. PowerPyx places it in Ambrosia. The pin uses the Open GTA 6 Map marker in Ambrosia, and PowerPyx's area for Demolition Derby #6 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Demolition Derby set. Black and white '84 Karin Rebel reinforced for demolition races, parked next to a trailer home in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "trash rebel",
    "demolition derby",
@@ -926,7 +926,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Mudder set. PowerPyx places it in Port Gellhorn. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Port Gellhorn, and PowerPyx's area for Mudder #1 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Mudder set. Green off-road buggy kept in a garage in northern Port Gellhorn. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "love buggy outlaw",
    "mudder",
@@ -953,7 +953,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Mudder set. PowerPyx places it in Grayson. The pin uses the Open GTA 6 Map marker in Grayson, and PowerPyx's area for Mudder #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Mudder set. Blue and orange dirt bike parked next to the staircase of a house in Grayson. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "sunset sanchez",
    "mudder",
@@ -980,7 +980,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Mudder set. PowerPyx places it in Bonanza. The pin uses the Open GTA 6 Map marker in Bonanza, and PowerPyx's area for Mudder #4 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Mudder set, Bonanza. Quad bike parked in a wooden hut in northern Lummox County. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "tormentor street blazer",
    "mudder",
@@ -1007,7 +1007,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Mudder set. PowerPyx places it in Watson Bay. It is an Ultimate Edition exclusive. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Watson Bay, and PowerPyx's area for Mudder #6 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Mudder set, Watson Bay. Ultimate Edition exclusive. After the optional Chapter 2 mission Thrillbillies, Wyman contacts you within about one in-game day to collect this buggy from a garage. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "wyman's '67 dominator buggy",
    "mudder",
@@ -1034,7 +1034,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Donks set. PowerPyx places it in Rockridge. The pin uses the Open GTA 6 Map marker in Rockridge, and PowerPyx's area for Donks #1 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Donks set. Blue metallic '81 Declasse Walton donk with gold trim. It's in a parking lot in north-west Rockridge, near the river. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "blue silk walton",
    "donks",
@@ -1061,7 +1061,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Donks set. PowerPyx places it in Stockyard. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Stockyard, and PowerPyx's area for Donks #2 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Donks set, Stockyard. Golden Buckingham Windsor Drop donk parked at a photo shoot. Find it in the garage of Sound4Sound Studio, a San4San gang operation. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "bourbon windsor",
    "donks",
@@ -1088,7 +1088,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Donks set. PowerPyx places it in La Perle. The pin uses the Open GTA 6 Map marker in La Perle, and PowerPyx's area for Donks #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Donks set. Pegassi Toros converted into a donk by San4San. It's parked in front of the house with gang members at their operation near La Perle Fire Station. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "charred toros",
    "donks",
@@ -1115,7 +1115,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Donks set. PowerPyx places it in La Perle. The pin uses the Open GTA 6 Map marker in La Perle, and PowerPyx's area for Donks #4 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Donks set. Metallic turquoise '98 Vapid Stanier on oversized wheels, parked in an alley next to a minimarket in La Perle. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "peppermint stanier",
    "donks",
@@ -1142,7 +1142,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Lowriders set. PowerPyx places it in Ocean Beach. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Ocean Beach, and PowerPyx's area for Lowriders #2 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Lowriders set, Ocean Beach. Bright blue '72 Declasse Picador lowrider. Look on the left at the far end of level 3 of a multi-storey parking garage, where level 4 begins. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "seafoam picador",
    "lowriders",
@@ -1169,7 +1169,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Lowriders set. PowerPyx places it in Hamlet. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Hamlet, and PowerPyx's area for Lowriders #4 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Lowriders set, Hamlet. '77 Albany Manana lowrider in the garage at the south-east corner of the M7 Junkyard, in the same building as the gang's safe. Expect a lot of enemies. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "teniente manana",
    "lowriders",
@@ -1196,7 +1196,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Hot Rods set. PowerPyx places it in Leaf Links. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Leaf Links, and PowerPyx's area for Hot Rods #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Hot Rods set. '32 Vapid Golfer hot rod painted with blue flames. It's in the garage of a large mansion in south-east Leaf Links. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "brimstone golfer",
    "hot rods",
@@ -1223,7 +1223,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Hot Rods set. PowerPyx places it in Washington Beach. The pin uses the Open GTA 6 Map marker in Washington Beach, and PowerPyx's area for Hot Rods #6 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Hot Rods set, Washington Beach. Blue Western Zombie Bobber motorcycle with twin exhausts, parked under a bridge between Oldby Island and Washington Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "oxygen zombie bobber",
    "hot rods",
@@ -1250,7 +1250,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Hot Rods set. PowerPyx places it in Capri. The pin uses the Open GTA 6 Map marker in Capri, and PowerPyx's area for Hot Rods #8 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Hot Rods set. Purple '32 Vapid Hustler hot rod with orange flames, in the parking lot behind a beachfront hotel in Capri. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "red hot hustler",
    "hot rods",
@@ -1277,7 +1277,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Hot Rods set. PowerPyx places it in Watson Bay. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Watson Bay, and PowerPyx's area for Hot Rods #9 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Hot Rods set. '56 Vapid Slamvan in the northernmost room of a large garage in Watson Bay. Break through an exterior door there; you get the Snap Gun for this by completing Yasmani's Jewelry Jobs in Chapter 3. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "rocket slamvan",
    "hot rods",
@@ -1304,7 +1304,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Hot Rods set. PowerPyx places it in Key Lento. The pin uses the Open GTA 6 Map marker in Key Lento, and PowerPyx's area for Hot Rods #10 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Hot Rods set. Grey vehicle parked in front of a small red house on the east side of Key Lento. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "turbo ruiner",
    "hot rods",
@@ -1331,7 +1331,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ripped & Shredded set. PowerPyx places it in Crosstown. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Crosstown, and PowerPyx's area for Ripped & Shredded #1 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ripped & Shredded set, Crosstown. Black '65 Vapid Dominator with red racing stripes, near the centre of a parking garage roof in front of the yellow \"L3\" wall marker. Save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "anarchist dominator",
    "ripped & shredded",
@@ -1358,7 +1358,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ripped & Shredded set. PowerPyx places it in Salton. The pin uses the Open GTA 6 Map marker in Salton, and PowerPyx's area for Ripped & Shredded #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ripped & Shredded set. Supercharged '77 Imponte Phoenix at Slator Towing Inc, a gang operation in Salton. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "bloodbath phoenix",
    "ripped & shredded",
@@ -1385,7 +1385,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ripped & Shredded set. PowerPyx places it in Millport. The pin uses the Open GTA 6 Map marker in Millport, and PowerPyx's area for Ripped & Shredded #4 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ripped & Shredded set. Inside a yellow SCOOP shipping container in Millport. Use a vehicle to push away the rubble blocking the container. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "bullion gauntlet",
    "ripped & shredded",
@@ -1412,7 +1412,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ripped & Shredded set. PowerPyx places it in Little Cuba. The pin uses the Open GTA 6 Map marker in Little Cuba, and PowerPyx's area for Ripped & Shredded #5 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ripped & Shredded set, Little Cuba. Red '65 Dundreary Chino parked outside on the eastern side of Saber Shipping Yard. It's a key valuable at this Guardia Brothers gang operation. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "cherry bomb chino",
    "ripped & shredded",
@@ -1439,7 +1439,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ripped & Shredded set. PowerPyx places it in Ambrosia. The pin uses the Open GTA 6 Map marker in Ambrosia, and PowerPyx's area for Ripped & Shredded #7 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ripped & Shredded set. Black modified Bravado Gauntlet Hellfire at a Final Chapter gang operation in Ambrosia. It's a key valuable for clearing the hideout. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "devil's rope gauntlet",
    "ripped & shredded",
@@ -1466,7 +1466,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ripped & Shredded set. PowerPyx places it in Port Gellhorn. The pin uses the Open GTA 6 Map marker in Port Gellhorn, and PowerPyx's area for Ripped & Shredded #9 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ripped & Shredded set. Red and black supercharged Vapid Dominator at an abandoned hotel in western Port Gellhorn. It's a key valuable at the Kolt & Associates gang operation. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "firebug dominator",
    "ripped & shredded",
@@ -1493,7 +1493,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ripped & Shredded set. PowerPyx places it in Bonanza. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Bonanza, and PowerPyx's area for Ripped & Shredded #10 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ripped & Shredded set, Bonanza. Old green '74 Declasse Vamos once owned by the outlaws Martha and Lyle. It's parked in a garage in north-west Lummox County. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "martha's vamos",
    "ripped & shredded",
@@ -1520,7 +1520,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ripped & Shredded set. PowerPyx places it in Ambrosia. The pin uses the Open GTA 6 Map marker in Ambrosia, and PowerPyx's area for Ripped & Shredded #11 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ripped & Shredded set. Damaged orange Gauntlet parked inside a barn west of Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "revenant gauntlet",
    "ripped & shredded",
@@ -1547,7 +1547,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Ripped & Shredded set. PowerPyx places it in Watson Bay. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Watson Bay, and PowerPyx's area for Ripped & Shredded #12 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Ripped & Shredded set. Supercharged '77 Imponte Phoenix in a Watson Bay garage. Reach behind the boxes blocking the white door and press the button on its right to open it. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "soaring phoenix",
    "ripped & shredded",
@@ -1574,7 +1574,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Retro set. PowerPyx places it in Manifest Canyon. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Manifest Canyon, and PowerPyx's area for Retro #1 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Retro set. Red and white Declasse Bobcat inside a locked garage in Manifest Canyon. PowerPyx gives the door code as 360782. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "applesauce bobcat",
    "retro",
@@ -1601,7 +1601,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Retro set. PowerPyx places it in Starfish Island. The pin uses the Open GTA 6 Map marker in Starfish Island, and PowerPyx's area for Retro #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Retro set. Green luxury Pfister Comet S2 parked beside a mansion on Starfish Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "class act comet",
    "retro",
@@ -1628,7 +1628,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Retro set. PowerPyx places it in Ambrosia. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Ambrosia, and PowerPyx's area for Retro #6 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Retro set. Red '61 Sirius Sungrazer in a small white garage in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "holdout sungrazer",
    "retro",
@@ -1655,7 +1655,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Retro set. PowerPyx places it in Watson Bay. The pin uses the Open GTA 6 Map marker in Watson Bay, and PowerPyx's area for Retro #8 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Retro set. Orange Western Cliffhanger motorcycle with off-road tyres, leaning against a wooden shack in Watson Bay. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "magma cliffhanger",
    "retro",
@@ -1682,7 +1682,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Retro set. PowerPyx places it in Draper Island. The pin uses the Open GTA 6 Map marker in Draper Island, and PowerPyx's area for Retro #10 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Retro set, Draper Island. Western Sovereign 107 motorcycle inside a SCOOP container stacked on blue containers. Climb up to it and break the lock with the Cut-Off Tool. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "obsidian sovereign",
    "retro",
@@ -1709,7 +1709,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Retro set. PowerPyx places it in La Perle. The pin uses the Open GTA 6 Map marker in La Perle, and PowerPyx's area for Retro #11 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Retro set. Abandoned Invetero Coquette inside a yellow SCOOP container in a La Perle parking lot. Break the red lock with the Cut-Off Tool. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "oubliette coquette",
    "retro",
@@ -1736,7 +1736,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Retro set. PowerPyx places it in Wild Hog Point. The pin uses the Open GTA 6 Map marker in Wild Hog Point, and PowerPyx's area for Retro #15 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Retro set. Silver Lapwing Mallard plane in the hangar at the Wild Hog Point airstrip. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "silver bullet mallard",
    "retro",
@@ -1763,7 +1763,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Retro set. PowerPyx places it in Key Lento. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Key Lento, and PowerPyx's area for Retro #16 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Retro set. Inside a locked garage at the Key Lento house with a green manatee wearing a traffic cone as its mailbox. Use the keypad behind the garage; PowerPyx gives the code as 092319. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "spiderweb coquette",
    "retro",
@@ -1789,7 +1789,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Retro set. PowerPyx places it in Capri. The pin uses the Open GTA 6 Map marker in Capri, and PowerPyx's area for Retro #17 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Retro set. Restored white '61 Sirius Sungrazer with a bright blue side stripe, parked on a street in central Capri. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "springtime sungrazer",
    "retro",
@@ -1816,7 +1816,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Retro set. PowerPyx places it in Bobcat Key. The pin uses the Open GTA 6 Map marker in Bobcat Key, and PowerPyx's area for Retro #18 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Retro set. Green military-style Lapwing 300-H plane parked on the grass behind the northernmost hangar of the Bobcat Key airfield. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "stolen valor 300-h",
    "retro",
@@ -1843,7 +1843,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the All-Terrain set. PowerPyx places it in Watson Bay. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Watson Bay, and PowerPyx's area for All-Terrain #7 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, All-Terrain set. Custom Canis Kamacho in the garage beneath a house at a La Polilla Negra gang operation in northern Watson Bay. You can climb over the blue tarp on the western fence. It's a key valuable for this hideout. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "black moth kamacho",
    "all-terrain",
@@ -1870,7 +1870,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the All-Terrain set. PowerPyx places it in Balsero. The pin uses the Open GTA 6 Map marker in Balsero, and PowerPyx's area for All-Terrain #8 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, All-Terrain set, Balsero. Modified Canis Kamacho in the south-east room of Leonida Carrier Warehouse, a heavily defended gang operation. Taking it helps clear the hideout. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "gunrunner kamacho",
    "all-terrain",
@@ -1897,7 +1897,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the All-Terrain set. PowerPyx places it in Watson Bay. The pin uses the Open GTA 6 Map marker in Watson Bay, and PowerPyx's area for All-Terrain #9 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, All-Terrain set. '67 Declasse Yosemite pickup modified for off-roading, parked at a house east of Watson Bay. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "mountain yosemite",
    "all-terrain",
@@ -1924,7 +1924,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the All-Terrain set. PowerPyx places it in Hamlet. The pin uses the Open GTA 6 Map marker in Hamlet, and PowerPyx's area for All-Terrain #10 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, All-Terrain set. '77 BF Bandito with huge rear tyres, inside a yellow container at the junkyard east of Boone Speedway in Hamlet. Open it with the Cut-Off Tool. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "muckspreader bandito",
    "all-terrain",
@@ -1951,7 +1951,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the All-Terrain set. PowerPyx places it in Port Gellhorn. The pin uses the Open GTA 6 Map marker in Port Gellhorn, and PowerPyx's area for All-Terrain #14 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, All-Terrain set. Orange off-road Vapid Caracara 4x4 at the Brooks Boatworks docks in Port Gellhorn. It's a key valuable at this Kolt & Associates gang operation. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "smuggler caracara",
    "all-terrain",
@@ -1978,7 +1978,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the All-Terrain set. PowerPyx places it in Moreau. The pin uses the Open GTA 6 Map marker in Moreau, and PowerPyx's area for All-Terrain #15 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, All-Terrain set. White Maibatsu Caddy with a distinctive pattern and off-road modifications, parked in front of a motel in Moreau. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "tactical caddy",
    "all-terrain",
@@ -2005,7 +2005,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the All-Terrain set. PowerPyx places it in Southside. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Southside, and PowerPyx's area for All-Terrain #16 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, All-Terrain set. Principe Esskey off-road motorcycle in a Southside convenience store's garage. Enter through the store or break through the side door, and save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "thicc esskey",
    "all-terrain",
@@ -2032,7 +2032,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Driveshaft Famous set. PowerPyx places it in Watson Bay. The pin uses the Open GTA 6 Map marker in Watson Bay, and PowerPyx's area for Driveshaft Famous #1 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Driveshaft Famous set. Black and red '78 Osprey Journey camper van parked beside a blue house in eastern Watson Bay. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "driveshaft journey",
    "driveshaft famous",
@@ -2059,7 +2059,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Driveshaft Famous set. PowerPyx places it in Port Gellhorn. The pin uses the Open GTA 6 Map marker in Port Gellhorn, and PowerPyx's area for Driveshaft Famous #2 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Driveshaft Famous set. Vapid Marshall monster truck parked in front of a house in Port Gellhorn. It was used for cross-country racing by a local resident. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "driveshaft marshall",
    "driveshaft famous",
@@ -2086,7 +2086,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Driveshaft Famous set. PowerPyx places it in Hamlet. The pin uses the Open GTA 6 Map marker in Hamlet, and PowerPyx's area for Driveshaft Famous #4 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Driveshaft Famous set. Lifted Bravado Banshee built for dirt track racing, in a junkyard just east of Boone Speedway in Hamlet. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "driveshaft banshee",
    "driveshaft famous",
@@ -2113,7 +2113,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Driveshaft Famous set. PowerPyx places it in Millport. The pin uses the Open GTA 6 Map marker in Millport, and PowerPyx's area for Driveshaft Famous #6 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Driveshaft Famous set, Millport. Well-used '79 Bravado Youga XL van with a custom livery, parked next to a house in south-east Lummox County. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "driveshaft youga",
    "driveshaft famous",
@@ -2140,7 +2140,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Driveshaft Famous set. PowerPyx places it in Grayson. The pin uses the Open GTA 6 Map marker in Grayson, and PowerPyx's area for Driveshaft Famous #7 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Driveshaft Famous set. Rusty blue and yellow '69 Bravado Gauntlet Custom with a large engine, parked beside Sid Thompson's house in Grayson. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "driveshaft gauntlet",
    "driveshaft famous",
@@ -2167,7 +2167,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Driveshaft Famous set. PowerPyx places it in Key Lento. The pin uses the Open GTA 6 Map marker in Key Lento, and PowerPyx's area for Driveshaft Famous #8 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Driveshaft Famous set. Teal vintage hot rod with black flames, parked in front of a villa in eastern Key Lento. Make a manual save and reload if it doesn't appear. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "driveshaft hustler",
    "driveshaft famous",
@@ -2194,7 +2194,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Chopper set. PowerPyx places it in Grayson. The pin uses the Open GTA 6 Map marker in Grayson, and PowerPyx's area for Chopper #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Chopper set. Green Western Zombie Bobber motorcycle parked behind a house in Grayson. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "emerald zombie bobber",
    "chopper",
@@ -2221,7 +2221,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Chopper set. PowerPyx places it in Ambrosia. The pin uses the Open GTA 6 Map marker in Ambrosia, and PowerPyx's area for Chopper #4 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Chopper set. LCC Avarus bearing Final Chapter markings, parked in front of a house in northern Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "final chapter avarus",
    "chopper",
@@ -2248,7 +2248,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Chopper set. PowerPyx places it in Hamlet. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Hamlet, and PowerPyx's area for Chopper #6 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Chopper set. LCC Avarus motorcycle inside a locked garage in south-west Hamlet, near Boone Speedway. Use the screwdriver to break open the white garage door. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "midnight sun avarus",
    "chopper",
@@ -2275,7 +2275,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Topper set. PowerPyx places it in Grassrivers. The pin uses the Open GTA 6 Map marker in Grassrivers, and PowerPyx's area for Topper #1 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Topper set. Pink Brute Boxville ice cream truck parked in front of The Cherry Popper in Grassrivers. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "cherry popper boxville",
    "topper",
@@ -2302,7 +2302,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Topper set. PowerPyx places it in Key Lento. The pin uses the Open GTA 6 Map marker in Key Lento, and PowerPyx's area for Topper #2 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Topper set. White Declasse Akane pizza delivery vehicle with a pizza on top, parked outside a pizza shop in southern Key Lento. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "cousin carlo's akane",
    "topper",
@@ -2329,7 +2329,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Topper set. PowerPyx places it in Port Gellhorn. The pin uses the Open GTA 6 Map marker in Port Gellhorn, and PowerPyx's area for Topper #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Topper set. '81 Declasse Walton carrying a giant apple. It's outside Sarena's Bargain Store on the main road in western Port Gellhorn. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "fruit outlet walton",
    "topper",
@@ -2356,7 +2356,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Topper set. PowerPyx places it in Manifest Canyon. The pin uses the Open GTA 6 Map marker in Manifest Canyon, and PowerPyx's area for Topper #4 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Topper set. Red '86 Declasse Rancher with a giant apple on the back, advertising the Red Apple Orchard in Manifest Canyon. It's more likely to appear during the day; save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "red apple orchard rancher",
    "topper",
@@ -2383,7 +2383,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Topper set. PowerPyx places it in Key Lento. The pin uses the Open GTA 6 Map marker in Key Lento, and PowerPyx's area for Topper #5 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Topper set. Pink Vapid Shifter van with a shrimp on top, parked outside the pink Shrimp and Save building in southern Key Lento. Save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "shrimp and save shifter",
    "topper",
@@ -2410,7 +2410,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Blinged Up set. PowerPyx places it in Waning Sands. The pin uses the Open GTA 6 Map marker in Waning Sands, and PowerPyx's area for Blinged Up #1 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Blinged Up set. Golden yacht sitting on a trailer in the middle of a large storage building in Waning Sands. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "ambergris torlan",
    "blinged up",
@@ -2436,7 +2436,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Blinged Up set. PowerPyx places it in Washington Beach. The pin uses the Open GTA 6 Map marker in Washington Beach, and PowerPyx's area for Blinged Up #2 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Blinged Up set. Black Gallivanter Baller ST-D with oversized gold wheels, in a Washington Beach parking lot behind a wall with green shrubs. Save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "big shot baller-std",
    "blinged up",
@@ -2463,7 +2463,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Blinged Up set. PowerPyx places it in VCIA. It is kept in a garage. The pin uses the Open GTA 6 Map marker in VCIA, and PowerPyx's area for Blinged Up #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Blinged Up set. Übermacht FCR 1000 with a gold frame, in the Section A garage on the west side of the VCIA lockup. Press the button beside the garage door to open it. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "booty fcr 1000",
    "blinged up",
@@ -2490,7 +2490,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Blinged Up set. PowerPyx places it in Capri. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Capri, and PowerPyx's area for Blinged Up #5 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Blinged Up set. Gold and cream '88 Pfister Comet locked in a Capri garage. Clear the boxes blocking the brown back door; breaking through that door requires completing Yasmani's Jewelry Jobs in Chapter 3. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "buttermilk comet retro",
    "blinged up",
@@ -2517,7 +2517,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Blinged Up set. PowerPyx places it in Starfish Island. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Starfish Island, and PowerPyx's area for Blinged Up #6 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Blinged Up set. Gold Benefactor Dubsta in the locked white garage of a Starfish Island mansion, next to two gold jet skis. You need the key cloner, and the vehicle has a standard tracker. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "gilded dubsta",
    "blinged up",
@@ -2544,7 +2544,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Blinged Up set. PowerPyx places it in Waning Sands. The pin uses the Open GTA 6 Map marker in Waning Sands, and PowerPyx's area for Blinged Up #7 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Blinged Up set, Waning Sands. Gold Maibatsu Caddy golf cart at Mount Hailes Country Club. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "glamor caddy",
    "blinged up",
@@ -2571,7 +2571,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Blinged Up set. PowerPyx places it in Ambrosia. The pin uses the Open GTA 6 Map marker in Ambrosia, and PowerPyx's area for Blinged Up #8 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Blinged Up set. Custom gold '96 Pegassi Infernus parked in the driveway of a house in northern Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "gold rope infernus",
    "blinged up",
@@ -2598,7 +2598,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Blinged Up set. PowerPyx places it in Vinewood Beach. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Vinewood Beach, and PowerPyx's area for Blinged Up #10 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Blinged Up set. Black and gold Buckingham Windsor in the garage of a mansion in southern Vinewood Beach. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "gold scarab windsor",
    "blinged up",
@@ -2624,7 +2624,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Blinged Up set. PowerPyx places it in Casanova Island. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Casanova Island, and PowerPyx's area for Blinged Up #11 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Blinged Up set. Golden Pegassi Toros parked in a garage in southern Casanova Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "lustrous toros",
    "blinged up",
@@ -2651,7 +2651,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Blinged Up set. PowerPyx places it in Catalan Island. The pin uses the Open GTA 6 Map marker in Catalan Island, and PowerPyx's area for Blinged Up #12 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Blinged Up set, Catalan Island. Golden Maibatsu Boomazoom scooter parked in front of a mansion's front door. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "nugget boomazoom",
    "blinged up",
@@ -2678,7 +2678,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Blinged Up set. PowerPyx places it in Vinewood Beach. The pin uses the Open GTA 6 Map marker in Vinewood Beach, and PowerPyx's area for Blinged Up #14 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Blinged Up set. Rose gold Ascot Paragon sports car parked outside a mansion in southern Vinewood Beach. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "queen bee paragon",
    "blinged up",
@@ -2705,7 +2705,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Blinged Up set. PowerPyx places it in Leaf Links. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Leaf Links, and PowerPyx's area for Blinged Up #15 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Blinged Up set. Red and gold Benefactor Dubsta in the garage on the west side of a Leaf Links mansion. Watch out for the security guard out front. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "red queen dubsta",
    "blinged up",
@@ -2732,7 +2732,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Girlypop set. PowerPyx places it in Watson Bay. The pin uses the Open GTA 6 Map marker in Watson Bay, and PowerPyx's area for Girlypop #1 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Girlypop set. Nagasaki Street Blazer quad bike parked behind a pink house east of Watson Bay. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "azalea street blazer",
    "girlypop",
@@ -2759,7 +2759,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Girlypop set. PowerPyx places it in Bobcat Key. The pin uses the Open GTA 6 Map marker in Bobcat Key, and PowerPyx's area for Girlypop #2 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Girlypop set. Pink '84 Declasse Bobcat XL with an inflatable flamingo in the back, in a parking lot in northern Bobcat Key. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "beach candy bobcat",
    "girlypop",
@@ -2786,7 +2786,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Girlypop set. PowerPyx places it in Vespucci Island. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Vespucci Island, and PowerPyx's area for Girlypop #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Girlypop set, Vespucci Island. Hot pink Pfister Growler inside a mansion's white garage, alongside another standout vehicle. Save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "bubblegum growler",
    "girlypop",
@@ -2813,7 +2813,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Girlypop set. PowerPyx places it in Capri. The pin uses the Open GTA 6 Map marker in Capri, and PowerPyx's area for Girlypop #5 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Girlypop set. Pink Buckingham Windsor Drop with whitewall tyres, in the driveway of a villa in northern Capri. The owner sometimes drives it away, so return later or reload if it's gone. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "gilf windsor",
    "girlypop",
@@ -2840,7 +2840,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Girlypop set. PowerPyx places it in Crosstown. The pin uses the Open GTA 6 Map marker in Crosstown, and PowerPyx's area for Girlypop #7 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Girlypop set, Crosstown. Pink Pegassi Vitello parked under a yellow tent in the Dolos Exotic Car Rental parking lot. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "lipgloss vitello",
    "girlypop",
@@ -2867,7 +2867,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Girlypop set. PowerPyx places it in Tequesta. The pin uses the Open GTA 6 Map marker in Tequesta, and PowerPyx's area for Girlypop #8 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Girlypop set. Large pink Calder CB69 yacht at the docks in eastern Tequesta. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "ocean pearl cb69",
    "girlypop",
@@ -2894,7 +2894,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Girlypop set. PowerPyx places it in Capri. The pin uses the Open GTA 6 Map marker in Capri, and PowerPyx's area for Girlypop #9 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Girlypop set. White Maibatsu Penumbra with pink mirrors, pink underglow and a black and white dotted interior, in a Capri parking lot. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "party girl penumbra",
    "girlypop",
@@ -2921,7 +2921,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Girlypop set. PowerPyx places it in Catalan Island. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Catalan Island, and PowerPyx's area for Girlypop #12 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Girlypop set. Inside the locked garage of a mansion on Catalan Island. Break open the garage door to get in. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "princess jubilee",
    "girlypop",
@@ -2947,7 +2947,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Girlypop set. PowerPyx places it in Waxman Island. The pin uses the Open GTA 6 Map marker in Waxman Island, and PowerPyx's area for Girlypop #14 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Girlypop set, Waxman Island. Pink and blue lifted Maibatsu Boomazoom scooter parked at the entrance to Wildland Zoo. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "seashell boomazoom",
    "girlypop",
@@ -2974,7 +2974,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Girlypop set. PowerPyx places it in La Perle. It can be missed. It is kept in a garage. The pin uses the Open GTA 6 Map marker in La Perle, and PowerPyx's area for Girlypop #16 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Girlypop set, La Perle. Missable in Chapter 3. Collect this pink Pfister Growler and its garage before Chapter 3 ends, because the keypad stops working afterwards. Vanessa's laptop in the Bayside Apartment reveals the garage code; PowerPyx gives it as 92665. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "vanessa's growler",
    "girlypop",
@@ -3001,7 +3001,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Patriot set. PowerPyx places it in Ambrosia. The pin uses the Open GTA 6 Map marker in Ambrosia, and PowerPyx's area for Patriot #1 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Patriot set. '81 JoBuilt Phantom Custom truck with a stars and stripes paint job, at Allied Crystal in eastern Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "1776 phantom",
    "patriot",
@@ -3028,7 +3028,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Patriot set. PowerPyx places it in Ambrosia. The pin uses the Open GTA 6 Map marker in Ambrosia, and PowerPyx's area for Patriot #2 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Patriot set. Bravado Dorado SUV with an American flag design on its roof, at a car wash in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "allegiance dorado",
    "patriot",
@@ -3055,7 +3055,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Patriot set. PowerPyx places it in Lake Leonida. The pin uses the Open GTA 6 Map marker in Lake Leonida, and PowerPyx's area for Patriot #5 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Patriot set. Rugger Rhode speedboat with an American flag design, in the south of Lake Leonida. It carries advertising for Erin Henshaw's mayoral campaign. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "henshaw rhode",
    "patriot",
@@ -3082,7 +3082,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Patriot set. PowerPyx places it in Ambrosia. The pin uses the Open GTA 6 Map marker in Ambrosia, and PowerPyx's area for Patriot #7 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Patriot set. Vapid Caracara 4x4 with a stars and stripes finish, at Allied Crystal in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "old glory caracara",
    "patriot",
@@ -3109,7 +3109,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Patriot set. PowerPyx places it in Ambrosia. The pin uses the Open GTA 6 Map marker in Ambrosia, and PowerPyx's area for Patriot #9 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Patriot set. Maibatsu Caddy golf cart with a patriotic design, parked near a flea market in Ambrosia. Save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "sweet land caddy",
    "patriot",
@@ -3136,7 +3136,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Patriot set. PowerPyx places it in Port Gellhorn. The pin uses the Open GTA 6 Map marker in Port Gellhorn, and PowerPyx's area for Patriot #10 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Patriot set. Patriotic Shitzu Squalo boat at the Brooks Boatworks docks in Port Gellhorn. It's a key valuable there; if you've already cleared the gang, wait for it to return. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "shining sea squalo",
    "patriot",
@@ -3163,7 +3163,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Patriot set. PowerPyx places it in Port Gellhorn. The pin uses the Open GTA 6 Map marker in Port Gellhorn, and PowerPyx's area for Patriot #11 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Patriot set. Dark Vapid Caracara 4x4 at June Warehouse in Port Gellhorn. It's a key valuable, but it only appears while the Kolt & Associates gang is active there. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "truth & justice caracara",
    "patriot",
@@ -3190,7 +3190,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Swamp Style set. PowerPyx places it in Buckskin Swamp. The pin uses the Open GTA 6 Map marker in Buckskin Swamp, and PowerPyx's area for Swamp Style #1 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Swamp Style set. Airgator Airboat 09 carrying alligator carcasses, in the water outside Swampy Sal's in north-east Buckskin Swamp. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "big game airboat",
    "swamp style",
@@ -3217,7 +3217,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Swamp Style set. PowerPyx places it in Buckskin Swamp. The pin uses the Open GTA 6 Map marker in Buckskin Swamp, and PowerPyx's area for Swamp Style #2 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Swamp Style set. Green Nagasaki Sea Sparrow helicopter in the water in south-west Buckskin Swamp. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "bogskimmer sea sparrow",
    "swamp style",
@@ -3244,7 +3244,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Swamp Style set. PowerPyx places it in Buckskin Swamp. The pin uses the Open GTA 6 Map marker in Buckskin Swamp, and PowerPyx's area for Swamp Style #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Swamp Style set. Jungle camouflage Maibatsu Caddy decorated with American flags, next to a hut in north-east Buckskin Swamp. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "camo caddy",
    "swamp style",
@@ -3271,7 +3271,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Swamp Style set. PowerPyx places it in Buckskin Swamp. The pin uses the Open GTA 6 Map marker in Buckskin Swamp, and PowerPyx's area for Swamp Style #6 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Swamp Style set. White and yellow Airgator Airboat 09 advertising Kowaachobee Native American Village, docked by the Swamp Meditation Point in northern Buckskin Swamp. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "kowaachobee airboat",
    "swamp style",
@@ -3298,7 +3298,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Swamp Style set. PowerPyx places it in Buckskin Swamp. The pin uses the Open GTA 6 Map marker in Buckskin Swamp, and PowerPyx's area for Swamp Style #7 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Swamp Style set. Custom Airgator Airboat 09 at a small wooden dock in the middle of Buckskin Swamp. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "naughty boy airboat",
    "swamp style",
@@ -3325,7 +3325,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Swamp Style set. PowerPyx places it in Manifest Canyon. The pin uses the Open GTA 6 Map marker in Manifest Canyon, and PowerPyx's area for Swamp Style #8 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Swamp Style set. Maibatsu Boomazoom scooter modified for rough terrain, near a hiking trail in Manifest Canyon. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "spec ops boomazoom",
    "swamp style",
@@ -3352,7 +3352,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Swamp Style set. PowerPyx places it in Buckskin Swamp. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Buckskin Swamp, and PowerPyx's area for Swamp Style #9 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Swamp Style set. Green Maibatsu Caddy golf cart outside a garage in eastern Buckskin Swamp, beside yellow forklifts and a blue rubbish container. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "swampy sal's caddy",
    "swamp style",
@@ -3379,7 +3379,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Swamp Style set. PowerPyx places it in Buckskin Swamp. The pin uses the Open GTA 6 Map marker in Buckskin Swamp, and PowerPyx's area for Swamp Style #10 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Swamp Style set. Airgator Airboat 09 with flame decals, docked in northern Buckskin Swamp. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "will o' the wisp airboat",
    "swamp style",
@@ -3406,7 +3406,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in Port Gellhorn. The pin uses the Open GTA 6 Map marker in Port Gellhorn, and PowerPyx's area for Leonida Man #1 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set. Black pickup truck parked in front of a house in Port Gellhorn. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "beer nuts yosemite",
    "leonida man",
@@ -3433,7 +3433,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in Port Gellhorn. It is a reward, and it stays at a fixed spot once it is available. The pin uses the Open GTA 6 Map marker in Port Gellhorn, and PowerPyx's area for Leonida Man #6 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set, Port Gellhorn. Vandalised black '84 Karin Rebel pickup with \"Scum\" written on the side. Visit this house three times, a few in-game days apart, to go through the encounter and unlock it. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "busted cheater rebel",
    "leonida man",
@@ -3460,7 +3460,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in Mount Hailes Club. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Mount Hailes Club, and PowerPyx's area for Leonida Man #7 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set, Mount Hailes Club. Maibatsu Caddy with large balloons on its roof, in a garage at Mount Hailes Country Club. Push away the rubble blocking the door with another vehicle. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "celebration caddy",
    "leonida man",
@@ -3487,7 +3487,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in Vinewood Beach. The pin uses the Open GTA 6 Map marker in Vinewood Beach, and PowerPyx's area for Leonida Man #9 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set. Turquoise Maibatsu Boomazoom with a purple seat and a donk-style conversion, parked at a house entrance in Vinewood Beach. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "donk boomazoom",
    "leonida man",
@@ -3514,7 +3514,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in Vinewood Beach. The pin uses the Open GTA 6 Map marker in Vinewood Beach, and PowerPyx's area for Leonida Man #10 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set. Turquoise Maibatsu Caddy with raised suspension and oversized wheels, found around Dwindle Wood Retirement Community in Vinewood Beach. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "donk caddy",
    "leonida man",
@@ -3541,7 +3541,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in La Perle. The pin uses the Open GTA 6 Map marker in La Perle, and PowerPyx's area for Leonida Man #12 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set. Brown Dinka Chavos XS with a home-made black paint pattern, in the parking lot outside Tyrone's apartment building in La Perle. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "diy chavos",
    "leonida man",
@@ -3568,7 +3568,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in Belpoint. The pin uses the Open GTA 6 Map marker in Belpoint, and PowerPyx's area for Leonida Man #14 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set. Red '84 Declasse Bobcat XL loaded with lawn flamingos, found in southern Belpoint near a ranger station. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "flamingo bobcat",
    "leonida man",
@@ -3595,7 +3595,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in Vinewood Beach. The pin uses the Open GTA 6 Map marker in Vinewood Beach, and PowerPyx's area for Leonida Man #17 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set, Vinewood Beach. Purple Maibatsu Boomazoom styled like a lowrider, parked outside a house at Dwindle Wood. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "lowrider boomazoom",
    "leonida man",
@@ -3622,7 +3622,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in Vinewood Beach. The pin uses the Open GTA 6 Map marker in Vinewood Beach, and PowerPyx's area for Leonida Man #18 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set. Maibatsu Caddy styled like a lowrider, outside a house in southern Vinewood Beach. Make a manual save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "lowrider caddy",
    "leonida man",
@@ -3649,7 +3649,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in Port Gellhorn. The pin uses the Open GTA 6 Map marker in Port Gellhorn, and PowerPyx's area for Leonida Man #19 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set, Port Gellhorn. Dark turquoise Futo with yellow and black stripes, a lift kit and off-road tyres. It's inside a yellow SCOOP container; break the red lock with the Cut-Off Tool. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "monster futo",
    "leonida man",
@@ -3675,7 +3675,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in Moreau. The pin uses the Open GTA 6 Map marker in Moreau, and PowerPyx's area for Leonida Man #20 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set, Moreau. Black Maibatsu Manchez covered in stickers, lying on the tracks of a railway bridge. Make a manual save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "myways manchez",
    "leonida man",
@@ -3702,7 +3702,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in Port Gellhorn. The pin uses the Open GTA 6 Map marker in Port Gellhorn, and PowerPyx's area for Leonida Man #23 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set. Golf cart with balloons on its roof, parked outside Sarena's Bargain Store on the main road in western Port Gellhorn. Save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "partytime caddy",
    "leonida man",
@@ -3728,7 +3728,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in Moreau. The pin uses the Open GTA 6 Map marker in Moreau, and PowerPyx's area for Leonida Man #24 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set. Green '83 Willard Moocher camper covered in slogans, parked beside a mountain road in Moreau. It's more likely to appear during the day; reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "preacher's moocher",
    "leonida man",
@@ -3755,7 +3755,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in Mount Hailes Club. The pin uses the Open GTA 6 Map marker in Mount Hailes Club, and PowerPyx's area for Leonida Man #25 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set, Mount Hailes Club. Custom Maibatsu Caddy golf cart on oversized wheels, parked on the grass at Mount Hailes Country Club. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "punk putter caddy",
    "leonida man",
@@ -3782,7 +3782,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in Key Lento. The pin uses the Open GTA 6 Map marker in Key Lento, and PowerPyx's area for Leonida Man #26 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set. Christmas-decorated Nagasaki Tao boat in front of a house in central Key Lento. Look for the Santa Claus, snowmen and reindeer decorations, and reload if the boat is missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "rudolph tao",
    "leonida man",
@@ -3809,7 +3809,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in Little Cuba. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Little Cuba, and PowerPyx's area for Leonida Man #27 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set. Modified, faster Maibatsu Boomazoom inside a locked garage in Little Cuba. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "speedy boomazoom",
    "leonida man",
@@ -3836,7 +3836,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Leonida Man set. PowerPyx places it in Millport. The pin uses the Open GTA 6 Map marker in Millport, and PowerPyx's area for Leonida Man #28 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Leonida Man set. '98 Declasse Burrito van, parked in front of a green house in Millport. It belongs to a conspiracy theorist suspicious of SERA. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "truther burrito",
    "leonida man",
@@ -3863,7 +3863,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Fine Art set. PowerPyx places it in Salton. It is a reward, and it stays at a fixed spot once it is available. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Salton, and PowerPyx's area for Fine Art #1 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Fine Art set. Reward for finding all 112 pieces of Ahol street art. Once unlocked, this white car is in a garage in Salton. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "ahol blista",
    "fine art",
@@ -3890,7 +3890,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Fine Art set. PowerPyx places it in Vespucci Island. The pin uses the Open GTA 6 Map marker in Vespucci Island, and PowerPyx's area for Fine Art #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Fine Art set. Large Calder Dibnah yacht with a colourful pop art paint job, docked behind a mansion in northern Vespucci Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "dot matrix dibnah",
    "fine art",
@@ -3917,7 +3917,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Fine Art set. PowerPyx places it in Key Lento. The pin uses the Open GTA 6 Map marker in Key Lento, and PowerPyx's area for Fine Art #6 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Fine Art set, Key Lento. Green car with a rainbow and peace sign on the side, parked by the roadside in front of the Boutique & Garden sign. It often doesn't appear, so save and reload. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "flower child woodland",
    "fine art",
@@ -3944,7 +3944,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Fine Art set. PowerPyx places it in Mount Kagala National Park. The pin uses the Open GTA 6 Map marker in Mount Kagala National Park, and PowerPyx's area for Fine Art #7 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Fine Art set, Mount Kagala National Park. '86 Declasse Rancher truck painted with flowers, inside a barn near Kalaga Reservoir. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "flower powered rancher",
    "fine art",
@@ -3971,7 +3971,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Fine Art set. PowerPyx places it in Capri. The pin uses the Open GTA 6 Map marker in Capri, and PowerPyx's area for Fine Art #12 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Fine Art set. Car parked in front of a colourful house covered in paint in Capri. You need the key cloner. Save and reload if the car is missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "splattered vitello",
    "fine art",
@@ -3998,7 +3998,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Fine Art set. PowerPyx places it in Key Lento. The pin uses the Open GTA 6 Map marker in Key Lento, and PowerPyx's area for Fine Art #13 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Fine Art set. Shitzu Squalo boat with graffiti-inspired paint, parked at a house in central Key Lento. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "street art squalo",
    "fine art",
@@ -4025,7 +4025,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Fine Art set. PowerPyx places it in La Perle. The pin uses the Open GTA 6 Map marker in La Perle, and PowerPyx's area for Fine Art #14 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Fine Art set. Red '81 Declasse Walton decorated with Haitian folk art, at a gas station in La Perle. Save and reload if the owner has driven it away. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "tap-tap walton",
    "fine art",
@@ -4052,7 +4052,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Fine Art set. PowerPyx places it in Grayson. The pin uses the Open GTA 6 Map marker in Grayson, and PowerPyx's area for Fine Art #15 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Fine Art set. Purple van that appears in either of two nearby spots in Grayson: beside the main intersection in the centre, or just south of it by the psychic's house. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "third eye youga",
    "fine art",
@@ -4079,7 +4079,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Fine Art set. PowerPyx places it in Key Lento. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Key Lento, and PowerPyx's area for Fine Art #17 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Fine Art set. '79 Bravado Youga XL painted with a sailing ship, inside a locked garage at a boat repair business on the east side of Key Lento. Break through a door, and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "tropic dawn youga",
    "fine art",
@@ -4106,7 +4106,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Law & Order set. PowerPyx places it in Watson Bay. The pin uses the Open GTA 6 Map marker in Watson Bay, and PowerPyx's area for Law & Order #2 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Law & Order set. Abandoned Predator L35P police boat in the swamps south of Watson Bay. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "cold case l35p",
    "law & order",
@@ -4133,7 +4133,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Law & Order set. PowerPyx places it in Crosstown. The pin uses the Open GTA 6 Map marker in Crosstown, and PowerPyx's area for Law & Order #4 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Law & Order set. Helicopter on the roof of the Crosstown police station. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "lacewing maverick",
    "law & order",
@@ -4160,7 +4160,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Law & Order set. PowerPyx places it in Washington Beach. The pin uses the Open GTA 6 Map marker in Washington Beach, and PowerPyx's area for Law & Order #5 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Law & Order set. Black and white Pegassi Tempesta parked among police cars at a police event in Washington Beach. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "valiant tempesta",
    "law & order",
@@ -4187,7 +4187,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Clout Chaser set. PowerPyx places it in Peacock Bay. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Peacock Bay, and PowerPyx's area for Clout Chaser #1 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Clout Chaser set, Peacock Bay. Albany Cavalcade XL advertising Booty Bang, parked on the right side of a villa in Peacock Estates, outside the garage. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "booty bang cavalcade",
    "clout chaser",
@@ -4214,7 +4214,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Clout Chaser set. PowerPyx places it in VCIA. The pin uses the Open GTA 6 Map marker in VCIA, and PowerPyx's area for Clout Chaser #2 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Clout Chaser set, VCIA. Black Lapwing Nimbus jet with Booty Bang branding, in a hangar in northern Vice City International Airport. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "booty bang nimbus",
    "clout chaser",
@@ -4241,7 +4241,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Clout Chaser set. PowerPyx places it in Ambrosia. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Ambrosia, and PowerPyx's area for Clout Chaser #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Clout Chaser set. Blue Bravado Gauntlet Hellfire with yellow racing stripes and Ambrosia Copperheads branding, in the locked garage of a house in eastern Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "copperheads gauntlet",
    "clout chaser",
@@ -4268,7 +4268,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Clout Chaser set. PowerPyx places it in Stockyard. The pin uses the Open GTA 6 Map marker in Stockyard, and PowerPyx's area for Clout Chaser #4 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Clout Chaser set. Pink Benefactor Schutzen owned by Vice City rapper DWNPLY, parked outside a Pay 'n' Spray in Stockyard with two gangsters nearby. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "dwnply's schutzen",
    "clout chaser",
@@ -4295,7 +4295,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Clout Chaser set. PowerPyx places it in Capri. The pin uses the Open GTA 6 Map marker in Capri, and PowerPyx's area for Clout Chaser #5 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Clout Chaser set. Vapid Caracara 4x4 advertising the Capri City Jackals, parked in the middle of the running track at their stadium. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "jackals caracara",
    "clout chaser",
@@ -4322,7 +4322,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Clout Chaser set. PowerPyx places it in Waning Sands. The pin uses the Open GTA 6 Map marker in Waning Sands, and PowerPyx's area for Clout Chaser #6 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Clout Chaser set. Black and orange Maibatsu Sanchez with Capri City Jackals branding, near the entrance to the Motocross Stunt Run challenge in Waning Sands. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "jackals sanchez",
    "clout chaser",
@@ -4349,7 +4349,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Pedal Power set. PowerPyx places it in Port Gellhorn. The pin uses the Open GTA 6 Map marker in Port Gellhorn, and PowerPyx's area for Pedal Power #1 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Pedal Power set. Pink bicycle standing in front of the entrance to Sarena's Bargain Store in Port Gellhorn. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "candyman scorcher",
    "pedal power",
@@ -4375,7 +4375,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Pedal Power set. PowerPyx places it in Port Gellhorn. The pin uses the Open GTA 6 Map marker in Port Gellhorn, and PowerPyx's area for Pedal Power #2 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Pedal Power set. White Walter Cruiser bicycle used as a roadside memorial, beside the main road in southern Port Gellhorn. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "ghost cruiser",
    "pedal power",
@@ -4402,7 +4402,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Pedal Power set. PowerPyx places it in Port Gellhorn. It is kept in a garage. The pin uses the Open GTA 6 Map marker in Port Gellhorn, and PowerPyx's area for Pedal Power #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Pedal Power set. Sparkling blue Del Perro Erode bicycle in a locked garage at a Port Gellhorn store. Go through the store to reach the garage. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "glacier erode",
    "pedal power",
@@ -4429,7 +4429,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Pedal Power set. PowerPyx places it in Hamlet. The pin uses the Open GTA 6 Map marker in Hamlet, and PowerPyx's area for Pedal Power #4 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Pedal Power set. Pink and white Tuff BMX lying in the grass beside a large wooden ramp at the Hamlet BMX park. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "immortal bmx",
    "pedal power",
@@ -4456,7 +4456,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Pedal Power set. PowerPyx places it in Bonanza. The pin uses the Open GTA 6 Map marker in Bonanza, and PowerPyx's area for Pedal Power #5 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Pedal Power set. Green Del Perro Erode bicycle by a large tree-monster effigy in the woods near Bonanza. If it's hanging from the effigy, shoot the ropes to bring it down. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "midsummer erode",
    "pedal power",
@@ -4483,7 +4483,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Throwback set. PowerPyx places it in Draper Island. The pin uses the Open GTA 6 Map marker in Draper Island, and PowerPyx's area for Throwback #2 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Throwback set. Inside a yellow SCOOP container at the port in south-west Draper Island. Use the nearby yellow heavy vehicle to push away the red container blocking it, then open it with the Cut-Off Tool. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "cuban hermes",
    "throwback",
@@ -4510,7 +4510,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Throwback set. PowerPyx places it in VCIA. The pin uses the Open GTA 6 Map marker in VCIA, and PowerPyx's area for Throwback #3 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Throwback set, VCIA. Buckingham Shamal luxury jet branded for the rock band Love Fist, in a northern hangar at Vice City International Airport alongside the Love Fist Youga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "love fist shamal",
    "throwback",
@@ -4537,7 +4537,7 @@
   "approximate": false,
   "source": "ogm",
   "category": "standout",
-  "description": "Standout vehicle from the Throwback set. PowerPyx places it in VCIA. The pin uses the Open GTA 6 Map marker in VCIA, and PowerPyx's area for Throwback #4 matches where that marker sits. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Standout vehicle, Throwback set, VCIA. '74 Bravado Youga van themed around the rock band Love Fist, in a northern hangar at Vice City International Airport alongside the Love Fist Shamal. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "love fist youga",
    "throwback",
@@ -4563,7 +4563,7 @@
   "y": 132.6,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK curiosity scan. The Open GTA 6 Map marker sits on the GTADB.org record named Grayson Assembly, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK curiosity scan at Grayson Assembly, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "grayson assembly",
    "waink",
@@ -4586,7 +4586,7 @@
   "y": 325.0,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK curiosity scan. The Open GTA 6 Map marker sits on the GTADB.org record named Spaceship House, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK curiosity scan at Spaceship House, in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "spaceship house",
    "waink",
@@ -4610,7 +4610,7 @@
   "y": 367.3,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK curiosity scan. The Open GTA 6 Map marker sits on the GTADB.org record named Dino Golf, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK curiosity scan at Dino Golf, in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "dino golf",
    "waink",
@@ -4634,7 +4634,7 @@
   "y": 349.2,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK curiosity scan. The Open GTA 6 Map marker sits on the GTADB.org record named Anti Sugar Residence, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK curiosity scan at Anti Sugar Residence, in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "anti sugar residence",
    "waink",
@@ -4658,7 +4658,7 @@
   "y": 477.4,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK curiosity scan. The Open GTA 6 Map marker sits on the GTADB.org record named Halloween House, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK curiosity scan at Halloween House, in Capri, Grassrivers. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "halloween house",
    "waink",
@@ -4682,7 +4682,7 @@
   "y": 535.1,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK curiosity scan. The Open GTA 6 Map marker sits on the GTADB.org record named Unidentified Animal Pen (UAP), so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK curiosity scan at Unidentified Animal Pen (UAP), in Watson Bay, Grassrivers. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "unidentified animal pen (uap)",
    "waink",
@@ -4706,7 +4706,7 @@
   "y": 709.9,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK curiosity scan. The Open GTA 6 Map marker sits on the GTADB.org record named Christmas House, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK curiosity scan at Christmas House, in Key Lento, Leonida Keys. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "christmas house",
    "waink",
@@ -4730,7 +4730,7 @@
   "y": 716.3,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK curiosity scan. The Open GTA 6 Map marker sits on the GTADB.org record named Plunge Masters Deep Sea Chalet, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK curiosity scan at Plunge Masters Deep Sea Chalet, in Key Lento, Leonida Keys. The scan target looks like a mural and is at the back of the building. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "plunge masters deep sea chalet",
    "waink",
@@ -4754,7 +4754,7 @@
   "y": 57.6,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK landmark scan. The Open GTA 6 Map marker sits on the GTADB.org record named Outlaw's Cabin, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK landmark scan at Outlaw's Cabin, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "outlaw's cabin",
    "waink",
@@ -4777,7 +4777,7 @@
   "y": 70.6,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK landmark scan. The Open GTA 6 Map marker sits on the GTADB.org record named Bonanza Giant, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK landmark scan at Bonanza Giant, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "bonanza giant",
    "waink",
@@ -4800,7 +4800,7 @@
   "y": 105.3,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK landmark scan. The Open GTA 6 Map marker sits on the GTADB.org record named Lawton Co. Paper Mill, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK landmark scan at Lawton Co. Paper Mill, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "lawton co. paper mill",
    "waink",
@@ -4823,7 +4823,7 @@
   "y": 94.7,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK landmark scan. The Open GTA 6 Map marker sits on the GTADB.org record named Tallaloko Amphitheater, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK landmark scan at Tallaloko Amphitheater, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "tallaloko amphitheater",
    "waink",
@@ -4846,7 +4846,7 @@
   "y": 101.3,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK landmark scan. The Open GTA 6 Map marker sits on the GTADB.org record named Kalaga Lookout, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK landmark scan at Kalaga Lookout, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "kalaga lookout",
    "waink",
@@ -4869,7 +4869,7 @@
   "y": 116.7,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK landmark scan. The Open GTA 6 Map marker sits on the GTADB.org record named Grayson Cairns, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK landmark scan at Grayson Cairns, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "grayson cairns",
    "waink",
@@ -4892,7 +4892,7 @@
   "y": 381.0,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK landmark scan. The Open GTA 6 Map marker sits on the GTADB.org record named Howe Dairy Farm's Big Udder, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK landmark scan at Howe Dairy Farm's Big Udder, in Port Gellhorn. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "howe dairy farm's big udder",
    "waink",
@@ -4915,7 +4915,7 @@
   "y": 389.0,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK landmark scan. The Open GTA 6 Map marker sits on the GTADB.org record named Gellhorn Fun Fair, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK landmark scan at Gellhorn Fun Fair, in Port Gellhorn. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "gellhorn fun fair",
    "waink",
@@ -4939,7 +4939,7 @@
   "y": 399.5,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK landmark scan. The Open GTA 6 Map marker sits on the GTADB.org record named Sky Ride, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK landmark scan at Sky Ride, in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "sky ride",
    "waink",
@@ -4962,7 +4962,7 @@
   "y": 400.8,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK landmark scan. The Open GTA 6 Map marker sits on the GTADB.org record named Dock Ring, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK landmark scan at Dock Ring, in Vice City. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "dock ring",
    "waink",
@@ -4986,7 +4986,7 @@
   "y": 485.8,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK landmark scan. The Open GTA 6 Map marker sits on the GTADB.org record named Pelican Valley Observation Tower, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK landmark scan at Pelican Valley Observation Tower, in Watson Bay, Grassrivers. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "pelican valley observation tower",
    "waink",
@@ -5010,7 +5010,7 @@
   "y": 705.3,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK landmark scan. The Open GTA 6 Map marker sits on the GTADB.org record named Badger R&D Tower, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK landmark scan at Badger R&D Tower, in Key Lento, Leonida Keys. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "badger r&d tower",
    "waink",
@@ -5034,7 +5034,7 @@
   "y": 74.7,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK sculpture scan. The Open GTA 6 Map marker sits on the GTADB.org record named Junkyard T-Rex, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK sculpture scan at Junkyard T-Rex, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "junkyard t-rex",
    "waink",
@@ -5057,7 +5057,7 @@
   "y": 115.4,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK sculpture scan. The Open GTA 6 Map marker sits on the GTADB.org record named Mother Rushwood, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK sculpture scan at Mother Rushwood, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "mother rushwood",
    "waink",
@@ -5080,7 +5080,7 @@
   "y": 440.0,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK sculpture scan. The Open GTA 6 Map marker sits on the GTADB.org record named Buckskin Swamp Totem, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK sculpture scan at Buckskin Swamp Totem, in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "buckskin swamp totem",
    "waink",
@@ -5103,7 +5103,7 @@
   "y": 369.5,
   "approximate": false,
   "source": "ogm",
-  "description": "WAiNK sculpture scan. The Open GTA 6 Map marker sits on the GTADB.org record named Flam Gummies, so the scan location is confirmed by that landmark. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "WAiNK sculpture scan at Flam Gummies, in Vice City. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "flam gummies",
    "waink",
@@ -5127,7 +5127,7 @@
   "y": 715.4,
   "approximate": false,
   "source": "ogm",
-  "description": "Underwater discovery. PowerPyx lists Underwater Hotel as discovery #23, and the Open GTA 6 Map marker sits on the GTADB.org record of that name in Key Lento. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Underwater discovery in Key Lento, in the Leonida Keys. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "underwater hotel",
    "underwater discovery",
@@ -5150,7 +5150,7 @@
   "y": 392.9,
   "approximate": false,
   "source": "ogm",
-  "description": "Easter egg. A paper company in Crosstown whose name plays on the paper company from The Office. The Open GTA 6 Map marker sits on the GTADB.org record of the same name. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Easter egg: a paper company in Crosstown, Vice City. Its name is a reference to the paper company from The Office. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
   "aliases": [
    "gunther griffin paper company",
    "gunther griffin",
@@ -5174,7 +5174,7 @@
   "y": 405.6,
   "approximate": false,
   "source": "ogm",
-  "description": "1010 mural. PowerPyx puts Loophole Architecture on the rooftop of the Parlor Apartments in Rockridge. The Open GTA 6 Map marker is about 6 m from that GTADB.org record. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "1010 mural on the rooftop of the Parlor Apartments in Rockridge, Vice City. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "1010 mural: loophole architecture",
    "1010 mural",
@@ -5198,7 +5198,7 @@
   "y": 336.9,
   "approximate": false,
   "source": "ogm",
-  "description": "1010 mural. PowerPyx puts Privatized Pains Socialized Gains on the sidewalk northwest of Effluvia Bar in Ocean Beach. The Open GTA 6 Map marker is about 22 m from the GTADB.org record for Effluvia. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "1010 mural on the sidewalk north-west of Effluvia Bar in Ocean Beach. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "1010 mural: privatized pains socialized gains",
    "1010 mural",
@@ -5222,7 +5222,7 @@
   "y": 380.9,
   "approximate": false,
   "source": "ogm",
-  "description": "1010 mural. PowerPyx puts You Signed the Terms & Conditions on the sidewalk south of the Crosstown subway stop, and only while the painted train is stopped there. The Open GTA 6 Map marker is about 8 m from a GTADB.org metro station in Crosstown. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "1010 mural on the sidewalk south of the Crosstown subway stop. It only appears while the painted train is stopped there. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "1010 mural: you signed the terms & conditions",
    "1010 mural",
@@ -5246,7 +5246,7 @@
   "y": 378.1,
   "approximate": false,
   "source": "ogm",
-  "description": "Unique playlist poster for The Sniper of La Perle. PowerPyx places it by the cashier inside Aunt Zola's Soul Food in La Perle. The Open GTA 6 Map marker sits on that GTADB.org shop. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Unique playlist poster for The Sniper of La Perle, next to the cashier inside Aunt Zola's Soul Food in La Perle. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "sniper of la perle poster: aunt zola's soul food",
    "unique playlist",
@@ -5270,7 +5270,7 @@
   "y": 379.7,
   "approximate": false,
   "source": "ogm",
-  "description": "Unique playlist poster for The Sniper of La Perle. PowerPyx places it inside TWA Ponya Tattoo in La Perle. The Open GTA 6 Map marker sits on the GTADB.org record for that tattoo shop, named Oma Ponya Tattoo. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Unique playlist poster for The Sniper of La Perle, inside the tattoo shop listed as TWA Ponya Tattoo in La Perle. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "sniper of la perle poster: twa ponya tattoo",
    "unique playlist",
@@ -5294,7 +5294,7 @@
   "y": 372.8,
   "approximate": false,
   "source": "ogm",
-  "description": "Unique playlist poster for The Sniper of La Perle. PowerPyx places it on the counter inside Drip Drops in La Perle. The Open GTA 6 Map marker sits on that GTADB.org shop. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Unique playlist poster for The Sniper of La Perle, on the counter inside Drip Drops in La Perle. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "sniper of la perle poster: drip drops",
    "unique playlist",
@@ -5318,7 +5318,7 @@
   "y": 371.2,
   "approximate": false,
   "source": "ogm",
-  "description": "Unique playlist poster for The Sniper of La Perle. PowerPyx places it in the Jack of Hearts club in Crosstown, on the second floor. The Open GTA 6 Map marker is beside that GTADB.org club. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Unique playlist poster for The Sniper of La Perle, on the second floor of the Jack of Hearts club in Crosstown. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "sniper of la perle poster: jack of hearts",
    "unique playlist",
@@ -5342,7 +5342,7 @@
   "y": 409.8,
   "approximate": false,
   "source": "ogm",
-  "description": "Unique playlist poster for The Vault Radio. PowerPyx places the red poster inside the entrance of The Vault nightclub in Downtown. The Open GTA 6 Map marker sits on that GTADB.org club. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Unique red playlist poster for The Vault Radio, just inside the entrance of The Vault nightclub in Downtown Vice City. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "vault radio poster",
    "unique playlist",
@@ -5366,7 +5366,7 @@
   "y": 544.2,
   "approximate": false,
   "source": "ogm",
-  "description": "Book swap. PowerPyx places The Wizard's Ruin in Watson Bay, and nearby GTADB.org records put this Open GTA 6 Map marker in Watson Bay. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Book swap for The Wizard's Ruin, in Watson Bay. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "book swap: the wizard's ruin",
    "book swap",
@@ -5389,7 +5389,7 @@
   "y": 683.0,
   "approximate": false,
   "source": "ogm",
-  "description": "Book swap. PowerPyx places Killer Prom in Key Lento. The Open GTA 6 Map marker is in Key Lento, in a turtle bookcase by the road. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Book swap for Killer Prom in Key Lento. Look in the turtle bookcase by the road, in front of a house. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "book swap: killer prom",
    "book swap",
@@ -5412,7 +5412,7 @@
   "y": 486.9,
   "approximate": false,
   "source": "ogm",
-  "description": "Book swap. PowerPyx places Thighlander in Southside, and nearby GTADB.org records put this Open GTA 6 Map marker in Southside. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Book swap for Thighlander, in Southside. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "book swap: thighlander",
    "book swap",
@@ -5435,7 +5435,7 @@
   "y": 340.4,
   "approximate": false,
   "source": "ogm",
-  "description": "Book swap. PowerPyx places Goodnight, Dollface, Goodnight on Vespucci Island, and nearby GTADB.org records put this Open GTA 6 Map marker on Vespucci Island. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Book swap for Goodnight, Dollface, Goodnight, on Vespucci Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "book swap: goodnight, dollface, goodnight",
    "book swap",
@@ -5458,7 +5458,7 @@
   "y": 242.4,
   "approximate": false,
   "source": "ogm",
-  "description": "Book swap. PowerPyx places Outback Gas Junkie in Waning Sands, and nearby GTADB.org records put this Open GTA 6 Map marker in Waning Sands. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Book swap for Outback Gas Junkie, in Waning Sands. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "book swap: outback gas junkie",
    "book swap",
@@ -5481,7 +5481,7 @@
   "y": 180.2,
   "approximate": false,
   "source": "ogm",
-  "description": "Book swap. PowerPyx places Humanity vs Space in Ambrosia, and nearby GTADB.org records put this Open GTA 6 Map marker in Ambrosia. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Book swap for Humanity vs Space, in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "book swap: humanity vs space",
    "book swap",
@@ -5504,7 +5504,7 @@
   "y": 477.2,
   "approximate": false,
   "source": "ogm",
-  "description": "Book swap. PowerPyx places Badlands Revenge in Capri, and nearby GTADB.org records put this Open GTA 6 Map marker in Capri. Position: Open GTA 6 Map marker (fbritoferreira, CC BY 4.0), github.com/fbritoferreira/gta6, commit 79416f55.",
+  "description": "Book swap for Badlands Revenge, in Capri. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
   "aliases": [
    "book swap: badlands revenge",
    "book swap",
