@@ -29,7 +29,7 @@
       7697.3
     ],
     "image": "/map/pins/gtadb/L2961.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageCredit": "Spawn landmark (Synergy Plaza) — photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
     "imageAlt": "In-game view of the landmark where Kinetic Dominator spawns in Vice City."
   },
   {
@@ -62,7 +62,7 @@
       11470.5
     ],
     "image": "/map/pins/gtadb/L4395.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageCredit": "Spawn landmark (Brian's Lockup) — photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
     "imageAlt": "In-game view of the landmark where Twinstripe Vigero spawns in Leonida Keys."
   },
   {
@@ -95,7 +95,7 @@
       4192.1
     ],
     "image": "/map/pins/gtadb/L3801.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageCredit": "Spawn landmark (Buck Creek County Store) — photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
     "imageAlt": "In-game view of the landmark where Thirsty Grouse spawns in Mount Kalaga."
   },
   {
@@ -128,7 +128,7 @@
       7593.7
     ],
     "image": "/map/pins/gtadb/L6384.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageCredit": "Spawn landmark (Janjak's Garage) — photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
     "imageAlt": "In-game view of the landmark where Pink Gin Tulip spawns in Vice City."
   },
   {
@@ -161,7 +161,7 @@
       7322.1
     ],
     "image": "/map/pins/gtadb/L2785.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageCredit": "Spawn landmark (Fire Station) — photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
     "imageAlt": "In-game view of the landmark where Blood Fever Sovereign spawns in Vice City."
   },
   {
@@ -170,7 +170,7 @@
     "name": "Hellraiser Avarus",
     "region": "Mount Kalaga",
     "x": 745.3,
-    "y": 130.0,
+    "y": 130,
     "approximate": false,
     "source": "gtadb",
     "category": "standout",
@@ -194,7 +194,7 @@
       4951.3
     ],
     "image": "/map/pins/gtadb/L3398.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageCredit": "Spawn landmark (Jacob's Tavern Bar) — photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
     "imageAlt": "In-game view of the landmark where Hellraiser Avarus spawns in Mount Kalaga."
   },
   {
@@ -287,7 +287,7 @@
       6801.6
     ],
     "image": "/map/pins/gtadb/L3308.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageCredit": "Spawn landmark (Dirt Merchants - Off-Road Specialists) — photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
     "imageAlt": "In-game view of the landmark where Yesteryear Boomazoom spawns in Port Gellhorn."
   },
   {
@@ -321,7 +321,7 @@
       7848.5
     ],
     "image": "/map/pins/gtadb/L486.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageCredit": "Spawn landmark (Panos Plaza) — photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
     "imageAlt": "In-game view of the landmark where Pop Art Cypher spawns in Vice City."
   },
   {
@@ -330,7 +330,7 @@
     "name": "Enforcer Coquette",
     "region": "Port Gellhorn",
     "x": 329.2,
-    "y": 475.0,
+    "y": 475,
     "approximate": false,
     "source": "gtadb",
     "category": "standout",
@@ -354,7 +354,7 @@
       8095.7
     ],
     "image": "/map/pins/gtadb/L3685.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageCredit": "Spawn landmark (Capri Police Station) — photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
     "imageAlt": "In-game view of the landmark where Enforcer Coquette spawns in Port Gellhorn."
   },
   {
@@ -384,7 +384,7 @@
     ],
     "gtadbPos": [
       7545.6,
-      7970.0
+      7970
     ]
   },
   {
@@ -417,7 +417,7 @@
       9732.2
     ],
     "image": "/map/pins/gtadb/L4779.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageCredit": "Spawn landmark (Paradise RV Park) — photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
     "imageAlt": "In-game view of the landmark where King of Swing Youga spawns in Grassrivers."
   },
   {
@@ -448,10 +448,7 @@
     "gtadbPos": [
       4825.3,
       7029.3
-    ],
-    "image": "/map/pins/gtadb/L281.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of the landmark where Darkling Dominator spawns in Port Gellhorn."
+    ]
   },
   {
     "id": "vehicle-blood-moon-bandito",
@@ -483,7 +480,7 @@
       9873.1
     ],
     "image": "/map/pins/gtadb/L1570.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageCredit": "Spawn landmark (Boone Speedway) — photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
     "imageAlt": "In-game view of the landmark where Blood Moon Bandito spawns in Grassrivers."
   }
 ]

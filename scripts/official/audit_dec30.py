@@ -555,7 +555,7 @@ for lid in needed_lids:
     try:
         with Image.open(src_path) as im:
             w, h = im.size
-            if w < 300 or h < 180:
+            if w < 1920 or h < 1080 or lid == 'L192':
                 skipped_photos.append({"lid": lid, "reason": f"too small {w}x{h}"})
                 continue
             im = im.convert("RGB")
@@ -597,24 +597,3 @@ for fname, data in [
     with open(f"{ROOT}/src/lib/map/{fname}", "w") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
         f.write("\n")
-
-# Write unapplied Supabase cleanup SQL migration
-orphan_ids = ["seed-lake-leonida", "seed-one-eyed-willies", "gtadb-L188"]
-stale_ids = [x["id"] for x in removed_stale]
-all_del = orphan_ids + stale_ids
-mig_dir = os.path.join(ROOT, "supabase", "migrations")
-os.makedirs(mig_dir, exist_ok=True)
-mig_path = os.path.join(mig_dir, "20261230000100_audit_dec30_cleanup.sql")
-with open(mig_path, "w") as f:
-    f.write("-- Unapplied migration: Dec 30, 2026 map audit cleanup (DO NOT APPLY WITHOUT OWNER APPROVAL)\n")
-    f.write("-- Removes 3 orphan Supabase rows no longer in repo JSON + 38 GTADB pins now tagged unconfirmed/?/mirrored/reused/fixme.\n")
-    f.write("DELETE FROM public.pins\nWHERE id IN (\n")
-    for i, pid in enumerate(all_del):
-        comma = "," if i < len(all_del) - 1 else ""
-        f.write(f"  '{pid}'{comma}\n")
-    f.write(");\n")
-
-with open("/workspace/audit-dec30-cache/audit-summary.json", "w") as f:
-    json.dump(summary, f, indent=2, ensure_ascii=False)
-
-print(json.dumps(summary["counts"], indent=2))

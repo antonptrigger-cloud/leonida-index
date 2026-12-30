@@ -132,4 +132,4 @@ dataset our rules do not allow, so they were removed. Rules now:
 
 - **Revision:** `2bee6fac` (2026-12-30 00:47:08 +0100), <https://github.com/rolux/gtadb.org>.
 - **Licence re-checked 2026-12-30:** `LICENSE-DATA` explicitly licenses both `map/data/*/landmarks.json` and `map/photos/**.jpg` under **CC BY 4.0**.
-- **Changes made:** 404 verified in-game photos (`map/photos/6/L*,ig.jpg`) were resized to max 640 px width and re-encoded as WebP in `public/map/pins/gtadb/` (10.23 MB total; never hotlinked). Each pin displays `In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org`.
+- **Changes made:** 293 verified in-game photos (`map/photos/6/L*,ig.jpg`) were resized to max 640 px width and re-encoded as WebP in `public/map/pins/gtadb/` (10.23 MB total; never hotlinked). Each pin displays `In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org`.

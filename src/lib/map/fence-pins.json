@@ -66,7 +66,7 @@
     "type": "shop",
     "name": "Tyrone's apartment",
     "region": "Vice City",
-    "x": 777.0,
+    "x": 777,
     "y": 368.2,
     "approximate": false,
     "source": "gtadb",
@@ -153,7 +153,7 @@
     ],
     "gtadbPos": [
       4970.8,
-      6556.0
+      6556
     ],
     "image": "/map/pins/gtadb/L348.webp",
     "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",

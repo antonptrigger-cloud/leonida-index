@@ -200,7 +200,7 @@
     "type": "landmark",
     "name": "Ocean View Hotel",
     "region": "Vice City",
-    "x": 982.0,
+    "x": 982,
     "y": 379.8,
     "approximate": false,
     "source": "official",
@@ -576,7 +576,7 @@
     "type": "landmark",
     "name": "Rialto Islands",
     "region": "Vice City",
-    "x": 892.0,
+    "x": 892,
     "y": 330.55,
     "approximate": false,
     "source": "official",
@@ -621,7 +621,7 @@
     "name": "Catalan Key",
     "region": "Vice City",
     "x": 843.19,
-    "y": 535.0,
+    "y": 535,
     "approximate": false,
     "source": "official",
     "description": "Neighbourhood or district printed on Rockstar's official Leonida Map & Cover Art Poster. The pin sits at the printed label."
@@ -632,7 +632,7 @@
     "name": "Dalton Island",
     "region": "Vice City",
     "x": 982.67,
-    "y": 509.0,
+    "y": 509,
     "approximate": false,
     "source": "official",
     "description": "Neighbourhood or district printed on Rockstar's official Leonida Map & Cover Art Poster. The pin sits at the printed label."
@@ -849,10 +849,7 @@
     "y": 429.53,
     "approximate": false,
     "source": "official",
-    "description": "Leonida State Prison, printed on Rockstar's official Leonida Map & Cover Art Poster. The pin sits at the printed label.",
-    "image": "/map/pins/gtadb/L527.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Leonida State Prison in Ambrosia."
+    "description": "Leonida State Prison, printed on Rockstar's official Leonida Map & Cover Art Poster. The pin sits at the printed label."
   },
   {
     "id": "seed-thrillbilly-mud-club",

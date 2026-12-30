@@ -8,10 +8,7 @@
     "y": 279.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Washington Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L1 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Vice Regal Hotel in Vice City."
+    "description": "Hotel building in Washington Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L1 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3",
@@ -22,10 +19,7 @@
     "y": 289.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Washington Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L3 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L3.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Brandy Carmine in Vice City."
+    "description": "Hotel building in Washington Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L3 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L6",
@@ -47,25 +41,19 @@
     "y": 319.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Washington Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L13 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L13.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Albany Hotel in Vice City."
+    "description": "Hotel building in Washington Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L13 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L16",
     "type": "property",
     "name": "Y Hotel (Vice City)",
     "region": "Vice City",
-    "x": 974.0,
+    "x": 974,
     "y": 328.6,
     "approximate": false,
     "source": "gtadb",
     "category": "safehouse",
-    "description": "Hotel in Washington Beach where Jason and Lucia get a free suite (701) as their Chapter 4 safehouse. A story safehouse, not a room you pay for. Placed at the in-game coordinates in GTADB's landmark data (record L16, CC BY 4.0, map.gtadb.org). Sources: GTADB safehouses list, GTA 6 Wiki, VGC property guide.",
-    "image": "/map/pins/gtadb/L16.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Y Hotel (Vice City) in Vice City."
+    "description": "Hotel in Washington Beach where Jason and Lucia get a free suite (701) as their Chapter 4 safehouse. A story safehouse, not a room you pay for. Placed at the in-game coordinates in GTADB's landmark data (record L16, CC BY 4.0, map.gtadb.org). Sources: GTADB safehouses list, GTA 6 Wiki, VGC property guide."
   },
   {
     "id": "gtadb-L17",
@@ -76,10 +64,7 @@
     "y": 337.73,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Washington Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L17 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L17.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Crystal Beach Club in Vice City."
+    "description": "Hotel building in Washington Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L17 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L18",
@@ -90,10 +75,7 @@
     "y": 342.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Washington Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L18 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L18.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Sachem in Vice City."
+    "description": "Hotel building in Washington Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L18 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L20",
@@ -104,10 +86,7 @@
     "y": 350.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L20 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L20.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of The Atoll in Vice City."
+    "description": "Hotel building in Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L20 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L21",
@@ -118,10 +97,7 @@
     "y": 353.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L21 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L21.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Eden Grove in Vice City."
+    "description": "Hotel building in Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L21 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L22",
@@ -132,10 +108,7 @@
     "y": 358.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L22 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L22.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Bayfront Heights in Vice City."
+    "description": "Hotel building in Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L22 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L24",
@@ -146,10 +119,7 @@
     "y": 362.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L24 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L24.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Ocean Bay Apartments in Vice City."
+    "description": "Hotel building in Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L24 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L25",
@@ -171,10 +141,7 @@
     "y": 366.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L26 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L26.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of The Shores in Vice City."
+    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L26 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L27",
@@ -185,10 +152,7 @@
     "y": 368.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L27 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L27.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of The Alvaro in Vice City."
+    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L27 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L28",
@@ -222,10 +186,7 @@
     "y": 374.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L32 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L32.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Hotel Dixon in Vice City."
+    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L32 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L33",
@@ -233,7 +194,7 @@
     "name": "Glamis",
     "region": "Vice City",
     "x": 982.4,
-    "y": 376.0,
+    "y": 376,
     "approximate": false,
     "source": "gtadb",
     "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L33 (CC BY 4.0, map.gtadb.org)."
@@ -243,8 +204,8 @@
     "type": "landmark",
     "name": "Harlequin",
     "region": "Vice City",
-    "x": 982.0,
-    "y": 377.0,
+    "x": 982,
+    "y": 377,
     "approximate": false,
     "source": "gtadb",
     "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L34 (CC BY 4.0, map.gtadb.org)."
@@ -255,13 +216,10 @@
     "name": "Paramour Hotel",
     "region": "Vice City",
     "x": 981.8,
-    "y": 378.0,
+    "y": 378,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L35 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L35.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Paramour Hotel in Vice City."
+    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L35 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L39",
@@ -272,10 +230,7 @@
     "y": 382.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L39 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L39.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Sherman in Vice City."
+    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L39 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L41",
@@ -286,10 +241,7 @@
     "y": 386.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L41 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L41.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of The Neptune in Vice City."
+    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L41 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L42",
@@ -300,10 +252,7 @@
     "y": 386.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L42 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L42.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Rice City in Vice City."
+    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L42 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L43",
@@ -315,10 +264,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "bar-club",
-    "description": "Bar, lounge or nightlife venue for drinks, music and hanging out. Located in Shore Dr, Ocean Beach, Vice Beach. Marked enterable in-game. Coordinates from GTADB.org record L43 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L43.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of The Banana Hole in Vice City."
+    "description": "Bar, lounge or nightlife venue for drinks, music and hanging out. Located in Shore Dr, Ocean Beach, Vice Beach. Marked enterable in-game. Coordinates from GTADB.org record L43 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L45",
@@ -340,10 +286,7 @@
     "y": 392.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L47 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L47.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Cortez Hotel in Vice City."
+    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L47 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L48",
@@ -354,10 +297,7 @@
     "y": 393.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Local retail shop in Shore Dr, Ocean Beach, Vice Beach. Coordinates from GTADB.org record L48 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L48.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Bobby Hurricane's in Vice City."
+    "description": "Local retail shop in Shore Dr, Ocean Beach, Vice Beach. Coordinates from GTADB.org record L48 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L49",
@@ -368,10 +308,7 @@
     "y": 394.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L49 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L49.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Atlantis Hotel in Vice City."
+    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L49 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L51",
@@ -382,10 +319,7 @@
     "y": 397.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L51 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L51.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Cordelia in Vice City."
+    "description": "Hotel building in Shore Dr, Ocean Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L51 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L53",
@@ -418,15 +352,12 @@
     "type": "landmark",
     "name": "St. Vitus Medical Center",
     "region": "Vice City",
-    "x": 928.0,
+    "x": 928,
     "y": 306.7,
     "approximate": false,
     "source": "gtadb",
     "category": "services",
-    "description": "Civic or emergency service facility (police, fire, hospital or government). Located in Vice Beach. Coordinates from GTADB.org record L96 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L96.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of St. Vitus Medical Center in Vice City."
+    "description": "Civic or emergency service facility (police, fire, hospital or government). Located in Vice Beach. Coordinates from GTADB.org record L96 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L104",
@@ -462,15 +393,12 @@
     "type": "landmark",
     "name": "Vice Beach Marina",
     "region": "Vice City",
-    "x": 938.0,
+    "x": 938,
     "y": 418.8,
     "approximate": false,
     "source": "gtadb",
     "category": "transport",
-    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Ocean Beach, Vice Beach. Coordinates from GTADB.org record L120 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L120.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Vice Beach Marina in Vice City."
+    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Ocean Beach, Vice Beach. Coordinates from GTADB.org record L120 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L127",
@@ -602,14 +530,11 @@
     "type": "landmark",
     "name": "Parlor Apartments Rockridge",
     "region": "Vice City",
-    "x": 744.0,
+    "x": 744,
     "y": 406.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Residential building in Vice City. Marked enterable in-game. Coordinates from GTADB.org record L192 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L192.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Parlor Apartments Rockridge in Vice City."
+    "description": "Residential building in Vice City. Marked enterable in-game. Coordinates from GTADB.org record L192 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L193",
@@ -620,10 +545,7 @@
     "y": 407.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Residential building in Rockridge, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L193 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L193.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Venture Apartments in Vice City."
+    "description": "Residential building in Rockridge, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L193 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L195",
@@ -645,7 +567,7 @@
     "type": "activity",
     "name": "Fleeca Field",
     "region": "Vice City",
-    "x": 713.0,
+    "x": 713,
     "y": 399.7,
     "approximate": false,
     "source": "gtadb",
@@ -664,10 +586,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "transport",
-    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Rockridge, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L197 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L197.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Fleeca Field Metro Station in Vice City."
+    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Rockridge, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L197 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L205",
@@ -689,7 +608,7 @@
     "name": "Megamundo",
     "region": "Vice City",
     "x": 818.4,
-    "y": 439.0,
+    "y": 439,
     "approximate": false,
     "source": "gtadb",
     "description": "Named landmark in Catalan Blvd, Downtown, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L208 (CC BY 4.0, map.gtadb.org).",
@@ -707,10 +626,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "transport",
-    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Salton, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L218 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L218.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of VCIA Metro Mover Station in Vice City."
+    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Salton, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L218 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L224",
@@ -733,7 +649,7 @@
     "name": "Penny Haus",
     "region": "Vice City",
     "x": 795.1,
-    "y": 470.0,
+    "y": 470,
     "approximate": false,
     "source": "gtadb",
     "description": "Hotel building in Tequesta, Vice City (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L233 (CC BY 4.0, map.gtadb.org).",
@@ -804,7 +720,7 @@
     "name": "LTD Gas Station",
     "region": "Grassrivers",
     "x": 664.8,
-    "y": 552.0,
+    "y": 552,
     "approximate": false,
     "source": "gtadb",
     "category": "gas",
@@ -837,10 +753,7 @@
     "y": 414.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Racing track and motorsport venue in Port Gellhorn. Coordinates from GTADB.org record L281 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L281.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Gellhorn International Raceway in Port Gellhorn."
+    "description": "Racing track and motorsport venue in Port Gellhorn. Coordinates from GTADB.org record L281 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L282",
@@ -908,10 +821,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "services",
-    "description": "Civic or emergency service facility (police, fire, hospital or government). Located in I-404, Port Gellhorn. Coordinates from GTADB.org record L290 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L290.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Port Gellhorn Fire Station in Port Gellhorn."
+    "description": "Civic or emergency service facility (police, fire, hospital or government). Located in I-404, Port Gellhorn. Coordinates from GTADB.org record L290 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L292",
@@ -994,7 +904,7 @@
     "name": "Lucky Plucker",
     "region": "Port Gellhorn",
     "x": 318.2,
-    "y": 383.0,
+    "y": 383,
     "approximate": false,
     "source": "gtadb",
     "category": "food",
@@ -1028,10 +938,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "food",
-    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Historic Route 628, Gellhorn. Coordinates from GTADB.org record L306 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L306.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Taco Bomb in Port Gellhorn."
+    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Historic Route 628, Gellhorn. Coordinates from GTADB.org record L306 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L308",
@@ -1039,7 +946,7 @@
     "name": "Alpha Convenience Store",
     "region": "Port Gellhorn",
     "x": 388.8,
-    "y": 376.0,
+    "y": 376,
     "approximate": false,
     "source": "gtadb",
     "category": "gas",
@@ -1057,10 +964,7 @@
     "y": 357.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in I-404 & SR-32, Port Gellhorn (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L309 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L309.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Easy Inn Motel in Port Gellhorn."
+    "description": "Hotel building in I-404 & SR-32, Port Gellhorn (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L309 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L310",
@@ -1101,10 +1005,7 @@
     "y": 327.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Washington Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L324 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L324.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Hotel Valetta in Vice City."
+    "description": "Hotel building in Washington Beach, Vice Beach (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L324 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L326",
@@ -1112,7 +1013,7 @@
     "name": "Brian's Boat Works & Marina",
     "region": "Leonida Keys",
     "x": 680.2,
-    "y": 698.0,
+    "y": 698,
     "approximate": false,
     "source": "gtadb",
     "category": "transport",
@@ -1189,10 +1090,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "convenience",
-    "description": "Convenience, grocery or liquor store for snacks, drinks and everyday supplies. Located in Key Lento. Marked enterable in-game. Coordinates from GTADB.org record L341 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L341.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of 247 Supermarket in Leonida Keys."
+    "description": "Convenience, grocery or liquor store for snacks, drinks and everyday supplies. Located in Key Lento. Marked enterable in-game. Coordinates from GTADB.org record L341 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L345",
@@ -1204,10 +1102,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "transport",
-    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Vice City International Airport. Coordinates from GTADB.org record L345 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L345.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of VCIA Control Tower in Vice City."
+    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Vice City International Airport. Coordinates from GTADB.org record L345 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L347",
@@ -1262,11 +1157,11 @@
     "y": 535.7,
     "approximate": false,
     "source": "gtadb",
-    "description": "Civic or emergency service facility (police, fire, hospital or government). Located in Cicada Ave, Hamlet. Marked enterable in-game. Coordinates from GTADB.org record L363 (CC BY 4.0, map.gtadb.org).",
+    "description": "Small walk-in medical clinic (Jose Martinez, M.D. & Rafael Mieles, M.D.) on Cicada Ave in Hamlet. Marked enterable in-game. Coordinates from GTADB.org record L363 (CC BY 4.0, map.gtadb.org).",
     "category": "services",
     "image": "/map/pins/gtadb/L363.webp",
     "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Hamlet Medical Center in Grassrivers."
+    "imageAlt": "In-game storefront of Hamlet Medical Center walk-in clinic on Cicada Ave in Hamlet."
   },
   {
     "id": "gtadb-L364",
@@ -1293,10 +1188,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "barber-tattoo",
-    "description": "Barber, salon or tattoo parlour for changing hairstyles, beards, nails or ink. Located in Route 61, Hamlet. Marked enterable in-game. Coordinates from GTADB.org record L370 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L370.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Kurt's Barber Shop in Grassrivers."
+    "description": "Barber, salon or tattoo parlour for changing hairstyles, beards, nails or ink. Located in Route 61, Hamlet. Marked enterable in-game. Coordinates from GTADB.org record L370 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L371",
@@ -1321,10 +1213,7 @@
     "y": 473.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Tequesta Retreat, Vice City (scenic landmark, not a player safehouse). Marked enterable in-game. Coordinates from GTADB.org record L387 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L387.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Akio Hotel in Vice City."
+    "description": "Hotel building in Tequesta Retreat, Vice City (scenic landmark, not a player safehouse). Marked enterable in-game. Coordinates from GTADB.org record L387 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L393",
@@ -1477,7 +1366,7 @@
     "type": "activity",
     "name": "V-Rock Café",
     "region": "Vice City",
-    "x": 847.0,
+    "x": 847,
     "y": 411.6,
     "approximate": false,
     "source": "gtadb",
@@ -1496,10 +1385,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "transport",
-    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Downtown, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L441 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L441.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Vice City Arts Center Metro Station in Vice City."
+    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Downtown, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L441 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L457",
@@ -1507,13 +1393,10 @@
     "name": "Hamlet Renaissance",
     "region": "Vice City",
     "x": 792.1,
-    "y": 449.0,
+    "y": 449,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Downtown, Vice City (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L457 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L457.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Hamlet Renaissance in Vice City."
+    "description": "Hotel building in Downtown, Vice City (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L457 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L460",
@@ -1672,10 +1555,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "transport",
-    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Watson Bay. Coordinates from GTADB.org record L619 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L619.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Marina in Grassrivers."
+    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Watson Bay. Coordinates from GTADB.org record L619 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L644",
@@ -1687,10 +1567,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "food",
-    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Ocean Beach, Vice Beach. Coordinates from GTADB.org record L644 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L644.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of The Amalfi in Vice City."
+    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Ocean Beach, Vice Beach. Coordinates from GTADB.org record L644 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L683",
@@ -1796,7 +1673,7 @@
     "type": "shop",
     "name": "Pawn Stash",
     "region": "Vice City",
-    "x": 816.0,
+    "x": 816,
     "y": 324.2,
     "approximate": false,
     "source": "gtadb",
@@ -1859,17 +1736,14 @@
     "approximate": false,
     "source": "gtadb",
     "category": "barber-tattoo",
-    "description": "Barber, salon or tattoo parlour for changing hairstyles, beards, nails or ink. Located in Glenwood Ave, Port Gellhorn. Coordinates from GTADB.org record L964 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L964.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Freedom Tattoo in Port Gellhorn."
+    "description": "Barber, salon or tattoo parlour for changing hairstyles, beards, nails or ink. Located in Glenwood Ave, Port Gellhorn. Coordinates from GTADB.org record L964 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1015",
     "type": "activity",
     "name": "Muscle Sands",
     "region": "Vice City",
-    "x": 992.0,
+    "x": 992,
     "y": 397.9,
     "approximate": false,
     "source": "gtadb",
@@ -1899,10 +1773,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "weapons",
-    "description": "Weapons and ammunition shop for stocking up on firearms, attachments and body armour. Located in Gator Plaza, Southside, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1074 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1074.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Phil's Ammu-Nation in Grassrivers."
+    "description": "Weapons and ammunition shop for stocking up on firearms, attachments and body armour. Located in Gator Plaza, Southside, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1074 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1096",
@@ -1929,10 +1800,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "food",
-    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Rockridge, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1098 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1098.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Bite in Vice City."
+    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Rockridge, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1098 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1099",
@@ -1943,10 +1811,7 @@
     "y": 404.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Local retail shop in Rockridge, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1099 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1099.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Bump & Grind in Vice City."
+    "description": "Local retail shop in Rockridge, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1099 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1100",
@@ -1957,10 +1822,7 @@
     "y": 404.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Local retail shop in Rockridge, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1100 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1100.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Harmon & Fenix in Vice City."
+    "description": "Local retail shop in Rockridge, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1100 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1101",
@@ -1971,10 +1833,7 @@
     "y": 404.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Local retail shop in Rockridge, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1101 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1101.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Core Software in Vice City."
+    "description": "Local retail shop in Rockridge, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1101 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1102",
@@ -1986,17 +1845,14 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Bank branch and financial target for cash withdrawals, ATMs or heist scouting. Located in Cipher Mall, Rockridge, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1102 (CC BY 4.0, map.gtadb.org).",
-    "category": "bank",
-    "image": "/map/pins/gtadb/L1102.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Shorefront – Rockridge in Vice City."
+    "category": "bank"
   },
   {
     "id": "gtadb-L1105",
     "type": "shop",
     "name": "Happy Nails",
     "region": "Port Gellhorn",
-    "x": 311.0,
+    "x": 311,
     "y": 371.3,
     "approximate": false,
     "source": "gtadb",
@@ -2044,10 +1900,7 @@
     "y": 316.1,
     "approximate": false,
     "source": "gtadb",
-    "description": "Local retail shop in Stockyard, Vice City. Coordinates from GTADB.org record L1108 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1108.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Marco Wholesale Footwear in Vice City."
+    "description": "Local retail shop in Stockyard, Vice City. Coordinates from GTADB.org record L1108 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1117",
@@ -2059,10 +1912,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "convenience",
-    "description": "Convenience, grocery or liquor store for snacks, drinks and everyday supplies. Located in Hamlet. Coordinates from GTADB.org record L1117 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1117.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Food Mart in Grassrivers."
+    "description": "Convenience, grocery or liquor store for snacks, drinks and everyday supplies. Located in Hamlet. Coordinates from GTADB.org record L1117 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1129",
@@ -2089,10 +1939,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "bar-club",
-    "description": "Bar, lounge or nightlife venue for drinks, music and hanging out. Located in Ocean Beach, Vice Beach. Coordinates from GTADB.org record L1133 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1133.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Acai Dreams Rooftop Bar in Vice City."
+    "description": "Bar, lounge or nightlife venue for drinks, music and hanging out. Located in Ocean Beach, Vice Beach. Coordinates from GTADB.org record L1133 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1186",
@@ -2115,7 +1962,7 @@
     "name": "Milk King",
     "region": "Vice City",
     "x": 964.5,
-    "y": 338.0,
+    "y": 338,
     "approximate": false,
     "source": "gtadb",
     "category": "food",
@@ -2150,8 +1997,8 @@
     "type": "shop",
     "name": "Larry's Lagoon",
     "region": "Vice City",
-    "x": 965.0,
-    "y": 340.0,
+    "x": 965,
+    "y": 340,
     "approximate": false,
     "source": "gtadb",
     "category": "clothing",
@@ -2182,10 +2029,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "food",
-    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Southside, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1382 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1382.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Peewees in Grassrivers."
+    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Southside, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1382 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1383",
@@ -2211,10 +2055,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "clothing",
-    "description": "Clothing, footwear or accessories shop for new outfits and wardrobe pieces. Located in Decor District, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1504 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1504.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Ferruccio Tucci in Vice City."
+    "description": "Clothing, footwear or accessories shop for new outfits and wardrobe pieces. Located in Decor District, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1504 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1543",
@@ -2249,7 +2090,7 @@
     "name": "Hobbs Milford",
     "region": "Vice City",
     "x": 948.4,
-    "y": 321.0,
+    "y": 321,
     "approximate": false,
     "source": "gtadb",
     "description": "Local retail shop in SW 4th St, Vice Beach. Marked enterable in-game. Coordinates from GTADB.org record L1555 (CC BY 4.0, map.gtadb.org).",
@@ -2262,7 +2103,7 @@
     "type": "landmark",
     "name": "Henry J Edwards Airport",
     "region": "Grassrivers",
-    "x": 457.0,
+    "x": 457,
     "y": 544.9,
     "approximate": false,
     "source": "gtadb",
@@ -2279,10 +2120,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "transport",
-    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Waning Sands. Coordinates from GTADB.org record L1566 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1566.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Sundown Private Airfield in Ambrosia."
+    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Waning Sands. Coordinates from GTADB.org record L1566 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1570",
@@ -2333,29 +2171,23 @@
     "type": "shop",
     "name": "Gator Plaza",
     "region": "Grassrivers",
-    "x": 716.0,
+    "x": 716,
     "y": 502.6,
     "approximate": false,
     "source": "gtadb",
-    "description": "Local retail shop in Southside, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1598 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1598.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Gator Plaza in Grassrivers."
+    "description": "Local retail shop in Southside, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1598 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1614",
     "type": "shop",
     "name": "Lost Mines Souvenirs",
     "region": "Grassrivers",
-    "x": 401.0,
-    "y": 497.0,
+    "x": 401,
+    "y": 497,
     "approximate": false,
     "source": "gtadb",
     "category": "clothing",
-    "description": "Clothing, footwear or accessories shop for new outfits and wardrobe pieces. Located in Capri. Marked enterable in-game. Coordinates from GTADB.org record L1614 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1614.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Lost Mines Souvenirs in Grassrivers."
+    "description": "Clothing, footwear or accessories shop for new outfits and wardrobe pieces. Located in Capri. Marked enterable in-game. Coordinates from GTADB.org record L1614 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1676",
@@ -2406,15 +2238,12 @@
     "type": "shop",
     "name": "Chacey's",
     "region": "Grassrivers",
-    "x": 721.0,
+    "x": 721,
     "y": 507.5,
     "approximate": false,
     "source": "gtadb",
     "category": "food",
-    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in El Joven Blvd, Southside, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1745 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1745.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Chacey's in Grassrivers."
+    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in El Joven Blvd, Southside, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1745 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1781",
@@ -2461,7 +2290,7 @@
     "type": "shop",
     "name": "Diamond Dawgs",
     "region": "Vice City",
-    "x": 951.0,
+    "x": 951,
     "y": 321.3,
     "approximate": false,
     "source": "gtadb",
@@ -2479,38 +2308,29 @@
     "y": 451.36,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Omega Pkwy, Buckskin (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L1829 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1829.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Kowaachobee Hotel & Casino in Vice City."
+    "description": "Hotel building in Omega Pkwy, Buckskin (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L1829 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1869",
     "type": "activity",
     "name": "Ajax Gym",
     "region": "Vice City",
-    "x": 946.0,
+    "x": 946,
     "y": 320.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Gym and fitness spot in SW 4th St, Vice Beach. Marked enterable in-game. Coordinates from GTADB.org record L1869 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1869.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Ajax Gym in Vice City."
+    "description": "Gym and fitness spot in SW 4th St, Vice Beach. Marked enterable in-game. Coordinates from GTADB.org record L1869 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1870",
     "type": "shop",
     "name": "Papasco's",
     "region": "Vice City",
-    "x": 950.0,
+    "x": 950,
     "y": 321.9,
     "approximate": false,
     "source": "gtadb",
-    "description": "Local retail shop in Vickery Dr, Vice Beach. Coordinates from GTADB.org record L1870 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1870.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Papasco's in Vice City."
+    "description": "Local retail shop in Vickery Dr, Vice Beach. Coordinates from GTADB.org record L1870 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1878",
@@ -2549,10 +2369,7 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Catalan Blvd, Crosstown, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1932 (CC BY 4.0, map.gtadb.org).",
-    "category": "food",
-    "image": "/map/pins/gtadb/L1932.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Perkins Deli in Vice City."
+    "category": "food"
   },
   {
     "id": "gtadb-L1933",
@@ -2563,10 +2380,7 @@
     "y": 323.37,
     "approximate": false,
     "source": "gtadb",
-    "description": "Local retail shop in Crosstown, Catalan Blvd, Vice City. Coordinates from GTADB.org record L1933 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1933.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Josefina in Vice City."
+    "description": "Local retail shop in Crosstown, Catalan Blvd, Vice City. Coordinates from GTADB.org record L1933 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1954",
@@ -2578,10 +2392,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "services",
-    "description": "Civic or emergency service facility (police, fire, hospital or government). Located in Tequesta, Vice City. Coordinates from GTADB.org record L1954 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1954.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Vice City Police Department in Vice City."
+    "description": "Civic or emergency service facility (police, fire, hospital or government). Located in Tequesta, Vice City. Coordinates from GTADB.org record L1954 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2019",
@@ -2589,7 +2400,7 @@
     "name": "Whiz",
     "region": "Port Gellhorn",
     "x": 310.1,
-    "y": 370.0,
+    "y": 370,
     "approximate": false,
     "source": "gtadb",
     "description": "Local retail shop in Crossroads Park Minimall, I-404, Port Gellhorn. Coordinates from GTADB.org record L2019 (CC BY 4.0, map.gtadb.org).",
@@ -2650,10 +2461,7 @@
     "y": 381.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Local retail shop in Shorefront Ave, Ocean Beach, Vice Beach. Coordinates from GTADB.org record L2151 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L2151.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Frills & Fancy - Costume Shop in Vice City."
+    "description": "Local retail shop in Shorefront Ave, Ocean Beach, Vice Beach. Coordinates from GTADB.org record L2151 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2265",
@@ -2674,7 +2482,7 @@
     "type": "activity",
     "name": "Spire Theatre",
     "region": "Vice City",
-    "x": 764.0,
+    "x": 764,
     "y": 419.7,
     "approximate": false,
     "source": "gtadb",
@@ -2853,7 +2661,7 @@
     "type": "shop",
     "name": "Vetiver Minimarket",
     "region": "Vice City",
-    "x": 759.0,
+    "x": 759,
     "y": 370.59,
     "approximate": false,
     "source": "gtadb",
@@ -2895,7 +2703,7 @@
     "type": "shop",
     "name": "Empowered Electronics",
     "region": "Ambrosia",
-    "x": 762.0,
+    "x": 762,
     "y": 257.2,
     "approximate": false,
     "source": "gtadb",
@@ -2941,10 +2749,7 @@
     "y": 421.5,
     "approximate": false,
     "source": "gtadb",
-    "description": "Hotel building in Salton, Vice City (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L2471 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L2471.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Break Inn in Vice City."
+    "description": "Hotel building in Salton, Vice City (scenic landmark, not a player safehouse). Coordinates from GTADB.org record L2471 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2475",
@@ -2970,10 +2775,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "gas",
-    "description": "Fuel station and roadside stop for gas, snacks and quick convenience supplies. Located in Little Cuba, Vice City. Coordinates from GTADB.org record L2576 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L2576.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of RON Gas Station in Vice City."
+    "description": "Fuel station and roadside stop for gas, snacks and quick convenience supplies. Located in Little Cuba, Vice City. Coordinates from GTADB.org record L2576 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2754",
@@ -3106,10 +2908,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "food",
-    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Ocean Beach, Vice Beach. Coordinates from GTADB.org record L2894 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L2894.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Tamarro in Vice City."
+    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Ocean Beach, Vice Beach. Coordinates from GTADB.org record L2894 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3068",
@@ -3117,7 +2916,7 @@
     "name": "Food Mart",
     "region": "Vice City",
     "x": 954.8,
-    "y": 406.0,
+    "y": 406,
     "approximate": false,
     "source": "gtadb",
     "category": "convenience",
@@ -3158,7 +2957,7 @@
     "type": "landmark",
     "name": "Gimme All Your Oil",
     "region": "Vice City",
-    "x": 846.0,
+    "x": 846,
     "y": 308.6,
     "approximate": false,
     "source": "gtadb",
@@ -3225,18 +3024,15 @@
     "approximate": false,
     "source": "gtadb",
     "category": "food",
-    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Downtown, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L3228 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L3228.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Mammacita's in Vice City."
+    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Downtown, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L3228 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3267",
     "type": "landmark",
     "name": "Fleeca – Key Lento",
     "region": "Leonida Keys",
-    "x": 667.0,
-    "y": 710.0,
+    "x": 667,
+    "y": 710,
     "approximate": false,
     "source": "gtadb",
     "category": "bank",
@@ -3356,7 +3152,7 @@
     "name": "Jacob's Tavern Bar",
     "region": "Mount Kalaga",
     "x": 745.3,
-    "y": 130.0,
+    "y": 130,
     "approximate": false,
     "source": "gtadb",
     "category": "bar-club",
@@ -3385,15 +3181,12 @@
     "type": "shop",
     "name": "Bull & Buck - Steakhouse",
     "region": "Vice City",
-    "x": 792.0,
+    "x": 792,
     "y": 515.1,
     "approximate": false,
     "source": "gtadb",
     "category": "food",
-    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Peacock Bay, Vice City. Coordinates from GTADB.org record L3417 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L3417.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Bull & Buck - Steakhouse in Vice City."
+    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Peacock Bay, Vice City. Coordinates from GTADB.org record L3417 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3492",
@@ -3430,7 +3223,7 @@
     "type": "shop",
     "name": "Sipster",
     "region": "Vice City",
-    "x": 828.0,
+    "x": 828,
     "y": 297.6,
     "approximate": false,
     "source": "gtadb",
@@ -3469,7 +3262,7 @@
     "type": "landmark",
     "name": "The Monument of Leonidan Supremacy",
     "region": "Port Gellhorn",
-    "x": 384.0,
+    "x": 384,
     "y": 254.3,
     "approximate": false,
     "source": "gtadb",
@@ -3576,7 +3369,7 @@
     "type": "shop",
     "name": "Trouble & Strife",
     "region": "Vice City",
-    "x": 765.0,
+    "x": 765,
     "y": 416.3,
     "approximate": false,
     "source": "gtadb",
@@ -3616,7 +3409,7 @@
     "name": "Jackson's Tire Co.",
     "region": "Ambrosia",
     "x": 658.7,
-    "y": 190.0,
+    "y": 190,
     "approximate": false,
     "source": "gtadb",
     "category": "gas",
@@ -3679,7 +3472,7 @@
     "name": "Mezzasega Espresso",
     "region": "Vice City",
     "x": 785.3,
-    "y": 463.0,
+    "y": 463,
     "approximate": false,
     "source": "gtadb",
     "category": "food",
@@ -3715,7 +3508,7 @@
     "name": "Full Plate Brasserie",
     "region": "Vice City",
     "x": 772.4,
-    "y": 471.0,
+    "y": 471,
     "approximate": false,
     "source": "gtadb",
     "category": "bar-club",
@@ -3774,7 +3567,7 @@
     "type": "shop",
     "name": "Ferruccio Tucci",
     "region": "Vice City",
-    "x": 951.0,
+    "x": 951,
     "y": 339.5,
     "approximate": false,
     "source": "gtadb",
@@ -3799,7 +3592,7 @@
     "name": "Mamma Cita's Cafe",
     "region": "Vice City",
     "x": 956.4,
-    "y": 338.0,
+    "y": 338,
     "approximate": false,
     "source": "gtadb",
     "category": "food",
@@ -3861,7 +3654,7 @@
     "type": "shop",
     "name": "Endzone",
     "region": "Vice City",
-    "x": 963.0,
+    "x": 963,
     "y": 389.1,
     "approximate": false,
     "source": "gtadb",
@@ -3925,10 +3718,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "vehicles",
-    "description": "Garage, dealership, car wash or vehicle service spot. Located in I-404, Port Gellhorn. Coordinates from GTADB.org record L316 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L316.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Car Wash in Port Gellhorn."
+    "description": "Garage, dealership, car wash or vehicle service spot. Located in I-404, Port Gellhorn. Coordinates from GTADB.org record L316 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L470",
@@ -3940,10 +3730,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "bank",
-    "description": "Bank branch and financial target for cash withdrawals, ATMs or heist scouting. Located in Ocean Beach, Vice Beach. Marked enterable in-game. Coordinates from GTADB.org record L470 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L470.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Lombank in Vice City."
+    "description": "Bank branch and financial target for cash withdrawals, ATMs or heist scouting. Located in Ocean Beach, Vice Beach. Marked enterable in-game. Coordinates from GTADB.org record L470 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L478",
@@ -3966,7 +3753,7 @@
     "name": "Bao Hound",
     "region": "Vice City",
     "x": 829.1,
-    "y": 317.0,
+    "y": 317,
     "approximate": false,
     "source": "gtadb",
     "description": "Local retail shop in Stockyard, Vice City. Coordinates from GTADB.org record L482 (CC BY 4.0, map.gtadb.org).",
@@ -4039,17 +3826,14 @@
     "y": 340.3,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure and activity venue in Ocean Beach, Vice Beach. Marked enterable in-game. Coordinates from GTADB.org record L675 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L675.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Trinity Theater in Vice City."
+    "description": "Leisure and activity venue in Ocean Beach, Vice Beach. Marked enterable in-game. Coordinates from GTADB.org record L675 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L676",
     "type": "shop",
     "name": "Mart Nouveau",
     "region": "Vice City",
-    "x": 962.0,
+    "x": 962,
     "y": 351.8,
     "approximate": false,
     "source": "gtadb",
@@ -4108,7 +3892,7 @@
     "type": "shop",
     "name": "Ol' Smokey's Seafood Market",
     "region": "Grassrivers",
-    "x": 527.0,
+    "x": 527,
     "y": 546.5,
     "approximate": false,
     "source": "gtadb",
@@ -4158,10 +3942,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "pawn",
-    "description": "Pawn shop where you can offload valuables or target the counters for smash-and-grab loot. Located in Salton, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1009 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1009.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Pawn City in Vice City."
+    "description": "Pawn shop where you can offload valuables or target the counters for smash-and-grab loot. Located in Salton, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1009 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1161",
@@ -4231,10 +4012,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "convenience",
-    "description": "Convenience, grocery or liquor store for snacks, drinks and everyday supplies. Located in US-1, Key Lento. Marked enterable in-game. Coordinates from GTADB.org record L1536 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1536.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Arrow Gas Station in Leonida Keys."
+    "description": "Convenience, grocery or liquor store for snacks, drinks and everyday supplies. Located in US-1, Key Lento. Marked enterable in-game. Coordinates from GTADB.org record L1536 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1541",
@@ -4273,10 +4051,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "transport",
-    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Mariana County. Coordinates from GTADB.org record L1568 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1568.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Airfield in Grassrivers."
+    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Mariana County. Coordinates from GTADB.org record L1568 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1589",
@@ -4284,14 +4059,11 @@
     "name": "Gas Station",
     "region": "Vice City",
     "x": 727.7,
-    "y": 495.0,
+    "y": 495,
     "approximate": false,
     "source": "gtadb",
     "category": "gas",
-    "description": "Fuel station and roadside stop for gas, snacks and quick convenience supplies. Located in Southside, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1589 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1589.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Gas Station in Vice City."
+    "description": "Fuel station and roadside stop for gas, snacks and quick convenience supplies. Located in Southside, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1589 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1599",
@@ -4313,7 +4085,7 @@
     "type": "shop",
     "name": "Vapid Dealership",
     "region": "Grassrivers",
-    "x": 705.0,
+    "x": 705,
     "y": 497.8,
     "approximate": false,
     "source": "gtadb",
@@ -4333,17 +4105,14 @@
     "approximate": false,
     "source": "gtadb",
     "category": "convenience",
-    "description": "Convenience, grocery or liquor store for snacks, drinks and everyday supplies. Located in Mariana County. Marked enterable in-game. Coordinates from GTADB.org record L1612 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1612.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Xero Gas Station in Grassrivers."
+    "description": "Convenience, grocery or liquor store for snacks, drinks and everyday supplies. Located in Mariana County. Marked enterable in-game. Coordinates from GTADB.org record L1612 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1618",
     "type": "shop",
     "name": "Top Score - Sports Bar & Grill",
     "region": "Grassrivers",
-    "x": 362.0,
+    "x": 362,
     "y": 482.2,
     "approximate": false,
     "source": "gtadb",
@@ -4363,10 +4132,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "gas",
-    "description": "Fuel station and roadside stop for gas, snacks and quick convenience supplies. Located in Capri. Coordinates from GTADB.org record L1619 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1619.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Xero Gas Station in Grassrivers."
+    "description": "Fuel station and roadside stop for gas, snacks and quick convenience supplies. Located in Capri. Coordinates from GTADB.org record L1619 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1659",
@@ -4407,10 +4173,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "convenience",
-    "description": "Convenience, grocery or liquor store for snacks, drinks and everyday supplies. Located in Crosstown, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1670 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1670.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of 247 Supermarket in Vice City."
+    "description": "Convenience, grocery or liquor store for snacks, drinks and everyday supplies. Located in Crosstown, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L1670 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1680",
@@ -4451,10 +4214,7 @@
     "y": 331.8,
     "approximate": false,
     "source": "gtadb",
-    "description": "Named landmark in Washington Beach, Vice Beach. Coordinates from GTADB.org record L1864 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1864.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Vice Museum of Art in Vice City."
+    "description": "Named landmark in Washington Beach, Vice Beach. Coordinates from GTADB.org record L1864 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1865",
@@ -4465,10 +4225,7 @@
     "y": 334.2,
     "approximate": false,
     "source": "gtadb",
-    "description": "Named landmark in Washington Beach, Vice Beach. Coordinates from GTADB.org record L1865 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L1865.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Vice Museum of Art Sculpture in Vice City."
+    "description": "Named landmark in Washington Beach, Vice Beach. Coordinates from GTADB.org record L1865 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L1885",
@@ -4503,7 +4260,7 @@
     "name": "Xero Gas Station",
     "region": "Grassrivers",
     "x": 627.3,
-    "y": 489.0,
+    "y": 489,
     "approximate": false,
     "source": "gtadb",
     "category": "gas",
@@ -4518,14 +4275,11 @@
     "name": "Bite",
     "region": "Grassrivers",
     "x": 689.6,
-    "y": 540.0,
+    "y": 540,
     "approximate": false,
     "source": "gtadb",
     "category": "food",
-    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Hamlet. Coordinates from GTADB.org record L2100 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L2100.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Bite in Grassrivers."
+    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Hamlet. Coordinates from GTADB.org record L2100 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2150",
@@ -4537,17 +4291,14 @@
     "approximate": false,
     "source": "gtadb",
     "category": "bank",
-    "description": "Bank branch and financial target for cash withdrawals, ATMs or heist scouting. Located in Ocean Beach, Vice Beach. Marked enterable in-game. Coordinates from GTADB.org record L2150 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L2150.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Fleeca in Vice City."
+    "description": "Bank branch and financial target for cash withdrawals, ATMs or heist scouting. Located in Ocean Beach, Vice Beach. Marked enterable in-game. Coordinates from GTADB.org record L2150 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2155",
     "type": "landmark",
     "name": "Lombank",
     "region": "Vice City",
-    "x": 957.0,
+    "x": 957,
     "y": 412.2,
     "approximate": false,
     "source": "gtadb",
@@ -4567,10 +4318,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "convenience",
-    "description": "Convenience, grocery or liquor store for snacks, drinks and everyday supplies. Located in Ocean Beach, Vice Beach. Marked enterable in-game. Coordinates from GTADB.org record L2161 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L2161.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Pharmacy in Vice City."
+    "description": "Convenience, grocery or liquor store for snacks, drinks and everyday supplies. Located in Ocean Beach, Vice Beach. Marked enterable in-game. Coordinates from GTADB.org record L2161 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2183",
@@ -4582,10 +4330,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "convenience",
-    "description": "Convenience, grocery or liquor store for snacks, drinks and everyday supplies. Located in Thompson Ave, Ocean Beach, Vice Beach. Marked enterable in-game. Coordinates from GTADB.org record L2183 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L2183.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Ocean Beach Pharmacy in Vice City."
+    "description": "Convenience, grocery or liquor store for snacks, drinks and everyday supplies. Located in Thompson Ave, Ocean Beach, Vice Beach. Marked enterable in-game. Coordinates from GTADB.org record L2183 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2231",
@@ -4603,7 +4348,7 @@
     "type": "shop",
     "name": "City Picnic Market",
     "region": "Vice City",
-    "x": 960.0,
+    "x": 960,
     "y": 343.6,
     "approximate": false,
     "source": "gtadb",
@@ -4619,7 +4364,7 @@
     "name": "Xero Food Mart",
     "region": "Port Gellhorn",
     "x": 432.3,
-    "y": 445.0,
+    "y": 445,
     "approximate": false,
     "source": "gtadb",
     "category": "gas",
@@ -4653,10 +4398,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "gas",
-    "description": "Fuel station and roadside stop for gas, snacks and quick convenience supplies. Located in Salton, Vice City. Coordinates from GTADB.org record L2424 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L2424.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Gas Station in Vice City."
+    "description": "Fuel station and roadside stop for gas, snacks and quick convenience supplies. Located in Salton, Vice City. Coordinates from GTADB.org record L2424 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2517",
@@ -4668,10 +4410,7 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Jewellery store carrying high-value watches and gems. Located in Decor District, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L2517 (CC BY 4.0, map.gtadb.org).",
-    "category": "jewelry",
-    "image": "/map/pins/gtadb/L2517.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Roval in Vice City."
+    "category": "jewelry"
   },
   {
     "id": "gtadb-L2525",
@@ -4683,10 +4422,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "transport",
-    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Peacock Bay, Vice City. Coordinates from GTADB.org record L2525 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L2525.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Marina in Vice City."
+    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Peacock Bay, Vice City. Coordinates from GTADB.org record L2525 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2557",
@@ -4694,14 +4430,11 @@
     "name": "Superior Rent-A-Car",
     "region": "Vice City",
     "x": 722.4,
-    "y": 424.0,
+    "y": 424,
     "approximate": false,
     "source": "gtadb",
     "category": "vehicles",
-    "description": "Garage, dealership, car wash or vehicle service spot. Located in Salton, Vice City. Coordinates from GTADB.org record L2557 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L2557.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Superior Rent-A-Car in Vice City."
+    "description": "Garage, dealership, car wash or vehicle service spot. Located in Salton, Vice City. Coordinates from GTADB.org record L2557 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2559",
@@ -4713,25 +4446,19 @@
     "approximate": false,
     "source": "gtadb",
     "category": "gas",
-    "description": "Fuel station and roadside stop for gas, snacks and quick convenience supplies. Located in Salton, Vice City. Coordinates from GTADB.org record L2559 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L2559.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Xero Gas Station in Vice City."
+    "description": "Fuel station and roadside stop for gas, snacks and quick convenience supplies. Located in Salton, Vice City. Coordinates from GTADB.org record L2559 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2585",
     "type": "shop",
     "name": "Fircroft Capital Garage",
     "region": "Vice City",
-    "x": 792.0,
+    "x": 792,
     "y": 468.3,
     "approximate": false,
     "source": "gtadb",
     "category": "vehicles",
-    "description": "Garage, dealership, car wash or vehicle service spot. Located in Tequesta, Vice City. Coordinates from GTADB.org record L2585 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L2585.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Fircroft Capital Garage in Vice City."
+    "description": "Garage, dealership, car wash or vehicle service spot. Located in Tequesta, Vice City. Coordinates from GTADB.org record L2585 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2629",
@@ -4830,10 +4557,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "transport",
-    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Downtown, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L2911 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L2911.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Metro Station in Vice City."
+    "description": "Transit hub, station, airport or marina for getting around Leonida. Located in Downtown, Vice City. Marked enterable in-game. Coordinates from GTADB.org record L2911 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L2947",
@@ -4871,7 +4595,7 @@
     "name": "Emmanuel's Auto Body Shop",
     "region": "Vice City",
     "x": 752.7,
-    "y": 389.0,
+    "y": 389,
     "approximate": false,
     "source": "gtadb",
     "category": "modshop",
@@ -4900,7 +4624,7 @@
     "type": "shop",
     "name": "Coconut Thrift Store",
     "region": "Vice City",
-    "x": 743.0,
+    "x": 743,
     "y": 466.6,
     "approximate": false,
     "source": "gtadb",
@@ -5008,7 +4732,7 @@
     "name": "Metro Station",
     "region": "Vice City",
     "x": 800.7,
-    "y": 379.0,
+    "y": 379,
     "approximate": false,
     "source": "gtadb",
     "category": "transport",
@@ -5027,10 +4751,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "food",
-    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Tequesta, Vice City. Coordinates from GTADB.org record L3213 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L3213.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Cafe Sorrento in Vice City."
+    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Tequesta, Vice City. Coordinates from GTADB.org record L3213 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3237",
@@ -5042,10 +4763,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "market",
-    "description": "Market or vendor strip for browsing stalls and local goods. Located in Decor District, Vice City. Coordinates from GTADB.org record L3237 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L3237.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Creative Market in Vice City."
+    "description": "Market or vendor strip for browsing stalls and local goods. Located in Decor District, Vice City. Coordinates from GTADB.org record L3237 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3265",
@@ -5083,17 +4801,14 @@
     "y": 441.22,
     "approximate": false,
     "source": "gtadb",
-    "description": "Leisure and activity venue in Port Vice City. Coordinates from GTADB.org record L3402 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L3402.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Tennis Courts in Vice City."
+    "description": "Leisure and activity venue in Port Vice City. Coordinates from GTADB.org record L3402 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3409",
     "type": "shop",
     "name": "Ziggy's Auto Body Shop",
     "region": "Vice City",
-    "x": 762.0,
+    "x": 762,
     "y": 383.9,
     "approximate": false,
     "source": "gtadb",
@@ -5113,10 +4828,7 @@
     "approximate": false,
     "source": "gtadb",
     "category": "food",
-    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Ocean Beach, Vice Beach. Coordinates from GTADB.org record L3416 (CC BY 4.0, map.gtadb.org).",
-    "image": "/map/pins/gtadb/L3416.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of The Atoll - Bar & Grill in Vice City."
+    "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Ocean Beach, Vice Beach. Coordinates from GTADB.org record L3416 (CC BY 4.0, map.gtadb.org)."
   },
   {
     "id": "gtadb-L3595",
@@ -5154,7 +4866,7 @@
     "name": "Paul Fisher & Sons - Seafood",
     "region": "Grassrivers",
     "x": 514.5,
-    "y": 550.0,
+    "y": 550,
     "approximate": false,
     "source": "gtadb",
     "category": "food",
@@ -5214,7 +4926,7 @@
     "name": "Palmis Liquor",
     "region": "Vice City",
     "x": 756.9,
-    "y": 387.0,
+    "y": 387,
     "approximate": false,
     "source": "gtadb",
     "category": "convenience",
@@ -5229,7 +4941,7 @@
     "name": "Meli Melo Mini Market",
     "region": "Vice City",
     "x": 757.5,
-    "y": 388.0,
+    "y": 388,
     "approximate": false,
     "source": "gtadb",
     "category": "convenience",
@@ -5243,7 +4955,7 @@
     "type": "shop",
     "name": "White Sand Jewelry Pawn Shop",
     "region": "Vice City",
-    "x": 752.0,
+    "x": 752,
     "y": 397.6,
     "approximate": false,
     "source": "gtadb",
@@ -5259,7 +4971,7 @@
     "name": "Ti Bibliyotek Bookstore",
     "region": "Vice City",
     "x": 756.7,
-    "y": 383.0,
+    "y": 383,
     "approximate": false,
     "source": "gtadb",
     "description": "Local retail shop in La Perle, Vice City. Coordinates from GTADB.org record L3774 (CC BY 4.0, map.gtadb.org).",
@@ -5362,7 +5074,7 @@
     "name": "Emerald Springs Country Store & Gas",
     "region": "Ambrosia",
     "x": 502.6,
-    "y": 413.0,
+    "y": 413,
     "approximate": false,
     "source": "gtadb",
     "category": "convenience",
@@ -5433,7 +5145,7 @@
     "name": "Jojo's Bait Shop",
     "region": "Mount Kalaga",
     "x": 408.9,
-    "y": 153.0,
+    "y": 153,
     "approximate": false,
     "source": "gtadb",
     "description": "Local retail shop in Grayson. Coordinates from GTADB.org record L4457 (CC BY 4.0, map.gtadb.org).",
@@ -5492,7 +5204,7 @@
     "name": "Poppers Convenience Store",
     "region": "Grassrivers",
     "x": 530.1,
-    "y": 544.0,
+    "y": 544,
     "approximate": false,
     "source": "gtadb",
     "category": "convenience",
@@ -5530,7 +5242,7 @@
     "name": "Sliders & Sneakers",
     "region": "Vice City",
     "x": 764.3,
-    "y": 419.0,
+    "y": 419,
     "approximate": false,
     "source": "gtadb",
     "category": "clothing",
@@ -5592,7 +5304,7 @@
     "type": "shop",
     "name": "Uncle Jack's Liquor",
     "region": "Vice City",
-    "x": 818.0,
+    "x": 818,
     "y": 355.7,
     "approximate": false,
     "source": "gtadb",
@@ -5673,7 +5385,7 @@
     "name": "Lantau - Chinese Restaurant",
     "region": "Vice City",
     "x": 961.4,
-    "y": 357.0,
+    "y": 357,
     "approximate": false,
     "source": "gtadb",
     "category": "food",
@@ -5733,7 +5445,7 @@
     "name": "Diangelo Italian Bakery",
     "region": "Vice City",
     "x": 969.5,
-    "y": 348.0,
+    "y": 348,
     "approximate": false,
     "source": "gtadb",
     "category": "food",
@@ -5817,7 +5529,7 @@
     "name": "Slinger",
     "region": "Vice City",
     "x": 955.8,
-    "y": 338.0,
+    "y": 338,
     "approximate": false,
     "source": "gtadb",
     "category": "clothing",
@@ -5853,7 +5565,7 @@
     "name": "Forno Italiano - Italian Bakery",
     "region": "Vice City",
     "x": 961.6,
-    "y": 403.0,
+    "y": 403,
     "approximate": false,
     "source": "gtadb",
     "category": "food",
@@ -5947,7 +5659,7 @@
     "type": "shop",
     "name": "Copy Shop",
     "region": "Vice City",
-    "x": 958.0,
+    "x": 958,
     "y": 386.6,
     "approximate": false,
     "source": "gtadb",
@@ -6006,7 +5718,7 @@
     "type": "shop",
     "name": "Pizza Stop",
     "region": "Vice City",
-    "x": 962.0,
+    "x": 962,
     "y": 383.8,
     "approximate": false,
     "source": "gtadb",
@@ -6018,7 +5730,7 @@
     "type": "shop",
     "name": "Saint Ink Tattoo Studio",
     "region": "Vice City",
-    "x": 962.0,
+    "x": 962,
     "y": 383.5,
     "approximate": false,
     "source": "gtadb",
@@ -6176,7 +5888,7 @@
     "name": "Secret Stash Cigar & Smoke Shop",
     "region": "Vice City",
     "x": 961.2,
-    "y": 361.0,
+    "y": 361,
     "approximate": false,
     "source": "gtadb",
     "description": "Local retail shop in Ocean Beach, Vice Beach. Coordinates from GTADB.org record L4971 (CC BY 4.0, map.gtadb.org)."
@@ -6297,7 +6009,7 @@
     "name": "Pawn Shop",
     "region": "Vice City",
     "x": 961.2,
-    "y": 354.0,
+    "y": 354,
     "approximate": false,
     "source": "gtadb",
     "category": "pawn",
@@ -6309,7 +6021,7 @@
     "name": "Ocean Beach Souvenirs & Gifts",
     "region": "Vice City",
     "x": 961.2,
-    "y": 353.0,
+    "y": 353,
     "approximate": false,
     "source": "gtadb",
     "description": "Local retail shop in Thompson Ave, Ocean Beach, Vice Beach. Coordinates from GTADB.org record L5079 (CC BY 4.0, map.gtadb.org)."
@@ -6343,7 +6055,7 @@
     "type": "shop",
     "name": "Paragon Tattoo",
     "region": "Vice City",
-    "x": 958.0,
+    "x": 958,
     "y": 346.3,
     "approximate": false,
     "source": "gtadb",
@@ -6355,7 +6067,7 @@
     "type": "shop",
     "name": "Kaimana Surf & Skate Shop",
     "region": "Vice City",
-    "x": 957.0,
+    "x": 957,
     "y": 343.2,
     "approximate": false,
     "source": "gtadb",
@@ -6466,7 +6178,7 @@
     "name": "Dream Shoes",
     "region": "Vice City",
     "x": 957.8,
-    "y": 342.0,
+    "y": 342,
     "approximate": false,
     "source": "gtadb",
     "category": "clothing",
@@ -6477,7 +6189,7 @@
     "type": "shop",
     "name": "Vice Fried Chicken",
     "region": "Vice City",
-    "x": 958.0,
+    "x": 958,
     "y": 341.1,
     "approximate": false,
     "source": "gtadb",
@@ -6548,7 +6260,7 @@
     "type": "shop",
     "name": "Fresco",
     "region": "Vice City",
-    "x": 830.0,
+    "x": 830,
     "y": 318.9,
     "approximate": false,
     "source": "gtadb",
@@ -6593,7 +6305,7 @@
     "type": "shop",
     "name": "WYWH Craft and Bakery",
     "region": "Vice City",
-    "x": 833.0,
+    "x": 833,
     "y": 296.8,
     "approximate": false,
     "source": "gtadb",
@@ -6711,7 +6423,7 @@
     "name": "Sunshine Coffee",
     "region": "Vice City",
     "x": 949.9,
-    "y": 383.0,
+    "y": 383,
     "approximate": false,
     "source": "gtadb",
     "category": "food",
@@ -6723,7 +6435,7 @@
     "name": "Vice Ink Tattoos",
     "region": "Vice City",
     "x": 951.7,
-    "y": 382.0,
+    "y": 382,
     "approximate": false,
     "source": "gtadb",
     "category": "barber-tattoo",
@@ -6770,7 +6482,7 @@
     "type": "shop",
     "name": "Nail Bar",
     "region": "Vice City",
-    "x": 950.0,
+    "x": 950,
     "y": 377.3,
     "approximate": false,
     "source": "gtadb",
@@ -6844,7 +6556,7 @@
     "type": "shop",
     "name": "Silver Swan - Restaurant",
     "region": "Port Gellhorn",
-    "x": 358.0,
+    "x": 358,
     "y": 471.5,
     "approximate": false,
     "source": "gtadb",
@@ -6861,10 +6573,7 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Clothing, footwear or accessories shop for new outfits and wardrobe pieces. Located in Atlantic Ave, Ocean Beach, Vice Beach. Coordinates from GTADB.org record L75 (CC BY 4.0, map.gtadb.org).",
-    "category": "clothing",
-    "image": "/map/pins/gtadb/L75.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of De'Luge Swimwear in Vice City."
+    "category": "clothing"
   },
   {
     "id": "gtadb-L489",
@@ -6891,10 +6600,7 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Garage, dealership, car wash or vehicle service spot. Located in Crosstown, Vice City. Coordinates from GTADB.org record L493 (CC BY 4.0, map.gtadb.org).",
-    "category": "vehicles",
-    "image": "/map/pins/gtadb/L493.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Kirkwood Distribution in Vice City."
+    "category": "vehicles"
   },
   {
     "id": "gtadb-L553",
@@ -6951,10 +6657,7 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Bar, lounge or nightlife venue for drinks, music and hanging out. Located in Gloriana Key. Marked enterable in-game. Coordinates from GTADB.org record L735 (CC BY 4.0, map.gtadb.org).",
-    "category": "bar-club",
-    "image": "/map/pins/gtadb/L735.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Vice Rowing Club in Vice City."
+    "category": "bar-club"
   },
   {
     "id": "gtadb-L807",
@@ -6966,10 +6669,7 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Garage, dealership, car wash or vehicle service spot. Located in Port Gellhorn. Coordinates from GTADB.org record L807 (CC BY 4.0, map.gtadb.org).",
-    "category": "vehicles",
-    "image": "/map/pins/gtadb/L807.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Port Gellhorn Station Garage in Port Gellhorn."
+    "category": "vehicles"
   },
   {
     "id": "gtadb-L839",
@@ -6981,10 +6681,7 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Bar, lounge or nightlife venue for drinks, music and hanging out. Located in Vice-Dale County. Coordinates from GTADB.org record L839 (CC BY 4.0, map.gtadb.org).",
-    "category": "bar-club",
-    "image": "/map/pins/gtadb/L839.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Wildland Zoo Beach Bar in Vice City."
+    "category": "bar-club"
   },
   {
     "id": "gtadb-L1029",
@@ -7038,10 +6735,7 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Civic or emergency service facility (police, fire, hospital or government). Located in Shorefront Ave, Ocean Beach, Vice Beach. Marked enterable in-game. Coordinates from GTADB.org record L1293 (CC BY 4.0, map.gtadb.org).",
-    "category": "services",
-    "image": "/map/pins/gtadb/L1293.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Vice Beach Police Department in Vice City."
+    "category": "services"
   },
   {
     "id": "gtadb-L1418",
@@ -7068,10 +6762,7 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Bar, lounge or nightlife venue for drinks, music and hanging out. Located in Ocean Beach, Vice Beach. Coordinates from GTADB.org record L1490 (CC BY 4.0, map.gtadb.org).",
-    "category": "bar-club",
-    "image": "/map/pins/gtadb/L1490.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Lucciano's in Vice City."
+    "category": "bar-club"
   },
   {
     "id": "gtadb-L1582",
@@ -7208,7 +6899,7 @@
     "name": "Podium Sports",
     "region": "Ambrosia",
     "x": 824.32,
-    "y": 231.0,
+    "y": 231,
     "approximate": false,
     "source": "gtadb",
     "description": "Clothing, footwear or accessories shop for new outfits and wardrobe pieces. Located in Evergreen Mall, SR-120, Waning Sands. Marked enterable in-game. Coordinates from GTADB.org record L2385 (CC BY 4.0, map.gtadb.org).",
@@ -7305,10 +6996,7 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Vice City International Airport. Coordinates from GTADB.org record L2550 (CC BY 4.0, map.gtadb.org).",
-    "category": "food",
-    "image": "/map/pins/gtadb/L2550.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Pollo Diablo in Vice City."
+    "category": "food"
   },
   {
     "id": "gtadb-L2555",
@@ -7320,10 +7008,7 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Garage, dealership, car wash or vehicle service spot. Located in Salton, Vice City. Coordinates from GTADB.org record L2555 (CC BY 4.0, map.gtadb.org).",
-    "category": "vehicles",
-    "image": "/map/pins/gtadb/L2555.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Park N Glow in Vice City."
+    "category": "vehicles"
   },
   {
     "id": "gtadb-L2583",
@@ -7393,25 +7078,19 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Curiosity and secret point of interest in Emerald Springs. Verified landmark coordinates from GTADB.org record L2899 (CC BY 4.0, map.gtadb.org).",
-    "spoiler": true,
-    "image": "/map/pins/gtadb/L2899.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Selkie Hole in Ambrosia."
+    "spoiler": true
   },
   {
     "id": "gtadb-L3002",
     "type": "shop",
     "name": "Peewees",
     "region": "Vice City",
-    "x": 746.0,
+    "x": 746,
     "y": 410.15,
     "approximate": false,
     "source": "gtadb",
     "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in Rockridge, Vice City. Coordinates from GTADB.org record L3002 (CC BY 4.0, map.gtadb.org).",
-    "category": "food",
-    "image": "/map/pins/gtadb/L3002.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Peewees in Vice City."
+    "category": "food"
   },
   {
     "id": "gtadb-L3081",
@@ -7438,10 +7117,7 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Food and drink spot for meals, coffee or snacks while exploring. Located in SW16th St, Salton, Vice City. Coordinates from GTADB.org record L3086 (CC BY 4.0, map.gtadb.org).",
-    "category": "food",
-    "image": "/map/pins/gtadb/L3086.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Marbles in Vice City."
+    "category": "food"
   },
   {
     "id": "gtadb-L3176",
@@ -7480,10 +7156,7 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Garage, dealership, car wash or vehicle service spot. Located in Balsero, Vice City. Coordinates from GTADB.org record L3238 (CC BY 4.0, map.gtadb.org).",
-    "category": "vehicles",
-    "image": "/map/pins/gtadb/L3238.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of RON Car Wash in Vice City."
+    "category": "vehicles"
   },
   {
     "id": "gtadb-L3262",
@@ -7584,10 +7257,7 @@
     "approximate": false,
     "source": "gtadb",
     "description": "Curiosity and secret point of interest in Ocean Beach, Vice Beach. Verified landmark coordinates from GTADB.org record L3348 (CC BY 4.0, map.gtadb.org).",
-    "spoiler": true,
-    "image": "/map/pins/gtadb/L3348.webp",
-    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
-    "imageAlt": "In-game view of Promotional Sand Vehicles in Vice City."
+    "spoiler": true
   },
   {
     "id": "gtadb-L3368",
