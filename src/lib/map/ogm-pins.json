@@ -1,0 +1,5521 @@
+[
+ {
+  "id": "vehicle-andrew-nodes-thrax",
+  "type": "collectible",
+  "name": "Andrew Node's Thrax",
+  "region": "Vice City",
+  "x": 908.4,
+  "y": 384.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ultra-Luxe set. Custom Truffade Thrax owned by Andrew Node. It's kept in the garage of his mansion on Starfish Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "andrew node's thrax",
+   "ultra-luxe",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "truffade andrew node's thrax"
+  ],
+  "gtadbPos": [
+   8604.8,
+   7977.6
+  ],
+  "ogmId": "standout-vehicle-049",
+  "area": "Starfish Island"
+ },
+ {
+  "id": "vehicle-atlantic-volatus",
+  "type": "collectible",
+  "name": "Atlantic Volatus",
+  "region": "Vice City",
+  "x": 708.1,
+  "y": 429.4,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ultra-Luxe set, VCIA. Buckingham Volatus helicopter painted in blue and white camouflage. Look in the hangar at the north-eastern corner of Vice City International Airport. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "atlantic volatus",
+   "ultra-luxe",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "buckingham atlantic volatus"
+  ],
+  "gtadbPos": [
+   7234.6,
+   8364.5
+  ],
+  "ogmId": "standout-vehicle-266",
+  "area": "VCIA"
+ },
+ {
+  "id": "vehicle-cellerica-shamal",
+  "type": "collectible",
+  "name": "Cellerica Shamal",
+  "region": "Ambrosia",
+  "x": 741.4,
+  "y": 231.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ultra-Luxe set. Private Buckingham Shamal jet belonging to the Cellerica cult. It appears in front of a house north of Bellville after you finish Andy's questline. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "cellerica shamal",
+   "ultra-luxe",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "buckingham cellerica shamal"
+  ],
+  "gtadbPos": [
+   7427.1,
+   6431.0
+  ],
+  "ogmId": "standout-vehicle-197",
+  "area": "Bellville"
+ },
+ {
+  "id": "vehicle-dantes-vitello",
+  "type": "collectible",
+  "name": "Dante's Vitello",
+  "region": "Vice City",
+  "x": 894.4,
+  "y": 387.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ultra-Luxe set. Pegassi Vitello with custom green and yellow paint. It's inside the locked garage of Dante Fresh's mansion on Starfish Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "dante's vitello",
+   "ultra-luxe",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "pegassi dante's vitello"
+  ],
+  "gtadbPos": [
+   8495.0,
+   8006.5
+  ],
+  "ogmId": "standout-vehicle-248",
+  "area": "Starfish Island"
+ },
+ {
+  "id": "vehicle-dragonfly-volatus",
+  "type": "collectible",
+  "name": "Dragonfly Volatus",
+  "region": "Vice City",
+  "x": 818.3,
+  "y": 437.1,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ultra-Luxe set. Green Buckingham Volatus helicopter on a rooftop helipad in Downtown Vice City. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "dragonfly volatus",
+   "ultra-luxe",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "buckingham dragonfly volatus"
+  ],
+  "gtadbPos": [
+   7957.1,
+   8311.5
+  ],
+  "ogmId": "standout-vehicle-265",
+  "area": "Downtown"
+ },
+ {
+  "id": "vehicle-fatstaks-dubsta",
+  "type": "collectible",
+  "name": "Fatstaks Dubsta",
+  "region": "Vice City",
+  "x": 900.5,
+  "y": 389.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ultra-Luxe set. Black Benefactor Dubsta parked out in the open in front of a Starfish Island mansion. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "fatstaks dubsta",
+   "ultra-luxe",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "benefactor fatstaks dubsta"
+  ],
+  "gtadbPos": [
+   8545.5,
+   8023.5
+  ],
+  "ogmId": "standout-vehicle-250",
+  "area": "Starfish Island"
+ },
+ {
+  "id": "vehicle-honeycomb-emerus",
+  "type": "collectible",
+  "name": "Honeycomb Emerus",
+  "region": "Vice City",
+  "x": 789.4,
+  "y": 391.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ultra-Luxe set, Crosstown. Black and yellow Progen Emerus with a honeycomb design. Find it beside a yellow tent in the parking lot of Dolos Exotic Car Rental. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "honeycomb emerus",
+   "ultra-luxe",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "progen honeycomb emerus"
+  ],
+  "gtadbPos": [
+   7794.6,
+   7756.5
+  ],
+  "ogmId": "standout-vehicle-235",
+  "area": "Crosstown"
+ },
+ {
+  "id": "vehicle-mosaic-dibnah",
+  "type": "collectible",
+  "name": "Mosaic Dibnah",
+  "region": "Vice City",
+  "x": 956.5,
+  "y": 529.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ultra-Luxe set. Calder Dibnah boat with a mosaic design, docked south of Dalton Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "mosaic dibnah",
+   "ultra-luxe",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "calder mosaic dibnah"
+  ],
+  "gtadbPos": [
+   8986.0,
+   9026.0
+  ],
+  "ogmId": "standout-vehicle-273",
+  "area": "Dalton Island"
+ },
+ {
+  "id": "vehicle-purple-drank-emerus",
+  "type": "collectible",
+  "name": "Purple Drank Emerus",
+  "region": "Vice City",
+  "x": 863.2,
+  "y": 386.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ultra-Luxe set, Waxman Island. Purple modified Progen Emerus hidden inside a blue container. It's a key valuable at the Chatfield Storage & Logistics gang operation. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "purple drank emerus",
+   "ultra-luxe",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "progen purple drank emerus"
+  ],
+  "gtadbPos": [
+   8243.2,
+   8009.6
+  ],
+  "ogmId": "standout-vehicle-051",
+  "area": "Waxman Island"
+ },
+ {
+  "id": "vehicle-royal-ruby-emerus",
+  "type": "collectible",
+  "name": "Royal Ruby Emerus",
+  "region": "Vice City",
+  "x": 891.0,
+  "y": 341.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ultra-Luxe set, Vespucci Island. Blood-red Progen Emerus parked at the Vespucci Mansion. It's part of an illegal gang operation at that property. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "royal ruby emerus",
+   "ultra-luxe",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "progen royal ruby emerus"
+  ],
+  "gtadbPos": [
+   8446.4,
+   7585.6
+  ],
+  "ogmId": "standout-vehicle-044",
+  "area": "Vespucci Island"
+ },
+ {
+  "id": "vehicle-typhoon-squalo",
+  "type": "collectible",
+  "name": "Typhoon Squalo",
+  "region": "Vice City",
+  "x": 967.2,
+  "y": 326.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ultra-Luxe set. Ultimate Edition exclusive. This boat is docked in Washington Beach from Chapter 4 onward, including after the story ends. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "typhoon squalo",
+   "ultra-luxe",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "shitzu typhoon squalo"
+  ],
+  "gtadbPos": [
+   9104.5,
+   7369.0
+  ],
+  "ogmId": "standout-vehicle-212",
+  "area": "Washington Beach"
+ },
+ {
+  "id": "vehicle-preziosa-cheetah",
+  "type": "collectible",
+  "name": "Preziosa Cheetah",
+  "region": "Vice City",
+  "x": 845.8,
+  "y": 466.4,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ultra-Luxe set, Tequesta Retreat. Ultimate Edition exclusive. Kept in the underground garage beneath Pegassi Residences, and marked with a purple icon after the Chapter 5 mission Honest Abe. It stays there once unlocked. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "preziosa cheetah",
+   "ultra-luxe",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "grotti preziosa cheetah"
+  ],
+  "gtadbPos": [
+   8164.6,
+   8665.0
+  ],
+  "ogmId": "standout-vehicle-268",
+  "area": "Tequesta Retreat"
+ },
+ {
+  "id": "vehicle-bareback-cypher",
+  "type": "collectible",
+  "name": "Bareback Cypher",
+  "region": "Vice City",
+  "x": 782.4,
+  "y": 380.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Street Racer set. Red Übermacht Cypher tuned for street racing, with an exposed engine, in Crosstown. PowerPyx places it in front of a white garage, while Open GTA 6 Map places it in a garage. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "bareback cypher",
+   "street racer",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "übermacht bareback cypher"
+  ],
+  "gtadbPos": [
+   7783.1,
+   7619.0
+  ],
+  "ogmId": "standout-vehicle-232",
+  "area": "Crosstown"
+ },
+ {
+  "id": "vehicle-black-widow-emerus",
+  "type": "collectible",
+  "name": "Black Widow Emerus",
+  "region": "Vice City",
+  "x": 931.0,
+  "y": 444.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Street Racer set, Port Vice City. Black Progen Emerus inside a yellow container at the Vice City port. Use the Cut-Off Tool, available from Chapter 3, to break the red lock, and watch out for guards. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "black widow emerus",
+   "street racer",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "progen black widow emerus"
+  ],
+  "gtadbPos": [
+   8803.0,
+   8405.0
+  ],
+  "ogmId": "standout-vehicle-296",
+  "area": "Port Vice City"
+ },
+ {
+  "id": "vehicle-bloodless-jugular",
+  "type": "collectible",
+  "name": "Bloodless Jugular",
+  "region": "Ambrosia",
+  "x": 755.2,
+  "y": 250.1,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Street Racer set. Ocelot Jugular prepared for racing. It's parked inside a garage in Belville. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "bloodless jugular",
+   "street racer",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "ocelot bloodless jugular"
+  ],
+  "gtadbPos": [
+   7494.4,
+   6668.8
+  ],
+  "ogmId": "standout-vehicle-038",
+  "area": "Belville"
+ },
+ {
+  "id": "vehicle-chameleon-elegy",
+  "type": "collectible",
+  "name": "Chameleon Elegy",
+  "region": "Vice City",
+  "x": 944.7,
+  "y": 346.3,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Street Racer set. Purple '90 Annis Elegy in the parking lot of the big park in Ocean Beach. If it's missing, save and reload until it appears. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "chameleon elegy",
+   "street racer",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "annis chameleon elegy"
+  ],
+  "gtadbPos": [
+   8937.0,
+   7618.5
+  ],
+  "ogmId": "standout-vehicle-231",
+  "area": "Ocean Beach"
+ },
+ {
+  "id": "vehicle-hornet-growler",
+  "type": "collectible",
+  "name": "Hornet Growler",
+  "region": "Vice City",
+  "x": 958.6,
+  "y": 432.6,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Street Racer set, Ocean Beach. Golden car parked in the middle section of the second floor of a car park. Drive up one floor from street level. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "hornet growler",
+   "street racer",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "pfister hornet growler"
+  ],
+  "gtadbPos": [
+   9011.5,
+   8297.0
+  ],
+  "ogmId": "standout-vehicle-141",
+  "area": "Ocean Beach"
+ },
+ {
+  "id": "vehicle-lagoon-schafter",
+  "type": "collectible",
+  "name": "Lagoon Schafter",
+  "region": "Vice City",
+  "x": 947.7,
+  "y": 350.7,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Street Racer set. Hidden in a yellow SCOOP container in Ocean Beach's park, next to the baseball field. Break the red lock with the Cut-Off Tool. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "lagoon schafter",
+   "street racer",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "benefactor lagoon schafter"
+  ],
+  "gtadbPos": [
+   8961.5,
+   7655.0
+  ],
+  "ogmId": "vehicle-spawn-143",
+  "area": "Ocean Beach"
+ },
+ {
+  "id": "vehicle-mojito-tempesta",
+  "type": "collectible",
+  "name": "Mojito Tempesta",
+  "region": "Vice City",
+  "x": 824.3,
+  "y": 474.3,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Street Racer set. Pegassi Tempesta with a custom livery, parked in front of the Akio building entrance in the south-west of Tequesta Retreat. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "mojito tempesta",
+   "street racer",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "pegassi mojito tempesta"
+  ],
+  "gtadbPos": [
+   8012.6,
+   8798.0
+  ],
+  "ogmId": "standout-vehicle-271",
+  "area": "Tequesta Retreat"
+ },
+ {
+  "id": "vehicle-nightlight-schafter",
+  "type": "collectible",
+  "name": "Nightlight Schafter",
+  "region": "Vice City",
+  "x": 767.7,
+  "y": 412.1,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Street Racer set, Little Cuba. Orange Benefactor Schafter S with racing mods, at the back of the Casa Guardia gang operation. You can climb over the walls to get in. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "nightlight schafter",
+   "street racer",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "benefactor nightlight schafer"
+  ],
+  "gtadbPos": [
+   7632,
+   7984
+  ],
+  "ogmId": "standout-vehicle-050",
+  "area": "Little Cuba"
+ },
+ {
+  "id": "vehicle-pixel-elegy",
+  "type": "collectible",
+  "name": "Pixel Elegy",
+  "region": "Grassrivers",
+  "x": 342.4,
+  "y": 482.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Street Racer set, Capri. Modified '90 Annis Elegy inside a yellow container at the back of a construction site. Use the bulldozer to push away the portable toilets blocking it, then cut the lock with the Cut-Off Tool. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "pixel elegy",
+   "street racer",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "annis pixel elegy"
+  ],
+  "gtadbPos": [
+   4710.5,
+   8253.0
+  ],
+  "ogmId": "standout-vehicle-292",
+  "area": "Capri"
+ },
+ {
+  "id": "vehicle-tsunami-zorrusso",
+  "type": "collectible",
+  "name": "Tsunami Zorrusso",
+  "region": "Vice City",
+  "x": 780.2,
+  "y": 549.1,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Street Racer set, Peacock Bay. Modified Granforma Zorrusso in a villa's locked garage. Break open the brown garage door to reach it. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "tsunami zorrusso",
+   "street racer",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "granforma tsunami zorrusso"
+  ],
+  "gtadbPos": [
+   7668.8,
+   9529.6
+  ],
+  "ogmId": "standout-vehicle-068",
+  "area": "Peacock Bay"
+ },
+ {
+  "id": "vehicle-vice-vinyl-coquette",
+  "type": "collectible",
+  "name": "Vice Vinyl Coquette",
+  "region": "Vice City",
+  "x": 896.9,
+  "y": 345.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Street Racer set. Parked inside the locked white garage of a mansion on Vespucci Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "vice vinyl coquette",
+   "street racer",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car"
+  ],
+  "gtadbPos": [
+   8508.0,
+   7634.0
+  ],
+  "ogmId": "standout-vehicle-144",
+  "area": "Vespucci Island"
+ },
+ {
+  "id": "vehicle-seaspray-emerus",
+  "type": "collectible",
+  "name": "Seaspray Emerus",
+  "region": "Port Gellhorn",
+  "x": 274.4,
+  "y": 471.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Stock Car set. Fast race car inside a villa's locked garage in northern Capri, behind a brown door. If another vehicle spawns there, drive it out, save and reload. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "seaspray emerus",
+   "stock car",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "progen seaspray emerus"
+  ],
+  "gtadbPos": [
+   4476.0,
+   7890.5
+  ],
+  "ogmId": "standout-vehicle-130",
+  "area": "Capri"
+ },
+ {
+  "id": "vehicle-burnished-alvino",
+  "type": "collectible",
+  "name": "Burnished Alvino",
+  "region": "Vice City",
+  "x": 909.2,
+  "y": 382.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Race Bikes set. Purple Principe Alvino V1 motorcycle in an open garage to the left of a Starfish Island mansion's entrance. Save and reload if it isn't there. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "burnished alvino",
+   "race bikes",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "principe burnished alvino"
+  ],
+  "gtadbPos": [
+   8612.5,
+   7960.0
+  ],
+  "ogmId": "standout-vehicle-242",
+  "area": "Starfish Island"
+ },
+ {
+  "id": "vehicle-emilios-lectro",
+  "type": "collectible",
+  "name": "Emilio's Lectro",
+  "region": "Vice City",
+  "x": 764.0,
+  "y": 405.7,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Race Bikes set, Rockridge. Principe Lectro variant in Emilio's garage behind a gas station. Open the red garage door or enter through the store. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "emilio's lectro",
+   "race bikes",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "principe emilio's lectro"
+  ],
+  "gtadbPos": [
+   7639.5,
+   7832.5
+  ],
+  "ogmId": "standout-vehicle-106",
+  "area": "Rockridge"
+ },
+ {
+  "id": "vehicle-memorial-sanchez",
+  "type": "collectible",
+  "name": "Memorial Sanchez",
+  "region": "Ambrosia",
+  "x": 842.9,
+  "y": 245.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Race Bikes set. Custom Maibatsu Sanchez at a house in Waning Sands. Players report that it appears only after Alvan's questline in Port Gellhorn. Try saving and reloading or visiting at another time. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "memorial sanchez",
+   "race bikes",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu memorial sanchez"
+  ],
+  "gtadbPos": [
+   8155.1,
+   6392.5
+  ],
+  "ogmId": "standout-vehicle-195",
+  "area": "Waning Sands"
+ },
+ {
+  "id": "vehicle-pharaoh-sanchez",
+  "type": "collectible",
+  "name": "Pharaoh Sanchez",
+  "region": "Port Gellhorn",
+  "x": 213.6,
+  "y": 405.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Race Bikes set. Racing-tuned Maibatsu Sanchez parked outside a house south of the Wild Hog Point airstrip. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "pharaoh sanchez",
+   "race bikes",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu pharaoh sanchez"
+  ],
+  "gtadbPos": [
+   4379.2,
+   6680.0
+  ],
+  "ogmId": "standout-vehicle-094",
+  "area": "Wild Hog Point"
+ },
+ {
+  "id": "vehicle-smokescreen-carbon-rs",
+  "type": "collectible",
+  "name": "Smokescreen Carbon RS",
+  "region": "Port Gellhorn",
+  "x": 319.9,
+  "y": 368.1,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Race Bikes set. Inside a yellow SCOOP container at a construction site just east of Port Gellhorn. Move the two concrete pipes with the nearby bulldozer, then break the red lock with the Cut-Off Tool. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "smokescreen carbon rs",
+   "race bikes",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "nagasaki smokescreen carbon rs"
+  ],
+  "gtadbPos": [
+   5094.0,
+   6211.5
+  ],
+  "ogmId": "standout-vehicle-317",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "vehicle-tropical-manchez",
+  "type": "collectible",
+  "name": "Tropical Manchez",
+  "region": "Vice City",
+  "x": 727.1,
+  "y": 482.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Race Bikes set, Southside. Custom Maibatsu Manchez belonging to PTT Youngin$, kept in the south-east corner of their warehouse. It's also listed as an Ultimate Edition reward. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "tropical manchez",
+   "race bikes",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu tropical manchez"
+  ],
+  "gtadbPos": [
+   7344,
+   9107.2
+  ],
+  "ogmId": "standout-vehicle-064",
+  "area": "Southside"
+ },
+ {
+  "id": "vehicle-cheshire-rebel",
+  "type": "collectible",
+  "name": "Cheshire Rebel",
+  "region": "Port Gellhorn",
+  "x": 362.9,
+  "y": 337.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Demolition Derby set. Purple truck with racing styling, parked in a garage north-east of Port Gellhorn. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "cheshire rebel",
+   "demolition derby",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "karin cheshire rebel (barn find)"
+  ],
+  "gtadbPos": [
+   5373.0,
+   5946.5
+  ],
+  "ogmId": "standout-vehicle-105",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "vehicle-getaway-grouse",
+  "type": "collectible",
+  "name": "Getaway Grouse",
+  "region": "Ambrosia",
+  "x": 665.0,
+  "y": 195.6,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Demolition Derby set. '92 Willard Grouse converted for demolition derbies. It's in a garage in northern Ambrosia, near the Blood Sugar Tattoo parlor. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "getaway grouse",
+   "demolition derby",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "willard getaway grouse"
+  ],
+  "gtadbPos": [
+   6833.1,
+   6006.0
+  ],
+  "ogmId": "standout-vehicle-178",
+  "area": "Ambrosia"
+ },
+ {
+  "id": "vehicle-gravekeeper-walton",
+  "type": "collectible",
+  "name": "Gravekeeper Walton",
+  "region": "Mount Kalaga",
+  "x": 430.5,
+  "y": 144.3,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Demolition Derby set. '81 Declasse Walton behind a house in Grayson. Look for the large white skull with flaming eyes on its back. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "gravekeeper walton",
+   "demolition derby",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "declasse gravekeeper walton"
+  ],
+  "gtadbPos": [
+   5405.1,
+   4813.5
+  ],
+  "ogmId": "standout-vehicle-158",
+  "area": "Grayson"
+ },
+ {
+  "id": "vehicle-trash-rebel",
+  "type": "collectible",
+  "name": "Trash Rebel",
+  "region": "Ambrosia",
+  "x": 553.7,
+  "y": 327.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Demolition Derby set. Black and white '84 Karin Rebel reinforced for demolition races, parked next to a trailer home in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "trash rebel",
+   "demolition derby",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "karin trash rebel"
+  ],
+  "gtadbPos": [
+   6655.6,
+   6174.0
+  ],
+  "ogmId": "standout-vehicle-185",
+  "area": "Ambrosia"
+ },
+ {
+  "id": "vehicle-love-buggy-outlaw",
+  "type": "collectible",
+  "name": "Love Buggy Outlaw",
+  "region": "Port Gellhorn",
+  "x": 306.0,
+  "y": 351.4,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Mudder set. Green off-road buggy kept in a garage in northern Port Gellhorn. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "love buggy outlaw",
+   "mudder",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "mer-can outlaw love buggy"
+  ],
+  "gtadbPos": [
+   5047.5,
+   5943.5
+  ],
+  "ogmId": "standout-vehicle-110",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "vehicle-sunset-sanchez",
+  "type": "collectible",
+  "name": "Sunset Sanchez",
+  "region": "Mount Kalaga",
+  "x": 459.7,
+  "y": 115.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Mudder set. Blue and orange dirt bike parked next to the staircase of a house in Grayson. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "sunset sanchez",
+   "mudder",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu sunset sanchez"
+  ],
+  "gtadbPos": [
+   5577.0,
+   4624.5
+  ],
+  "ogmId": "vehicle-spawn-168",
+  "area": "Grayson"
+ },
+ {
+  "id": "vehicle-tormentor-street-blazer",
+  "type": "collectible",
+  "name": "Tormentor Street Blazer",
+  "region": "Mount Kalaga",
+  "x": 525.6,
+  "y": 55.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Mudder set, Bonanza. Quad bike parked in a wooden hut in northern Lummox County. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "tormentor street blazer",
+   "mudder",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "tormentor street blazer (atv)"
+  ],
+  "gtadbPos": [
+   6196.5,
+   3953.0
+  ],
+  "ogmId": "standout-vehicle-143",
+  "area": "Bonanza"
+ },
+ {
+  "id": "vehicle-wymans-67-dominator-buggy",
+  "type": "collectible",
+  "name": "Wyman's '67 Dominator Buggy",
+  "region": "Grassrivers",
+  "x": 573.3,
+  "y": 499.6,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Mudder set, Watson Bay. Ultimate Edition exclusive. After the optional Chapter 2 mission Thrillbillies, Wyman contacts you within about one in-game day to collect this buggy from a garage. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "wyman's '67 dominator buggy",
+   "mudder",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "vapid wyman's '67 dominator buggy"
+  ],
+  "gtadbPos": [
+   6198.6,
+   9693.0
+  ],
+  "ogmId": "standout-vehicle-276",
+  "area": "Watson Bay"
+ },
+ {
+  "id": "vehicle-blue-silk-walton",
+  "type": "collectible",
+  "name": "Blue Silk Walton",
+  "region": "Vice City",
+  "x": 715.9,
+  "y": 395.4,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Donks set. Blue metallic '81 Declasse Walton donk with gold trim. It's in a parking lot in north-west Rockridge, near the river. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "blue silk walton",
+   "donks",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "declasse blue silk walton"
+  ],
+  "gtadbPos": [
+   7423.6,
+   7573.0
+  ],
+  "ogmId": "standout-vehicle-227",
+  "area": "Rockridge"
+ },
+ {
+  "id": "vehicle-bourbon-windsor",
+  "type": "collectible",
+  "name": "Bourbon Windsor",
+  "region": "Vice City",
+  "x": 824.2,
+  "y": 310.7,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Donks set, Stockyard. Golden Buckingham Windsor Drop donk parked at a photo shoot. Find it in the garage of Sound4Sound Studio, a San4San gang operation. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "bourbon windsor",
+   "donks",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "buckingham bourbon windsor"
+  ],
+  "gtadbPos": [
+   7990.4,
+   7227.2
+  ],
+  "ogmId": "standout-vehicle-040",
+  "area": "Stockyard"
+ },
+ {
+  "id": "vehicle-charred-toros",
+  "type": "collectible",
+  "name": "Charred Toros",
+  "region": "Vice City",
+  "x": 777.8,
+  "y": 351.4,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Donks set. Pegassi Toros converted into a donk by San4San. It's parked in front of the house with gang members at their operation near La Perle Fire Station. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "charred toros",
+   "donks",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "pegassi charred toros"
+  ],
+  "gtadbPos": [
+   7812.8,
+   7337.6
+  ],
+  "ogmId": "standout-vehicle-041",
+  "area": "La Perle"
+ },
+ {
+  "id": "vehicle-peppermint-stanier",
+  "type": "collectible",
+  "name": "Peppermint Stanier",
+  "region": "Vice City",
+  "x": 757.3,
+  "y": 387.6,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Donks set. Metallic turquoise '98 Vapid Stanier on oversized wheels, parked in an alley next to a minimarket in La Perle. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "peppermint stanier",
+   "donks",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "vapid peppermint stanier"
+  ],
+  "gtadbPos": [
+   7653.1,
+   7568
+  ],
+  "ogmId": "standout-vehicle-225",
+  "area": "La Perle"
+ },
+ {
+  "id": "vehicle-seafoam-picador",
+  "type": "collectible",
+  "name": "Seafoam Picador",
+  "region": "Vice City",
+  "x": 961.4,
+  "y": 343.3,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Lowriders set, Ocean Beach. Bright blue '72 Declasse Picador lowrider. Look on the left at the far end of level 3 of a multi-storey parking garage, where level 4 begins. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "seafoam picador",
+   "lowriders",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "declasse seafoam picador"
+  ],
+  "gtadbPos": [
+   9085.0,
+   7580.5
+  ],
+  "ogmId": "standout-vehicle-228",
+  "area": "Ocean Beach"
+ },
+ {
+  "id": "vehicle-teniente-manana",
+  "type": "collectible",
+  "name": "Teniente Manana",
+  "region": "Grassrivers",
+  "x": 670.0,
+  "y": 541.1,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Lowriders set, Hamlet. '77 Albany Manana lowrider in the garage at the south-east corner of the M7 Junkyard, in the same building as the gang's safe. Expect a lot of enemies. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "teniente manana",
+   "lowriders",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "albany teniente manana"
+  ],
+  "gtadbPos": [
+   6950.4,
+   9899.2
+  ],
+  "ogmId": "standout-vehicle-076",
+  "area": "Hamlet"
+ },
+ {
+  "id": "vehicle-brimstone-golfer",
+  "type": "collectible",
+  "name": "Brimstone Golfer",
+  "region": "Vice City",
+  "x": 922.1,
+  "y": 295.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Hot Rods set. '32 Vapid Golfer hot rod painted with blue flames. It's in the garage of a large mansion in south-east Leaf Links. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "brimstone golfer",
+   "hot rods",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "vapid brimstone golfer"
+  ],
+  "gtadbPos": [
+   8633.6,
+   6995.2
+  ],
+  "ogmId": "standout-vehicle-039",
+  "area": "Leaf Links"
+ },
+ {
+  "id": "vehicle-oxygen-zombie-bobber",
+  "type": "collectible",
+  "name": "Oxygen Zombie Bobber",
+  "region": "Vice City",
+  "x": 956.3,
+  "y": 316.6,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Hot Rods set, Washington Beach. Blue Western Zombie Bobber motorcycle with twin exhausts, parked under a bridge between Oldby Island and Washington Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "oxygen zombie bobber",
+   "hot rods",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "western oxygen zombie bobber"
+  ],
+  "gtadbPos": [
+   8986.0,
+   7252.5
+  ],
+  "ogmId": "standout-vehicle-209",
+  "area": "Washington Beach"
+ },
+ {
+  "id": "vehicle-red-hot-hustler",
+  "type": "collectible",
+  "name": "Red Hot Hustler",
+  "region": "Port Gellhorn",
+  "x": 320.2,
+  "y": 482.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Hot Rods set. Purple '32 Vapid Hustler hot rod with orange flames, in the parking lot behind a beachfront hotel in Capri. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "red hot hustler",
+   "hot rods",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "vapid red hot hustler"
+  ],
+  "gtadbPos": [
+   4624,
+   8185.6
+  ],
+  "ogmId": "standout-vehicle-056",
+  "area": "Capri"
+ },
+ {
+  "id": "vehicle-rocket-slamvan",
+  "type": "collectible",
+  "name": "Rocket Slamvan",
+  "region": "Grassrivers",
+  "x": 545.5,
+  "y": 526.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Hot Rods set. '56 Vapid Slamvan in the northernmost room of a large garage in Watson Bay. Break through an exterior door there; you get the Snap Gun for this by completing Yasmani's Jewelry Jobs in Chapter 3. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "rocket slamvan",
+   "hot rods",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "vapid rocket slamvan"
+  ],
+  "gtadbPos": [
+   5902.1,
+   9804.5
+  ],
+  "ogmId": "standout-vehicle-282",
+  "area": "Watson Bay"
+ },
+ {
+  "id": "vehicle-turbo-ruiner",
+  "type": "collectible",
+  "name": "Turbo Ruiner",
+  "region": "Leonida Keys",
+  "x": 706.2,
+  "y": 697.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Hot Rods set. Grey vehicle parked in front of a small red house on the east side of Key Lento. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "turbo ruiner",
+   "hot rods",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "imponte ruiner turbo"
+  ],
+  "gtadbPos": [
+   7078.4,
+   11105.6
+  ],
+  "ogmId": "standout-vehicle-098",
+  "area": "Key Lento"
+ },
+ {
+  "id": "vehicle-anarchist-dominator",
+  "type": "collectible",
+  "name": "Anarchist Dominator",
+  "region": "Vice City",
+  "x": 826.7,
+  "y": 321.1,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ripped & Shredded set, Crosstown. Black '65 Vapid Dominator with red racing stripes, near the centre of a parking garage roof in front of the yellow \"L3\" wall marker. Save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "anarchist dominator",
+   "ripped & shredded",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "vapid anarchist dominator"
+  ],
+  "gtadbPos": [
+   7969.1,
+   7406.0
+  ],
+  "ogmId": "standout-vehicle-216",
+  "area": "Crosstown"
+ },
+ {
+  "id": "vehicle-bloodbath-phoenix",
+  "type": "collectible",
+  "name": "Bloodbath Phoenix",
+  "region": "Vice City",
+  "x": 747.7,
+  "y": 467.7,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ripped & Shredded set. Supercharged '77 Imponte Phoenix at Slator Towing Inc, a gang operation in Salton. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "bloodbath phoenix",
+   "ripped & shredded",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "imponte bloodbath phoenix"
+  ],
+  "gtadbPos": [
+   7480.0,
+   8862.4
+  ],
+  "ogmId": "standout-vehicle-062",
+  "area": "Salton"
+ },
+ {
+  "id": "vehicle-bullion-gauntlet",
+  "type": "collectible",
+  "name": "Bullion Gauntlet",
+  "region": "Mount Kalaga",
+  "x": 764.6,
+  "y": 104.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ripped & Shredded set. Inside a yellow SCOOP shipping container in Millport. Use a vehicle to push away the rubble blocking the container. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "bullion gauntlet",
+   "ripped & shredded",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "bravado bullion gauntlet"
+  ],
+  "gtadbPos": [
+   7771.5,
+   4634.0
+  ],
+  "ogmId": "standout-vehicle-308",
+  "area": "Millport"
+ },
+ {
+  "id": "vehicle-cherry-bomb-chino",
+  "type": "collectible",
+  "name": "Cherry Bomb Chino",
+  "region": "Vice City",
+  "x": 747.8,
+  "y": 417.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ripped & Shredded set, Little Cuba. Red '65 Dundreary Chino parked outside on the eastern side of Saber Shipping Yard. It's a key valuable at this Guardia Brothers gang operation. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "cherry bomb chino",
+   "ripped & shredded",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "dundreary cherry bomb chino"
+  ],
+  "gtadbPos": [
+   7499.2,
+   8112
+  ],
+  "ogmId": "standout-vehicle-054",
+  "area": "Little Cuba"
+ },
+ {
+  "id": "vehicle-devils-rope-gauntlet",
+  "type": "collectible",
+  "name": "Devil's Rope Gauntlet",
+  "region": "Ambrosia",
+  "x": 598.1,
+  "y": 298.1,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ripped & Shredded set. Black modified Bravado Gauntlet Hellfire at a Final Chapter gang operation in Ambrosia. It's a key valuable for clearing the hideout. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "devil's rope gauntlet",
+   "ripped & shredded",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "bravado devil's rope gauntlet"
+  ],
+  "gtadbPos": [
+   6806.4,
+   6153.6
+  ],
+  "ogmId": "standout-vehicle-027",
+  "area": "Ambrosia"
+ },
+ {
+  "id": "vehicle-firebug-dominator",
+  "type": "collectible",
+  "name": "Firebug Dominator",
+  "region": "Port Gellhorn",
+  "x": 275.9,
+  "y": 369.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ripped & Shredded set. Red and black supercharged Vapid Dominator at an abandoned hotel in western Port Gellhorn. It's a key valuable at the Kolt & Associates gang operation. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "firebug dominator",
+   "ripped & shredded",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "vapid firebug dominator"
+  ],
+  "gtadbPos": [
+   4771.2,
+   6206.4
+  ],
+  "ogmId": "standout-vehicle-029",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "vehicle-marthas-vamos",
+  "type": "collectible",
+  "name": "Martha's Vamos",
+  "region": "Mount Kalaga",
+  "x": 529.4,
+  "y": 63.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ripped & Shredded set, Bonanza. Old green '74 Declasse Vamos once owned by the outlaws Martha and Lyle. It's parked in a garage in north-west Lummox County. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "martha's vamos",
+   "ripped & shredded",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "declasse martha's vamos"
+  ],
+  "gtadbPos": [
+   6188.8,
+   4043.2
+  ],
+  "ogmId": "standout-vehicle-001",
+  "area": "Bonanza"
+ },
+ {
+  "id": "vehicle-revenant-gauntlet",
+  "type": "collectible",
+  "name": "Revenant Gauntlet",
+  "region": "Ambrosia",
+  "x": 516.5,
+  "y": 315.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ripped & Shredded set. Damaged orange Gauntlet parked inside a barn west of Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "revenant gauntlet",
+   "ripped & shredded",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "bravado revenant gauntlet"
+  ],
+  "gtadbPos": [
+   6300.8,
+   6060.8
+  ],
+  "ogmId": "standout-vehicle-096",
+  "area": "Ambrosia"
+ },
+ {
+  "id": "vehicle-soaring-phoenix",
+  "type": "collectible",
+  "name": "Soaring Phoenix",
+  "region": "Grassrivers",
+  "x": 521.2,
+  "y": 542.3,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Ripped & Shredded set. Supercharged '77 Imponte Phoenix in a Watson Bay garage. Reach behind the boxes blocking the white door and press the button on its right to open it. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "soaring phoenix",
+   "ripped & shredded",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "imponte soaring phoenix"
+  ],
+  "gtadbPos": [
+   5685.1,
+   9726.0
+  ],
+  "ogmId": "standout-vehicle-278",
+  "area": "Watson Bay"
+ },
+ {
+  "id": "vehicle-applesauce-bobcat",
+  "type": "collectible",
+  "name": "Applesauce Bobcat",
+  "region": "Port Gellhorn",
+  "x": 370.9,
+  "y": 280.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Retro set. Red and white Declasse Bobcat inside a locked garage in Manifest Canyon. PowerPyx gives the door code as 360782. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "applesauce bobcat",
+   "retro",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "declasse applesauce bobcat"
+  ],
+  "gtadbPos": [
+   5250.5,
+   5573.0
+  ],
+  "ogmId": "standout-vehicle-294",
+  "area": "Manifest Canyon"
+ },
+ {
+  "id": "vehicle-class-act-comet",
+  "type": "collectible",
+  "name": "Class Act Comet",
+  "region": "Vice City",
+  "x": 894.9,
+  "y": 389.4,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Retro set. Green luxury Pfister Comet S2 parked beside a mansion on Starfish Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "class act comet",
+   "retro",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "pfister class act comet"
+  ],
+  "gtadbPos": [
+   8500.8,
+   8024.0
+  ],
+  "ogmId": "standout-vehicle-052",
+  "area": "Starfish Island"
+ },
+ {
+  "id": "vehicle-holdout-sungrazer",
+  "type": "collectible",
+  "name": "Holdout Sungrazer",
+  "region": "Ambrosia",
+  "x": 543.1,
+  "y": 348.7,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Retro set. Red '61 Sirius Sungrazer in a small white garage in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "holdout sungrazer",
+   "retro",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "sirius holdout sungrazer"
+  ],
+  "gtadbPos": [
+   6603.2,
+   6315.2
+  ],
+  "ogmId": "standout-vehicle-032",
+  "area": "Ambrosia"
+ },
+ {
+  "id": "vehicle-magma-cliffhanger",
+  "type": "collectible",
+  "name": "Magma Cliffhanger",
+  "region": "Grassrivers",
+  "x": 520.1,
+  "y": 539.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Retro set. Orange Western Cliffhanger motorcycle with off-road tyres, leaning against a wooden shack in Watson Bay. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "magma cliffhanger",
+   "retro",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "western magma cliffhanger"
+  ],
+  "gtadbPos": [
+   5691.2,
+   9654.4
+  ],
+  "ogmId": "standout-vehicle-070",
+  "area": "Watson Bay"
+ },
+ {
+  "id": "vehicle-obsidian-sovereign",
+  "type": "collectible",
+  "name": "Obsidian Sovereign",
+  "region": "Port Gellhorn",
+  "x": 230.9,
+  "y": 315.6,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Retro set, Draper Island. Western Sovereign 107 motorcycle inside a SCOOP container stacked on blue containers. Climb up to it and break the lock with the Cut-Off Tool. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "obsidian sovereign",
+   "retro",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "western obsidian sovereign"
+  ],
+  "gtadbPos": [
+   4536.5,
+   5599.5
+  ],
+  "ogmId": "standout-vehicle-293",
+  "area": "Draper Island"
+ },
+ {
+  "id": "vehicle-oubliette-coquette",
+  "type": "collectible",
+  "name": "Oubliette Coquette",
+  "region": "Vice City",
+  "x": 763.1,
+  "y": 380.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Retro set. Abandoned Invetero Coquette inside a yellow SCOOP container in a La Perle parking lot. Break the red lock with the Cut-Off Tool. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "oubliette coquette",
+   "retro",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "invetero oubliette coquette"
+  ],
+  "gtadbPos": [
+   7693.0,
+   7528.0
+  ],
+  "ogmId": "standout-vehicle-288",
+  "area": "La Perle"
+ },
+ {
+  "id": "vehicle-silver-bullet-mallard",
+  "type": "collectible",
+  "name": "Silver Bullet Mallard",
+  "region": "Port Gellhorn",
+  "x": 258.2,
+  "y": 384.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Retro set. Silver Lapwing Mallard plane in the hangar at the Wild Hog Point airstrip. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "silver bullet mallard",
+   "retro",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "lapwing silver bullet mallard"
+  ],
+  "gtadbPos": [
+   4586.6,
+   6451.5
+  ],
+  "ogmId": "standout-vehicle-199",
+  "area": "Wild Hog Point"
+ },
+ {
+  "id": "vehicle-spiderweb-coquette",
+  "type": "collectible",
+  "name": "Spiderweb Coquette",
+  "region": "Leonida Keys",
+  "x": 733.9,
+  "y": 677.1,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Retro set. Inside a locked garage at the Key Lento house with a green manatee wearing a traffic cone as its mailbox. Use the keypad behind the garage; PowerPyx gives the code as 092319. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "spiderweb coquette",
+   "retro",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car"
+  ],
+  "gtadbPos": [
+   7257.5,
+   10862.0
+  ],
+  "ogmId": "standout-vehicle-107",
+  "area": "Key Lento"
+ },
+ {
+  "id": "vehicle-springtime-sungrazer",
+  "type": "collectible",
+  "name": "Springtime Sungrazer",
+  "region": "Port Gellhorn",
+  "x": 344.0,
+  "y": 473.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Retro set. Restored white '61 Sirius Sungrazer with a bright blue side stripe, parked on a street in central Capri. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "springtime sungrazer",
+   "retro",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "sirius springtime sungrazer"
+  ],
+  "gtadbPos": [
+   4764.6,
+   8094.0
+  ],
+  "ogmId": "standout-vehicle-253",
+  "area": "Capri"
+ },
+ {
+  "id": "vehicle-stolen-valor-300-h",
+  "type": "collectible",
+  "name": "Stolen Valor 300-H",
+  "region": "Grassrivers",
+  "x": 451.6,
+  "y": 542.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Retro set. Green military-style Lapwing 300-H plane parked on the grass behind the northernmost hangar of the Bobcat Key airfield. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "stolen valor 300-h",
+   "retro",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "lapwing stolen valor 300-h"
+  ],
+  "gtadbPos": [
+   5212.8,
+   9376
+  ],
+  "ogmId": "standout-vehicle-066",
+  "area": "Bobcat Key"
+ },
+ {
+  "id": "vehicle-black-moth-kamacho",
+  "type": "collectible",
+  "name": "Black Moth Kamacho",
+  "region": "Grassrivers",
+  "x": 541.7,
+  "y": 523.1,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, All-Terrain set. Custom Canis Kamacho in the garage beneath a house at a La Polilla Negra gang operation in northern Watson Bay. You can climb over the blue tarp on the western fence. It's a key valuable for this hideout. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "black moth kamacho",
+   "all-terrain",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "camus black moth kamacho"
+  ],
+  "gtadbPos": [
+   5899.2,
+   9662.4
+  ],
+  "ogmId": "standout-vehicle-071",
+  "area": "Watson Bay"
+ },
+ {
+  "id": "vehicle-gunrunner-kamacho",
+  "type": "collectible",
+  "name": "Gunrunner Kamacho",
+  "region": "Vice City",
+  "x": 654.8,
+  "y": 408.3,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, All-Terrain set, Balsero. Modified Canis Kamacho in the south-east room of Leonida Carrier Warehouse, a heavily defended gang operation. Taking it helps clear the hideout. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "gunrunner kamacho",
+   "all-terrain",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "canis gunrunner kamacho"
+  ],
+  "gtadbPos": [
+   7036.8,
+   7852.8
+  ],
+  "ogmId": "standout-vehicle-048",
+  "area": "Balsero"
+ },
+ {
+  "id": "vehicle-mountain-yosemite",
+  "type": "collectible",
+  "name": "Mountain Yosemite",
+  "region": "Grassrivers",
+  "x": 577.6,
+  "y": 497.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, All-Terrain set. '67 Declasse Yosemite pickup modified for off-roading, parked at a house east of Watson Bay. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "mountain yosemite",
+   "all-terrain",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "declasse mountain yosemite"
+  ],
+  "gtadbPos": [
+   6235.2,
+   9713.6
+  ],
+  "ogmId": "standout-vehicle-073",
+  "area": "Watson Bay"
+ },
+ {
+  "id": "vehicle-muckspreader-bandito",
+  "type": "collectible",
+  "name": "Muckspreader Bandito",
+  "region": "Grassrivers",
+  "x": 635.1,
+  "y": 531.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, All-Terrain set. '77 BF Bandito with huge rear tyres, inside a yellow container at the junkyard east of Boone Speedway in Hamlet. Open it with the Cut-Off Tool. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "muckspreader bandito",
+   "all-terrain",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "bf muckspreader bandito"
+  ],
+  "gtadbPos": [
+   6727.5,
+   9961.5
+  ],
+  "ogmId": "standout-vehicle-309",
+  "area": "Hamlet"
+ },
+ {
+  "id": "vehicle-smuggler-caracara",
+  "type": "collectible",
+  "name": "Smuggler Caracara",
+  "region": "Port Gellhorn",
+  "x": 289.2,
+  "y": 360.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, All-Terrain set. Orange off-road Vapid Caracara 4x4 at the Brooks Boatworks docks in Port Gellhorn. It's a key valuable at this Kolt & Associates gang operation. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "smuggler caracara",
+   "all-terrain",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "vapid smuggler caracara"
+  ],
+  "gtadbPos": [
+   4912,
+   6048
+  ],
+  "ogmId": "standout-vehicle-025",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "vehicle-tactical-caddy",
+  "type": "collectible",
+  "name": "Tactical Caddy",
+  "region": "Mount Kalaga",
+  "x": 538.0,
+  "y": 107.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, All-Terrain set. White Maibatsu Caddy with a distinctive pattern and off-road modifications, parked in front of a motel in Moreau. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "tactical caddy",
+   "all-terrain",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu tactical caddy"
+  ],
+  "gtadbPos": [
+   6080.1,
+   4518.5
+  ],
+  "ogmId": "standout-vehicle-154",
+  "area": "Moreau"
+ },
+ {
+  "id": "vehicle-thicc-esskey",
+  "type": "collectible",
+  "name": "Thicc Esskey",
+  "region": "Vice City",
+  "x": 726.0,
+  "y": 480.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, All-Terrain set. Principe Esskey off-road motorcycle in a Southside convenience store's garage. Enter through the store or break through the side door, and save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "thicc esskey",
+   "all-terrain",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "principe thicc esskey"
+  ],
+  "gtadbPos": [
+   7335.1,
+   9074.0
+  ],
+  "ogmId": "standout-vehicle-274",
+  "area": "Southside"
+ },
+ {
+  "id": "vehicle-driveshaft-journey",
+  "type": "collectible",
+  "name": "Driveshaft Journey",
+  "region": "Grassrivers",
+  "x": 544.7,
+  "y": 524.7,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Driveshaft Famous set. Black and red '78 Osprey Journey camper van parked beside a blue house in eastern Watson Bay. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "driveshaft journey",
+   "driveshaft famous",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "osprey driveshaft journey"
+  ],
+  "gtadbPos": [
+   5908.6,
+   9746.5
+  ],
+  "ogmId": "standout-vehicle-280",
+  "area": "Watson Bay"
+ },
+ {
+  "id": "vehicle-driveshaft-marshall",
+  "type": "collectible",
+  "name": "Driveshaft Marshall",
+  "region": "Port Gellhorn",
+  "x": 301.6,
+  "y": 357.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Driveshaft Famous set. Vapid Marshall monster truck parked in front of a house in Port Gellhorn. It was used for cross-country racing by a local resident. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "driveshaft marshall",
+   "driveshaft famous",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "driveshaft legends: marshall"
+  ],
+  "gtadbPos": [
+   5011.5,
+   6017.0
+  ],
+  "ogmId": "standout-vehicle-113",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "vehicle-driveshaft-banshee",
+  "type": "collectible",
+  "name": "Driveshaft Banshee",
+  "region": "Grassrivers",
+  "x": 634.4,
+  "y": 531.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Driveshaft Famous set. Lifted Bravado Banshee built for dirt track racing, in a junkyard just east of Boone Speedway in Hamlet. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "driveshaft banshee",
+   "driveshaft famous",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "bravado driveshaft banshee"
+  ],
+  "gtadbPos": [
+   6722.6,
+   9957.0
+  ],
+  "ogmId": "standout-vehicle-284",
+  "area": "Hamlet"
+ },
+ {
+  "id": "vehicle-driveshaft-youga",
+  "type": "collectible",
+  "name": "Driveshaft Youga",
+  "region": "Mount Kalaga",
+  "x": 752.2,
+  "y": 134.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Driveshaft Famous set, Millport. Well-used '79 Bravado Youga XL van with a custom livery, parked next to a house in south-east Lummox County. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "driveshaft youga",
+   "driveshaft famous",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "bravado driveshaft youga"
+  ],
+  "gtadbPos": [
+   7679.1,
+   5001.0
+  ],
+  "ogmId": "standout-vehicle-160",
+  "area": "Millport"
+ },
+ {
+  "id": "vehicle-driveshaft-gauntlet",
+  "type": "collectible",
+  "name": "Driveshaft Gauntlet",
+  "region": "Mount Kalaga",
+  "x": 451.1,
+  "y": 123.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Driveshaft Famous set. Rusty blue and yellow '69 Bravado Gauntlet Custom with a large engine, parked beside Sid Thompson's house in Grayson. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "driveshaft gauntlet",
+   "driveshaft famous",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "bravado driveshaft gauntlet"
+  ],
+  "gtadbPos": [
+   5499.1,
+   4703.5
+  ],
+  "ogmId": "standout-vehicle-156",
+  "area": "Grayson"
+ },
+ {
+  "id": "vehicle-driveshaft-hustler",
+  "type": "collectible",
+  "name": "Driveshaft Hustler",
+  "region": "Leonida Keys",
+  "x": 725.1,
+  "y": 688.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Driveshaft Famous set. Teal vintage hot rod with black flames, parked in front of a villa in eastern Key Lento. Make a manual save and reload if it doesn't appear. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "driveshaft hustler",
+   "driveshaft famous",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "vapid driveshaft hustler"
+  ],
+  "gtadbPos": [
+   7191.0,
+   11006.5
+  ],
+  "ogmId": "standout-vehicle-121",
+  "area": "Key Lento"
+ },
+ {
+  "id": "vehicle-emerald-zombie-bobber",
+  "type": "collectible",
+  "name": "Emerald Zombie Bobber",
+  "region": "Mount Kalaga",
+  "x": 421.5,
+  "y": 145.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Chopper set. Green Western Zombie Bobber motorcycle parked behind a house in Grayson. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "emerald zombie bobber",
+   "chopper",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "western emerald zombie bobber"
+  ],
+  "gtadbPos": [
+   5362.6,
+   4812.0
+  ],
+  "ogmId": "standout-vehicle-157",
+  "area": "Grayson"
+ },
+ {
+  "id": "vehicle-final-chapter-avarus",
+  "type": "collectible",
+  "name": "Final Chapter Avarus",
+  "region": "Ambrosia",
+  "x": 668.1,
+  "y": 201.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Chopper set. LCC Avarus bearing Final Chapter markings, parked in front of a house in northern Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "final chapter avarus",
+   "chopper",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "lcc final chapter avarus"
+  ],
+  "gtadbPos": [
+   6854.1,
+   6040.0
+  ],
+  "ogmId": "standout-vehicle-180",
+  "area": "Ambrosia"
+ },
+ {
+  "id": "vehicle-midnight-sun-avarus",
+  "type": "collectible",
+  "name": "Midnight Sun Avarus",
+  "region": "Grassrivers",
+  "x": 643.6,
+  "y": 525.7,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Chopper set. LCC Avarus motorcycle inside a locked garage in south-west Hamlet, near Boone Speedway. Use the screwdriver to break open the white garage door. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "midnight sun avarus",
+   "chopper",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "lcc midnight sun avarus"
+  ],
+  "gtadbPos": [
+   6784,
+   9859.2
+  ],
+  "ogmId": "standout-vehicle-075",
+  "area": "Hamlet"
+ },
+ {
+  "id": "vehicle-cherry-popper-boxville",
+  "type": "collectible",
+  "name": "Cherry Popper Boxville",
+  "region": "Grassrivers",
+  "x": 563.8,
+  "y": 495.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Topper set. Pink Brute Boxville ice cream truck parked in front of The Cherry Popper in Grassrivers. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "cherry popper boxville",
+   "topper",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "brute cherry popper boxville"
+  ],
+  "gtadbPos": [
+   6163.2,
+   9457.6
+  ],
+  "ogmId": "standout-vehicle-067",
+  "area": "Grassrivers"
+ },
+ {
+  "id": "vehicle-cousin-carlos-akane",
+  "type": "collectible",
+  "name": "Cousin Carlo's Akane",
+  "region": "Leonida Keys",
+  "x": 639.0,
+  "y": 726.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Topper set. White Declasse Akane pizza delivery vehicle with a pizza on top, parked outside a pizza shop in southern Key Lento. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "cousin carlo's akane",
+   "topper",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "declasse cousin carlo's akane"
+  ],
+  "gtadbPos": [
+   6678.4,
+   11470.4
+  ],
+  "ogmId": "standout-vehicle-085",
+  "area": "Key Lento"
+ },
+ {
+  "id": "vehicle-fruit-outlet-walton",
+  "type": "collectible",
+  "name": "Fruit Outlet Walton",
+  "region": "Port Gellhorn",
+  "x": 301.4,
+  "y": 378.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Topper set. '81 Declasse Walton carrying a giant apple. It's outside Sarena's Bargain Store on the main road in western Port Gellhorn. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "fruit outlet walton",
+   "topper",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "declasse fruit outlet walton"
+  ],
+  "gtadbPos": [
+   4910.4,
+   6387.2
+  ],
+  "ogmId": "standout-vehicle-035",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "vehicle-red-apple-orchard-rancher",
+  "type": "collectible",
+  "name": "Red Apple Orchard Rancher",
+  "region": "Port Gellhorn",
+  "x": 381.1,
+  "y": 269.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Topper set. Red '86 Declasse Rancher with a giant apple on the back, advertising the Red Apple Orchard in Manifest Canyon. It's more likely to appear during the day; save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "red apple orchard rancher",
+   "topper",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "declasse red apple orchard rancher"
+  ],
+  "gtadbPos": [
+   5284.8,
+   5520
+  ],
+  "ogmId": "standout-vehicle-018",
+  "area": "Manifest Canyon"
+ },
+ {
+  "id": "vehicle-shrimp-and-save-shifter",
+  "type": "collectible",
+  "name": "Shrimp and Save Shifter",
+  "region": "Leonida Keys",
+  "x": 657.8,
+  "y": 717.4,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Topper set. Pink Vapid Shifter van with a shrimp on top, parked outside the pink Shrimp and Save building in southern Key Lento. Save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "shrimp and save shifter",
+   "topper",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "vapid shrimp and save shifter"
+  ],
+  "gtadbPos": [
+   6790.4,
+   11355.2
+  ],
+  "ogmId": "standout-vehicle-084",
+  "area": "Key Lento"
+ },
+ {
+  "id": "vehicle-ambergris-torlan",
+  "type": "collectible",
+  "name": "Ambergris Torlan",
+  "region": "Vice City",
+  "x": 881.8,
+  "y": 264.3,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Blinged Up set. Golden yacht sitting on a trailer in the middle of a large storage building in Waning Sands. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "ambergris torlan",
+   "blinged up",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car"
+  ],
+  "gtadbPos": [
+   8377.5,
+   6618.0
+  ],
+  "ogmId": "standout-vehicle-304",
+  "area": "Waning Sands"
+ },
+ {
+  "id": "vehicle-big-shot-baller-std",
+  "type": "collectible",
+  "name": "Big Shot Baller-STD",
+  "region": "Vice City",
+  "x": 964.2,
+  "y": 303.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Blinged Up set. Black Gallivanter Baller ST-D with oversized gold wheels, in a Washington Beach parking lot behind a wall with green shrubs. Save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "big shot baller-std",
+   "blinged up",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "gallivanter big shot baller-std"
+  ],
+  "gtadbPos": [
+   9031.0,
+   7084.5
+  ],
+  "ogmId": "standout-vehicle-206",
+  "area": "Washington Beach"
+ },
+ {
+  "id": "vehicle-booty-fcr-1000",
+  "type": "collectible",
+  "name": "Booty FCR 1000",
+  "region": "Vice City",
+  "x": 724.3,
+  "y": 443.7,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Blinged Up set. Übermacht FCR 1000 with a gold frame, in the Section A garage on the west side of the VCIA lockup. Press the button beside the garage door to open it. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "booty fcr 1000",
+   "blinged up",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "übermacht booty fcr 1000"
+  ],
+  "gtadbPos": [
+   7263.6,
+   8698.0
+  ],
+  "ogmId": "standout-vehicle-269",
+  "area": "VCIA"
+ },
+ {
+  "id": "vehicle-buttermilk-comet-retro",
+  "type": "collectible",
+  "name": "Buttermilk Comet Retro",
+  "region": "Port Gellhorn",
+  "x": 277.4,
+  "y": 477.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Blinged Up set. Gold and cream '88 Pfister Comet locked in a Capri garage. Clear the boxes blocking the brown back door; breaking through that door requires completing Yasmani's Jewelry Jobs in Chapter 3. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "buttermilk comet retro",
+   "blinged up",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "pfister buttermilk comet retro"
+  ],
+  "gtadbPos": [
+   4473.6,
+   8009.0
+  ],
+  "ogmId": "standout-vehicle-249",
+  "area": "Capri"
+ },
+ {
+  "id": "vehicle-gilded-dubsta",
+  "type": "collectible",
+  "name": "Gilded Dubsta",
+  "region": "Vice City",
+  "x": 894.5,
+  "y": 381.3,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Blinged Up set. Gold Benefactor Dubsta in the locked white garage of a Starfish Island mansion, next to two gold jet skis. You need the key cloner, and the vehicle has a standard tracker. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "gilded dubsta",
+   "blinged up",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "benefactor gilded dubsta"
+  ],
+  "gtadbPos": [
+   8491.0,
+   7958.5
+  ],
+  "ogmId": "standout-vehicle-128",
+  "area": "Starfish Island"
+ },
+ {
+  "id": "vehicle-glamor-caddy",
+  "type": "collectible",
+  "name": "Glamor Caddy",
+  "region": "Ambrosia",
+  "x": 795.2,
+  "y": 192.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Blinged Up set, Waning Sands. Gold Maibatsu Caddy golf cart at Mount Hailes Country Club. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "glamor caddy",
+   "blinged up",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu glamor caddy"
+  ],
+  "gtadbPos": [
+   7901.6,
+   5729.0
+  ],
+  "ogmId": "standout-vehicle-169",
+  "area": "Waning Sands"
+ },
+ {
+  "id": "vehicle-gold-rope-infernus",
+  "type": "collectible",
+  "name": "Gold Rope Infernus",
+  "region": "Ambrosia",
+  "x": 661.8,
+  "y": 168.1,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Blinged Up set. Custom gold '96 Pegassi Infernus parked in the driveway of a house in northern Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "gold rope infernus",
+   "blinged up",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "pegassi gold rope infernus"
+  ],
+  "gtadbPos": [
+   6822.4,
+   5915.2
+  ],
+  "ogmId": "standout-vehicle-022",
+  "area": "Ambrosia"
+ },
+ {
+  "id": "vehicle-gold-scarab-windsor",
+  "type": "collectible",
+  "name": "Gold Scarab Windsor",
+  "region": "Ambrosia",
+  "x": 907.9,
+  "y": 242.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Blinged Up set. Black and gold Buckingham Windsor in the garage of a mansion in southern Vinewood Beach. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "gold scarab windsor",
+   "blinged up",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car"
+  ],
+  "gtadbPos": [
+   8548.0,
+   6346.0
+  ],
+  "ogmId": "standout-vehicle-129",
+  "area": "Vinewood Beach"
+ },
+ {
+  "id": "vehicle-lustrous-toros",
+  "type": "collectible",
+  "name": "Lustrous Toros",
+  "region": "Vice City",
+  "x": 912.3,
+  "y": 339.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Blinged Up set. Golden Pegassi Toros parked in a garage in southern Casanova Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "lustrous toros",
+   "blinged up",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "pegassi lustrous toros"
+  ],
+  "gtadbPos": [
+   8635.0,
+   7550.5
+  ],
+  "ogmId": "standout-vehicle-140",
+  "area": "Casanova Island"
+ },
+ {
+  "id": "vehicle-nugget-boomazoom",
+  "type": "collectible",
+  "name": "Nugget Boomazoom",
+  "region": "Vice City",
+  "x": 874.8,
+  "y": 340.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Blinged Up set, Catalan Island. Golden Maibatsu Boomazoom scooter parked in front of a mansion's front door. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "nugget boomazoom",
+   "blinged up",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu nugget boomazoom"
+  ],
+  "gtadbPos": [
+   8296.0,
+   7568
+  ],
+  "ogmId": "standout-vehicle-226",
+  "area": "Catalan Island"
+ },
+ {
+  "id": "vehicle-queen-bee-paragon",
+  "type": "collectible",
+  "name": "Queen Bee Paragon",
+  "region": "Ambrosia",
+  "x": 913.9,
+  "y": 248.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Blinged Up set. Rose gold Ascot Paragon sports car parked outside a mansion in southern Vinewood Beach. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "queen bee paragon",
+   "blinged up",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "ascot queen bee paragon"
+  ],
+  "gtadbPos": [
+   8580.5,
+   6415.5
+  ],
+  "ogmId": "standout-vehicle-196",
+  "area": "Vinewood Beach"
+ },
+ {
+  "id": "vehicle-red-queen-dubsta",
+  "type": "collectible",
+  "name": "Red Queen Dubsta",
+  "region": "Vice City",
+  "x": 889.4,
+  "y": 300.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Blinged Up set. Red and gold Benefactor Dubsta in the garage on the west side of a Leaf Links mansion. Watch out for the security guard out front. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "red queen dubsta",
+   "blinged up",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "benefactor red queen dubsta"
+  ],
+  "gtadbPos": [
+   8400.5,
+   7074.5
+  ],
+  "ogmId": "standout-vehicle-205",
+  "area": "Leaf Links"
+ },
+ {
+  "id": "vehicle-azalea-street-blazer",
+  "type": "collectible",
+  "name": "Azalea Street Blazer",
+  "region": "Grassrivers",
+  "x": 555.2,
+  "y": 515.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Girlypop set. Nagasaki Street Blazer quad bike parked behind a pink house east of Watson Bay. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "azalea street blazer",
+   "girlypop",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "nagasaki azalea street blazer"
+  ],
+  "gtadbPos": [
+   6015.1,
+   9726.0
+  ],
+  "ogmId": "standout-vehicle-279",
+  "area": "Watson Bay"
+ },
+ {
+  "id": "vehicle-beach-candy-bobcat",
+  "type": "collectible",
+  "name": "Beach Candy Bobcat",
+  "region": "Grassrivers",
+  "x": 390.2,
+  "y": 512.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Girlypop set. Pink '84 Declasse Bobcat XL with an inflatable flamingo in the back, in a parking lot in northern Bobcat Key. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "beach candy bobcat",
+   "girlypop",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "declasse beach candy bobcat"
+  ],
+  "gtadbPos": [
+   4915.2,
+   8800
+  ],
+  "ogmId": "standout-vehicle-061",
+  "area": "Bobcat Key"
+ },
+ {
+  "id": "vehicle-bubblegum-growler",
+  "type": "collectible",
+  "name": "Bubblegum Growler",
+  "region": "Vice City",
+  "x": 890.8,
+  "y": 343.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Girlypop set, Vespucci Island. Hot pink Pfister Growler inside a mansion's white garage, alongside another standout vehicle. Save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "bubblegum growler",
+   "girlypop",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "pfister bubblegum growler"
+  ],
+  "gtadbPos": [
+   8448.5,
+   7611.5
+  ],
+  "ogmId": "standout-vehicle-230",
+  "area": "Vespucci Island"
+ },
+ {
+  "id": "vehicle-gilf-windsor",
+  "type": "collectible",
+  "name": "Gilf Windsor",
+  "region": "Port Gellhorn",
+  "x": 277.2,
+  "y": 472.4,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Girlypop set. Pink Buckingham Windsor Drop with whitewall tyres, in the driveway of a villa in northern Capri. The owner sometimes drives it away, so return later or reload if it's gone. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "gilf windsor",
+   "girlypop",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "buckingham gilf windsor"
+  ],
+  "gtadbPos": [
+   4483.5,
+   7919.5
+  ],
+  "ogmId": "standout-vehicle-289",
+  "area": "Capri"
+ },
+ {
+  "id": "vehicle-lipgloss-vitello",
+  "type": "collectible",
+  "name": "Lipgloss Vitello",
+  "region": "Vice City",
+  "x": 788.9,
+  "y": 392.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Girlypop set, Crosstown. Pink Pegassi Vitello parked under a yellow tent in the Dolos Exotic Car Rental parking lot. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "lipgloss vitello",
+   "girlypop",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "pegassi lipgloss vitello"
+  ],
+  "gtadbPos": [
+   7791.6,
+   7757.0
+  ],
+  "ogmId": "standout-vehicle-236",
+  "area": "Crosstown"
+ },
+ {
+  "id": "vehicle-ocean-pearl-cb69",
+  "type": "collectible",
+  "name": "Ocean Pearl CB69",
+  "region": "Vice City",
+  "x": 807.5,
+  "y": 467.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Girlypop set. Large pink Calder CB69 yacht at the docks in eastern Tequesta. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "ocean pearl cb69",
+   "girlypop",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "calder ocean pearl cb69"
+  ],
+  "gtadbPos": [
+   7898.6,
+   8770.5
+  ],
+  "ogmId": "standout-vehicle-270",
+  "area": "Tequesta"
+ },
+ {
+  "id": "vehicle-party-girl-penumbra",
+  "type": "collectible",
+  "name": "Party Girl Penumbra",
+  "region": "Port Gellhorn",
+  "x": 358.3,
+  "y": 472.6,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Girlypop set. White Maibatsu Penumbra with pink mirrors, pink underglow and a black and white dotted interior, in a Capri parking lot. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "party girl penumbra",
+   "girlypop",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu party girl penumbra"
+  ],
+  "gtadbPos": [
+   4873.6,
+   8083.0
+  ],
+  "ogmId": "standout-vehicle-252",
+  "area": "Capri"
+ },
+ {
+  "id": "vehicle-princess-jubilee",
+  "type": "collectible",
+  "name": "Princess Jubilee",
+  "region": "Vice City",
+  "x": 879.8,
+  "y": 339.3,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Girlypop set. Inside the locked garage of a mansion on Catalan Island. Break open the garage door to get in. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "princess jubilee",
+   "girlypop",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car"
+  ],
+  "gtadbPos": [
+   8340.0,
+   7558.5
+  ],
+  "ogmId": "standout-vehicle-145",
+  "area": "Catalan Island"
+ },
+ {
+  "id": "vehicle-seashell-boomazoom",
+  "type": "collectible",
+  "name": "Seashell Boomazoom",
+  "region": "Vice City",
+  "x": 876.5,
+  "y": 385.7,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Girlypop set, Waxman Island. Pink and blue lifted Maibatsu Boomazoom scooter parked at the entrance to Wildland Zoo. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "seashell boomazoom",
+   "girlypop",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu seashell boomazoom"
+  ],
+  "gtadbPos": [
+   8349.5,
+   7999.0
+  ],
+  "ogmId": "standout-vehicle-247",
+  "area": "Waxman Island"
+ },
+ {
+  "id": "vehicle-vanessas-growler",
+  "type": "collectible",
+  "name": "Vanessa's Growler",
+  "region": "Vice City",
+  "x": 763.8,
+  "y": 377.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Girlypop set, La Perle. Missable in Chapter 3. Collect this pink Pfister Growler and its garage before Chapter 3 ends, because the keypad stops working afterwards. Vanessa's laptop in the Bayside Apartment reveals the garage code; PowerPyx gives it as 92665. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "vanessa's growler",
+   "girlypop",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "pfister growler (vanessa's)"
+  ],
+  "gtadbPos": [
+   7702.0,
+   7504
+  ],
+  "ogmId": "standout-vehicle-112",
+  "area": "La Perle"
+ },
+ {
+  "id": "vehicle-1776-phantom",
+  "type": "collectible",
+  "name": "1776 Phantom",
+  "region": "Ambrosia",
+  "x": 683.7,
+  "y": 240.4,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Patriot set. '81 JoBuilt Phantom Custom truck with a stars and stripes paint job, at Allied Crystal in eastern Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "1776 phantom",
+   "patriot",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "jobuilt 1776 phantom"
+  ],
+  "gtadbPos": [
+   6954.6,
+   6230.0
+  ],
+  "ogmId": "standout-vehicle-188",
+  "area": "Ambrosia"
+ },
+ {
+  "id": "vehicle-allegiance-dorado",
+  "type": "collectible",
+  "name": "Allegiance Dorado",
+  "region": "Ambrosia",
+  "x": 629.0,
+  "y": 272.6,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Patriot set. Bravado Dorado SUV with an American flag design on its roof, at a car wash in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "allegiance dorado",
+   "patriot",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "bravado allegiance dorado"
+  ],
+  "gtadbPos": [
+   6838.6,
+   6151.5
+  ],
+  "ogmId": "standout-vehicle-183",
+  "area": "Ambrosia"
+ },
+ {
+  "id": "vehicle-henshaw-rhode",
+  "type": "collectible",
+  "name": "Henshaw Rhode",
+  "region": "Ambrosia",
+  "x": 694.6,
+  "y": 186.7,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Patriot set. Rugger Rhode speedboat with an American flag design, in the south of Lake Leonida. It carries advertising for Erin Henshaw's mayoral campaign. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "henshaw rhode",
+   "patriot",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "rugger henshaw rhode"
+  ],
+  "gtadbPos": [
+   7107.6,
+   5982.5
+  ],
+  "ogmId": "standout-vehicle-174",
+  "area": "Lake Leonida"
+ },
+ {
+  "id": "vehicle-old-glory-caracara",
+  "type": "collectible",
+  "name": "Old Glory Caracara",
+  "region": "Ambrosia",
+  "x": 578.4,
+  "y": 320.3,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Patriot set. Vapid Caracara 4x4 with a stars and stripes finish, at Allied Crystal in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "old glory caracara",
+   "patriot",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "vapid old glory caracara"
+  ],
+  "gtadbPos": [
+   6810.6,
+   6190.5
+  ],
+  "ogmId": "standout-vehicle-186",
+  "area": "Ambrosia"
+ },
+ {
+  "id": "vehicle-sweet-land-caddy",
+  "type": "collectible",
+  "name": "Sweet Land Caddy",
+  "region": "Ambrosia",
+  "x": 695.1,
+  "y": 225.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Patriot set. Maibatsu Caddy golf cart with a patriotic design, parked near a flea market in Ambrosia. Save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "sweet land caddy",
+   "patriot",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu sweet land caddy"
+  ],
+  "gtadbPos": [
+   7041.1,
+   6284.5
+  ],
+  "ogmId": "standout-vehicle-193",
+  "area": "Ambrosia"
+ },
+ {
+  "id": "vehicle-shining-sea-squalo",
+  "type": "collectible",
+  "name": "Shining Sea Squalo",
+  "region": "Port Gellhorn",
+  "x": 287.6,
+  "y": 357.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Patriot set. Patriotic Shitzu Squalo boat at the Brooks Boatworks docks in Port Gellhorn. It's a key valuable there; if you've already cleared the gang, wait for it to return. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "shining sea squalo",
+   "patriot",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "shitzu shining sea squalo"
+  ],
+  "gtadbPos": [
+   4911.1,
+   6007.0
+  ],
+  "ogmId": "standout-vehicle-179",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "vehicle-truth-and-justice-caracara",
+  "type": "collectible",
+  "name": "Truth & Justice Caracara",
+  "region": "Port Gellhorn",
+  "x": 308.2,
+  "y": 380.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Patriot set. Dark Vapid Caracara 4x4 at June Warehouse in Port Gellhorn. It's a key valuable, but it only appears while the Kolt & Associates gang is active there. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "truth & justice caracara",
+   "patriot",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "vapid truth & justice caracara"
+  ],
+  "gtadbPos": [
+   4953.6,
+   6412.8
+  ],
+  "ogmId": "standout-vehicle-036",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "vehicle-big-game-airboat",
+  "type": "collectible",
+  "name": "Big Game Airboat",
+  "region": "Ambrosia",
+  "x": 553.2,
+  "y": 407.7,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Swamp Style set. Airgator Airboat 09 carrying alligator carcasses, in the water outside Swampy Sal's in north-east Buckskin Swamp. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "big game airboat",
+   "swamp style",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "airgator big game airboat"
+  ],
+  "gtadbPos": [
+   6539.1,
+   7439.0
+  ],
+  "ogmId": "standout-vehicle-218",
+  "area": "Buckskin Swamp"
+ },
+ {
+  "id": "vehicle-bogskimmer-sea-sparrow",
+  "type": "collectible",
+  "name": "Bogskimmer Sea Sparrow",
+  "region": "Ambrosia",
+  "x": 508.7,
+  "y": 446.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Swamp Style set. Green Nagasaki Sea Sparrow helicopter in the water in south-west Buckskin Swamp. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "bogskimmer sea sparrow",
+   "swamp style",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "nagasaki bogskimmer sea sparrow"
+  ],
+  "gtadbPos": [
+   6078.1,
+   7724.5
+  ],
+  "ogmId": "standout-vehicle-234",
+  "area": "Buckskin Swamp"
+ },
+ {
+  "id": "vehicle-camo-caddy",
+  "type": "collectible",
+  "name": "Camo Caddy",
+  "region": "Ambrosia",
+  "x": 539.1,
+  "y": 419.6,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Swamp Style set. Jungle camouflage Maibatsu Caddy decorated with American flags, next to a hut in north-east Buckskin Swamp. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "camo caddy",
+   "swamp style",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu camo caddy"
+  ],
+  "gtadbPos": [
+   6407.1,
+   7459.5
+  ],
+  "ogmId": "standout-vehicle-220",
+  "area": "Buckskin Swamp"
+ },
+ {
+  "id": "vehicle-kowaachobee-airboat",
+  "type": "collectible",
+  "name": "Kowaachobee Airboat",
+  "region": "Ambrosia",
+  "x": 523.8,
+  "y": 425.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Swamp Style set. White and yellow Airgator Airboat 09 advertising Kowaachobee Native American Village, docked by the Swamp Meditation Point in northern Buckskin Swamp. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "kowaachobee airboat",
+   "swamp style",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "airgator kowaachobee airboat"
+  ],
+  "gtadbPos": [
+   6285.1,
+   7369.5
+  ],
+  "ogmId": "standout-vehicle-213",
+  "area": "Buckskin Swamp"
+ },
+ {
+  "id": "vehicle-naughty-boy-airboat",
+  "type": "collectible",
+  "name": "Naughty Boy Airboat",
+  "region": "Ambrosia",
+  "x": 530.5,
+  "y": 430.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Swamp Style set. Custom Airgator Airboat 09 at a small wooden dock in the middle of Buckskin Swamp. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "naughty boy airboat",
+   "swamp style",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "airgator naughty boy airboat"
+  ],
+  "gtadbPos": [
+   6304,
+   7539.2
+  ],
+  "ogmId": "standout-vehicle-043",
+  "area": "Buckskin Swamp"
+ },
+ {
+  "id": "vehicle-spec-ops-boomazoom",
+  "type": "collectible",
+  "name": "Spec Ops Boomazoom",
+  "region": "Mount Kalaga",
+  "x": 480.4,
+  "y": 235.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Swamp Style set. Maibatsu Boomazoom scooter modified for rough terrain, near a hiking trail in Manifest Canyon. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "spec ops boomazoom",
+   "swamp style",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu spec ops boomazoom"
+  ],
+  "gtadbPos": [
+   5823.6,
+   5459.0
+  ],
+  "ogmId": "standout-vehicle-163",
+  "area": "Manifest Canyon"
+ },
+ {
+  "id": "vehicle-swampy-sals-caddy",
+  "type": "collectible",
+  "name": "Swampy Sal's Caddy",
+  "region": "Ambrosia",
+  "x": 553.3,
+  "y": 410.3,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Swamp Style set. Green Maibatsu Caddy golf cart outside a garage in eastern Buckskin Swamp, beside yellow forklifts and a blue rubbish container. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "swampy sal's caddy",
+   "swamp style",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu swampy sal's caddy"
+  ],
+  "gtadbPos": [
+   6529.1,
+   7497.0
+  ],
+  "ogmId": "standout-vehicle-222",
+  "area": "Buckskin Swamp"
+ },
+ {
+  "id": "vehicle-will-o-the-wisp-airboat",
+  "type": "collectible",
+  "name": "Will O' The Wisp Airboat",
+  "region": "Ambrosia",
+  "x": 519.7,
+  "y": 417.1,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Swamp Style set. Airgator Airboat 09 with flame decals, docked in northern Buckskin Swamp. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "will o' the wisp airboat",
+   "swamp style",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "airgator will o' the wisp airboat"
+  ],
+  "gtadbPos": [
+   6296.6,
+   7214.0
+  ],
+  "ogmId": "standout-vehicle-207",
+  "area": "Buckskin Swamp"
+ },
+ {
+  "id": "vehicle-beer-nuts-yosemite",
+  "type": "collectible",
+  "name": "Beer Nuts Yosemite",
+  "region": "Port Gellhorn",
+  "x": 306.2,
+  "y": 350.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set. Black pickup truck parked in front of a house in Port Gellhorn. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "beer nuts yosemite",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "declasse beer nuts yosemite"
+  ],
+  "gtadbPos": [
+   5046.0,
+   5938.0
+  ],
+  "ogmId": "standout-vehicle-146",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "vehicle-busted-cheater-rebel",
+  "type": "collectible",
+  "name": "Busted Cheater Rebel",
+  "region": "Port Gellhorn",
+  "x": 273.6,
+  "y": 377.4,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set, Port Gellhorn. Vandalised black '84 Karin Rebel pickup with \"Scum\" written on the side. Visit this house three times, a few in-game days apart, to go through the encounter and unlock it. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "busted cheater rebel",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "karin busted cheater rebel"
+  ],
+  "gtadbPos": [
+   4716.8,
+   6344.0
+  ],
+  "ogmId": "standout-vehicle-034",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "vehicle-celebration-caddy",
+  "type": "collectible",
+  "name": "Celebration Caddy",
+  "region": "Ambrosia",
+  "x": 759.6,
+  "y": 171.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set, Mount Hailes Club. Maibatsu Caddy with large balloons on its roof, in a garage at Mount Hailes Country Club. Push away the rubble blocking the door with another vehicle. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "celebration caddy",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu celebration caddy"
+  ],
+  "gtadbPos": [
+   7700.1,
+   5469.5
+  ],
+  "ogmId": "standout-vehicle-164",
+  "area": "Mount Hailes Club"
+ },
+ {
+  "id": "vehicle-donk-boomazoom",
+  "type": "collectible",
+  "name": "Donk Boomazoom",
+  "region": "Ambrosia",
+  "x": 898.7,
+  "y": 236.6,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set. Turquoise Maibatsu Boomazoom with a purple seat and a donk-style conversion, parked at a house entrance in Vinewood Beach. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "donk boomazoom",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu donk boomazoom"
+  ],
+  "gtadbPos": [
+   8496.0,
+   6268.0
+  ],
+  "ogmId": "standout-vehicle-191",
+  "area": "Vinewood Beach"
+ },
+ {
+  "id": "vehicle-donk-caddy",
+  "type": "collectible",
+  "name": "Donk Caddy",
+  "region": "Ambrosia",
+  "x": 894.9,
+  "y": 234.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set. Turquoise Maibatsu Caddy with raised suspension and oversized wheels, found around Dwindle Wood Retirement Community in Vinewood Beach. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "donk caddy",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu donk caddy"
+  ],
+  "gtadbPos": [
+   8475.0,
+   6242.5
+  ],
+  "ogmId": "standout-vehicle-189",
+  "area": "Vinewood Beach"
+ },
+ {
+  "id": "vehicle-diy-chavos",
+  "type": "collectible",
+  "name": "DIY Chavos",
+  "region": "Vice City",
+  "x": 776.0,
+  "y": 366.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set. Brown Dinka Chavos XS with a home-made black paint pattern, in the parking lot outside Tyrone's apartment building in La Perle. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "diy chavos",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "dinka diy chavos"
+  ],
+  "gtadbPos": [
+   7778.1,
+   7462.5
+  ],
+  "ogmId": "standout-vehicle-221",
+  "area": "La Perle"
+ },
+ {
+  "id": "vehicle-flamingo-bobcat",
+  "type": "collectible",
+  "name": "Flamingo Bobcat",
+  "region": "Grassrivers",
+  "x": 228.2,
+  "y": 514.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set. Red '84 Declasse Bobcat XL loaded with lawn flamingos, found in southern Belpoint near a ranger station. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "flamingo bobcat",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "declasse flamingo bobcat"
+  ],
+  "gtadbPos": [
+   4220.1,
+   8469.0
+  ],
+  "ogmId": "standout-vehicle-267",
+  "area": "Belpoint"
+ },
+ {
+  "id": "vehicle-lowrider-boomazoom",
+  "type": "collectible",
+  "name": "Lowrider Boomazoom",
+  "region": "Ambrosia",
+  "x": 893.6,
+  "y": 232.7,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set, Vinewood Beach. Purple Maibatsu Boomazoom styled like a lowrider, parked outside a house at Dwindle Wood. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "lowrider boomazoom",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu lowrider boomazoom"
+  ],
+  "gtadbPos": [
+   8468.0,
+   6219.5
+  ],
+  "ogmId": "standout-vehicle-187",
+  "area": "Vinewood Beach"
+ },
+ {
+  "id": "vehicle-lowrider-caddy",
+  "type": "collectible",
+  "name": "Lowrider Caddy",
+  "region": "Ambrosia",
+  "x": 898.7,
+  "y": 237.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set. Maibatsu Caddy styled like a lowrider, outside a house in southern Vinewood Beach. Make a manual save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "lowrider caddy",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu lowrider caddy"
+  ],
+  "gtadbPos": [
+   8496.0,
+   6273.0
+  ],
+  "ogmId": "standout-vehicle-192",
+  "area": "Vinewood Beach"
+ },
+ {
+  "id": "vehicle-monster-futo",
+  "type": "collectible",
+  "name": "Monster Futo",
+  "region": "Port Gellhorn",
+  "x": 319.9,
+  "y": 388.1,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set, Port Gellhorn. Dark turquoise Futo with yellow and black stripes, a lift kit and off-road tyres. It's inside a yellow SCOOP container; break the red lock with the Cut-Off Tool. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "monster futo",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car"
+  ],
+  "gtadbPos": [
+   4999.0,
+   6564.2
+  ],
+  "ogmId": "standout-vehicle-305",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "vehicle-myways-manchez",
+  "type": "collectible",
+  "name": "Myways Manchez",
+  "region": "Mount Kalaga",
+  "x": 517.1,
+  "y": 103.4,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set, Moreau. Black Maibatsu Manchez covered in stickers, lying on the tracks of a railway bridge. Make a manual save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "myways manchez",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu myways manchez"
+  ],
+  "gtadbPos": [
+   5968,
+   4480
+  ],
+  "ogmId": "standout-vehicle-007",
+  "area": "Moreau"
+ },
+ {
+  "id": "vehicle-partytime-caddy",
+  "type": "collectible",
+  "name": "Partytime Caddy",
+  "region": "Port Gellhorn",
+  "x": 301.9,
+  "y": 379.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set. Golf cart with balloons on its roof, parked outside Sarena's Bargain Store on the main road in western Port Gellhorn. Save and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "partytime caddy",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car"
+  ],
+  "gtadbPos": [
+   4913.0,
+   6392.0
+  ],
+  "ogmId": "standout-vehicle-104",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "vehicle-preachers-moocher",
+  "type": "collectible",
+  "name": "Preacher's Moocher",
+  "region": "Mount Kalaga",
+  "x": 543.6,
+  "y": 70.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set. Green '83 Willard Moocher camper covered in slogans, parked beside a mountain road in Moreau. It's more likely to appear during the day; reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "preacher's moocher",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "willard preacher's moocher"
+  ],
+  "gtadbPos": [
+   6247.1,
+   4121.5
+  ],
+  "ogmId": "standout-vehicle-150",
+  "area": "Moreau"
+ },
+ {
+  "id": "vehicle-punk-putter-caddy",
+  "type": "collectible",
+  "name": "Punk Putter Caddy",
+  "region": "Ambrosia",
+  "x": 745.4,
+  "y": 174.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set, Mount Hailes Club. Custom Maibatsu Caddy golf cart on oversized wheels, parked on the grass at Mount Hailes Country Club. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "punk putter caddy",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu punk putter caddy"
+  ],
+  "gtadbPos": [
+   7613.1,
+   5513.5
+  ],
+  "ogmId": "standout-vehicle-166",
+  "area": "Mount Hailes Club"
+ },
+ {
+  "id": "vehicle-rudolph-tao",
+  "type": "collectible",
+  "name": "Rudolph Tao",
+  "region": "Leonida Keys",
+  "x": 662.0,
+  "y": 710.1,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set. Christmas-decorated Nagasaki Tao boat in front of a house in central Key Lento. Look for the Santa Claus, snowmen and reindeer decorations, and reload if the boat is missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "rudolph tao",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "nagasaki rudolph tao"
+  ],
+  "gtadbPos": [
+   6814.4,
+   11267.2
+  ],
+  "ogmId": "standout-vehicle-083",
+  "area": "Key Lento"
+ },
+ {
+  "id": "vehicle-speedy-boomazoom",
+  "type": "collectible",
+  "name": "Speedy Boomazoom",
+  "region": "Vice City",
+  "x": 775.2,
+  "y": 424.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set. Modified, faster Maibatsu Boomazoom inside a locked garage in Little Cuba. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "speedy boomazoom",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu speedy boomazoom"
+  ],
+  "gtadbPos": [
+   7644.8,
+   8212.8
+  ],
+  "ogmId": "standout-vehicle-058",
+  "area": "Little Cuba"
+ },
+ {
+  "id": "vehicle-truther-burrito",
+  "type": "collectible",
+  "name": "Truther Burrito",
+  "region": "Mount Kalaga",
+  "x": 759.4,
+  "y": 140.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Leonida Man set. '98 Declasse Burrito van, parked in front of a green house in Millport. It belongs to a conspiracy theorist suspicious of SERA. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "truther burrito",
+   "leonida man",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "declasse truther burrito"
+  ],
+  "gtadbPos": [
+   7718.4,
+   5076.8
+  ],
+  "ogmId": "standout-vehicle-015",
+  "area": "Millport"
+ },
+ {
+  "id": "vehicle-ahol-blista",
+  "type": "collectible",
+  "name": "Ahol Blista",
+  "region": "Vice City",
+  "x": 757.1,
+  "y": 430.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Fine Art set. Reward for finding all 112 pieces of Ahol street art. Once unlocked, this white car is in a garage in Salton. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "ahol blista",
+   "fine art",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "dinka ahol blista"
+  ],
+  "gtadbPos": [
+   7508.5,
+   8383.0
+  ],
+  "ogmId": "standout-vehicle-307",
+  "area": "Salton"
+ },
+ {
+  "id": "vehicle-dot-matrix-dibnah",
+  "type": "collectible",
+  "name": "Dot Matrix Dibnah",
+  "region": "Vice City",
+  "x": 889.3,
+  "y": 330.7,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Fine Art set. Large Calder Dibnah yacht with a colourful pop art paint job, docked behind a mansion in northern Vespucci Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "dot matrix dibnah",
+   "fine art",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "calder dot matrix dibnah"
+  ],
+  "gtadbPos": [
+   8409.0,
+   7448.5
+  ],
+  "ogmId": "standout-vehicle-219",
+  "area": "Vespucci Island"
+ },
+ {
+  "id": "vehicle-flower-child-woodland",
+  "type": "collectible",
+  "name": "Flower Child Woodland",
+  "region": "Leonida Keys",
+  "x": 644.6,
+  "y": 724.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Fine Art set, Key Lento. Green car with a rainbow and peace sign on the side, parked by the roadside in front of the Boutique & Garden sign. It often doesn't appear, so save and reload. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "flower child woodland",
+   "fine art",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "shyster flower child woodland"
+  ],
+  "gtadbPos": [
+   6712.0,
+   11446.4
+  ],
+  "ogmId": "standout-vehicle-095",
+  "area": "Key Lento"
+ },
+ {
+  "id": "vehicle-flower-powered-rancher",
+  "type": "collectible",
+  "name": "Flower Powered Rancher",
+  "region": "Mount Kalaga",
+  "x": 652.0,
+  "y": 114.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Fine Art set, Mount Kagala National Park. '86 Declasse Rancher truck painted with flowers, inside a barn near Kalaga Reservoir. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "flower powered rancher",
+   "fine art",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "declasse flower powered rancher"
+  ],
+  "gtadbPos": [
+   6974.4,
+   4948.8
+  ],
+  "ogmId": "standout-vehicle-014",
+  "area": "Mount Kagala National Park"
+ },
+ {
+  "id": "vehicle-splattered-vitello",
+  "type": "collectible",
+  "name": "Splattered Vitello",
+  "region": "Port Gellhorn",
+  "x": 304.5,
+  "y": 466.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Fine Art set. Car parked in front of a colourful house covered in paint in Capri. You need the key cloner. Save and reload if the car is missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "splattered vitello",
+   "fine art",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "pegassi splattered vitello"
+  ],
+  "gtadbPos": [
+   4596.5,
+   7894.0
+  ],
+  "ogmId": "standout-vehicle-115",
+  "area": "Capri"
+ },
+ {
+  "id": "vehicle-street-art-squalo",
+  "type": "collectible",
+  "name": "Street Art Squalo",
+  "region": "Leonida Keys",
+  "x": 672.3,
+  "y": 700.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Fine Art set. Shitzu Squalo boat with graffiti-inspired paint, parked at a house in central Key Lento. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "street art squalo",
+   "fine art",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "squalo \"street art\""
+  ],
+  "gtadbPos": [
+   6875.2,
+   11152
+  ],
+  "ogmId": "standout-vehicle-093",
+  "area": "Key Lento"
+ },
+ {
+  "id": "vehicle-tap-tap-walton",
+  "type": "collectible",
+  "name": "Tap-Tap Walton",
+  "region": "Vice City",
+  "x": 762.1,
+  "y": 366.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Fine Art set. Red '81 Declasse Walton decorated with Haitian folk art, at a gas station in La Perle. Save and reload if the owner has driven it away. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "tap-tap walton",
+   "fine art",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "declasse tap-tap walton"
+  ],
+  "gtadbPos": [
+   7713.1,
+   7400.5
+  ],
+  "ogmId": "standout-vehicle-214",
+  "area": "La Perle"
+ },
+ {
+  "id": "vehicle-third-eye-youga",
+  "type": "collectible",
+  "name": "Third Eye Youga",
+  "region": "Mount Kalaga",
+  "x": 427.1,
+  "y": 142.2,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Fine Art set. Purple van that appears in either of two nearby spots in Grayson: beside the main intersection in the centre, or just south of it by the psychic's house. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "third eye youga",
+   "fine art",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "bravado third eye youga"
+  ],
+  "gtadbPos": [
+   5387.2,
+   4796.8
+  ],
+  "ogmId": "standout-vehicle-013",
+  "area": "Grayson"
+ },
+ {
+  "id": "vehicle-tropic-dawn-youga",
+  "type": "collectible",
+  "name": "Tropic Dawn Youga",
+  "region": "Leonida Keys",
+  "x": 718.5,
+  "y": 691.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Fine Art set. '79 Bravado Youga XL painted with a sailing ship, inside a locked garage at a boat repair business on the east side of Key Lento. Break through a door, and reload if it's missing. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "tropic dawn youga",
+   "fine art",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "bravado tropic dawn youga"
+  ],
+  "gtadbPos": [
+   7152,
+   11032.0
+  ],
+  "ogmId": "standout-vehicle-082",
+  "area": "Key Lento"
+ },
+ {
+  "id": "vehicle-cold-case-l35p",
+  "type": "collectible",
+  "name": "Cold Case L35P",
+  "region": "Grassrivers",
+  "x": 547.3,
+  "y": 542.6,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Law & Order set. Abandoned Predator L35P police boat in the swamps south of Watson Bay. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "cold case l35p",
+   "law & order",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "lure predator cold case l35p"
+  ],
+  "gtadbPos": [
+   5833.1,
+   10162.0
+  ],
+  "ogmId": "standout-vehicle-285",
+  "area": "Watson Bay"
+ },
+ {
+  "id": "vehicle-lacewing-maverick",
+  "type": "collectible",
+  "name": "Lacewing Maverick",
+  "region": "Vice City",
+  "x": 792.0,
+  "y": 396.6,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Law & Order set. Helicopter on the roof of the Crosstown police station. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "lacewing maverick",
+   "law & order",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "buckingham maverick (lacewing)"
+  ],
+  "gtadbPos": [
+   7798.5,
+   7811.0
+  ],
+  "ogmId": "vehicle-spawn-268",
+  "area": "Crosstown"
+ },
+ {
+  "id": "vehicle-valiant-tempesta",
+  "type": "collectible",
+  "name": "Valiant Tempesta",
+  "region": "Vice City",
+  "x": 966.2,
+  "y": 332.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Law & Order set. Black and white Pegassi Tempesta parked among police cars at a police event in Washington Beach. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "valiant tempesta",
+   "law & order",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "pegassi valiant tempesta"
+  ],
+  "gtadbPos": [
+   9108.8,
+   7451.2
+  ],
+  "ogmId": "standout-vehicle-042",
+  "area": "Washington Beach"
+ },
+ {
+  "id": "vehicle-booty-bang-cavalcade",
+  "type": "collectible",
+  "name": "Booty Bang Cavalcade",
+  "region": "Vice City",
+  "x": 781.7,
+  "y": 549.6,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Clout Chaser set, Peacock Bay. Albany Cavalcade XL advertising Booty Bang, parked on the right side of a villa in Peacock Estates, outside the garage. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "booty bang cavalcade",
+   "clout chaser",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "albany booty bang cavalcade"
+  ],
+  "gtadbPos": [
+   7680.1,
+   9531.5
+  ],
+  "ogmId": "standout-vehicle-275",
+  "area": "Peacock Bay"
+ },
+ {
+  "id": "vehicle-booty-bang-nimbus",
+  "type": "collectible",
+  "name": "Booty Bang Nimbus",
+  "region": "Vice City",
+  "x": 640.5,
+  "y": 424.4,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Clout Chaser set, VCIA. Black Lapwing Nimbus jet with Booty Bang branding, in a hangar in northern Vice City International Airport. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "booty bang nimbus",
+   "clout chaser",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "lapwing booty bang nimbus"
+  ],
+  "gtadbPos": [
+   6890.6,
+   8222.5
+  ],
+  "ogmId": "standout-vehicle-255",
+  "area": "VCIA"
+ },
+ {
+  "id": "vehicle-copperheads-gauntlet",
+  "type": "collectible",
+  "name": "Copperheads Gauntlet",
+  "region": "Ambrosia",
+  "x": 674.9,
+  "y": 192.6,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Clout Chaser set. Blue Bravado Gauntlet Hellfire with yellow racing stripes and Ambrosia Copperheads branding, in the locked garage of a house in eastern Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "copperheads gauntlet",
+   "clout chaser",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "bravado copperheads gauntlet"
+  ],
+  "gtadbPos": [
+   6905.6,
+   6073.6
+  ],
+  "ogmId": "standout-vehicle-026",
+  "area": "Ambrosia"
+ },
+ {
+  "id": "vehicle-dwnplys-schutzen",
+  "type": "collectible",
+  "name": "Dwnply's Schutzen",
+  "region": "Vice City",
+  "x": 823.5,
+  "y": 315.3,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Clout Chaser set. Pink Benefactor Schutzen owned by Vice City rapper DWNPLY, parked outside a Pay 'n' Spray in Stockyard with two gangsters nearby. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "dwnply's schutzen",
+   "clout chaser",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "benefactor dwnply's schutzen"
+  ],
+  "gtadbPos": [
+   7961.1,
+   7321.5
+  ],
+  "ogmId": "standout-vehicle-210",
+  "area": "Stockyard"
+ },
+ {
+  "id": "vehicle-jackals-caracara",
+  "type": "collectible",
+  "name": "Jackals Caracara",
+  "region": "Grassrivers",
+  "x": 380.3,
+  "y": 483.6,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Clout Chaser set. Vapid Caracara 4x4 advertising the Capri City Jackals, parked in the middle of the running track at their stadium. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "jackals caracara",
+   "clout chaser",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "vapid jackals caracara"
+  ],
+  "gtadbPos": [
+   4979.1,
+   8292.0
+  ],
+  "ogmId": "standout-vehicle-264",
+  "area": "Capri"
+ },
+ {
+  "id": "vehicle-jackals-sanchez",
+  "type": "collectible",
+  "name": "Jackals Sanchez",
+  "region": "Ambrosia",
+  "x": 808.9,
+  "y": 189.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Clout Chaser set. Black and orange Maibatsu Sanchez with Capri City Jackals branding, near the entrance to the Motocross Stunt Run challenge in Waning Sands. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "jackals sanchez",
+   "clout chaser",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "maibatsu jackals sanchez"
+  ],
+  "gtadbPos": [
+   7985.6,
+   5683.5
+  ],
+  "ogmId": "standout-vehicle-168",
+  "area": "Waning Sands"
+ },
+ {
+  "id": "vehicle-candyman-scorcher",
+  "type": "collectible",
+  "name": "Candyman Scorcher",
+  "region": "Port Gellhorn",
+  "x": 303.5,
+  "y": 379.1,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Pedal Power set. Pink bicycle standing in front of the entrance to Sarena's Bargain Store in Port Gellhorn. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "candyman scorcher",
+   "pedal power",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car"
+  ],
+  "gtadbPos": [
+   4923.5,
+   6394.5
+  ],
+  "ogmId": "standout-vehicle-139",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "vehicle-ghost-cruiser",
+  "type": "collectible",
+  "name": "Ghost Cruiser",
+  "region": "Port Gellhorn",
+  "x": 328.6,
+  "y": 391.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Pedal Power set. White Walter Cruiser bicycle used as a roadside memorial, beside the main road in southern Port Gellhorn. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "ghost cruiser",
+   "pedal power",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "walter ghost cruiser"
+  ],
+  "gtadbPos": [
+   5043.2,
+   6638.4
+  ],
+  "ogmId": "standout-vehicle-037",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "vehicle-glacier-erode",
+  "type": "collectible",
+  "name": "Glacier Erode",
+  "region": "Port Gellhorn",
+  "x": 308.6,
+  "y": 370.6,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Pedal Power set. Sparkling blue Del Perro Erode bicycle in a locked garage at a Port Gellhorn store. Go through the store to reach the garage. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "glacier erode",
+   "pedal power",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "del perro glacier erode"
+  ],
+  "gtadbPos": [
+   5000.6,
+   6248.5
+  ],
+  "ogmId": "standout-vehicle-190",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "vehicle-immortal-bmx",
+  "type": "collectible",
+  "name": "Immortal BMX",
+  "region": "Grassrivers",
+  "x": 660.3,
+  "y": 519.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Pedal Power set. Pink and white Tuff BMX lying in the grass beside a large wooden ramp at the Hamlet BMX park. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "immortal bmx",
+   "pedal power",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "tuff immortal bmx"
+  ],
+  "gtadbPos": [
+   6897.6,
+   9750.4
+  ],
+  "ogmId": "standout-vehicle-074",
+  "area": "Hamlet"
+ },
+ {
+  "id": "vehicle-midsummer-erode",
+  "type": "collectible",
+  "name": "Midsummer Erode",
+  "region": "Mount Kalaga",
+  "x": 523.6,
+  "y": 70.5,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Pedal Power set. Green Del Perro Erode bicycle by a large tree-monster effigy in the woods near Bonanza. If it's hanging from the effigy, shoot the ropes to bring it down. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "midsummer erode",
+   "pedal power",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "del perro midsummer erode"
+  ],
+  "gtadbPos": [
+   6128,
+   4120.0
+  ],
+  "ogmId": "standout-vehicle-002",
+  "area": "Bonanza"
+ },
+ {
+  "id": "vehicle-cuban-hermes",
+  "type": "collectible",
+  "name": "Cuban Hermes",
+  "region": "Port Gellhorn",
+  "x": 185.2,
+  "y": 323.8,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Throwback set. Inside a yellow SCOOP container at the port in south-west Draper Island. Use the nearby yellow heavy vehicle to push away the red container blocking it, then open it with the Cut-Off Tool. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "cuban hermes",
+   "throwback",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "albany cuban hermes"
+  ],
+  "gtadbPos": [
+   4269.0,
+   5840.5
+  ],
+  "ogmId": "standout-vehicle-298",
+  "area": "Draper Island"
+ },
+ {
+  "id": "vehicle-love-fist-shamal",
+  "type": "collectible",
+  "name": "Love Fist Shamal",
+  "region": "Vice City",
+  "x": 651.5,
+  "y": 424.9,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Throwback set, VCIA. Buckingham Shamal luxury jet branded for the rock band Love Fist, in a northern hangar at Vice City International Airport alongside the Love Fist Youga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "love fist shamal",
+   "throwback",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "buckingham love fist shamal"
+  ],
+  "gtadbPos": [
+   6948.1,
+   8238.0
+  ],
+  "ogmId": "standout-vehicle-256",
+  "area": "VCIA"
+ },
+ {
+  "id": "vehicle-love-fist-youga",
+  "type": "collectible",
+  "name": "Love Fist Youga",
+  "region": "Vice City",
+  "x": 652.7,
+  "y": 425.0,
+  "approximate": false,
+  "source": "ogm",
+  "category": "standout",
+  "description": "Standout vehicle, Throwback set, VCIA. '74 Bravado Youga van themed around the rock band Love Fist, in a northern hangar at Vice City International Airport alongside the Love Fist Shamal. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "love fist youga",
+   "throwback",
+   "standout vehicle",
+   "standout",
+   "rare car",
+   "unique car",
+   "bravado love fist youga"
+  ],
+  "gtadbPos": [
+   6953.6,
+   8242.0
+  ],
+  "ogmId": "standout-vehicle-258",
+  "area": "VCIA"
+ },
+ {
+  "id": "waink-grayson-assembly",
+  "type": "collectible",
+  "name": "Grayson Assembly",
+  "region": "Mount Kalaga",
+  "x": 439.1,
+  "y": 132.6,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK curiosity scan at Grayson Assembly, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "grayson assembly",
+   "waink",
+   "waink scan",
+   "curiosity",
+   "collectible"
+  ],
+  "gtadbPos": [
+   5440,
+   4753.6
+  ],
+  "ogmId": "waink-curiosity-007"
+ },
+ {
+  "id": "waink-spaceship-house",
+  "type": "collectible",
+  "name": "Spaceship House",
+  "region": "Ambrosia",
+  "x": 549.0,
+  "y": 325.0,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK curiosity scan at Spaceship House, in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "spaceship house",
+   "waink",
+   "waink scan",
+   "curiosity",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6595.2,
+   6155.2
+  ],
+  "ogmId": "waink-curiosity-012",
+  "area": "Ambrosia"
+ },
+ {
+  "id": "waink-dino-golf",
+  "type": "collectible",
+  "name": "Dino Golf",
+  "region": "Ambrosia",
+  "x": 436.5,
+  "y": 367.3,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK curiosity scan at Dino Golf, in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "dino golf",
+   "waink",
+   "waink scan",
+   "curiosity",
+   "collectible"
+  ],
+  "gtadbPos": [
+   5936,
+   6276.8
+  ],
+  "ogmId": "waink-curiosity-013",
+  "area": "Ambrosia"
+ },
+ {
+  "id": "waink-anti-sugar-residence",
+  "type": "collectible",
+  "name": "Anti Sugar Residence",
+  "region": "Ambrosia",
+  "x": 542.3,
+  "y": 349.2,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK curiosity scan at Anti Sugar Residence, in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "anti sugar residence",
+   "waink",
+   "waink scan",
+   "curiosity",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6596.8,
+   6318.4
+  ],
+  "ogmId": "waink-curiosity-014",
+  "area": "Ambrosia"
+ },
+ {
+  "id": "waink-halloween-house",
+  "type": "collectible",
+  "name": "Halloween House",
+  "region": "Grassrivers",
+  "x": 360.9,
+  "y": 477.4,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK curiosity scan at Halloween House, in Capri, Grassrivers. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "halloween house",
+   "waink",
+   "waink scan",
+   "curiosity",
+   "collectible"
+  ],
+  "gtadbPos": [
+   4868.8,
+   8169.6
+  ],
+  "ogmId": "waink-curiosity-021",
+  "area": "Capri"
+ },
+ {
+  "id": "waink-unidentified-animal-pen-uap",
+  "type": "collectible",
+  "name": "Unidentified Animal Pen (UAP)",
+  "region": "Grassrivers",
+  "x": 524.7,
+  "y": 535.1,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK curiosity scan at Unidentified Animal Pen (UAP), in Watson Bay, Grassrivers. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "unidentified animal pen (uap)",
+   "waink",
+   "waink scan",
+   "curiosity",
+   "collectible"
+  ],
+  "gtadbPos": [
+   5740.8,
+   9633.6
+  ],
+  "ogmId": "waink-curiosity-024",
+  "area": "Watson Bay"
+ },
+ {
+  "id": "waink-christmas-house",
+  "type": "collectible",
+  "name": "Christmas House",
+  "region": "Leonida Keys",
+  "x": 660.4,
+  "y": 709.9,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK curiosity scan at Christmas House, in Key Lento, Leonida Keys. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "christmas house",
+   "waink",
+   "waink scan",
+   "curiosity",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6804.8,
+   11265.6
+  ],
+  "ogmId": "waink-curiosity-031",
+  "area": "Key Lento"
+ },
+ {
+  "id": "waink-plunge-masters-deep-sea-chalet",
+  "type": "collectible",
+  "name": "Plunge Masters Deep Sea Chalet",
+  "region": "Leonida Keys",
+  "x": 648.2,
+  "y": 716.3,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK curiosity scan at Plunge Masters Deep Sea Chalet, in Key Lento, Leonida Keys. The scan target looks like a mural and is at the back of the building. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "plunge masters deep sea chalet",
+   "waink",
+   "waink scan",
+   "curiosity",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6732.8,
+   11344
+  ],
+  "ogmId": "waink-curiosity-034",
+  "area": "Key Lento"
+ },
+ {
+  "id": "waink-outlaws-cabin",
+  "type": "collectible",
+  "name": "Outlaw's Cabin",
+  "region": "Mount Kalaga",
+  "x": 568.2,
+  "y": 57.6,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK landmark scan at Outlaw's Cabin, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "outlaw's cabin",
+   "waink",
+   "waink scan",
+   "landmark",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6416,
+   4115.2
+  ],
+  "ogmId": "waink-landmark-001"
+ },
+ {
+  "id": "waink-bonanza-giant",
+  "type": "collectible",
+  "name": "Bonanza Giant",
+  "region": "Mount Kalaga",
+  "x": 523.4,
+  "y": 70.6,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK landmark scan at Bonanza Giant, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "bonanza giant",
+   "waink",
+   "waink scan",
+   "landmark",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6126.4,
+   4121.6
+  ],
+  "ogmId": "waink-landmark-002"
+ },
+ {
+  "id": "waink-lawton-co-paper-mill",
+  "type": "collectible",
+  "name": "Lawton Co. Paper Mill",
+  "region": "Mount Kalaga",
+  "x": 549.3,
+  "y": 105.3,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK landmark scan at Lawton Co. Paper Mill, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "lawton co. paper mill",
+   "waink",
+   "waink scan",
+   "landmark",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6155.2,
+   4496
+  ],
+  "ogmId": "waink-landmark-003"
+ },
+ {
+  "id": "waink-tallaloko-amphitheater",
+  "type": "collectible",
+  "name": "Tallaloko Amphitheater",
+  "region": "Mount Kalaga",
+  "x": 641.8,
+  "y": 94.7,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK landmark scan at Tallaloko Amphitheater, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "tallaloko amphitheater",
+   "waink",
+   "waink scan",
+   "landmark",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6952.0,
+   4665.6
+  ],
+  "ogmId": "waink-landmark-004"
+ },
+ {
+  "id": "waink-kalaga-lookout",
+  "type": "collectible",
+  "name": "Kalaga Lookout",
+  "region": "Mount Kalaga",
+  "x": 561.8,
+  "y": 101.3,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK landmark scan at Kalaga Lookout, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "kalaga lookout",
+   "waink",
+   "waink scan",
+   "landmark",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6140.8,
+   4979.2
+  ],
+  "ogmId": "waink-landmark-005"
+ },
+ {
+  "id": "waink-grayson-cairns",
+  "type": "collectible",
+  "name": "Grayson Cairns",
+  "region": "Mount Kalaga",
+  "x": 554.2,
+  "y": 116.7,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK landmark scan at Grayson Cairns, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "grayson cairns",
+   "waink",
+   "waink scan",
+   "landmark",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6064,
+   5019.2
+  ],
+  "ogmId": "waink-landmark-006"
+ },
+ {
+  "id": "waink-howe-dairy-farms-big-udder",
+  "type": "collectible",
+  "name": "Howe Dairy Farm's Big Udder",
+  "region": "Port Gellhorn",
+  "x": 408.4,
+  "y": 381.0,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK landmark scan at Howe Dairy Farm's Big Udder, in Port Gellhorn. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "howe dairy farm's big udder",
+   "waink",
+   "waink scan",
+   "landmark",
+   "collectible"
+  ],
+  "gtadbPos": [
+   5668.8,
+   6499.2
+  ],
+  "ogmId": "waink-landmark-012"
+ },
+ {
+  "id": "waink-gellhorn-fun-fair",
+  "type": "collectible",
+  "name": "Gellhorn Fun Fair",
+  "region": "Port Gellhorn",
+  "x": 310.4,
+  "y": 389.0,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK landmark scan at Gellhorn Fun Fair, in Port Gellhorn. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "gellhorn fun fair",
+   "waink",
+   "waink scan",
+   "landmark",
+   "collectible"
+  ],
+  "gtadbPos": [
+   4926.4,
+   6574.4
+  ],
+  "ogmId": "waink-landmark-014",
+  "area": "Port Gellhorn"
+ },
+ {
+  "id": "waink-sky-ride",
+  "type": "collectible",
+  "name": "Sky Ride",
+  "region": "Ambrosia",
+  "x": 480.8,
+  "y": 399.5,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK landmark scan at Sky Ride, in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "sky ride",
+   "waink",
+   "waink scan",
+   "landmark",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6100.8,
+   6876.8
+  ],
+  "ogmId": "waink-landmark-016"
+ },
+ {
+  "id": "waink-dock-ring",
+  "type": "collectible",
+  "name": "Dock Ring",
+  "region": "Vice City",
+  "x": 857.1,
+  "y": 400.8,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK landmark scan at Dock Ring, in Vice City. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "dock ring",
+   "waink",
+   "waink scan",
+   "landmark",
+   "collectible"
+  ],
+  "gtadbPos": [
+   8206.4,
+   8128
+  ],
+  "ogmId": "waink-landmark-019",
+  "area": "Vice City"
+ },
+ {
+  "id": "waink-pelican-valley-observation-tower",
+  "type": "collectible",
+  "name": "Pelican Valley Observation Tower",
+  "region": "Grassrivers",
+  "x": 582.0,
+  "y": 485.8,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK landmark scan at Pelican Valley Observation Tower, in Watson Bay, Grassrivers. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "pelican valley observation tower",
+   "waink",
+   "waink scan",
+   "landmark",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6318.4,
+   9548.8
+  ],
+  "ogmId": "waink-landmark-027",
+  "area": "Watson Bay"
+ },
+ {
+  "id": "waink-badger-r-and-d-tower",
+  "type": "collectible",
+  "name": "Badger R&D Tower",
+  "region": "Leonida Keys",
+  "x": 671.1,
+  "y": 705.3,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK landmark scan at Badger R&D Tower, in Key Lento, Leonida Keys. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "badger r&d tower",
+   "waink",
+   "waink scan",
+   "landmark",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6868.8,
+   11209.6
+  ],
+  "ogmId": "waink-landmark-028",
+  "area": "Key Lento"
+ },
+ {
+  "id": "waink-junkyard-t-rex",
+  "type": "collectible",
+  "name": "Junkyard T-Rex",
+  "region": "Mount Kalaga",
+  "x": 625.8,
+  "y": 74.7,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK sculpture scan at Junkyard T-Rex, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "junkyard t-rex",
+   "waink",
+   "waink scan",
+   "sculpture",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6865.6,
+   4420.8
+  ],
+  "ogmId": "waink-sculpture-001"
+ },
+ {
+  "id": "waink-mother-rushwood",
+  "type": "collectible",
+  "name": "Mother Rushwood",
+  "region": "Mount Kalaga",
+  "x": 757.1,
+  "y": 115.4,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK sculpture scan at Mother Rushwood, in Mount Kalaga. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "mother rushwood",
+   "waink",
+   "waink scan",
+   "sculpture",
+   "collectible"
+  ],
+  "gtadbPos": [
+   7720.0,
+   4766.4
+  ],
+  "ogmId": "waink-sculpture-003"
+ },
+ {
+  "id": "waink-buckskin-swamp-totem",
+  "type": "collectible",
+  "name": "Buckskin Swamp Totem",
+  "region": "Ambrosia",
+  "x": 510.4,
+  "y": 440.0,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK sculpture scan at Buckskin Swamp Totem, in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "buckskin swamp totem",
+   "waink",
+   "waink scan",
+   "sculpture",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6121.6,
+   7611.2
+  ],
+  "ogmId": "waink-sculpture-012"
+ },
+ {
+  "id": "waink-flam-gummies",
+  "type": "collectible",
+  "name": "Flam Gummies",
+  "region": "Vice City",
+  "x": 852.2,
+  "y": 369.5,
+  "approximate": false,
+  "source": "ogm",
+  "description": "WAiNK sculpture scan at Flam Gummies, in Vice City. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "flam gummies",
+   "waink",
+   "waink scan",
+   "sculpture",
+   "collectible"
+  ],
+  "gtadbPos": [
+   8147.2,
+   7848.0
+  ],
+  "ogmId": "waink-sculpture-014",
+  "area": "Vice City"
+ },
+ {
+  "id": "collectible-underwater-hotel",
+  "type": "collectible",
+  "name": "Underwater Hotel",
+  "region": "Leonida Keys",
+  "x": 644.5,
+  "y": 715.4,
+  "approximate": false,
+  "source": "ogm",
+  "description": "Underwater discovery in Key Lento, in the Leonida Keys. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "underwater hotel",
+   "underwater discovery",
+   "underwater",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6694.0,
+   11338.0
+  ],
+  "ogmId": "underwater-010",
+  "area": "Key Lento"
+ },
+ {
+  "id": "secret-gunther-griffin-paper-company",
+  "type": "secret",
+  "name": "Gunther Griffin Paper Company",
+  "region": "Vice City",
+  "x": 808.2,
+  "y": 392.9,
+  "approximate": false,
+  "source": "ogm",
+  "description": "Easter egg: a paper company in Crosstown, Vice City. Its name is a reference to the paper company from The Office. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0).",
+  "aliases": [
+   "gunther griffin paper company",
+   "gunther griffin",
+   "easter egg",
+   "the office"
+  ],
+  "gtadbPos": [
+   7880.5,
+   7854.5
+  ],
+  "ogmId": "easter-egg-186",
+  "spoiler": true,
+  "area": "Crosstown"
+ },
+ {
+  "id": "mural-loophole-architecture",
+  "type": "collectible",
+  "name": "1010 Mural: Loophole Architecture",
+  "region": "Vice City",
+  "x": 743.6,
+  "y": 405.6,
+  "approximate": false,
+  "source": "ogm",
+  "description": "1010 mural on the rooftop of the Parlor Apartments in Rockridge, Vice City. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "1010 mural: loophole architecture",
+   "1010 mural",
+   "mural",
+   "1010",
+   "collectible"
+  ],
+  "gtadbPos": [
+   7529.6,
+   7822.4
+  ],
+  "ogmId": "mural-003",
+  "area": "Rockridge"
+ },
+ {
+  "id": "mural-privatized-pains-socialized-gains",
+  "type": "collectible",
+  "name": "1010 Mural: Privatized Pains Socialized Gains",
+  "region": "Vice City",
+  "x": 941.1,
+  "y": 336.9,
+  "approximate": false,
+  "source": "ogm",
+  "description": "1010 mural on the sidewalk north-west of Effluvia Bar in Ocean Beach. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "1010 mural: privatized pains socialized gains",
+   "1010 mural",
+   "mural",
+   "1010",
+   "collectible"
+  ],
+  "gtadbPos": [
+   8889.6,
+   7508.8
+  ],
+  "ogmId": "mural-001",
+  "area": "Ocean Beach"
+ },
+ {
+  "id": "mural-you-signed-the-terms-and-conditions",
+  "type": "collectible",
+  "name": "1010 Mural: You Signed the Terms & Conditions",
+  "region": "Vice City",
+  "x": 800.1,
+  "y": 380.9,
+  "approximate": false,
+  "source": "ogm",
+  "description": "1010 mural on the sidewalk south of the Crosstown subway stop. It only appears while the painted train is stopped there. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "1010 mural: you signed the terms & conditions",
+   "1010 mural",
+   "mural",
+   "1010",
+   "collectible"
+  ],
+  "gtadbPos": [
+   7864.0,
+   7707.2
+  ],
+  "ogmId": "mural-002",
+  "area": "Crosstown"
+ },
+ {
+  "id": "playlist-sniper-aunt-zolas-soul-food",
+  "type": "collectible",
+  "name": "Sniper of La Perle poster: Aunt Zola's Soul Food",
+  "region": "Vice City",
+  "x": 769.1,
+  "y": 378.1,
+  "approximate": false,
+  "source": "ogm",
+  "description": "Unique playlist poster for The Sniper of La Perle, next to the cashier inside Aunt Zola's Soul Food in La Perle. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "sniper of la perle poster: aunt zola's soul food",
+   "unique playlist",
+   "playlist",
+   "poster",
+   "collectible"
+  ],
+  "gtadbPos": [
+   7724.8,
+   7537.6
+  ],
+  "ogmId": "playlist-003",
+  "area": "La Perle"
+ },
+ {
+  "id": "playlist-sniper-twa-ponya-tattoo",
+  "type": "collectible",
+  "name": "Sniper of La Perle poster: TWA Ponya Tattoo",
+  "region": "Vice City",
+  "x": 757.3,
+  "y": 379.7,
+  "approximate": false,
+  "source": "ogm",
+  "description": "Unique playlist poster for The Sniper of La Perle, inside the tattoo shop listed as TWA Ponya Tattoo in La Perle. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "sniper of la perle poster: twa ponya tattoo",
+   "unique playlist",
+   "playlist",
+   "poster",
+   "collectible"
+  ],
+  "gtadbPos": [
+   7667.2,
+   7496.0
+  ],
+  "ogmId": "playlist-002",
+  "area": "La Perle"
+ },
+ {
+  "id": "playlist-sniper-drip-drops",
+  "type": "collectible",
+  "name": "Sniper of La Perle poster: Drip Drops",
+  "region": "Vice City",
+  "x": 759.5,
+  "y": 372.8,
+  "approximate": false,
+  "source": "ogm",
+  "description": "Unique playlist poster for The Sniper of La Perle, on the counter inside Drip Drops in La Perle. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "sniper of la perle poster: drip drops",
+   "unique playlist",
+   "playlist",
+   "poster",
+   "collectible"
+  ],
+  "gtadbPos": [
+   7689.6,
+   7444.8
+  ],
+  "ogmId": "playlist-001",
+  "area": "La Perle"
+ },
+ {
+  "id": "playlist-sniper-jack-of-hearts",
+  "type": "collectible",
+  "name": "Sniper of La Perle poster: Jack of Hearts",
+  "region": "Vice City",
+  "x": 794.0,
+  "y": 371.2,
+  "approximate": false,
+  "source": "ogm",
+  "description": "Unique playlist poster for The Sniper of La Perle, on the second floor of the Jack of Hearts club in Crosstown. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "sniper of la perle poster: jack of hearts",
+   "unique playlist",
+   "playlist",
+   "poster",
+   "collectible"
+  ],
+  "gtadbPos": [
+   7852.8,
+   7592.0
+  ],
+  "ogmId": "playlist-004",
+  "area": "Crosstown"
+ },
+ {
+  "id": "playlist-vault-radio",
+  "type": "collectible",
+  "name": "Vault Radio poster",
+  "region": "Vice City",
+  "x": 797.4,
+  "y": 409.8,
+  "approximate": false,
+  "source": "ogm",
+  "description": "Unique red playlist poster for The Vault Radio, just inside the entrance of The Vault nightclub in Downtown Vice City. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "vault radio poster",
+   "unique playlist",
+   "playlist",
+   "poster",
+   "collectible"
+  ],
+  "gtadbPos": [
+   7800.0,
+   7955.2
+  ],
+  "ogmId": "playlist-007",
+  "area": "Downtown"
+ },
+ {
+  "id": "book-swap-wizards-ruin",
+  "type": "collectible",
+  "name": "Book Swap: The Wizard's Ruin",
+  "region": "Grassrivers",
+  "x": 521.5,
+  "y": 544.2,
+  "approximate": false,
+  "source": "ogm",
+  "description": "Book swap for The Wizard's Ruin, in Watson Bay. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "book swap: the wizard's ruin",
+   "book swap",
+   "book",
+   "collectible"
+  ],
+  "gtadbPos": [
+   5676.8,
+   9771.2
+  ],
+  "ogmId": "book-swap-006",
+  "area": "Watson Bay"
+ },
+ {
+  "id": "book-swap-killer-prom",
+  "type": "collectible",
+  "name": "Book Swap: Killer Prom",
+  "region": "Leonida Keys",
+  "x": 730.4,
+  "y": 683.0,
+  "approximate": false,
+  "source": "ogm",
+  "description": "Book swap for Killer Prom in Key Lento. Look in the turtle bookcase by the road, in front of a house. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "book swap: killer prom",
+   "book swap",
+   "book",
+   "collectible"
+  ],
+  "gtadbPos": [
+   7224.0,
+   10934.4
+  ],
+  "ogmId": "book-swap-007",
+  "area": "Key Lento"
+ },
+ {
+  "id": "book-swap-thighlander",
+  "type": "collectible",
+  "name": "Book Swap: Thighlander",
+  "region": "Grassrivers",
+  "x": 707.5,
+  "y": 486.9,
+  "approximate": false,
+  "source": "ogm",
+  "description": "Book swap for Thighlander, in Southside. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "book swap: thighlander",
+   "book swap",
+   "book",
+   "collectible"
+  ],
+  "gtadbPos": [
+   7209.6,
+   9201.6
+  ],
+  "ogmId": "book-swap-005",
+  "area": "Southside"
+ },
+ {
+  "id": "book-swap-goodnight-dollface",
+  "type": "collectible",
+  "name": "Book Swap: Goodnight, Dollface, Goodnight",
+  "region": "Vice City",
+  "x": 895.2,
+  "y": 340.4,
+  "approximate": false,
+  "source": "ogm",
+  "description": "Book swap for Goodnight, Dollface, Goodnight, on Vespucci Island. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "book swap: goodnight, dollface, goodnight",
+   "book swap",
+   "book",
+   "collectible"
+  ],
+  "gtadbPos": [
+   8481.6,
+   7566.4
+  ],
+  "ogmId": "book-swap-003",
+  "area": "Vespucci Island"
+ },
+ {
+  "id": "book-swap-outback-gas-junkie",
+  "type": "collectible",
+  "name": "Book Swap: Outback Gas Junkie",
+  "region": "Ambrosia",
+  "x": 854.6,
+  "y": 242.4,
+  "approximate": false,
+  "source": "ogm",
+  "description": "Book swap for Outback Gas Junkie, in Waning Sands. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "book swap: outback gas junkie",
+   "book swap",
+   "book",
+   "collectible"
+  ],
+  "gtadbPos": [
+   8227.2,
+   6347.2
+  ],
+  "ogmId": "book-swap-002",
+  "area": "Waning Sands"
+ },
+ {
+  "id": "book-swap-humanity-vs-space",
+  "type": "collectible",
+  "name": "Book Swap: Humanity vs Space",
+  "region": "Ambrosia",
+  "x": 667.1,
+  "y": 180.2,
+  "approximate": false,
+  "source": "ogm",
+  "description": "Book swap for Humanity vs Space, in Ambrosia. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "book swap: humanity vs space",
+   "book swap",
+   "book",
+   "collectible"
+  ],
+  "gtadbPos": [
+   6852.8,
+   5992.0
+  ],
+  "ogmId": "book-swap-001",
+  "area": "Ambrosia"
+ },
+ {
+  "id": "book-swap-badlands-revenge",
+  "type": "collectible",
+  "name": "Book Swap: Badlands Revenge",
+  "region": "Grassrivers",
+  "x": 359.8,
+  "y": 477.2,
+  "approximate": false,
+  "source": "ogm",
+  "description": "Book swap for Badlands Revenge, in Capri. Sources: Open GTA 6 Map (fbritoferreira, CC BY 4.0) and PowerPyx.",
+  "aliases": [
+   "book swap: badlands revenge",
+   "book swap",
+   "book",
+   "collectible"
+  ],
+  "gtadbPos": [
+   4862.4,
+   8164.8
+  ],
+  "ogmId": "book-swap-004",
+  "area": "Capri"
+ }
+]

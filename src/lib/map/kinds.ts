@@ -6,7 +6,7 @@ import type { PinType } from "./config";
  * Derived, never stored: a pin's kind is its vendor category when it has one, otherwise a name keyword rule, otherwise a
  * fallback for its pin type. Positions and data are untouched.
  */
-const DERIVED = ["gym", "sport", "casino", "venue", "hotel", "residence", "area", "region", "landmark", "other-shop", "other-activity", "secret"] as const;
+const DERIVED = ["gym", "sport", "casino", "venue", "hotel", "residence", "area", "region", "landmark", "other-shop", "other-activity", "secret", "collectible"] as const;
 export type DerivedKind = (typeof DERIVED)[number];
 export type KindId = PinCategory | DerivedKind;
 
@@ -46,6 +46,7 @@ const DERIVED_INFO: Record<DerivedKind, KindInfo> = {
   "other-shop": { label: "Other shops", group: "shops", keywords: ["shop", "store", "misc"], type: "shop" },
   "other-activity": { label: "Other activities", group: "sport", keywords: ["activity", "things to do", "fishing", "diving"], type: "activity" },
   secret: { label: "Secrets", group: "places", keywords: ["secret", "easter egg", "hidden"], type: "secret" },
+  collectible: { label: "Collectibles", group: "places", keywords: ["collectible", "waink", "mural", "playlist", "book swap", "scan"], type: "collectible" },
 };
 
 const CAT_LABEL: Record<PinCategory, string> = {
@@ -87,6 +88,7 @@ export function kindOf(p: { name: string; type: PinType; category?: PinCategory 
   if (p.type === "region") return "region";
   if (p.type === "property") return "residence";
   if (p.type === "secret") return "secret";
+  if (p.type === "collectible") return "collectible";
   for (const [re, k] of RULES) if (re.test(p.name) && (k !== "area" || p.type === "landmark")) return k;
   return p.type === "shop" ? "other-shop" : p.type === "activity" ? "other-activity" : "landmark";
 }

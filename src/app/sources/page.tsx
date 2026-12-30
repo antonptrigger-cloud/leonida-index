@@ -48,6 +48,17 @@ export default function Page() {
         <a href="https://creativecommons.org/licenses/by/4.0/" className="underline" target="_blank" rel="noopener">CC BY 4.0</a>) sits right next to it. We used
         those markers only to check, not to place pins, and wrote every description ourselves. No vehicle photos are used.
       </p>
-    </div>
+    
+      <p className="mt-3 max-w-xl text-ink-2" data-testid="sources-ogm">
+        Some standout vehicle pins and collectible pins use positions from{" "}
+        <a href="https://github.com/fbritoferreira/gta6" className="underline" target="_blank" rel="noopener">Open GTA 6 Map</a>{" "}
+        (fbritoferreira and contributors,{" "}
+        <a href="https://creativecommons.org/licenses/by/4.0/" className="underline" target="_blank" rel="noopener">CC BY 4.0</a>
+        ), revision <code>79416f55</code>. Credit: “Map data from Open GTA 6 Map (fbritoferreira), CC BY 4.0”.
+        A marker is pinned only when a second source agrees: PowerPyx’s area or landmark for that vehicle or collectible, or a GTADB.org record with the same name at that spot.
+        Markers we could not confirm, and markers that disagree with the second source, are left out. Descriptions are our own. These pins carry no photos.
+        The 15 earlier standout pins still sit on the GTADB.org landmark named by PowerPyx; Open GTA 6 Map was only a check for those.
+      </p>
+</div>
   );
 }

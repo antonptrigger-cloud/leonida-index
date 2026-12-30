@@ -92,7 +92,7 @@ export type PinType = SubmitType | "region";
  * "community" = marked by a player here; "gtadb" = imported from GTADB.org community landmark data (CC BY 4.0,
  * see docs/DATA_CREDITS.md). Imported pins are always approximate.
  */
-export const PIN_SOURCES = ["official", "community", "gtadb"] as const;
+export const PIN_SOURCES = ["official", "community", "gtadb", "ogm"] as const;
 export type PinSource = (typeof PIN_SOURCES)[number];
 
 /**
@@ -116,6 +116,7 @@ export const SOURCE_LABELS: Record<PinSource, string> = {
   official: "Named by Rockstar",
   community: "Community pin",
   gtadb: "Community research (GTADB.org)",
+  ogm: "Map data from Open GTA 6 Map (fbritoferreira), CC BY 4.0",
 };
 
 /** "Properties" -> "Property", "Shops" -> "Shop". */

@@ -34,7 +34,19 @@ Some pins on `/map` come from the community landmark research published by **GTA
 
 GTADB.net and gtadb.org are separate projects; this site is not affiliated with or endorsed by GTADB, Rockstar Games or Take-Two.
 
-## Open GTA 6 Map (CC BY 4.0), cross-check only
+## Open GTA 6 Map (CC BY 4.0)
+
+Owner decision, 30 Dec 2026: Open GTA 6 Map is an approved pin source when credited.
+
+- Repository: <https://github.com/fbritoferreira/gta6> (fbritoferreira and contributors).
+- Revision used for the new pins: `79416f554b6412a4438cdbde24302a6b7cd28945` (2026-12-28 00:31 AEST).
+- Licence re-checked on that revision: data, tiles and original material are CC BY 4.0. Suggested credit, used on the map attribution, each new pin, and /sources: “Map data from Open GTA 6 Map (fbritoferreira), CC BY 4.0”, with a link to the repository.
+- The licence does not cover Rockstar material, names, logos, map art or screenshots. No OGM icons, tiles or screenshots are used.
+- New pins live in `src/lib/map/ogm-pins.json`. Their positions are the OGM marker coordinates converted with the existing GTADB transform (OGM map units × 16 = GTADB source pixels). See `docs/OPEN_GTA6_MAP_PINS.md`.
+
+### Earlier use, cross-check only
+
+
 
 <https://github.com/fbritoferreira/gta6> (fbritoferreira and contributors), `public/data/locations.json` at commit `7b56ff30` (2026-12-13). Its 716 player-reported standout-vehicle markers
 (the data gtadb.gg's "570 standout vehicles" list mirrors; gtadb.gg itself states no licence and is not used) were used only to check that a vehicle is where PowerPyx says,
