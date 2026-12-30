@@ -27,7 +27,10 @@
     "gtadbPos": [
       6563.6,
       11470.5
-    ]
+    ],
+    "image": "/map/pins/gtadb/L4395.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of Brian's Lockup in Leonida Keys."
   },
   {
     "id": "fence-dunks-trailer",
@@ -63,7 +66,7 @@
     "type": "shop",
     "name": "Tyrone's apartment",
     "region": "Vice City",
-    "x": 777.0,
+    "x": 777,
     "y": 368.2,
     "approximate": false,
     "source": "gtadb",
@@ -86,7 +89,10 @@
     "gtadbPos": [
       7779.2,
       7484.6
-    ]
+    ],
+    "image": "/map/pins/gtadb/L171.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of Tyrone's apartment in Vice City."
   },
   {
     "id": "fence-yasmanis-shop",
@@ -116,7 +122,10 @@
     "gtadbPos": [
       7583.7,
       8150.8
-    ]
+    ],
+    "image": "/map/pins/gtadb/L3131.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of Yasmani's Vape & Smoke Shop in Vice City."
   },
   {
     "id": "buyer-moses-watkins",
@@ -144,8 +153,11 @@
     ],
     "gtadbPos": [
       4970.8,
-      6556.0
-    ]
+      6556
+    ],
+    "image": "/map/pins/gtadb/L348.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of Moses (Watkins Auto Parts) in Port Gellhorn."
   },
   {
     "id": "buyer-randy-balsero",
@@ -176,6 +188,9 @@
     "gtadbPos": [
       6882.7,
       7772.7
-    ]
+    ],
+    "image": "/map/pins/gtadb/L3743.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of Randy's garage (Balsero) in Vice City."
   }
 ]

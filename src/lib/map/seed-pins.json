@@ -163,7 +163,10 @@
     "approximate": true,
     "source": "official",
     "description": "Bar on a lit wooden pier in the Keys, reachable by boat, from an official screenshot. Pin position is approximate.",
-    "category": "bar-club"
+    "category": "bar-club",
+    "image": "/map/pins/gtadb/L325.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of The Rusty Anchor in Leonida Keys."
   },
   {
     "id": "seed-tisha-wocka",
@@ -175,7 +178,10 @@
     "approximate": true,
     "source": "official",
     "description": "Vice City flea market selling bootleg brands. Pin position is approximate. Source: rockstargames.com/VI, Vice City description.",
-    "category": "market"
+    "category": "market",
+    "image": "/map/pins/gtadb/L1006.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of Tisha-Wocka Flea Market in Vice City."
   },
   {
     "id": "seed-shore-court-garage",
@@ -194,7 +200,7 @@
     "type": "landmark",
     "name": "Ocean View Hotel",
     "region": "Vice City",
-    "x": 982.0,
+    "x": 982,
     "y": 379.8,
     "approximate": false,
     "source": "official",
@@ -302,7 +308,10 @@
     "approximate": true,
     "source": "official",
     "category": "vehicles",
-    "description": "Bonus garage in Watson Bay with a weapon locker and a secure place to deposit stolen goods to be fenced; the Mud Club monster off-roader can be stored here (Ultimate Edition). A garage for storing a car, not a safehouse. Pin position is approximate (placed on the south-west coast; direction from GTADB record L1495, CC BY 4.0). Source: rockstargames.com/VI, Ultimate Edition."
+    "description": "Bonus garage in Watson Bay with a weapon locker and a secure place to deposit stolen goods to be fenced; the Mud Club monster off-roader can be stored here (Ultimate Edition). A garage for storing a car, not a safehouse. Pin position is approximate (placed on the south-west coast; direction from GTADB record L1495, CC BY 4.0). Source: rockstargames.com/VI, Ultimate Edition.",
+    "image": "/map/pins/gtadb/L1495.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of Paradise Garage in Leonida."
   },
   {
     "id": "seed-delights-cabaret",
@@ -326,7 +335,10 @@
     "approximate": true,
     "source": "official",
     "category": "bar-club",
-    "description": "Strip club in Crosstown, Vice City. PC Gamer places it directly north of NINE1NINE; GamesRadar+ says it is at the north end of Crosstown and opens in Chapter 3. Pin position is approximate (placed in northern Crosstown on Rockstar's official map; exact street not confirmed). Sources: pcgamer.com, gamesradar.com, powerpyx.com, gamespot.com."
+    "description": "Strip club in Crosstown, Vice City. PC Gamer places it directly north of NINE1NINE; GamesRadar+ says it is at the north end of Crosstown and opens in Chapter 3. Pin position is approximate (placed in northern Crosstown on Rockstar's official map; exact street not confirmed). Sources: pcgamer.com, gamesradar.com, powerpyx.com, gamespot.com.",
+    "image": "/map/pins/gtadb/L172.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of Jack of Hearts (strip club) in Vice City."
   },
   {
     "id": "seed-lummox-county",
@@ -564,7 +576,7 @@
     "type": "landmark",
     "name": "Rialto Islands",
     "region": "Vice City",
-    "x": 892.0,
+    "x": 892,
     "y": 330.55,
     "approximate": false,
     "source": "official",
@@ -609,7 +621,7 @@
     "name": "Catalan Key",
     "region": "Vice City",
     "x": 843.19,
-    "y": 535.0,
+    "y": 535,
     "approximate": false,
     "source": "official",
     "description": "Neighbourhood or district printed on Rockstar's official Leonida Map & Cover Art Poster. The pin sits at the printed label."
@@ -620,7 +632,7 @@
     "name": "Dalton Island",
     "region": "Vice City",
     "x": 982.67,
-    "y": 509.0,
+    "y": 509,
     "approximate": false,
     "source": "official",
     "description": "Neighbourhood or district printed on Rockstar's official Leonida Map & Cover Art Poster. The pin sits at the printed label."
@@ -823,7 +835,10 @@
     "approximate": false,
     "source": "official",
     "description": "Shopping mall printed on Rockstar's official Leonida Map & Cover Art Poster. The pin sits at the printed label.",
-    "category": "market"
+    "category": "market",
+    "image": "/map/pins/gtadb/L163.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of Evergreen Mall in Vice City."
   },
   {
     "id": "seed-leonida-state-prison",
@@ -845,7 +860,10 @@
     "y": 280.99,
     "approximate": false,
     "source": "official",
-    "description": "Mud-racing venue printed on Rockstar's official Leonida Map & Cover Art Poster. The pin sits at the printed label."
+    "description": "Mud-racing venue printed on Rockstar's official Leonida Map & Cover Art Poster. The pin sits at the printed label.",
+    "image": "/map/pins/gtadb/L512.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of Thrillbilly Mud Club in Ambrosia."
   },
   {
     "id": "seed-ambrosia-raceway-park",
@@ -993,14 +1011,18 @@
   },
   {
     "id": "seed-the-vault",
-    "type": "landmark",
+    "type": "activity",
     "name": "The Vault",
     "region": "Vice City",
     "x": 790.62,
     "y": 413.35,
     "approximate": true,
     "source": "official",
-    "description": "Casino in Downtown Vice City, next to NINE1NINE, according to PC Gamer and GamesRadar+. Position is approximate (placed on Rockstar's official map in north Downtown, beside the NINE1NINE pin; Rockstar publishes no coordinates)."
+    "description": "Casino in Downtown Vice City, next to NINE1NINE, according to PC Gamer and GamesRadar+. Position is approximate (placed on Rockstar's official map in north Downtown, beside the NINE1NINE pin; Rockstar publishes no coordinates).",
+    "category": "bar-club",
+    "image": "/map/pins/gtadb/L556.webp",
+    "imageCredit": "In-game photo: GTADB.org contributors (CC BY 4.0) — map.gtadb.org",
+    "imageAlt": "In-game view of The Vault in Vice City."
   },
   {
     "id": "seed-belville-ufo-house",
