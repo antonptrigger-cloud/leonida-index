@@ -152,7 +152,19 @@ export function PinDetails({
         </p>
       ) : null}
 
-      {pin.category === "standout" ? (
+
+      {pin.source === "ogm" ? (
+        <p className="border-l-2 border-orange bg-orange/10 px-3x py-1x text-xs text-orange" data-testid="ogm-badge">
+          <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener" className="underline">
+            Map data from Open GTA 6 Map (fbritoferreira)
+          </a>
+          {", "}
+          <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" className="underline">CC BY 4.0</a>.
+          {" "}The position is that project&apos;s marker, checked against a second source.
+        </p>
+      ) : null}
+
+      {pin.category === "standout" && pin.source !== "ogm" ? (
         <p className="border-l-2 border-orange bg-orange/10 px-3x py-1x text-xs text-orange" data-testid="standout-badge">
           Standout vehicle. Where it is parked comes from PowerPyx, cross-checked against{" "}
           <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener" className="underline">

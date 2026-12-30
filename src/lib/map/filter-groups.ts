@@ -73,7 +73,7 @@ export const FILTER_GROUPS: FilterGroup[] = [
     label: "Collectibles & secrets",
     hint: "Standout vehicles, Easter eggs and hidden things (spoilers hidden unless you turn them on)",
     color: "#e6e36a",
-    kinds: ["standout", "secret"],
+    kinds: ["standout", "collectible", "secret"],
   },
   {
     id: "places",

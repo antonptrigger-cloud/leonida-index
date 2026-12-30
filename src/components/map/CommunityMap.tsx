@@ -552,6 +552,7 @@ export function CommunityMap({
                       <span className="ml-auto flex shrink-0 items-center gap-2x text-[10px] text-faint">
                         {p.source === "official" ? <span className="text-turq" title="Named by Rockstar">✓ official</span> : null}
                         {p.source === "gtadb" ? <span title={SOURCE_LABELS.gtadb}>GTADB</span> : null}
+                        {p.source === "ogm" ? <span title={SOURCE_LABELS.ogm}>OGM</span> : null}
                         {p.approximate ? <span>approx.</span> : null}
                       </span>
                     </button>

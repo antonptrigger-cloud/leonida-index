@@ -7,6 +7,7 @@ import gtadbManifest from "./base-gtadb.json";
 import gtadbPositions from "./gtadb-pin-positions.json";
 import fenceData from "./fence-pins.json";
 import vehicleData from "./vehicle-pins.json";
+import ogmData from "./ogm-pins.json";
 import gtadbTransform from "./official-to-gtadb.json";
 import { officialToPin, pinToOfficial } from "./official-transform";
 import { artToPin, pinToArt } from "./pin-transform";
@@ -47,7 +48,7 @@ const legacy: BaseMap = {
   id: "legacy",
   label: "Old placeholder map",
   tiles: legacyManifest as TileManifest,
-  attribution: `Illustrative placeholder map (not the in-game geography) · ${GTADB_CREDIT}`,
+  attribution: `Illustrative placeholder map (not the in-game geography) · ${GTADB_CREDIT} · <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener">Map data from Open GTA 6 Map (fbritoferreira)</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>)`,
   note: {
     chip: "Placeholder map",
     title: "Old placeholder map",
@@ -76,7 +77,7 @@ const art: BaseMap = {
   id: "art",
   label: "Custom art",
   tiles: { ...(artManifest as TileManifest), maxZoom: Math.min((artManifest as TileManifest).maxZoom, ART_MAX_ZOOM) },
-  attribution: `Illustrative AI-made map art, not the in-game geography · ${GTADB_CREDIT}`,
+  attribution: `Illustrative AI-made map art, not the in-game geography · ${GTADB_CREDIT} · <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener">Map data from Open GTA 6 Map (fbritoferreira)</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>)`,
   note: {
     chip: "Illustrative base map",
     title: "Illustrative base map",
@@ -102,7 +103,7 @@ const official: BaseMap = {
   id: "official",
   label: "Official map (Rockstar)",
   tiles: officialManifest as TileManifest,
-  attribution: `Map © Rockstar Games (<a href="https://www.rockstargames.com/VI/downloads" target="_blank" rel="noopener">Leonida Map &amp; Cover Art Poster</a>) · ${GTADB_CREDIT}`,
+  attribution: `Map © Rockstar Games (<a href="https://www.rockstargames.com/VI/downloads" target="_blank" rel="noopener">Leonida Map &amp; Cover Art Poster</a>) · ${GTADB_CREDIT} · <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener">Map data from Open GTA 6 Map (fbritoferreira)</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>)`,
   note: {
     chip: "Official Rockstar map",
     title: "Official Rockstar map",
@@ -135,6 +136,7 @@ const gtadbFixed: Record<string, [number, number]> = {
   ...(gtadbPositions as unknown as Record<string, [number, number]>),
   ...Object.fromEntries(fenceData.map((p) => [p.id, [p.gtadbPos[0], p.gtadbPos[1]]])),
   ...Object.fromEntries(vehicleData.map((p) => [p.id, [p.gtadbPos[0], p.gtadbPos[1]]])),
+  ...Object.fromEntries(ogmData.map((p) => [p.id, [p.gtadbPos[0], p.gtadbPos[1]]])),
 };
 const [[ga, gb], [gc, gd], [ge, gf]] = gtadbTransform.matrix as [[number, number], [number, number], [number, number]];
 const gdet = ga * gd - gb * gc;
@@ -142,7 +144,7 @@ const gtadb: BaseMap = {
   id: "gtadb",
   label: "GTADB map (default)",
   tiles: { ...(gtadbManifest as TileManifest), maxZoom: (gtadbManifest as TileManifest).maxZoom },
-  attribution: `Map tiles: <a href="https://map.gtadb.org" target="_blank" rel="noopener">GTA VI Map Tiles, gtadb.org</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, merged to 512 px WebP) · Game map © Rockstar Games · ${GTADB_CREDIT}`,
+  attribution: `Map tiles: <a href="https://map.gtadb.org" target="_blank" rel="noopener">GTA VI Map Tiles, gtadb.org</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, merged to 512 px WebP) · Game map © Rockstar Games · ${GTADB_CREDIT} · <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener">Map data from Open GTA 6 Map (fbritoferreira)</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>)`,
   note: {
     chip: "GTADB map",
     title: "GTADB map tiles",
