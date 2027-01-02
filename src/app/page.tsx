@@ -9,7 +9,7 @@ import { toPublicPin } from "@/lib/map/types";
 import { HeroStats } from "@/components/home/HeroStats";
 import { HeroSearch } from "@/components/home/HeroSearch";
 import { latestContent } from "@/lib/home/latest";
-import { metaFor } from "@/lib/seo/site";
+import { metaFor, SOCIAL } from "@/lib/seo/site";
 import { PageSchema } from "@/lib/seo/jsonld";
 import "@/components/home/home-premium.css";
 
@@ -75,7 +75,7 @@ export default function Home() {
           <div className="hpc__copy">
             <p className="hp-hero__eyebrow">The unofficial GTA 6 field guide</p>
             <h1 className="hpc__h1">
-              <span className="hpc__pre">Welcome to </span>
+              <span className="hpc__pre">Leonida Vice Guide </span>
               <span className="vc-heading hpc__word">Leonida</span>
               <span className="sr-only">: GTA 6 interactive map, guides and secrets</span>
             </h1>
@@ -193,6 +193,23 @@ export default function Home() {
           ))}
         </div>
         <p className="hp-credit">Screenshots {SHOT_CREDIT}</p>
+      </section>
+
+      {/* ---------- About the site: names the brand in plain text for readers and search engines ---------- */}
+      <section aria-labelledby="home-about" className="hp-panel">
+        <h2 id="home-about" className="hp-h3">About Leonida Vice Guide</h2>
+        <p className="hp-body mt-3x max-w-3xl">
+          Leonida Vice Guide (leonidaviceguide.com) is an independent GTA 6 fan site. It has an interactive map of
+          Leonida and Vice City, mission walkthroughs, guides, secrets and news, with sources named on every page.
+          Not affiliated with Rockstar Games or Take-Two Interactive.
+        </p>
+        <p className="mt-4x flex flex-wrap gap-x-6x gap-y-2x text-sm">
+          <Link href="/about" className="hp-link">More about Leonida Vice Guide</Link>
+          <Link href="/sources" className="hp-link">Our sources</Link>
+          <a href={SOCIAL.xUrl} className="hp-link" rel="me noopener" target="_blank">
+            {SOCIAL.xAt} on X
+          </a>
+        </p>
       </section>
 
       {/* ---------- Community call to action ---------- */}

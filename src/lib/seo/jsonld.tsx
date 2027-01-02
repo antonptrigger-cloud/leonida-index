@@ -1,4 +1,4 @@
-import { ROUTES, SITE, absoluteUrl, crumbsFor, ogImagePath } from "./site";
+import { ROUTES, SITE, SOCIAL, absoluteUrl, crumbsFor, ogImagePath } from "./site";
 
 type Json = Record<string, unknown>;
 
@@ -18,6 +18,12 @@ export interface FaqItem {
   answer: string;
 }
 
+/**
+ * Other spellings people use for the site, including the one-word domain name.
+ * Google reads WebSite/Organization alternateName as a site-name signal.
+ */
+export const SITE_ALTERNATE_NAMES = ["Leonida Vice Guide", "LeonidaViceGuide", "leonidaviceguide", "leonidaviceguide.com"];
+
 export const ORG_ID = `${SITE.url}/#organization`;
 export const WEBSITE_ID = `${SITE.url}/#website`;
 
@@ -31,6 +37,8 @@ export function siteGraph(): Json {
         name: SITE.name,
         url: SITE.url,
         logo: { "@type": "ImageObject", url: `${SITE.url}/icon-512.png`, width: 512, height: 512 },
+        alternateName: SITE_ALTERNATE_NAMES,
+        sameAs: [SOCIAL.xUrl],
         description: "Independent GTA 6 fan site. Not affiliated with Rockstar Games or Take-Two Interactive.",
       },
       {
@@ -38,7 +46,7 @@ export function siteGraph(): Json {
         "@id": WEBSITE_ID,
         url: SITE.url,
         name: SITE.name,
-        alternateName: ["Leonida Vice Guide", "leonidaviceguide.com"],
+        alternateName: SITE_ALTERNATE_NAMES,
         description: SITE.description,
         inLanguage: "en",
         publisher: { "@id": ORG_ID },

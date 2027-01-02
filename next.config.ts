@@ -9,10 +9,20 @@ const nextConfig: NextConfig = {
       { source: "/map/base-preview.webp", headers: immutable },
       { source: "/map/art/:path*", headers: immutable },
       { source: "/map/art-preview.webp", headers: immutable },
+      // The production *.vercel.app alias serves the same pages as www. Keep it out of search indexes.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: ".*\\.vercel\\.app" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      },
     ];
   },
   async redirects() {
-    return [{ source: "/guides/achievements", destination: "/guides/trophies", permanent: true }];
+    return [
+      { source: "/guides/achievements", destination: "/guides/trophies", permanent: true },
+      // /index serves a copy of the homepage (canonical points home); send it home permanently.
+      { source: "/index", destination: "/", permanent: true },
+    ];
   },
   images: {
     // Map assets carry a ?v=<hash> cache-buster that changes when the base map is swapped.
