@@ -41,7 +41,7 @@ import { CAST_DESCRIPTION, CAST_PATH, CAST_TITLE, CAST_VERIFIED } from "@/lib/ch
 
 export const SITE = {
   name: "Leonida Vice Guide",
-  shortName: "Leonida Guide",
+  shortName: "Leonida Vice",
   url: "https://www.leonidaviceguide.com",
   locale: "en_AU",
   description:
@@ -106,7 +106,7 @@ const region = (name: string, title: string, description: string): RouteSeo => (
 /** Single source of truth for page metadata, breadcrumbs, JSON-LD and the sitemap. */
 export const ROUTES: Record<string, RouteSeo> = {
   "/": {
-    title: "GTA 6 Map, Guides & Secrets | Leonida Vice Guide",
+    title: "Leonida Vice Guide: GTA 6 Map, Guides & Secrets",
     absoluteTitle: true,
     description: SITE.description,
     crumb: "Home",

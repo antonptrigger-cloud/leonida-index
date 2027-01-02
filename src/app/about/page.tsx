@@ -9,10 +9,24 @@ export default function Page() {
       <PageSchema path="/about" breadcrumbs={false} />
       <Breadcrumbs path="/about" />
       <PageHeader backdrop="beach" dim="heavy" kicker="About" title="Leonida Vice Guide" source="Editorial" verified="after launch" />
-      <p className="max-w-xl text-ink-2">
-        Independent fan utility for Grand Theft Auto VI. Map, guides, database, tools.
-        Not affiliated with Rockstar Games or Take-Two Interactive.
-      </p>
+      <div className="max-w-2xl space-y-4 text-ink-2">
+        <p>
+          Leonida Vice Guide (leonidaviceguide.com) is an independent fan site for Grand Theft Auto VI.
+          It has an interactive map of Leonida and Vice City, mission walkthroughs, guides, a database,
+          tools, secrets and news.
+        </p>
+        <p>
+          Guides name their sources and say whether something is confirmed or reported. Spoilers stay
+          hidden until you choose to show them.
+        </p>
+        <p>
+          Leonida Vice Guide is not affiliated with Rockstar Games or Take-Two Interactive. Follow{" "}
+          <a href="https://x.com/GTA6LeonidaVice" className="underline" rel="me noopener" target="_blank">
+            @GTA6LeonidaVice on X
+          </a>
+          .
+        </p>
+      </div>
     </div>
   );
 }
